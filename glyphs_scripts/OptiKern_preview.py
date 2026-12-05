@@ -1,13 +1,13 @@
 # MenuTitle: OptiKern Research Preview (read-only)
 # -*- coding: utf-8 -*-
 """Master or static instance preview. Only OptiKern profile metadata may change."""
-import os,sys,json,math,tempfile,subprocess
+import os,json,math,tempfile,subprocess,time,builtins
 from pathlib import Path
 from datetime import datetime
 from GlyphsApp import Glyphs, INSTANCETYPESINGLE
-from AppKit import (NSPoint, NSAlert, NSView, NSTextField, NSMakeRect,
-                    NSAlertFirstButtonReturn, NSAlertSecondButtonReturn,
-                    NSComboBox, NSPopUpButton, NSScrollView)
+from AppKit import NSPoint
+from PyObjCTools import AppHelper
+import vanilla
 
 # If installed outside the clone, point this to the cloned repository.
 ROOT=Path(os.environ.get('OPTIKERN_ROOT',str(Path(__file__).resolve().parents[1])))
@@ -34,75 +34,8 @@ def saved_strength(owner):
     return DEFAULT_STRENGTH
 
 
-def choose_strength(source,master):
-    # A variable export setting is not a single coordinate in design space.
-    instances=[i for i in source.instances if i.type==INSTANCETYPESINGLE]
-    targets=[master]+instances
-    labels=['Current master: '+master.name]+[
-        i.name+'  ['+', '.join('%g'%float(v) for v in i.axes)+']'
-        for i in instances]
-    alert=NSAlert.alloc().init()
-    alert.setMessageText_('OptiKern — Instance Strength')
-    alert.setInformativeText_('Set 0–100% independently. Values are saved in the source font metadata. Preview uses unkerned advances and does not change kerning.')
-    width=430; visible=min(300,30*len(targets)+8)
-    view=NSView.alloc().initWithFrame_(NSMakeRect(0,0,width,visible+62))
-    popup=NSPopUpButton.alloc().initWithFrame_pullsDown_(NSMakeRect(0,visible+28,width,26),False)
-    popup.addItemsWithTitles_(labels)
-    view.addSubview_(popup)
-    note=NSTextField.labelWithString_('Preview target above; edit independent strength values below.')
-    note.setFrame_(NSMakeRect(0,visible+4,width,22)); view.addSubview_(note)
-    scroll=NSScrollView.alloc().initWithFrame_(NSMakeRect(0,0,width,visible))
-    scroll.setHasVerticalScroller_(True)
-    h=max(visible,30*len(targets)+8)
-    content=NSView.alloc().initWithFrame_(NSMakeRect(0,0,width-18,h))
-    controls=[]
-    for n,(target,label) in enumerate(zip(targets,labels)):
-        y=h-30*(n+1)
-        title=NSTextField.labelWithString_(label)
-        title.setFrame_(NSMakeRect(3,y,300,23));content.addSubview_(title)
-        field=NSComboBox.alloc().initWithFrame_(NSMakeRect(306,y,82,25))
-        field.setEditable_(True)
-        field.addItemsWithObjectValues_([str(v) for v in range(0,101,5)])
-        field.setStringValue_('%g'%saved_strength(target))
-        content.addSubview_(field);controls.append(field)
-        unit=NSTextField.labelWithString_('%')
-        unit.setFrame_(NSMakeRect(390,y,18,23));content.addSubview_(unit)
-    scroll.setDocumentView_(content)
-    scroll.contentView().scrollToPoint_(NSPoint(0,max(0,h-visible)))
-    scroll.reflectScrolledClipView_(scroll.contentView())
-    view.addSubview_(scroll)
-    alert.setAccessoryView_(view)
-    alert.addButtonWithTitle_('Save & Calculate')
-    alert.addButtonWithTitle_('Save Settings')
-    alert.addButtonWithTitle_('Cancel')
-    action=alert.runModal()
-    if action not in (NSAlertFirstButtonReturn,NSAlertSecondButtonReturn):return None
-    if not alert.window().makeFirstResponder_(None):
-        raise ValueError('Finish editing the strength value')
-    # Validate all values before mutating any metadata.
-    values=[]
-    for field in controls:
-        value=float(str(field.stringValue()).strip())
-        if not math.isfinite(value) or not 0<=value<=100:
-            raise ValueError('All strengths must be in [0,100]')
-        values.append(value)
-    selected=int(popup.indexOfSelectedItem())
-    if not 0<=selected<len(targets):raise ValueError('Select a preview target')
-    for target,value in zip(targets,values):
-        target.userData[PROFILE_KEY]=value
-    if action==NSAlertSecondButtonReturn:
-        print('OptiKern: instance strengths saved in font metadata; save the Glyphs document to persist.')
-        return None
-    return targets[selected],values[selected],selected!=0
-
-def main():
-    source=Glyphs.font
-    if source is None:raise RuntimeError('Open a font first')
-    master=source.selectedFontMaster
-    if master is None:raise RuntimeError('Select a master')
-    selection=choose_strength(source,master)
-    if selection is None:return
-    target,strength,is_instance=selection
+def build_job(source,target,strength,is_instance):
+    master=target if not is_instance else source.selectedFontMaster
     if not PYTHON.is_file():raise RuntimeError('Create the research venv: '+str(PYTHON))
     if is_instance:
         # Interpolate once. Never modify the source masters or their kerning.
@@ -183,27 +116,252 @@ def main():
         except Exception as e:print('Skipped',ga.name,gb.name,e)
     if not pairs:raise RuntimeError('No usable pair outlines')
     data={'size':SIZE,'strength':strength,'upm':upm,'master':master.name,'target':target_info,'references':references,'pairs':pairs}
-    folder=Path.home()/'Library'/'Application Support'/'OptiKern'/'reports'
-    folder.mkdir(parents=True,exist_ok=True)
-    out=folder/('preview-'+datetime.now().strftime('%Y%m%d-%H%M%S-%f')+'.json')
-    with tempfile.TemporaryDirectory() as tmp:
-        inp=Path(tmp)/'input.json';inp.write_text(json.dumps(data))
-        env=os.environ.copy();env['OPENBLAS_NUM_THREADS']='1';env['OMP_NUM_THREADS']='1'
-        result=subprocess.run([str(PYTHON),'-m','experiments.glyphs_worker',str(inp),str(out)],cwd=str(ROOT),env=env,capture_output=True,text=True,timeout=300)
-        if result.returncode:raise RuntimeError(result.stderr or result.stdout)
-    report=json.loads(out.read_text())
-    for row in report['pairs']:
-        print('/'+'/'.join(row['names']),row.get('value',row.get('error')),'raw',row.get('raw_value'),'strength',row.get('strength'),'raster check',row.get('scaled_raster_check'),'ratio',row.get('energy_ratio'),'boundary',row.get('boundary'))
-    if not is_instance:
-        source.newTab('\n'.join('/'+'/'.join(p['names']) for p in report['pairs']))
-    print('OptiKern: read-only report:',out)
-    print('Preview target:',target_info)
-    if is_instance:print('No Edit tab opened: source master is not the interpolated instance.')
-    else:print('Edit tab displays EXISTING kerning, not computed results.')
-    print('Scaled values are absolute proposed kerning relative to unkerned advances; do not apply if scaled_raster_check is false. Save the source document to persist strengths.')
+    return data
 
-Glyphs.showMacroWindow()
+# Keep a single controller alive after the script returns. No editor callbacks
+# or globally floating panel; the source document is explicit and never follows focus.
+CONTROLLER_KEY='_optikern_research_window_v2'
+
+
+class ResearchWindow:
+    def __init__(self, source):
+        self.source=source
+        self.targets=[]
+        self.target=None
+        self.job=None
+        self.closed=False
+        self.w=vanilla.Window((510,390),'OptiKern — Research',
+                              minSize=(470,350))
+        self.w.font=vanilla.TextBox((14,12,-14,18),str(source.familyName))
+        self.w.targetLabel=vanilla.TextBox((14,43,82,20),'Instance')
+        self.w.target=vanilla.PopUpButton((96,40,-96,25),[],callback=self.switch)
+        self.w.refresh=vanilla.Button((-84,40,-14,25),'Refresh',callback=self.refresh)
+        self.w.axis=vanilla.TextBox((96,71,-14,20),'')
+        self.w.strengthLabel=vanilla.TextBox((14,104,82,20),'Strength')
+        self.w.slider=vanilla.Slider((96,100,-83,25),minValue=0,maxValue=100,
+                                     value=35,continuous=False,callback=self.slide)
+        self.w.amount=vanilla.EditText((-76,101,43,22),'35',continuous=False,
+                                      callback=self.edit)
+        self.w.percent=vanilla.TextBox((-29,104,15,20),'%')
+        self.w.scale=vanilla.TextBox((96,132,-14,18),'0% = no kern · 100% = full model')
+        self.w.calculate=vanilla.Button((14,163,120,28),'Calculate',callback=self.calculate)
+        self.w.cancel=vanilla.Button((142,163,84,28),'Cancel',callback=self.cancel)
+        self.w.status=vanilla.TextBox((14,199,-14,20),'')
+        self.w.results=vanilla.TextEditor((14,226,-14,-34),'',readOnly=True)
+        self.w.footer=vanilla.TextBox((14,-26,-14,17),
+                                      'Preview only · Save font to retain strengths',
+                                      sizeStyle='small')
+        self.w.bind('close',self.close)
+        self.w.cancel.enable(False)
+        self.refresh()
+        self.w.open()
+
+    def source_open(self):
+        return not self.closed and any(f==self.source for f in Glyphs.fonts)
+
+    def set_status(self,message):
+        if not self.closed:self.w.status.set(message)
+
+    def reset_results(self,message='Not calculated for this selection.'):
+        self.w.results.set('')
+        self.set_status(message)
+
+    def refresh(self,sender=None):
+        self.stop_job()
+        if not self.source_open():
+            self.target=None
+            self.targets=[]
+            self.w.target.setItems([])
+            self.w.calculate.enable(False)
+            self.w.slider.enable(False)
+            self.w.amount.enable(False)
+            self.reset_results('Source font closed. Reopen the tool for another font.')
+            return
+        old=self.target
+        instances=[(i,True) for i in self.source.instances if i.type==INSTANCETYPESINGLE]
+        masters=[(m,False) for m in self.source.masters]
+        self.targets=instances+masters
+        labels=[('Instance: ' if is_instance else 'Master: ')+str(t.name)
+                +'  ['+', '.join('%g'%float(v) for v in t.axes)+']'
+                for t,is_instance in self.targets]
+        self.w.target.setItems(labels)
+        index=next((i for i,(t,_) in enumerate(self.targets) if t==old),None)
+        if index is None:
+            current=self.source.selectedFontMaster
+            index=next((i for i,(t,b) in enumerate(self.targets) if not b and t==current),0)
+            if instances:index=0
+        if self.targets:
+            self.w.target.set(index)
+            self.switch()
+        else:
+            self.target=None
+            self.w.calculate.enable(False)
+            self.w.slider.enable(False)
+            self.w.amount.enable(False)
+            self.reset_results('No available masters or static instances.')
+
+    def switch(self,sender=None):
+        self.stop_job()
+        index=self.w.target.get()
+        if not self.source_open() or index<0 or index>=len(self.targets):
+            self.target=None
+            self.w.calculate.enable(False)
+            self.reset_results('Refresh target list.')
+            return
+        self.target,self.is_instance=self.targets[index]
+        value=saved_strength(self.target)
+        self.w.slider.set(value)
+        self.w.amount.set('%g'%value)
+        coords=', '.join('%g'%float(v) for v in self.target.axes)
+        self.w.axis.set('Internal coordinates: '+(coords or '—'))
+        self.w.calculate.enable(True)
+        self.w.slider.enable(True)
+        self.w.amount.enable(True)
+        self.reset_results()
+
+    def valid_target(self):
+        if not self.source_open() or self.target is None:return False
+        candidates=self.source.instances if self.is_instance else self.source.masters
+        return any(t==self.target for t in candidates)
+
+    def store(self,value):
+        if not self.valid_target():
+            self.set_status('Target no longer exists. Refresh the list.')
+            return
+        if not math.isfinite(value) or not 0<=value<=100:
+            raise ValueError('Strength must be between 0 and 100')
+        self.stop_job()
+        self.target.userData[PROFILE_KEY]=value
+        self.w.slider.set(value)
+        self.w.amount.set('%g'%value)
+        self.reset_results('Strength saved. Calculate to update preview.')
+
+    def slide(self,sender):
+        self.store(float(round(sender.get())))
+
+    def edit(self,sender):
+        try:self.store(float(sender.get()))
+        except (ValueError,TypeError):
+            if self.target is not None:sender.set('%g'%saved_strength(self.target))
+            self.set_status('Enter a strength between 0 and 100.')
+
+    def calculate(self,sender):
+        if not self.valid_target():
+            self.set_status('Target no longer exists. Refresh the list.')
+            return
+        self.stop_job()
+        self.w.results.set('')
+        self.set_status('Preparing geometry…')
+        tmp=None
+        err=None
+        try:
+            if not PYTHON.is_file():raise RuntimeError('Create the research venv: '+str(PYTHON))
+            strength=saved_strength(self.target)
+            data=build_job(self.source,self.target,strength,self.is_instance)
+            tmp=tempfile.TemporaryDirectory()
+            inp=Path(tmp.name)/'input.json'
+            out=Path(tmp.name)/'output.json'
+            inp.write_text(json.dumps(data))
+            env=os.environ.copy()
+            env['OPENBLAS_NUM_THREADS']='1'
+            env['OMP_NUM_THREADS']='1'
+            err=open(Path(tmp.name)/'stderr.log','w+')
+            process=subprocess.Popen([str(PYTHON),'-m','experiments.glyphs_worker',
+                                       str(inp),str(out)],cwd=str(ROOT),env=env,
+                                      stdout=subprocess.DEVNULL,stderr=err)
+            job={'process':process,'tmp':tmp,'out':out,'err':err,
+                 'deadline':time.monotonic()+300}
+            self.job=job
+            self.w.cancel.enable(True)
+            self.set_status('Calculating '+str(self.target.name)+'…')
+            AppHelper.callLater(.15,self.poll,job)
+        except Exception as exc:
+            if self.job is not None:self.stop_job()
+            else:
+                if err is not None:err.close()
+                if tmp is not None:tmp.cleanup()
+            self.set_status('Calculation failed; see report.')
+            self.w.results.set(str(exc))
+
+    def poll(self,job):
+        # A cancelled or superseded job can never publish stale results.
+        if self.closed or self.job is not job:return
+        process=job['process']
+        if not self.valid_target():
+            self.stop_job()
+            self.reset_results('Target closed or removed. Refresh.')
+            return
+        code=process.poll()
+        if code is None:
+            if time.monotonic()>=job['deadline']:
+                self.stop_job()
+                self.set_status('Calculation timed out.')
+            else:AppHelper.callLater(.15,self.poll,job)
+            return
+        try:
+            if code:
+                job['err'].seek(0)
+                raise RuntimeError(job['err'].read() or 'Worker failed')
+            report=json.loads(job['out'].read_text())
+            folder=Path.home()/'Library'/'Application Support'/'OptiKern'/'reports'
+            folder.mkdir(parents=True,exist_ok=True)
+            out=folder/('preview-'+datetime.now().strftime('%Y%m%d-%H%M%S-%f')+'.json')
+            out.write_text(json.dumps(report,ensure_ascii=False,indent=2))
+            lines=[str(report.get('target',{}).get('name',''))+' · %g%%'%report['strength'],
+                   'Pair    Proposed    Raw    Raster check']
+            for row in report['pairs']:
+                name=' / '.join(row['names'])
+                if 'error' in row:lines.append(name+'    '+row['error'])
+                else:
+                    check='OK' if row['scaled_raster_check'] else 'REVIEW'
+                    if row.get('boundary'):check+=' · search limit'
+                    lines.append('%s    %+.2f    %+.2f    %s'%(name,row['value'],row['raw_value'],check))
+            lines.extend(['','Absolute values from unkerned advances.','JSON: '+str(out)])
+            self.w.results.set('\n'.join(lines))
+            self.set_status('%d pairs · %s'%(len(report['pairs']),str(self.target.name)))
+        except Exception as exc:
+            self.set_status('Calculation failed; see report.')
+            self.w.results.set(str(exc))
+        finally:self.stop_job()
+
+    def stop_job(self):
+        job=self.job
+        self.job=None
+        if job is not None:
+            proc=job['process']
+            if proc.poll() is None:
+                proc.kill()
+                proc.wait()
+            job['err'].close()
+            job['tmp'].cleanup()
+        if not self.closed:self.w.cancel.enable(False)
+
+    def cancel(self,sender):
+        self.stop_job()
+        self.reset_results('Calculation cancelled.')
+
+    def close(self,sender):
+        self.closed=True
+        self.stop_job()
+        if getattr(builtins,CONTROLLER_KEY,None) is self:
+            delattr(builtins,CONTROLLER_KEY)
+
+
+def main():
+    source=Glyphs.font
+    if source is None:raise RuntimeError('Open a font first')
+    old=getattr(builtins,CONTROLLER_KEY,None)
+    if old is not None and not old.closed:
+        if old.source==source:
+            old.w.getNSWindow().makeKeyAndOrderFront_(None)
+            return
+        old.w.close()
+    controller=ResearchWindow(source)
+    setattr(builtins,CONTROLLER_KEY,controller)
+
+
 try:main()
 except Exception:
+    Glyphs.showMacroWindow()
     import traceback
     traceback.print_exc()
