@@ -40,7 +40,7 @@ def solve(data):
                        clearance=m.clearance,objective=float(err),boundary=k in (shifts.start,shifts.stop-1))
         except Exception as e:row['error']=str(e)
         results.append(row)
-    return {'upm':data['upm'],'master':data.get('master'),'strength':strength,'pairs':results}
+    return {'upm':data['upm'],'master':data.get('master'),'target':data.get('target'),'strength':strength,'pairs':results}
 
 
 if __name__=='__main__':

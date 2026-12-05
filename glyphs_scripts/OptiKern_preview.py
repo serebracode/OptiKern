@@ -1,11 +1,13 @@
 # MenuTitle: OptiKern Research Preview (read-only)
 # -*- coding: utf-8 -*-
-"""Selected master. No kerning, metrics, groups or outlines are changed."""
+"""Master or static instance preview. Only OptiKern profile metadata may change."""
 import os,sys,json,math,tempfile,subprocess
 from pathlib import Path
 from datetime import datetime
-from GlyphsApp import Glyphs
-from AppKit import NSPoint, NSAlert, NSSlider, NSView, NSTextField, NSMakeRect, NSAlertFirstButtonReturn
+from GlyphsApp import Glyphs, INSTANCETYPESINGLE
+from AppKit import (NSPoint, NSAlert, NSView, NSTextField, NSMakeRect,
+                    NSAlertFirstButtonReturn, NSAlertSecondButtonReturn,
+                    NSComboBox, NSPopUpButton, NSScrollView)
 
 # If installed outside the clone, point this to the cloned repository.
 ROOT=Path(os.environ.get('OPTIKERN_ROOT',str(Path(__file__).resolve().parents[1])))
@@ -19,34 +21,99 @@ DEFAULT='AV VA To ГА ДЛ ЩА УД ЖА ФО ЙЁ ıı @&'.split()
 CUSTOM_PAIRS=[]
 
 
-def choose_strength():
-    alert=NSAlert.alloc().init()
-    alert.setMessageText_('OptiKern — Optical strength')
-    alert.setInformativeText_('0% = unkerned advances; 100% = full model. Read-only preview.')
-    view=NSView.alloc().initWithFrame_(NSMakeRect(0,0,320,58))
-    slider=NSSlider.alloc().initWithFrame_(NSMakeRect(5,25,310,30))
-    slider.setMinValue_(0); slider.setMaxValue_(100)
-    slider.setNumberOfTickMarks_(21); slider.setAllowsTickMarkValuesOnly_(True)
-    slider.setDoubleValue_(DEFAULT_STRENGTH)
-    view.addSubview_(slider)
-    for x,label in [(5,'0%'),(138,'50%'),(275,'100%')]:
-        text=NSTextField.labelWithString_(label)
-        text.setFrame_(NSMakeRect(x,0,45,20)); view.addSubview_(text)
-    alert.setAccessoryView_(view)
-    alert.addButtonWithTitle_('Calculate')
-    alert.addButtonWithTitle_('Cancel')
-    if alert.runModal()!=NSAlertFirstButtonReturn:return None
-    return slider.doubleValue()
+PROFILE_KEY='com.serebracode.optikern.strength.v1'
 
+def saved_strength(owner):
+    try:
+        value=owner.userData[PROFILE_KEY]
+        if value is not None:
+            value=float(value)
+            if math.isfinite(value) and 0<=value<=100:return value
+    except (KeyError, TypeError, ValueError):
+        pass
+    return DEFAULT_STRENGTH
+
+
+def choose_strength(source,master):
+    # A variable export setting is not a single coordinate in design space.
+    instances=[i for i in source.instances if i.type==INSTANCETYPESINGLE]
+    targets=[master]+instances
+    labels=['Current master: '+master.name]+[
+        i.name+'  ['+', '.join('%g'%float(v) for v in i.axes)+']'
+        for i in instances]
+    alert=NSAlert.alloc().init()
+    alert.setMessageText_('OptiKern — Instance Strength')
+    alert.setInformativeText_('Set 0–100% independently. Values are saved in the source font metadata. Preview uses unkerned advances and does not change kerning.')
+    width=430; visible=min(300,30*len(targets)+8)
+    view=NSView.alloc().initWithFrame_(NSMakeRect(0,0,width,visible+62))
+    popup=NSPopUpButton.alloc().initWithFrame_pullsDown_(NSMakeRect(0,visible+28,width,26),False)
+    popup.addItemsWithTitles_(labels)
+    view.addSubview_(popup)
+    note=NSTextField.labelWithString_('Preview target above; edit independent strength values below.')
+    note.setFrame_(NSMakeRect(0,visible+4,width,22)); view.addSubview_(note)
+    scroll=NSScrollView.alloc().initWithFrame_(NSMakeRect(0,0,width,visible))
+    scroll.setHasVerticalScroller_(True)
+    h=max(visible,30*len(targets)+8)
+    content=NSView.alloc().initWithFrame_(NSMakeRect(0,0,width-18,h))
+    controls=[]
+    for n,(target,label) in enumerate(zip(targets,labels)):
+        y=h-30*(n+1)
+        title=NSTextField.labelWithString_(label)
+        title.setFrame_(NSMakeRect(3,y,300,23));content.addSubview_(title)
+        field=NSComboBox.alloc().initWithFrame_(NSMakeRect(306,y,82,25))
+        field.setEditable_(True)
+        field.addItemsWithObjectValues_([str(v) for v in range(0,101,5)])
+        field.setStringValue_('%g'%saved_strength(target))
+        content.addSubview_(field);controls.append(field)
+        unit=NSTextField.labelWithString_('%')
+        unit.setFrame_(NSMakeRect(390,y,18,23));content.addSubview_(unit)
+    scroll.setDocumentView_(content)
+    scroll.contentView().scrollToPoint_(NSPoint(0,max(0,h-visible)))
+    scroll.reflectScrolledClipView_(scroll.contentView())
+    view.addSubview_(scroll)
+    alert.setAccessoryView_(view)
+    alert.addButtonWithTitle_('Save & Calculate')
+    alert.addButtonWithTitle_('Save Settings')
+    alert.addButtonWithTitle_('Cancel')
+    action=alert.runModal()
+    if action not in (NSAlertFirstButtonReturn,NSAlertSecondButtonReturn):return None
+    if not alert.window().makeFirstResponder_(None):
+        raise ValueError('Finish editing the strength value')
+    # Validate all values before mutating any metadata.
+    values=[]
+    for field in controls:
+        value=float(str(field.stringValue()).strip())
+        if not math.isfinite(value) or not 0<=value<=100:
+            raise ValueError('All strengths must be in [0,100]')
+        values.append(value)
+    selected=int(popup.indexOfSelectedItem())
+    if not 0<=selected<len(targets):raise ValueError('Select a preview target')
+    for target,value in zip(targets,values):
+        target.userData[PROFILE_KEY]=value
+    if action==NSAlertSecondButtonReturn:
+        print('OptiKern: instance strengths saved in font metadata; save the Glyphs document to persist.')
+        return None
+    return targets[selected],values[selected],selected!=0
 
 def main():
-    font=Glyphs.font
-    if font is None:raise RuntimeError('Open a font first')
-    if not PYTHON.is_file():raise RuntimeError('Create the research venv: '+str(PYTHON))
-    master=font.selectedFontMaster
+    source=Glyphs.font
+    if source is None:raise RuntimeError('Open a font first')
+    master=source.selectedFontMaster
     if master is None:raise RuntimeError('Select a master')
-    strength=choose_strength()
-    if strength is None:return
+    selection=choose_strength(source,master)
+    if selection is None:return
+    target,strength,is_instance=selection
+    if not PYTHON.is_file():raise RuntimeError('Create the research venv: '+str(PYTHON))
+    if is_instance:
+        # Interpolate once. Never modify the source masters or their kerning.
+        font=target.interpolatedFont
+        if font is None or len(font.masters)!=1:
+            raise RuntimeError('Instance interpolation did not yield one master')
+        master=font.masters[0]
+    else:
+        font=source
+    target_info={'kind':'instance' if is_instance else 'master','name':str(target.name),
+                 'axes':[float(v) for v in target.axes]}
     upm=float(font.upm); scale=SIZE/upm
     cmap={}
     for g in font.glyphs:
@@ -96,7 +163,7 @@ def main():
         lower=cap
         print('No lower reference; using cap reference explicitly')
     references={'cap':cap,'lower':lower}
-    selected=list(font.selectedLayers or [])
+    selected=list(source.selectedLayers or [])
     if CUSTOM_PAIRS:
         candidates=CUSTOM_PAIRS
     elif len(selected)==2:
@@ -115,7 +182,7 @@ def main():
         try:pairs.append(item(ga,gb,reference))
         except Exception as e:print('Skipped',ga.name,gb.name,e)
     if not pairs:raise RuntimeError('No usable pair outlines')
-    data={'size':SIZE,'strength':strength,'upm':upm,'master':master.name,'references':references,'pairs':pairs}
+    data={'size':SIZE,'strength':strength,'upm':upm,'master':master.name,'target':target_info,'references':references,'pairs':pairs}
     folder=Path.home()/'Library'/'Application Support'/'OptiKern'/'reports'
     folder.mkdir(parents=True,exist_ok=True)
     out=folder/('preview-'+datetime.now().strftime('%Y%m%d-%H%M%S-%f')+'.json')
@@ -127,9 +194,13 @@ def main():
     report=json.loads(out.read_text())
     for row in report['pairs']:
         print('/'+'/'.join(row['names']),row.get('value',row.get('error')),'raw',row.get('raw_value'),'strength',row.get('strength'),'raster check',row.get('scaled_raster_check'),'ratio',row.get('energy_ratio'),'boundary',row.get('boundary'))
-    font.newTab('\n'.join('/'+'/'.join(p['names']) for p in report['pairs']))
+    if not is_instance:
+        source.newTab('\n'.join('/'+'/'.join(p['names']) for p in report['pairs']))
     print('OptiKern: read-only report:',out)
-    print('Edit tab displays EXISTING kerning, not computed results. Scaled values in report are absolute proposed kerning relative to unkerned advances; do not apply if scaled_raster_check is false.')
+    print('Preview target:',target_info)
+    if is_instance:print('No Edit tab opened: source master is not the interpolated instance.')
+    else:print('Edit tab displays EXISTING kerning, not computed results.')
+    print('Scaled values are absolute proposed kerning relative to unkerned advances; do not apply if scaled_raster_check is false. Save the source document to persist strengths.')
 
 Glyphs.showMacroWindow()
 try:main()
