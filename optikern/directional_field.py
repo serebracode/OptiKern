@@ -1,0 +1,173 @@
+"""Experimental oriented contour fields. No Glyphs dependency."""
+from dataclasses import dataclass
+import math
+import numpy as np
+from scipy.ndimage import gaussian_filter, distance_transform_edt
+from scipy.signal import fftconvolve
+
+
+@dataclass(frozen=True)
+class Config:
+    sigmas: tuple = (3.0, 6.0)
+    directions: int = 8
+    normal_spread: float = 1.5
+    directional: bool = True
+    balance_weight: float = 0.15
+    profile_weight: float = 0.05
+    clearance_weight: float = 0.5
+    min_clearance: float = 1.0
+
+
+@dataclass(frozen=True)
+class Metrics:
+    energy: float
+    residual: float
+    vertical: tuple
+    orientations: tuple
+    clearance: float
+
+
+def _validate(cfg):
+    if (not cfg.sigmas or any(not math.isfinite(s) or s < 1 for s in cfg.sigmas)
+            or cfg.directions < 4 or cfg.directions % 2
+            or not math.isfinite(cfg.normal_spread) or cfg.normal_spread < 1
+            or not math.isfinite(cfg.balance_weight) or cfg.balance_weight < 0
+            or not math.isfinite(cfg.profile_weight) or cfg.profile_weight < 0
+            or not math.isfinite(cfg.clearance_weight) or cfg.clearance_weight < 0
+            or not math.isfinite(cfg.min_clearance) or cfg.min_clearance < 0):
+        raise ValueError('Invalid field configuration')
+
+
+def _normals(cfg):
+    theta = np.arange(cfg.directions) * (2 * np.pi / cfg.directions)
+    return np.stack((np.cos(theta), np.sin(theta)), axis=1)
+
+
+def _field(mask, cfg, normals):
+    """Boundary gradient votes into outward normal channels (x right, y down)."""
+    gy, gx = np.gradient(gaussian_filter(mask.astype(float), 0.8))
+    gx, gy = -gx, -gy
+    strength = np.hypot(gx, gy)
+    votes = np.maximum(0, normals[:, 0, None, None] * gx +
+                       normals[:, 1, None, None] * gy) ** 4
+    votes *= np.divide(strength, votes.sum(axis=0),
+                       out=np.zeros_like(strength), where=votes.sum(axis=0) > 0)
+    fields = []
+    for sigma in cfg.sigmas:
+        spread = cfg.normal_spread if cfg.directional else 1.0
+        r = math.ceil(4 * sigma * spread)
+        y, x = np.mgrid[-r:r+1, -r:r+1]
+        channels = []
+        for (nx, ny), source in zip(normals, votes):
+            u, v = x*nx + y*ny, -x*ny + y*nx
+            kernel = np.exp(-0.5*((u/(sigma*spread))**2+(v/sigma)**2))/sigma
+            if cfg.directional:
+                kernel *= (u >= -1e-10)
+            channels.append(np.maximum(0, fftconvolve(source, kernel, mode='same')))
+        fields.append(np.stack(channels))
+    return fields
+
+
+def _shift(a, dx):
+    """Zero-fill horizontal translation, never wrap."""
+    b = np.zeros_like(a)
+    if dx == 0:
+        return a
+    if abs(dx) >= a.shape[-1]:
+        return b
+    if dx > 0:
+        b[..., dx:] = a[..., :-dx]
+    else:
+        b[..., :dx] = a[..., -dx:]
+    return b
+
+
+class PairModel:
+    """Binary glyph masks on one registered raster (same scale and baseline).
+
+    Positive shift opens the pair. band=(top,bottom) is the common reference
+    height, e.g. x-height, in raster rows; all outside energy is retained.
+    Integer shifts only. No font mutation or implicit collision allowance.
+    """
+    def __init__(self, left, right, band, shifts, cfg=Config()):
+        _validate(cfg)
+        left, right = np.asarray(left, bool), np.asarray(right, bool)
+        if left.ndim != 2 or left.shape != right.shape or not left.any() or not right.any():
+            raise ValueError('Expected two nonempty, equally sized 2D masks')
+        top, bottom = band
+        if not (0 <= top < bottom <= left.shape[0]):
+            raise ValueError('Invalid reference band')
+        self.shifts = tuple(shifts)
+        if not self.shifts or any(not isinstance(s, (int, np.integer)) for s in self.shifts):
+            raise ValueError('Provide integer shift candidates')
+        self.cfg = cfg
+        self.height = bottom - top
+        p = math.ceil(4 * max(cfg.sigmas) * cfg.normal_spread) + max(map(abs, self.shifts)) + 6
+        self.left, self.right = np.pad(left, p), np.pad(right, p)
+        self.distance = distance_transform_edt(~self.left)
+        self.splits = (p+top+self.height/3, p+top+2*self.height/3)
+        self.normals = _normals(cfg)
+        dot = self.normals @ self.normals.T
+        self.weights = ((1-np.clip(dot, -1, 1))/2)**2 if cfg.directional else np.ones_like(dot)
+        self.a = _field(self.left, cfg, self.normals)
+        self.b = _field(self.right, cfg, self.normals)
+
+    def measure(self, dx):
+        if dx not in self.shifts:
+            raise ValueError('Shift not registered')
+        right = _shift(self.right, dx)
+        if np.any(self.left & right):
+            return None
+        clearance = float(self.distance[right].min() - 1)
+        if clearance < self.cfg.min_clearance:
+            return None
+        white = ~(self.left | right)
+        energy, raw, imbalance = 0., 0., 0.
+        vertical = np.zeros(3)
+        orientations = np.zeros(self.cfg.directions)
+        yy = np.arange(white.shape[0])
+        zones = np.digitize(yy, self.splits)
+        for sigma, a, b0 in zip(self.cfg.sigmas, self.a, self.b):
+            b = _shift(b0, dx)
+            # Contributions of each source direction to joint interaction.
+            ca = a * np.einsum('ij,jyx->iyx', self.weights, b, optimize=True) * white
+            cb = b * np.einsum('ij,iyx->jyx', self.weights, a, optimize=True) * white
+            m = ca.sum(axis=0)
+            norm = self.height * sigma * len(self.cfg.sigmas)
+            raw += m.sum()/norm
+            # Attention-normalized intensity avoids rewarding a wider gap merely
+            # for containing more white pixels. This is a modeling hypothesis.
+            attention = np.sqrt(m).sum()
+            energy += (m.sum()/attention if attention > 1e-12 else 0.)/len(self.cfg.sigmas)
+            net = np.einsum('ic,iyx->cyx', self.normals, ca+cb, optimize=True)
+            imbalance += np.hypot(net[0], net[1]).sum()/(2*norm)
+            rows = m.sum(axis=1)/norm
+            vertical += np.bincount(zones, weights=rows, minlength=3)
+            orientations += (ca+cb).sum(axis=(1,2))/(2*norm)
+        if raw <= 1e-12:
+            return Metrics(0., 0., (0.,)*3, (0.,)*self.cfg.directions, clearance)
+        return Metrics(float(energy), float(imbalance/raw),
+                       tuple(vertical/raw), tuple(orientations/raw), clearance)
+
+    def fit(self, reference):
+        """Return (shift, metrics, objective) for the best safe candidate."""
+        if reference.energy <= 1e-12 or not math.isfinite(reference.energy):
+            raise ValueError('Reference must have positive finite interaction')
+        best = None
+        for dx in self.shifts:
+            m = self.measure(dx)
+            if m is None:
+                continue
+            error = abs(math.log(max(m.energy, 1e-12)/reference.energy))
+            # Residual is local, so opposing imbalances cannot cancel globally.
+            # Profile match is a soft hypothesis, never a hard equality.
+            error += self.cfg.balance_weight * m.residual
+            error += self.cfg.profile_weight * sum(abs(a-b) for a,b in zip(m.vertical, reference.vertical))
+            # Close-gap ambiguity: prefer avoiding very close contours.
+            error += self.cfg.clearance_weight * max(0., 1-m.clearance/min(self.cfg.sigmas))**2
+            rank = (error, abs(dx), dx)
+            if best is None or rank < best[0]:
+                best = (rank, dx, m, error)
+        if best is None:
+            raise ValueError('All candidates collide')
+        return best[1:]
