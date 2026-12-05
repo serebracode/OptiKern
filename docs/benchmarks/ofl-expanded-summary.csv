@@ -1,0 +1,47 @@
+font,mode,pairs,mae_zero,directional_35,isotropic_35,best_directional_strength,best_directional_mae,best_isotropic_strength,best_isotropic_mae
+PT Sans,proportional,29,26.48,23.31,22.56,42,22.70,60,20.76
+Inter Regular,proportional,31,20.68,18.76,14.05,31,18.55,36,13.93
+Noto Serif Regular,proportional,31,16.45,15.50,14.19,30,15.36,43,13.82
+IBM Plex Sans,proportional,31,20.32,12.71,10.95,32,12.65,47,10.78
+Spectral Regular,proportional,29,15.34,13.47,15.58,29,13.08,20,14.91
+PT Sans Caption,proportional,29,25.62,21.70,20.49,37,21.57,45,19.38
+PT Sans Caption Bold,proportional,29,33.69,28.25,27.80,61,25.36,61,24.63
+PT Serif,proportional,29,19.14,19.26,17.75,4,19.09,34,17.75
+PT Serif Italic,proportional,29,19.31,22.27,18.97,0,19.31,6,18.97
+PT Serif Bold,proportional,29,22.07,22.96,21.30,0,22.07,60,21.19
+PT Serif Bold Italic,proportional,29,23.21,22.34,20.23,32,22.24,51,19.84
+PT Mono,mono,29,0,29.57,32.13,0,0,0,0
+PT Mono Bold,mono,29,0,17.50,20.22,0,0,0,0
+PT Sans Narrow,proportional,29,21.97,18.34,16.69,56,17.07,61,15.04
+PT Sans Narrow Bold,proportional,29,25.90,24.54,21.17,64,23.55,72,17.76
+PT Sans Italic,proportional,29,24.55,22.44,20.63,46,21.97,49,19.72
+PT Sans Bold,proportional,29,30.66,24.62,24.61,60,21.79,60,21.79
+PT Sans Bold Italic,proportional,29,27.86,23.94,22.19,64,21.03,64,19.38
+PT Serif Caption,proportional,29,21.52,21.67,20.46,0,21.52,45,20.16
+PT Serif Caption Italic,proportional,29,21.45,25.22,21.17,0,21.45,7,21.17
+Amiri (Latin subset),latin subset,14,7.21,21.70,24.20,0,7.21,0,7.21
+Andika,proportional,29,0,26.55,23.99,0,0,0,0
+Bitter,proportional,14,7.50,12.19,10.62,0,7.50,0,7.50
+Cascadia Code,mono,31,0,28.79,26.96,0,0,0,0
+Charis SIL,proportional,29,0,21.72,20.37,0,0,0,0
+Computer Modern Unicode,proportional,31,23.26,17.48,17.33,37,17.46,44,16.10
+Cooper Hewitt,proportional,14,27.21,20.96,19.71,39,20.27,39,18.88
+Fira Mono,mono,31,0,33.45,32.18,0,0,0,0
+Fira Sans,proportional,31,15.55,12.87,16.40,44,12.31,0,15.55
+GFS Neohellenic,proportional,16,12.50,24.65,21.91,0,12.50,0,12.50
+Gentium Plus,proportional,31,12.14,12.89,12.89,28,11.80,0,12.14
+Inconsolata,mono,14,0,36.88,38.75,0,0,0,0
+Inria Sans,proportional,14,22.50,19.38,22.19,48,18.21,66,21.91
+Inria Serif,proportional,14,20.93,15.99,16.87,42,15.80,61,13.90
+JetBrains Mono,mono,31,0,32.74,28.37,0,0,0,0
+Lato,proportional,31,27.69,17.44,17.30,44,15.79,46,15.35
+Libertinus Sans,proportional,31,14.29,21.21,20.47,0,14.29,0,14.29
+Libertinus Serif,proportional,31,15.90,15.50,14.09,28,15.00,29,13.85
+Merriweather,proportional,29,14.24,13.96,13.96,23,13.70,23,13.70
+Noto Sans,proportional,31,15.48,15.18,16.31,10,14.48,10,14.80
+Padauk (Latin subset),latin subset,14,0,29.38,28.44,0,0,0,0
+STIX Two Text,proportional,31,23.06,18.71,22.36,53,18.13,40,22.26
+Source Sans Pro Bold,proportional,31,19.03,15.75,14.76,43,15.58,48,14.13
+Source Sans Pro Italic,proportional,31,23.52,19.84,19.00,36,19.81,64,18.23
+Source Sans Pro,proportional,31,17.90,13.17,12.54,34,13.17,40,12.19
+Source Serif Pro,proportional,31,26.45,20.14,20.85,54,18.23,58,18.47
