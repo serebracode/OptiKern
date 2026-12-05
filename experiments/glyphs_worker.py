@@ -3,10 +3,12 @@ import argparse,json,math
 from pathlib import Path
 import numpy as np
 from optikern.directional_field import Config, PairModel
+from optikern.strength import blend
 
 
 def solve(data):
     size=float(data['size']); cfg=Config(sigmas=(size/16,size/8))
+    strength=float(data.get('strength',35)); blend(0,strength)
     cap=data['references']['cap']; lower=data['references'].get('lower',cap)
     def model(item,shifts):
         a,b=[np.asarray(m,bool) for m in item['masks']]
@@ -26,10 +28,19 @@ def solve(data):
                 candidates.append((err,abs(k),k,m))
             if not candidates:raise ValueError('No safe candidate')
             err,_,k,m=min(candidates,key=lambda x:x[:3])
-            row.update(value=round(k*float(data['upm'])/size,2),energy_ratio=m.energy/ref.energy,clearance=m.clearance,objective=float(err),boundary=k in (shifts.start,shifts.stop-1))
+            raw=k*float(data['upm'])/size
+            baseline=float(item.get('baseline',0))
+            value=blend(raw,strength,baseline)
+            # Check neighboring sampled placements, not a continuous-outline guarantee.
+            pixel=value*size/float(data['upm'])
+            neighbors={math.floor(pixel+1e-9),math.ceil(pixel-1e-9)}
+            safe=all(d in shifts and p.measure(d) is not None for d in neighbors)
+            row.update(value=round(value,2),raw_value=round(raw,2),baseline=baseline,
+                       strength=strength,scaled_raster_check=safe,energy_ratio=m.energy/ref.energy,
+                       clearance=m.clearance,objective=float(err),boundary=k in (shifts.start,shifts.stop-1))
         except Exception as e:row['error']=str(e)
         results.append(row)
-    return {'upm':data['upm'],'master':data.get('master'),'pairs':results}
+    return {'upm':data['upm'],'master':data.get('master'),'strength':strength,'pairs':results}
 
 
 if __name__=='__main__':

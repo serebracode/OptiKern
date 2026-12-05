@@ -5,17 +5,38 @@ import os,sys,json,math,tempfile,subprocess
 from pathlib import Path
 from datetime import datetime
 from GlyphsApp import Glyphs
-from AppKit import NSPoint
+from AppKit import NSPoint, NSAlert, NSSlider, NSView, NSTextField, NSMakeRect, NSAlertFirstButtonReturn
 
 # If installed outside the clone, point this to the cloned repository.
 ROOT=Path(os.environ.get('OPTIKERN_ROOT',str(Path(__file__).resolve().parents[1])))
 PYTHON=ROOT/'.venv'/'bin'/'python'
 SIZE=80
+DEFAULT_STRENGTH=35
 CAP_REFERENCE=('H','H')
 LOWER_REFERENCE=('n','n')
 DEFAULT='AV VA To ГА ДЛ ЩА УД ЖА ФО ЙЁ ıı @&'.split()
 # Explicit glyph-name pairs permit testing unencoded and arbitrary forms.
 CUSTOM_PAIRS=[]
+
+
+def choose_strength():
+    alert=NSAlert.alloc().init()
+    alert.setMessageText_('OptiKern — Optical strength')
+    alert.setInformativeText_('0% = unkerned advances; 100% = full model. Read-only preview.')
+    view=NSView.alloc().initWithFrame_(NSMakeRect(0,0,320,58))
+    slider=NSSlider.alloc().initWithFrame_(NSMakeRect(5,25,310,30))
+    slider.setMinValue_(0); slider.setMaxValue_(100)
+    slider.setNumberOfTickMarks_(21); slider.setAllowsTickMarkValuesOnly_(True)
+    slider.setDoubleValue_(DEFAULT_STRENGTH)
+    view.addSubview_(slider)
+    for x,label in [(5,'0%'),(138,'50%'),(275,'100%')]:
+        text=NSTextField.labelWithString_(label)
+        text.setFrame_(NSMakeRect(x,0,45,20)); view.addSubview_(text)
+    alert.setAccessoryView_(view)
+    alert.addButtonWithTitle_('Calculate')
+    alert.addButtonWithTitle_('Cancel')
+    if alert.runModal()!=NSAlertFirstButtonReturn:return None
+    return slider.doubleValue()
 
 
 def main():
@@ -24,6 +45,8 @@ def main():
     if not PYTHON.is_file():raise RuntimeError('Create the research venv: '+str(PYTHON))
     master=font.selectedFontMaster
     if master is None:raise RuntimeError('Select a master')
+    strength=choose_strength()
+    if strength is None:return
     upm=float(font.upm); scale=SIZE/upm
     cmap={}
     for g in font.glyphs:
@@ -92,7 +115,7 @@ def main():
         try:pairs.append(item(ga,gb,reference))
         except Exception as e:print('Skipped',ga.name,gb.name,e)
     if not pairs:raise RuntimeError('No usable pair outlines')
-    data={'size':SIZE,'upm':upm,'master':master.name,'references':references,'pairs':pairs}
+    data={'size':SIZE,'strength':strength,'upm':upm,'master':master.name,'references':references,'pairs':pairs}
     folder=Path.home()/'Library'/'Application Support'/'OptiKern'/'reports'
     folder.mkdir(parents=True,exist_ok=True)
     out=folder/('preview-'+datetime.now().strftime('%Y%m%d-%H%M%S-%f')+'.json')
@@ -103,10 +126,10 @@ def main():
         if result.returncode:raise RuntimeError(result.stderr or result.stdout)
     report=json.loads(out.read_text())
     for row in report['pairs']:
-        print('/'+'/'.join(row['names']),row.get('value',row.get('error')),'ratio',row.get('energy_ratio'),'boundary',row.get('boundary'))
+        print('/'+'/'.join(row['names']),row.get('value',row.get('error')),'raw',row.get('raw_value'),'strength',row.get('strength'),'raster check',row.get('scaled_raster_check'),'ratio',row.get('energy_ratio'),'boundary',row.get('boundary'))
     font.newTab('\n'.join('/'+'/'.join(p['names']) for p in report['pairs']))
     print('OptiKern: read-only report:',out)
-    print('Edit tab displays EXISTING kerning, not computed results. Values in report are absolute proposed kerning relative to unkerned advances.')
+    print('Edit tab displays EXISTING kerning, not computed results. Scaled values in report are absolute proposed kerning relative to unkerned advances; do not apply if scaled_raster_check is false.')
 
 Glyphs.showMacroWindow()
 try:main()
