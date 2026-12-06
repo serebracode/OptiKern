@@ -1,0 +1,1220 @@
+{
+  "samples": 46,
+  "control_excluded_observations": 1268,
+  "selected_full_data_weight": 2.0,
+  "strength": 35,
+  "proportional": {
+    "pairs": 1075,
+    "zero": 20.609181395348838,
+    "directional_35": 20.008493023255813,
+    "isotropic_35": 19.031632558139535,
+    "isotropic_matched_35": 19.031632558139535,
+    "regularized_35": 17.93685581395349
+  },
+  "proportional_cyrillic": {
+    "pairs": 510,
+    "zero": 14.204882352941176,
+    "directional_35": 15.636009803921569,
+    "isotropic_35": 15.246058823529411,
+    "isotropic_matched_35": 15.237480392156863,
+    "regularized_35": 13.5365
+  },
+  "mono": {
+    "pairs": 165,
+    "zero": 0.0,
+    "directional_35": 29.564393939393938,
+    "isotropic_35": 29.06060606060606,
+    "isotropic_matched_35": 29.06060606060606,
+    "regularized_35": 16.147727272727273
+  },
+  "latin_subsets": {
+    "pairs": 28,
+    "zero": 3.607142857142857,
+    "directional_35": 25.848214285714285,
+    "isotropic_35": 27.098214285714285,
+    "isotropic_matched_35": 27.098214285714285,
+    "regularized_35": 16.004464285714285
+  },
+  "family_held_out": {
+    "families": 20,
+    "original_family_mae": 19.42863691055538,
+    "regularized_family_mae": 16.092606344185338,
+    "folds": [
+      {
+        "family": "Andika",
+        "selected_weight": 2.0,
+        "pairs": 29,
+        "zero": 0.0,
+        "original": 26.551724137931032,
+        "regularized": 15.086206896551724
+      },
+      {
+        "family": "Bitter",
+        "selected_weight": 2.0,
+        "pairs": 29,
+        "zero": 28.17241379310345,
+        "original": 24.65948275862069,
+        "regularized": 24.357758620689655
+      },
+      {
+        "family": "Charis SIL",
+        "selected_weight": 2.0,
+        "pairs": 29,
+        "zero": 0.0,
+        "original": 21.72413793103448,
+        "regularized": 11.314655172413794
+      },
+      {
+        "family": "Computer Modern Unicode",
+        "selected_weight": 2.0,
+        "pairs": 31,
+        "zero": 23.258064516129032,
+        "original": 17.47983870967742,
+        "regularized": 14.931451612903226
+      },
+      {
+        "family": "Cooper Hewitt",
+        "selected_weight": 2.0,
+        "pairs": 14,
+        "zero": 27.214285714285715,
+        "original": 20.964285714285715,
+        "regularized": 19.089285714285715
+      },
+      {
+        "family": "Fira Sans",
+        "selected_weight": 2.0,
+        "pairs": 31,
+        "zero": 15.548387096774194,
+        "original": 12.866935483870968,
+        "regularized": 11.173387096774194
+      },
+      {
+        "family": "GFS Neohellenic",
+        "selected_weight": 2.0,
+        "pairs": 16,
+        "zero": 0.0,
+        "original": 34.7265625,
+        "regularized": 20.5078125
+      },
+      {
+        "family": "Gentium Plus",
+        "selected_weight": 2.0,
+        "pairs": 31,
+        "zero": 12.143548387096775,
+        "original": 12.88983870967742,
+        "regularized": 9.744354838709677
+      },
+      {
+        "family": "IBM Plex Sans",
+        "selected_weight": 2.0,
+        "pairs": 31,
+        "zero": 20.322580645161292,
+        "original": 12.564516129032258,
+        "regularized": 9.879032258064516
+      },
+      {
+        "family": "Inria",
+        "selected_weight": 2.0,
+        "pairs": 28,
+        "zero": 21.714285714285715,
+        "original": 17.683035714285715,
+        "regularized": 16.120535714285715
+      },
+      {
+        "family": "Inter",
+        "selected_weight": 2.0,
+        "pairs": 31,
+        "zero": 22.287741935483872,
+        "original": 18.195,
+        "regularized": 11.703064516129032
+      },
+      {
+        "family": "Lato",
+        "selected_weight": 2.0,
+        "pairs": 31,
+        "zero": 27.693548387096776,
+        "original": 17.443548387096776,
+        "regularized": 17.661290322580644
+      },
+      {
+        "family": "Libertinus",
+        "selected_weight": 2.0,
+        "pairs": 62,
+        "zero": 15.096774193548388,
+        "original": 18.614919354838708,
+        "regularized": 14.955645161290322
+      },
+      {
+        "family": "Merriweather",
+        "selected_weight": 2.0,
+        "pairs": 30,
+        "zero": 26.133333333333333,
+        "original": 18.270833333333332,
+        "regularized": 20.7375
+      },
+      {
+        "family": "Noto",
+        "selected_weight": 2.0,
+        "pairs": 62,
+        "zero": 16.93548387096774,
+        "original": 16.935483870967744,
+        "regularized": 12.328629032258064
+      },
+      {
+        "family": "PT Sans",
+        "selected_weight": 2.0,
+        "pairs": 232,
+        "zero": 27.09051724137931,
+        "original": 23.393318965517242,
+        "regularized": 24.110991379310345
+      },
+      {
+        "family": "PT Serif",
+        "selected_weight": 2.0,
+        "pairs": 174,
+        "zero": 21.155172413793103,
+        "original": 22.229166666666668,
+        "regularized": 20.492816091954023
+      },
+      {
+        "family": "STIX Two Text",
+        "selected_weight": 2.0,
+        "pairs": 31,
+        "zero": 23.06451612903226,
+        "original": 20.68548387096774,
+        "regularized": 18.548387096774192
+      },
+      {
+        "family": "Source",
+        "selected_weight": 2.0,
+        "pairs": 124,
+        "zero": 21.725806451612904,
+        "original": 17.224798387096776,
+        "regularized": 16.242943548387096
+      },
+      {
+        "family": "Spectral",
+        "selected_weight": 2.0,
+        "pairs": 29,
+        "zero": 15.344827586206897,
+        "original": 13.469827586206897,
+        "regularized": 12.866379310344827
+      }
+    ]
+  },
+  "per_font": [
+    {
+      "font": "Amiri (Latin subset)",
+      "metrics": {
+        "pairs": 14,
+        "zero": 7.214285714285714,
+        "directional_35": 22.32142857142857,
+        "isotropic_35": 25.75892857142857,
+        "isotropic_matched_35": 25.75892857142857,
+        "regularized_35": 17.008928571428573
+      }
+    },
+    {
+      "font": "Andika",
+      "metrics": {
+        "pairs": 29,
+        "zero": 0.0,
+        "directional_35": 26.551724137931032,
+        "isotropic_35": 23.987068965517242,
+        "isotropic_matched_35": 23.987068965517242,
+        "regularized_35": 15.086206896551724
+      }
+    },
+    {
+      "font": "Bitter",
+      "metrics": {
+        "pairs": 29,
+        "zero": 28.17241379310345,
+        "directional_35": 24.65948275862069,
+        "isotropic_35": 25.86637931034483,
+        "isotropic_matched_35": 25.86637931034483,
+        "regularized_35": 24.357758620689655
+      }
+    },
+    {
+      "font": "Cascadia Code",
+      "metrics": {
+        "pairs": 31,
+        "zero": 0.0,
+        "directional_35": 28.08467741935484,
+        "isotropic_35": 26.532258064516128,
+        "isotropic_matched_35": 26.532258064516128,
+        "regularized_35": 12.278225806451612
+      }
+    },
+    {
+      "font": "Charis SIL",
+      "metrics": {
+        "pairs": 29,
+        "zero": 0.0,
+        "directional_35": 21.72413793103448,
+        "isotropic_35": 20.36637931034483,
+        "isotropic_matched_35": 20.36637931034483,
+        "regularized_35": 11.314655172413794
+      }
+    },
+    {
+      "font": "Computer Modern Unicode",
+      "metrics": {
+        "pairs": 31,
+        "zero": 23.258064516129032,
+        "directional_35": 17.47983870967742,
+        "isotropic_35": 17.330645161290324,
+        "isotropic_matched_35": 17.330645161290324,
+        "regularized_35": 14.931451612903226
+      }
+    },
+    {
+      "font": "Cooper Hewitt",
+      "metrics": {
+        "pairs": 14,
+        "zero": 27.214285714285715,
+        "directional_35": 20.964285714285715,
+        "isotropic_35": 19.714285714285715,
+        "isotropic_matched_35": 19.714285714285715,
+        "regularized_35": 19.089285714285715
+      }
+    },
+    {
+      "font": "Fira Mono",
+      "metrics": {
+        "pairs": 31,
+        "zero": 0.0,
+        "directional_35": 33.729838709677416,
+        "isotropic_35": 32.600806451612904,
+        "isotropic_matched_35": 32.600806451612904,
+        "regularized_35": 23.14516129032258
+      }
+    },
+    {
+      "font": "Fira Sans",
+      "metrics": {
+        "pairs": 31,
+        "zero": 15.548387096774194,
+        "directional_35": 12.866935483870968,
+        "isotropic_35": 16.677419354838708,
+        "isotropic_matched_35": 16.677419354838708,
+        "regularized_35": 11.173387096774194
+      }
+    },
+    {
+      "font": "GFS Neohellenic",
+      "metrics": {
+        "pairs": 16,
+        "zero": 0.0,
+        "directional_35": 34.7265625,
+        "isotropic_35": 33.0859375,
+        "isotropic_matched_35": 33.0859375,
+        "regularized_35": 20.5078125
+      }
+    },
+    {
+      "font": "Gentium Plus",
+      "metrics": {
+        "pairs": 31,
+        "zero": 12.143548387096775,
+        "directional_35": 12.88983870967742,
+        "isotropic_35": 12.88983870967742,
+        "isotropic_matched_35": 12.88983870967742,
+        "regularized_35": 9.744354838709677
+      }
+    },
+    {
+      "font": "IBM Plex Sans",
+      "metrics": {
+        "pairs": 31,
+        "zero": 20.322580645161292,
+        "directional_35": 12.564516129032258,
+        "isotropic_35": 10.94758064516129,
+        "isotropic_matched_35": 10.94758064516129,
+        "regularized_35": 9.879032258064516
+      }
+    },
+    {
+      "font": "Inconsolata",
+      "metrics": {
+        "pairs": 14,
+        "zero": 0.0,
+        "directional_35": 39.0625,
+        "isotropic_35": 40.0,
+        "isotropic_matched_35": 40.0,
+        "regularized_35": 23.75
+      }
+    },
+    {
+      "font": "Inria Sans",
+      "metrics": {
+        "pairs": 14,
+        "zero": 22.5,
+        "directional_35": 19.0625,
+        "isotropic_35": 21.5625,
+        "isotropic_matched_35": 21.5625,
+        "regularized_35": 18.125
+      }
+    },
+    {
+      "font": "Inria Serif",
+      "metrics": {
+        "pairs": 14,
+        "zero": 20.928571428571427,
+        "directional_35": 16.303571428571427,
+        "isotropic_35": 15.928571428571429,
+        "isotropic_matched_35": 15.928571428571429,
+        "regularized_35": 14.116071428571429
+      }
+    },
+    {
+      "font": "Inter Regular",
+      "metrics": {
+        "pairs": 31,
+        "zero": 22.287741935483872,
+        "directional_35": 18.195,
+        "isotropic_35": 14.949032258064516,
+        "isotropic_matched_35": 14.949032258064516,
+        "regularized_35": 11.703064516129032
+      }
+    },
+    {
+      "font": "JetBrains Mono",
+      "metrics": {
+        "pairs": 31,
+        "zero": 0.0,
+        "directional_35": 33.87096774193548,
+        "isotropic_35": 28.508064516129032,
+        "isotropic_matched_35": 28.508064516129032,
+        "regularized_35": 19.616935483870968
+      }
+    },
+    {
+      "font": "Lato",
+      "metrics": {
+        "pairs": 31,
+        "zero": 27.693548387096776,
+        "directional_35": 17.443548387096776,
+        "isotropic_35": 17.302419354838708,
+        "isotropic_matched_35": 17.302419354838708,
+        "regularized_35": 17.661290322580644
+      }
+    },
+    {
+      "font": "Libertinus Sans",
+      "metrics": {
+        "pairs": 31,
+        "zero": 14.290322580645162,
+        "directional_35": 22.052419354838708,
+        "isotropic_35": 20.048387096774192,
+        "isotropic_matched_35": 20.048387096774192,
+        "regularized_35": 16.548387096774192
+      }
+    },
+    {
+      "font": "Libertinus Serif",
+      "metrics": {
+        "pairs": 31,
+        "zero": 15.903225806451612,
+        "directional_35": 15.17741935483871,
+        "isotropic_35": 13.766129032258064,
+        "isotropic_matched_35": 13.90725806451613,
+        "regularized_35": 13.362903225806452
+      }
+    },
+    {
+      "font": "Merriweather",
+      "metrics": {
+        "pairs": 30,
+        "zero": 26.133333333333333,
+        "directional_35": 18.270833333333332,
+        "isotropic_35": 15.233333333333334,
+        "isotropic_matched_35": 15.233333333333334,
+        "regularized_35": 20.7375
+      }
+    },
+    {
+      "font": "Noto Sans",
+      "metrics": {
+        "pairs": 31,
+        "zero": 17.419354838709676,
+        "directional_35": 17.661290322580644,
+        "isotropic_35": 17.278225806451612,
+        "isotropic_matched_35": 17.278225806451612,
+        "regularized_35": 13.004032258064516
+      }
+    },
+    {
+      "font": "Noto Serif Regular",
+      "metrics": {
+        "pairs": 31,
+        "zero": 16.451612903225808,
+        "directional_35": 16.20967741935484,
+        "isotropic_35": 14.758064516129032,
+        "isotropic_matched_35": 14.758064516129032,
+        "regularized_35": 11.653225806451614
+      }
+    },
+    {
+      "font": "PT Mono",
+      "metrics": {
+        "pairs": 29,
+        "zero": 0.0,
+        "directional_35": 29.568965517241377,
+        "isotropic_35": 32.133620689655174,
+        "isotropic_matched_35": 32.133620689655174,
+        "regularized_35": 14.482758620689655
+      }
+    },
+    {
+      "font": "PT Mono Bold",
+      "metrics": {
+        "pairs": 29,
+        "zero": 0.0,
+        "directional_35": 17.5,
+        "isotropic_35": 20.21551724137931,
+        "isotropic_matched_35": 20.21551724137931,
+        "regularized_35": 7.0905172413793105
+      }
+    },
+    {
+      "font": "PT Sans",
+      "metrics": {
+        "pairs": 29,
+        "zero": 26.482758620689655,
+        "directional_35": 23.314655172413794,
+        "isotropic_35": 22.560344827586206,
+        "isotropic_matched_35": 22.560344827586206,
+        "regularized_35": 22.107758620689655
+      }
+    },
+    {
+      "font": "PT Sans Bold",
+      "metrics": {
+        "pairs": 29,
+        "zero": 30.655172413793103,
+        "directional_35": 24.620689655172413,
+        "isotropic_35": 24.612068965517242,
+        "isotropic_matched_35": 24.612068965517242,
+        "regularized_35": 27.185344827586206
+      }
+    },
+    {
+      "font": "PT Sans Bold Italic",
+      "metrics": {
+        "pairs": 29,
+        "zero": 27.862068965517242,
+        "directional_35": 23.939655172413794,
+        "isotropic_35": 22.189655172413794,
+        "isotropic_matched_35": 22.189655172413794,
+        "regularized_35": 26.504310344827587
+      }
+    },
+    {
+      "font": "PT Sans Caption",
+      "metrics": {
+        "pairs": 29,
+        "zero": 25.620689655172413,
+        "directional_35": 21.698275862068964,
+        "isotropic_35": 20.49137931034483,
+        "isotropic_matched_35": 20.49137931034483,
+        "regularized_35": 19.586206896551722
+      }
+    },
+    {
+      "font": "PT Sans Caption Bold",
+      "metrics": {
+        "pairs": 29,
+        "zero": 33.689655172413794,
+        "directional_35": 28.25,
+        "isotropic_35": 27.79741379310345,
+        "isotropic_matched_35": 27.79741379310345,
+        "regularized_35": 29.767241379310345
+      }
+    },
+    {
+      "font": "PT Sans Italic",
+      "metrics": {
+        "pairs": 29,
+        "zero": 24.551724137931036,
+        "directional_35": 22.439655172413794,
+        "isotropic_35": 20.629310344827587,
+        "isotropic_matched_35": 20.629310344827587,
+        "regularized_35": 22.288793103448278
+      }
+    },
+    {
+      "font": "PT Sans Narrow",
+      "metrics": {
+        "pairs": 29,
+        "zero": 21.96551724137931,
+        "directional_35": 18.344827586206897,
+        "isotropic_35": 16.685344827586206,
+        "isotropic_matched_35": 16.685344827586206,
+        "regularized_35": 19.400862068965516
+      }
+    },
+    {
+      "font": "PT Sans Narrow Bold",
+      "metrics": {
+        "pairs": 29,
+        "zero": 25.896551724137932,
+        "directional_35": 24.538793103448278,
+        "isotropic_35": 21.17241379310345,
+        "isotropic_matched_35": 21.17241379310345,
+        "regularized_35": 26.04741379310345
+      }
+    },
+    {
+      "font": "PT Serif",
+      "metrics": {
+        "pairs": 29,
+        "zero": 19.137931034482758,
+        "directional_35": 19.262931034482758,
+        "isotropic_35": 17.754310344827587,
+        "isotropic_matched_35": 17.754310344827587,
+        "regularized_35": 17.40948275862069
+      }
+    },
+    {
+      "font": "PT Serif Bold",
+      "metrics": {
+        "pairs": 29,
+        "zero": 22.06896551724138,
+        "directional_35": 22.95689655172414,
+        "isotropic_35": 21.29741379310345,
+        "isotropic_matched_35": 21.29741379310345,
+        "regularized_35": 21.29741379310345
+      }
+    },
+    {
+      "font": "PT Serif Bold Italic",
+      "metrics": {
+        "pairs": 29,
+        "zero": 23.20689655172414,
+        "directional_35": 22.04310344827586,
+        "isotropic_35": 20.08189655172414,
+        "isotropic_matched_35": 20.08189655172414,
+        "regularized_35": 21.28448275862069
+      }
+    },
+    {
+      "font": "PT Serif Caption",
+      "metrics": {
+        "pairs": 29,
+        "zero": 21.586206896551722,
+        "directional_35": 21.36637931034483,
+        "isotropic_35": 20.461206896551726,
+        "isotropic_matched_35": 20.461206896551726,
+        "regularized_35": 21.366379310344826
+      }
+    },
+    {
+      "font": "PT Serif Caption Italic",
+      "metrics": {
+        "pairs": 29,
+        "zero": 21.620689655172413,
+        "directional_35": 25.625,
+        "isotropic_35": 21.57758620689655,
+        "isotropic_matched_35": 21.57758620689655,
+        "regularized_35": 22.18103448275862
+      }
+    },
+    {
+      "font": "PT Serif Italic",
+      "metrics": {
+        "pairs": 29,
+        "zero": 19.310344827586206,
+        "directional_35": 22.120689655172413,
+        "isotropic_35": 18.814655172413794,
+        "isotropic_matched_35": 18.814655172413794,
+        "regularized_35": 19.41810344827586
+      }
+    },
+    {
+      "font": "Padauk (Latin subset)",
+      "metrics": {
+        "pairs": 14,
+        "zero": 0.0,
+        "directional_35": 29.375,
+        "isotropic_35": 28.4375,
+        "isotropic_matched_35": 28.4375,
+        "regularized_35": 15.0
+      }
+    },
+    {
+      "font": "STIX Two Text",
+      "metrics": {
+        "pairs": 31,
+        "zero": 23.06451612903226,
+        "directional_35": 20.68548387096774,
+        "isotropic_35": 21.93548387096774,
+        "isotropic_matched_35": 21.93548387096774,
+        "regularized_35": 18.548387096774192
+      }
+    },
+    {
+      "font": "Source Sans Pro",
+      "metrics": {
+        "pairs": 31,
+        "zero": 17.903225806451612,
+        "directional_35": 13.173387096774194,
+        "isotropic_35": 12.536290322580646,
+        "isotropic_matched_35": 12.536290322580646,
+        "regularized_35": 11.27016129032258
+      }
+    },
+    {
+      "font": "Source Sans Pro Bold",
+      "metrics": {
+        "pairs": 31,
+        "zero": 19.032258064516128,
+        "directional_35": 15.745967741935484,
+        "isotropic_35": 14.758064516129032,
+        "isotropic_matched_35": 14.758064516129032,
+        "regularized_35": 15.221774193548388
+      }
+    },
+    {
+      "font": "Source Sans Pro Italic",
+      "metrics": {
+        "pairs": 31,
+        "zero": 23.516129032258064,
+        "directional_35": 19.838709677419356,
+        "isotropic_35": 19.004032258064516,
+        "isotropic_matched_35": 19.004032258064516,
+        "regularized_35": 18.883064516129032
+      }
+    },
+    {
+      "font": "Source Serif Pro",
+      "metrics": {
+        "pairs": 31,
+        "zero": 26.451612903225808,
+        "directional_35": 20.141129032258064,
+        "isotropic_35": 20.846774193548388,
+        "isotropic_matched_35": 20.705645161290324,
+        "regularized_35": 19.596774193548388
+      }
+    },
+    {
+      "font": "Spectral Regular",
+      "metrics": {
+        "pairs": 29,
+        "zero": 15.344827586206897,
+        "directional_35": 13.469827586206897,
+        "isotropic_35": 15.581896551724137,
+        "isotropic_matched_35": 15.581896551724137,
+        "regularized_35": 12.866379310344827
+      }
+    }
+  ],
+  "coverage": [
+    {
+      "label": "Amiri (Latin subset)",
+      "measured": 16,
+      "unsupported_pairs": [
+        "НН",
+        "ГА",
+        "АГ",
+        "ЖА",
+        "ФО",
+        "ДЛ",
+        "ЩА",
+        "УД",
+        "ЛТ",
+        "Ту",
+        "АД",
+        "ДУ",
+        "ЩУ",
+        "ЙЁ",
+        "їў",
+        "ЯТ",
+        "ΛΩ",
+        "ΑΤ"
+      ],
+      "mode": "latin subset"
+    },
+    {
+      "label": "Andika",
+      "measured": 32,
+      "unsupported_pairs": [
+        "ΛΩ",
+        "ΑΤ"
+      ],
+      "mode": "proportional"
+    },
+    {
+      "label": "Bitter",
+      "measured": 32,
+      "unsupported_pairs": [
+        "ΛΩ",
+        "ΑΤ"
+      ],
+      "mode": "proportional"
+    },
+    {
+      "label": "Cascadia Code",
+      "measured": 34,
+      "unsupported_pairs": [],
+      "mode": "mono"
+    },
+    {
+      "label": "Charis SIL",
+      "measured": 32,
+      "unsupported_pairs": [
+        "ΛΩ",
+        "ΑΤ"
+      ],
+      "mode": "proportional"
+    },
+    {
+      "label": "Computer Modern Unicode",
+      "measured": 34,
+      "unsupported_pairs": [],
+      "mode": "proportional"
+    },
+    {
+      "label": "Cooper Hewitt",
+      "measured": 16,
+      "unsupported_pairs": [
+        "НН",
+        "ГА",
+        "АГ",
+        "ЖА",
+        "ФО",
+        "ДЛ",
+        "ЩА",
+        "УД",
+        "ЛТ",
+        "Ту",
+        "АД",
+        "ДУ",
+        "ЩУ",
+        "ЙЁ",
+        "їў",
+        "ЯТ",
+        "ΛΩ",
+        "ΑΤ"
+      ],
+      "mode": "proportional"
+    },
+    {
+      "label": "Fira Mono",
+      "measured": 34,
+      "unsupported_pairs": [],
+      "mode": "mono"
+    },
+    {
+      "label": "Fira Sans",
+      "measured": 34,
+      "unsupported_pairs": [],
+      "mode": "proportional"
+    },
+    {
+      "label": "GFS Neohellenic",
+      "measured": 18,
+      "unsupported_pairs": [
+        "НН",
+        "ГА",
+        "АГ",
+        "ЖА",
+        "ФО",
+        "ДЛ",
+        "ЩА",
+        "УД",
+        "ЛТ",
+        "Ту",
+        "АД",
+        "ДУ",
+        "ЩУ",
+        "ЙЁ",
+        "їў",
+        "ЯТ"
+      ],
+      "mode": "proportional"
+    },
+    {
+      "label": "Gentium Plus",
+      "measured": 34,
+      "unsupported_pairs": [],
+      "mode": "proportional"
+    },
+    {
+      "label": "IBM Plex Sans",
+      "measured": 34,
+      "unsupported_pairs": [],
+      "mode": "proportional"
+    },
+    {
+      "label": "Inconsolata",
+      "measured": 16,
+      "unsupported_pairs": [
+        "НН",
+        "ГА",
+        "АГ",
+        "ЖА",
+        "ФО",
+        "ДЛ",
+        "ЩА",
+        "УД",
+        "ЛТ",
+        "Ту",
+        "АД",
+        "ДУ",
+        "ЩУ",
+        "ЙЁ",
+        "їў",
+        "ЯТ",
+        "ΛΩ",
+        "ΑΤ"
+      ],
+      "mode": "mono"
+    },
+    {
+      "label": "Inria Sans",
+      "measured": 16,
+      "unsupported_pairs": [
+        "НН",
+        "ГА",
+        "АГ",
+        "ЖА",
+        "ФО",
+        "ДЛ",
+        "ЩА",
+        "УД",
+        "ЛТ",
+        "Ту",
+        "АД",
+        "ДУ",
+        "ЩУ",
+        "ЙЁ",
+        "їў",
+        "ЯТ",
+        "ΛΩ",
+        "ΑΤ"
+      ],
+      "mode": "proportional"
+    },
+    {
+      "label": "Inria Serif",
+      "measured": 16,
+      "unsupported_pairs": [
+        "НН",
+        "ГА",
+        "АГ",
+        "ЖА",
+        "ФО",
+        "ДЛ",
+        "ЩА",
+        "УД",
+        "ЛТ",
+        "Ту",
+        "АД",
+        "ДУ",
+        "ЩУ",
+        "ЙЁ",
+        "їў",
+        "ЯТ",
+        "ΛΩ",
+        "ΑΤ"
+      ],
+      "mode": "proportional"
+    },
+    {
+      "label": "Inter Regular",
+      "measured": 34,
+      "unsupported_pairs": [],
+      "mode": "proportional"
+    },
+    {
+      "label": "JetBrains Mono",
+      "measured": 34,
+      "unsupported_pairs": [],
+      "mode": "mono"
+    },
+    {
+      "label": "Lato",
+      "measured": 34,
+      "unsupported_pairs": [],
+      "mode": "proportional"
+    },
+    {
+      "label": "Libertinus Sans",
+      "measured": 34,
+      "unsupported_pairs": [],
+      "mode": "proportional"
+    },
+    {
+      "label": "Libertinus Serif",
+      "measured": 34,
+      "unsupported_pairs": [],
+      "mode": "proportional"
+    },
+    {
+      "label": "Merriweather",
+      "measured": 33,
+      "unsupported_pairs": [
+        "ΑΤ"
+      ],
+      "mode": "proportional"
+    },
+    {
+      "label": "Noto Sans",
+      "measured": 34,
+      "unsupported_pairs": [],
+      "mode": "proportional"
+    },
+    {
+      "label": "Noto Serif Regular",
+      "measured": 34,
+      "unsupported_pairs": [],
+      "mode": "proportional"
+    },
+    {
+      "label": "PT Mono",
+      "measured": 32,
+      "unsupported_pairs": [
+        "ΛΩ",
+        "ΑΤ"
+      ],
+      "mode": "mono"
+    },
+    {
+      "label": "PT Mono Bold",
+      "measured": 32,
+      "unsupported_pairs": [
+        "ΛΩ",
+        "ΑΤ"
+      ],
+      "mode": "mono"
+    },
+    {
+      "label": "PT Sans",
+      "measured": 32,
+      "unsupported_pairs": [
+        "ΛΩ",
+        "ΑΤ"
+      ],
+      "mode": "proportional"
+    },
+    {
+      "label": "PT Sans Bold",
+      "measured": 32,
+      "unsupported_pairs": [
+        "ΛΩ",
+        "ΑΤ"
+      ],
+      "mode": "proportional"
+    },
+    {
+      "label": "PT Sans Bold Italic",
+      "measured": 32,
+      "unsupported_pairs": [
+        "ΛΩ",
+        "ΑΤ"
+      ],
+      "mode": "proportional"
+    },
+    {
+      "label": "PT Sans Caption",
+      "measured": 32,
+      "unsupported_pairs": [
+        "ΛΩ",
+        "ΑΤ"
+      ],
+      "mode": "proportional"
+    },
+    {
+      "label": "PT Sans Caption Bold",
+      "measured": 32,
+      "unsupported_pairs": [
+        "ΛΩ",
+        "ΑΤ"
+      ],
+      "mode": "proportional"
+    },
+    {
+      "label": "PT Sans Italic",
+      "measured": 32,
+      "unsupported_pairs": [
+        "ΛΩ",
+        "ΑΤ"
+      ],
+      "mode": "proportional"
+    },
+    {
+      "label": "PT Sans Narrow",
+      "measured": 32,
+      "unsupported_pairs": [
+        "ΛΩ",
+        "ΑΤ"
+      ],
+      "mode": "proportional"
+    },
+    {
+      "label": "PT Sans Narrow Bold",
+      "measured": 32,
+      "unsupported_pairs": [
+        "ΛΩ",
+        "ΑΤ"
+      ],
+      "mode": "proportional"
+    },
+    {
+      "label": "PT Serif",
+      "measured": 32,
+      "unsupported_pairs": [
+        "ΛΩ",
+        "ΑΤ"
+      ],
+      "mode": "proportional"
+    },
+    {
+      "label": "PT Serif Bold",
+      "measured": 32,
+      "unsupported_pairs": [
+        "ΛΩ",
+        "ΑΤ"
+      ],
+      "mode": "proportional"
+    },
+    {
+      "label": "PT Serif Bold Italic",
+      "measured": 32,
+      "unsupported_pairs": [
+        "ΛΩ",
+        "ΑΤ"
+      ],
+      "mode": "proportional"
+    },
+    {
+      "label": "PT Serif Caption",
+      "measured": 32,
+      "unsupported_pairs": [
+        "ΛΩ",
+        "ΑΤ"
+      ],
+      "mode": "proportional"
+    },
+    {
+      "label": "PT Serif Caption Italic",
+      "measured": 32,
+      "unsupported_pairs": [
+        "ΛΩ",
+        "ΑΤ"
+      ],
+      "mode": "proportional"
+    },
+    {
+      "label": "PT Serif Italic",
+      "measured": 32,
+      "unsupported_pairs": [
+        "ΛΩ",
+        "ΑΤ"
+      ],
+      "mode": "proportional"
+    },
+    {
+      "label": "Padauk (Latin subset)",
+      "measured": 16,
+      "unsupported_pairs": [
+        "НН",
+        "ГА",
+        "АГ",
+        "ЖА",
+        "ФО",
+        "ДЛ",
+        "ЩА",
+        "УД",
+        "ЛТ",
+        "Ту",
+        "АД",
+        "ДУ",
+        "ЩУ",
+        "ЙЁ",
+        "їў",
+        "ЯТ",
+        "ΛΩ",
+        "ΑΤ"
+      ],
+      "mode": "latin subset"
+    },
+    {
+      "label": "STIX Two Text",
+      "measured": 34,
+      "unsupported_pairs": [],
+      "mode": "proportional"
+    },
+    {
+      "label": "Source Sans Pro",
+      "measured": 34,
+      "unsupported_pairs": [],
+      "mode": "proportional"
+    },
+    {
+      "label": "Source Sans Pro Bold",
+      "measured": 34,
+      "unsupported_pairs": [],
+      "mode": "proportional"
+    },
+    {
+      "label": "Source Sans Pro Italic",
+      "measured": 34,
+      "unsupported_pairs": [],
+      "mode": "proportional"
+    },
+    {
+      "label": "Source Serif Pro",
+      "measured": 34,
+      "unsupported_pairs": [],
+      "mode": "proportional"
+    },
+    {
+      "label": "Spectral Regular",
+      "measured": 32,
+      "unsupported_pairs": [
+        "ΛΩ",
+        "ΑΤ"
+      ],
+      "mode": "proportional"
+    }
+  ],
+  "weight_sweep": [
+    {
+      "weight": 0.0,
+      "proportional_family_mae": 19.42863691055538
+    },
+    {
+      "weight": 0.25,
+      "proportional_family_mae": 18.984538288243552
+    },
+    {
+      "weight": 0.5,
+      "proportional_family_mae": 18.652988910462682
+    },
+    {
+      "weight": 1.0,
+      "proportional_family_mae": 17.933255468212035
+    },
+    {
+      "weight": 2.0,
+      "proportional_family_mae": 16.092606344185338
+    },
+    {
+      "weight": 4.0,
+      "proportional_family_mae": 18.547358586259865
+    },
+    {
+      "weight": 8.0,
+      "proportional_family_mae": 18.317804915514593
+    }
+  ],
+  "limits": [
+    "Same curated pair inventory across families; not held-out pair geometries.",
+    "Font binaries differ from historical corpus; this is a frozen new baseline.",
+    "Selected full-data weight is fitted; family-held-out score evaluates fold-specific tuning.",
+    "Author kern is a reference, not perceptual ground truth."
+  ]
+}

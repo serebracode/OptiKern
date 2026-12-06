@@ -19,7 +19,7 @@ Only successful, raster-safe results away from search limits can be previewed. T
 
 This release is a **pair-testing instrument**, not a production whole-font autokerner. It supports static-instance geometry and source masters, numeric/JSON diagnostics, cancellation and native before/after preview on copies. The main engine currently targets unshaped LTR pair tests; joining scripts and complex shaping require separate policies. Group planning is implemented separately and is not yet connected to automatic font-wide kerning or class writes. No guessed group results are exported as verified values.
 
-The existing corpus shows weak proportional-Cyrillic accuracy. Local Python tests do not replace testing inside Glyphs: native window callbacks, interpolation, copied documents and visual kerning refresh still need on-device validation. This revision was not launched inside Glyphs.
+The frozen 46-sample regression improves average author-kerning error with a measured movement penalty (default 2.0); see [full report](docs/benchmarks/corpus46-report.md). Some families still worsen, and perceptual quality remains experimental. Fixed-pitch fonts preserve advances and are excluded from optical changes. Local Python tests do not replace testing inside Glyphs: native window callbacks, interpolation, copied documents and visual kerning refresh still need on-device validation. This revision was not launched inside Glyphs.
 
 ## Development
 
@@ -27,4 +27,4 @@ The existing corpus shows weak proportional-Cyrillic accuracy. Local Python test
 
 `python -m experiments.class_inventory font.ttf --base-candidates --workers 2 --output groups.json`
 
-[Field model and references](docs/directional-field-equilibrium.md) · [Group planning](docs/representative-analysis.md) · [Whole-font roadmap](docs/kerning-workflow-and-classes.md) · [Corpus results](docs/benchmarks/ofl-corpus.md)
+[Field model and references](docs/directional-field-equilibrium.md) · [Group planning](docs/representative-analysis.md) · [Whole-font roadmap](docs/kerning-workflow-and-classes.md) · [Frozen 46-sample results](docs/benchmarks/corpus46-report.md) · [Historical corpus](docs/benchmarks/ofl-corpus.md)

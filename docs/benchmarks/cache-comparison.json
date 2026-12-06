@@ -1,0 +1,27 @@
+{
+  "font": "PT Sans",
+  "pairs": [
+    "HH",
+    "nn",
+    "AV",
+    "To",
+    "ЖА",
+    "ФО",
+    "ДЛ",
+    "ЩУ",
+    "ЙЁ",
+    "@&"
+  ],
+  "timings": [
+    {
+      "mode": "uncached",
+      "seconds": 9.783964166
+    },
+    {
+      "mode": "cached",
+      "seconds": 7.615277791000002
+    }
+  ],
+  "prediction_changes": [],
+  "timing_note": "Single sequential comparison under concurrent corpus load; not an isolated stable speed benchmark."
+}

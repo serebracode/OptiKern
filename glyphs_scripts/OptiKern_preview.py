@@ -15,9 +15,10 @@ PYTHON=ROOT/'.venv'/'bin'/'python'
 import sys
 if str(ROOT) not in sys.path: sys.path.insert(0,str(ROOT))
 from optikern.test_output import TestOutput
+from optikern.font_policy import fixed_pitch
+from optikern.settings import RASTER_SIZE, DEFAULT_STRENGTH, MOVEMENT_WEIGHT
 
-SIZE=80
-DEFAULT_STRENGTH=35
+SIZE=RASTER_SIZE
 CAP_REFERENCE=('H','H')
 LOWER_REFERENCE=('n','n')
 DEFAULT='AV VA To ГА ДЛ ЩА УД ЖА ФО ЙЁ ıı @&'.split()
@@ -49,6 +50,11 @@ def build_job(source,target,strength,is_instance,return_font=False):
         master=font.masters[0]
     else:
         font=source
+    widths=[float(g.layers[master.id].width) for g in font.glyphs
+            if g.export and g.layers[master.id] is not None]
+    declared=font.customParameters['isFixedPitch']
+    if fixed_pitch(widths,declared):
+        raise ValueError('Fixed-pitch font: preserve advances; optical kerning is not applied.')
     target_info={'kind':'instance' if is_instance else 'master','name':str(target.name),
                  'axes':[float(v) for v in target.axes]}
     upm=float(font.upm); scale=SIZE/upm
@@ -119,7 +125,7 @@ def build_job(source,target,strength,is_instance,return_font=False):
         try:pairs.append(item(ga,gb,reference))
         except Exception as e:print('Skipped',ga.name,gb.name,e)
     if not pairs:raise RuntimeError('No usable pair outlines')
-    data={'size':SIZE,'strength':strength,'upm':upm,'master':master.name,'target':target_info,'references':references,'pairs':pairs}
+    data={'size':SIZE,'movement_weight':MOVEMENT_WEIGHT,'strength':strength,'upm':upm,'master':master.name,'target':target_info,'references':references,'pairs':pairs}
     return (data,font) if return_font else data
 
 # Keep a single controller alive after the script returns. No editor callbacks

@@ -1,6 +1,7 @@
 """Experimental oriented contour fields. No Glyphs dependency."""
 from dataclasses import dataclass
 import math
+from collections import OrderedDict
 import numpy as np
 from scipy.ndimage import gaussian_filter, distance_transform_edt
 from scipy.signal import fftconvolve
@@ -16,6 +17,7 @@ class Config:
     profile_weight: float = 0.05
     clearance_weight: float = 0.5
     min_clearance: float = 1.0
+    movement_weight: float = 0.0
 
 
 @dataclass(frozen=True)
@@ -34,6 +36,7 @@ def _validate(cfg):
             or not math.isfinite(cfg.balance_weight) or cfg.balance_weight < 0
             or not math.isfinite(cfg.profile_weight) or cfg.profile_weight < 0
             or not math.isfinite(cfg.clearance_weight) or cfg.clearance_weight < 0
+            or not math.isfinite(cfg.movement_weight) or cfg.movement_weight < 0
             or not math.isfinite(cfg.min_clearance) or cfg.min_clearance < 0):
         raise ValueError('Invalid field configuration')
 
@@ -43,7 +46,7 @@ def _normals(cfg):
     return np.stack((np.cos(theta), np.sin(theta)), axis=1)
 
 
-def _field(mask, cfg, normals):
+def _uncached_field(mask, cfg, normals):
     """Boundary gradient votes into outward normal channels (x right, y down)."""
     gy, gx = np.gradient(gaussian_filter(mask.astype(float), 0.8))
     gx, gy = -gx, -gy
@@ -65,6 +68,64 @@ def _field(mask, cfg, normals):
                 kernel *= (u >= -1e-10)
             channels.append(np.maximum(0, fftconvolve(source, kernel, mode='same')))
         fields.append(np.stack(channels))
+    return fields
+
+
+
+# Exact registered-silhouette reuse, per process; independent of glyph names.
+# Cache bounded by bytes rather than glyph count (large glyphs can be costly).
+_FIELD_CACHE = OrderedDict()
+_FIELD_CACHE_BYTES = 0
+_FIELD_CACHE_LIMIT = 64 * 1024 * 1024
+
+
+def clear_field_cache():
+    global _FIELD_CACHE_BYTES
+    _FIELD_CACHE.clear()
+    _FIELD_CACHE_BYTES = 0
+
+
+def _field(mask, cfg, normals):
+    """Cache full local fields; retain all internal ink and disconnected marks.
+
+    This is exact translation reuse, not reuse based on approximate side classes.
+    The local canvas includes the finite kernel support and gradient halo.
+    """
+    global _FIELD_CACHE_BYTES
+    yy, xx = np.where(mask)
+    top, bottom, left, right = yy.min(), yy.max()+1, xx.min(), xx.max()+1
+    # Reflecting Gaussian boundary conditions matter if callers supply ink at
+    # the canvas edge. PairModel pads its inputs, but preserve the private
+    # helper's behavior for an unpadded mask too.
+    if min(top, left, mask.shape[0]-bottom, mask.shape[1]-right) < 4:
+        return _uncached_field(mask, cfg, normals)
+    ink = np.ascontiguousarray(mask[top:bottom, left:right], dtype=bool)
+    key = (ink.shape, np.packbits(ink).tobytes(), tuple(cfg.sigmas),
+           cfg.directions, cfg.normal_spread, cfg.directional)
+    cached = _FIELD_CACHE.get(key)
+    halo = math.ceil(4 * max(cfg.sigmas) * (cfg.normal_spread if cfg.directional else 1.0)) + 6
+    if cached is None:
+        cached = _uncached_field(np.pad(ink, halo), cfg, normals)
+        size = sum(a.nbytes for a in cached)
+        if size <= _FIELD_CACHE_LIMIT:
+            while _FIELD_CACHE and _FIELD_CACHE_BYTES + size > _FIELD_CACHE_LIMIT:
+                _, previous = _FIELD_CACHE.popitem(last=False)
+                _FIELD_CACHE_BYTES -= sum(a.nbytes for a in previous)
+            for a in cached: a.setflags(write=False)
+            _FIELD_CACHE[key] = cached
+            _FIELD_CACHE_BYTES += size
+    else:
+        _FIELD_CACHE.move_to_end(key)
+    y0, x0 = top-halo, left-halo
+    sy, sx = max(0,-y0), max(0,-x0)
+    dy, dx = max(0,y0), max(0,x0)
+    height = min(mask.shape[0]-dy, cached[0].shape[1]-sy)
+    width = min(mask.shape[1]-dx, cached[0].shape[2]-sx)
+    fields = []
+    for local in cached:
+        field = np.zeros((cfg.directions, *mask.shape))
+        field[:, dy:dy+height, dx:dx+width] = local[:, sy:sy+height, sx:sx+width]
+        fields.append(field)
     return fields
 
 
@@ -165,6 +226,7 @@ class PairModel:
             error += self.cfg.profile_weight * sum(abs(a-b) for a,b in zip(m.vertical, reference.vertical))
             # Close-gap ambiguity: prefer avoiding very close contours.
             error += self.cfg.clearance_weight * max(0., 1-m.clearance/min(self.cfg.sigmas))**2
+            error += self.cfg.movement_weight * abs(dx) / self.height
             rank = (error, abs(dx), dx)
             if best is None or rank < best[0]:
                 best = (rank, dx, m, error)

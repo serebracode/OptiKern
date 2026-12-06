@@ -1,0 +1,71 @@
+{
+  "python": "3.9.6",
+  "platform": "macOS-26.4-arm64-arm-64bit",
+  "packages": {
+    "numpy": "2.0.2",
+    "scipy": "1.13.1",
+    "Pillow": "11.3.0",
+    "fonttools": "4.60.2",
+    "uharfbuzz": "0.51.7",
+    "freetype-py": "2.5.1"
+  },
+  "backend": "pillow-basic-harfbuzz-advances",
+  "size": 80,
+  "shifts_pixels": [
+    -19,
+    -18,
+    -17,
+    -16,
+    -15,
+    -14,
+    -13,
+    -12,
+    -11,
+    -10,
+    -9,
+    -8,
+    -7,
+    -6,
+    -5,
+    -4,
+    -3,
+    -2,
+    -1,
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "strength": 35,
+  "sigmas_pixels": [
+    5,
+    10
+  ],
+  "directions": 8,
+  "min_clearance_pixels": 1,
+  "movement_weights": [
+    0,
+    0.25,
+    0.5,
+    1,
+    2,
+    4,
+    8
+  ],
+  "groups": {
+    "size": 128,
+    "depth": 12,
+    "tolerance_pixels": 1,
+    "base_candidates": true
+  },
+  "evaluation": "Exclude HH/nn/\u041d\u041d controls; separate mono and Latin subsets; group related superfamily members together in held-out folds."
+}

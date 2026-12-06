@@ -10,6 +10,7 @@ from optikern.directional_field import Config, PairModel
 PAIRS='HH AV VA To Ta LT HO OO nn oo ıı Vı НН ГА АГ ЖА ФО ДЛ ЩА УД ЛТ Ту АД ДУ ЩУ ЙЁ їў ЯТ ΛΩ ΑΤ 18 %+ () @&'.split()
 OFF=['-kern','-liga','-clig']
 ON=['-liga','-clig']
+MOVEMENT_WEIGHTS=(0.,.25,.5,1.,2.,4.,8.)
 
 
 def render_pair(font,pair,size,advance=None,raqm=True):
@@ -30,7 +31,7 @@ def render_pair(font,pair,size,advance=None,raqm=True):
 
 def loss(m,ref,cfg,variant):
     err=abs(math.log(max(m.energy,1e-12)/ref.energy))
-    if variant=='directional':
+    if variant!='isotropic':
         err+=cfg.balance_weight*m.residual+cfg.profile_weight*sum(abs(a-b) for a,b in zip(m.vertical,ref.vertical))
     return err+cfg.clearance_weight*max(0.,1-m.clearance/min(cfg.sigmas))**2
 
@@ -77,6 +78,21 @@ def benchmark(path,size=80):
             row[n]=round(k*1000/size,2)
             row[n+'_energy_ratio']=round(m.energy/ref.energy,4)
             row[n+'_boundary']=k in (shifts.start,shifts.stop-1)
+            if n=='directional':
+                row['movement_trials']={}
+                for weight in MOVEMENT_WEIGHTS:
+                    best=min(scores,key=lambda a:(a[0]+weight*a[1]/model.height,a[1],a[2]))
+                    row['movement_trials'][str(weight)]={
+                        'raw':round(best[2]*1000/size,2),
+                        'boundary':best[2] in (shifts.start,shifts.stop-1)}
+            else:
+                # Matched balance/profile penalties isolate orientation+kernel
+                # changes better than the historical, confounded ablation.
+                matched=[]
+                for score,absolute,shift,metrics in scores:
+                    extra=cfg.balance_weight*metrics.residual+cfg.profile_weight*sum(abs(a-b) for a,b in zip(metrics.vertical,ref.vertical))
+                    matched.append((score+extra,absolute,shift))
+                row['isotropic_matched']=round(min(matched)[2]*1000/size,2)
         print(row,flush=True);rows.append(row)
     return {'backend':'pillow-raqm' if raqm else 'pillow-basic-harfbuzz-advances','font':name,'version':version,'sha256':hashlib.sha256(open(path,'rb').read()).hexdigest(),'size':size,'rows':rows,'skipped':skipped}
 

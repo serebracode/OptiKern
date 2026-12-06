@@ -4,10 +4,11 @@ from pathlib import Path
 import numpy as np
 from optikern.directional_field import Config, PairModel
 from optikern.strength import blend
+from optikern.settings import MOVEMENT_WEIGHT
 
 
 def solve(data):
-    size=float(data['size']); cfg=Config(sigmas=(size/16,size/8))
+    size=float(data['size']); cfg=Config(sigmas=(size/16,size/8),movement_weight=float(data.get('movement_weight',MOVEMENT_WEIGHT)))
     strength=float(data.get('strength',35)); blend(0,strength)
     cap=data['references']['cap']; lower=data['references'].get('lower',cap)
     def model(item,shifts):
@@ -25,6 +26,7 @@ def solve(data):
                 m=p.measure(k)
                 if m is None:continue
                 err=abs(math.log(max(m.energy,1e-12)/ref.energy))+cfg.balance_weight*m.residual+cfg.profile_weight*sum(abs(a-b) for a,b in zip(m.vertical,ref.vertical))+cfg.clearance_weight*max(0.,1-m.clearance/min(cfg.sigmas))**2
+                err+=cfg.movement_weight*abs(k)/p.height
                 candidates.append((err,abs(k),k,m))
             if not candidates:raise ValueError('No safe candidate')
             err,_,k,m=min(candidates,key=lambda x:x[:3])
@@ -40,7 +42,7 @@ def solve(data):
                        clearance=m.clearance,objective=float(err),boundary=k in (shifts.start,shifts.stop-1))
         except Exception as e:row['error']=str(e)
         results.append(row)
-    return {'upm':data['upm'],'master':data.get('master'),'target':data.get('target'),'strength':strength,'pairs':results}
+    return {'model':{'revision':'directional-field-regularized-v1','movement_weight':cfg.movement_weight,'sigmas':cfg.sigmas,'directions':cfg.directions},'upm':data['upm'],'master':data.get('master'),'target':data.get('target'),'strength':strength,'pairs':results}
 
 
 if __name__=='__main__':

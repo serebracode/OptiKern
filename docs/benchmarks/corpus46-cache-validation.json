@@ -1,0 +1,10 @@
+{
+  "samples": 46,
+  "pair_observations_including_controls": 1399,
+  "prediction_changes": [],
+  "maximum_rounded_energy_ratio_change": 0.0,
+  "cached_elapsed_sum_seconds": 805.6679999999999,
+  "uncached_elapsed_sum_seconds": 974.0529999999999,
+  "timing_note": "Aggregate worker durations under concurrent, changing load; not a controlled speed benchmark.",
+  "cache_limit_bytes_per_process": 67108864
+}
