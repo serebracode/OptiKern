@@ -1,5 +1,7 @@
 # Persistent instance switcher — research UI
 
+Historical research notes. The current main-branch test build adds Model/Original preview on a separate font copy; see README.md. Claims below about numeric-only output describe the earlier revision.
+
 The script OptiKern_preview.py now opens a modeless Vanilla Window instead of a modal NSAlert. Install the Vanilla module through Glyphs Plugin Manager if absent. The window is bound to the source font chosen when the script is launched; it does not follow keyboard focus or silently switch documents. Relaunching for the same font brings the existing window forward; relaunching with another font closes the old window. No global floating level or editor focus callbacks are installed.
 
 The dropdown lists all static instances and masters, including internal coordinates. Select another instance at any time: the corresponding saved strength is loaded, previous results are cleared, and any running worker is cancelled. Refresh reloads targets after editing the source's masters or instances. Slider 0–100 and editable numeric percentage update the selected object's userData only. Save the source document to persist values. Default 35%. Existing author kerning is not read or modified.
