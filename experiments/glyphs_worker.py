@@ -1,8 +1,7 @@
 """Read-only worker for Glyphs raster export. Run in external venv."""
 import argparse,json,math,sys
 from pathlib import Path
-import numpy as np
-from optikern.directional_field import Config, PairModel
+from optikern.directional_field import Config, PairModel, PairInputError, NoSafePlacementError
 from optikern.strength import blend
 from optikern.settings import MOVEMENT_WEIGHT
 from optikern.progress import ProgressEmitter
@@ -13,7 +12,8 @@ def solve(data, progress=None):
     strength=float(data.get('strength',35)); blend(0,strength)
     cap=data['references']['cap']; lower=data['references'].get('lower',cap)
     def model(item,shifts):
-        a,b=[np.asarray(m,bool) for m in item['masks']]
+        if len(item['masks'])!=2:raise PairInputError('Expected two pair silhouettes')
+        a,b=item['masks']
         return PairModel(a,b,tuple(item['band']),shifts,cfg)
     refs={}
     for index,(key,item) in enumerate((('cap',cap),('lower',lower))):
@@ -30,13 +30,16 @@ def solve(data, progress=None):
         emit({'stage':'pair_start','fraction':0})
         row={'names':item['names']}
         try:
-            if item['reference'] not in refs:raise ValueError('Unknown reference: '+str(item['reference']))
+            if item['reference'] not in refs:raise PairInputError('Unknown reference: '+str(item['reference']))
             ref=refs[item['reference']]; p=model(item,shifts)
             def on_search(event):
                 emit({**event,'fraction':event['fraction']*(2*len(shifts))/(2*len(shifts)+2)})
             k,m,err=p.fit(ref,progress=on_search if progress else None)
             raw=k*float(data['upm'])/size
-            baseline=float(item.get('baseline',0))
+            try:baseline=float(item.get('baseline',0))
+            except (ValueError,TypeError) as exc:
+                raise PairInputError('Baseline must be finite') from exc
+            if not math.isfinite(baseline):raise PairInputError('Baseline must be finite')
             value=blend(raw,strength,baseline)
             # Check neighboring sampled placements, not a continuous-outline guarantee.
             pixel=value*size/float(data['upm'])
@@ -48,7 +51,7 @@ def solve(data, progress=None):
                        clearance=m.clearance,objective=float(err),boundary=k in (shifts.start,shifts.stop-1))
         # Expected geometry/data problems stay per-pair rows; anything else is a
         # bug and aborts the worker with its traceback.
-        except ValueError as e:row['error']=str(e)
+        except (PairInputError,NoSafePlacementError) as e:row['error']=str(e)
         results.append(row)
         emit({'stage':'pair_complete','fraction':1})
     if progress:progress({'stage':'finishing','completed':total,'total':total})

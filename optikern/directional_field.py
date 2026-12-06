@@ -7,6 +7,14 @@ from scipy.ndimage import gaussian_filter, distance_transform_edt
 from scipy.signal import fftconvolve
 
 
+class PairInputError(ValueError):
+    """An invalid pair silhouette/band/search supplied by the adapter."""
+
+
+class NoSafePlacementError(ValueError):
+    """Every registered displacement violates the geometry constraints."""
+
+
 @dataclass(frozen=True)
 class Config:
     sigmas: tuple = (3.0, 6.0)
@@ -152,15 +160,19 @@ class PairModel:
     """
     def __init__(self, left, right, band, shifts, cfg=Config()):
         _validate(cfg)
-        left, right = np.asarray(left, bool), np.asarray(right, bool)
+        try:
+            left, right = np.asarray(left, bool), np.asarray(right, bool)
+        except (ValueError,TypeError) as exc:
+            raise PairInputError('Expected rectangular binary silhouettes') from exc
         if left.ndim != 2 or left.shape != right.shape or not left.any() or not right.any():
-            raise ValueError('Expected two nonempty, equally sized 2D masks')
+            raise PairInputError('Expected two nonempty, equally sized 2D masks')
+        if len(band)!=2:raise PairInputError('Invalid reference band')
         top, bottom = band
         if not (0 <= top < bottom <= left.shape[0]):
-            raise ValueError('Invalid reference band')
+            raise PairInputError('Invalid reference band')
         self.shifts = tuple(shifts)
         if not self.shifts or any(not isinstance(s, (int, np.integer)) for s in self.shifts):
-            raise ValueError('Provide integer shift candidates')
+            raise PairInputError('Provide integer shift candidates')
         self.cfg = cfg
         self.height = bottom - top
         p = math.ceil(4 * max(cfg.sigmas) * cfg.normal_spread) + max(map(abs, self.shifts)) + 6
@@ -316,6 +328,6 @@ class PairModel:
             finally:
                 notify('interaction',position,len(candidates),geometry_work+position)
         if best is None:
-            raise ValueError('All candidates collide')
+            raise NoSafePlacementError('All candidates collide')
         notify('search_complete',len(self.shifts),len(self.shifts),work_total)
         return best[1:]

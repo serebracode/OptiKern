@@ -44,3 +44,5 @@
 - Stream transient numerical progress over stdout through a bounded latest-event mailbox; save no stage checkpoints.
 - Support preparation cancellation and reject stale/reentrant callbacks; replace older open UI versions on relaunch.
 - Audit monotonic progress on all 46 samples / 1,399 pairs without changing predictions.
+
+- Follow-up: distinguish expected pair input/no-safe-placement errors from internal ValueError failures, which now abort the worker rather than becoming pair rows.
