@@ -1,5 +1,7 @@
 # Directional field equilibrium — research prototype 0.1
 
+Historical note for the first research prototype; the measurements below describe that stage. The current test build adds a movement penalty (default 2.0), a Glyphs window and a preview on a separate font copy. See README.md and benchmarks/corpus46-report.md.
+
 ## Hypothesis and prior art
 
 Arnheim's dynamic balance and directional tension motivate this experiment, not a literal physical law. Field, Hayes & Hess's association fields support orientation-sensitive contour grouping, but do not validate a kerning objective. Sebastian Kosch's ElectricBubble and YinYangFit already explore field interaction, perceptual normalization, oriented filters and letterfitting; we do not claim those concepts as novel. This independent implementation uses outward contour-normal channels and explicitly measures local vector compensation and vertical distribution. Whether this adds predictive value is unknown. No third-party project code is incorporated.
@@ -19,7 +21,7 @@ For directions n_i, n_j, use W_ij = ((1 - n_i dot n_j)/2)^2. In white pixels, pa
 
 Local residual = sum over pixels of ||sum P_ij (n_i+n_j)|| divided by twice total raw interaction mass, with the same scale normalization. Opposing directions cancel locally; opposing residuals in different regions do not cancel. Report the normalized mass distribution over top, middle and bottom, including outside-band tails, plus the eight-direction histogram.
 
-Fit searches discrete horizontal translations and minimizes absolute log ratio to reference interaction + 0.15 * residual + 0.05 * L1 vertical profile difference + soft clearance penalty. Default minimum approximate raster clearance is 1 pixel. The reference is measured, not hardcoded. Isotropic ablation uses circular unmasked kernels and unit interaction weights. A comparison must calibrate both models separately. No font changes.
+Fit searches discrete horizontal translations and minimizes absolute log ratio to reference interaction + 0.15 * residual + 0.05 * L1 vertical profile difference + soft clearance penalty + movement_weight * abs(shift) / reference band height. The movement weight is 0 in this prototype; the Glyphs test build defaults to 2.0 (see staged-search.md for the exact objective and search). Default minimum approximate raster clearance is 1 pixel. The reference is measured, not hardcoded. Isotropic ablation uses circular unmasked kernels and unit interaction weights. A comparison must calibrate both models separately. This prototype made no font changes.
 
 ## Reproduce
 
@@ -33,6 +35,6 @@ Exploratory Lato Medium smoke test: Pillow binary raster at 64 px, reference HH 
 
 ## Limits and next research
 
-The integral of raw overlapping fields is non-monotonic near contact: tiny gaps have little white area. Soft normalization improves some intervals but does not guarantee monotonicity. Therefore discrete search and clearance constraints are used. Current clearance is a raster approximation; no subpixel refinement. Field propagation ignores occlusion and can reach counters or unrelated white regions. The reference HH is inappropriate as a universal target without testing case, weight, optical size and punctuation. Vertical profile equality is a soft hypothesis and can be disabled. Scale, reference, balance weights, and clearance are not fitted. No complete word model, Glyphs integration, kerning groups or font mutation yet.
+The integral of raw overlapping fields is non-monotonic near contact: tiny gaps have little white area. Soft normalization improves some intervals but does not guarantee monotonicity. Therefore discrete search and clearance constraints are used. Current clearance is a raster approximation; no subpixel refinement. Field propagation ignores occlusion and can reach counters or unrelated white regions. The reference HH is inappropriate as a universal target without testing case, weight, optical size and punctuation. Vertical profile equality is a soft hypothesis and can be disabled. Scale, reference, balance weights, and clearance are not fitted. At this stage there was no complete word model, Glyphs integration, kerning group output or font mutation; only the Glyphs preview on a separate font copy has been added since.
 
 Next: benchmark against manual kerning on held-out families, separate case and optical size, run isotropic and directional ablations (also residual/profile weights set to zero), compare against a simple gap baseline and published implementations where licenses permit, and run blinded pair/word judgments. Retain the directional terms only if they improve predictions. Investigate visibility-aware propagation and sequence-level balance only after this comparison.

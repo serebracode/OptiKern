@@ -205,3 +205,23 @@ cython_debug/
 marimo/_static/
 marimo/_lsp/
 __marimo__/
+
+# OptiKern: font binaries and sources are never committed
+*.ttf
+*.otf
+*.ttc
+*.woff
+*.woff2
+*.glyphs
+*.glyphspackage
+*.ufo/
+
+# OptiKern: default outputs of the experiment CLIs (pass --output to write elsewhere)
+/benchmark.json
+/groups.json
+/corpus-results.json
+/frozen-results.json
+/group-results.json
+/staged-results.json
+/evaluation.json
+/results.json
