@@ -1,17 +1,30 @@
-# OptiKern
+# OptiKern — Arnheim Kerning Test
 
-**OptiKern** is an optical kerning engine for Glyphs App, combining contour analysis, raster silhouette evaluation, and M-method calibration.
+A testable optical-kerning tool for Glyphs 3. The experimental model treats contours as directional visual fields, searching for balance relative to measured reference pairs. Rudolf Arnheim's ideas of visual balance and tension motivate the approach; the numerical formula is an implementation hypothesis, not a formula established by Arnheim.
 
-The goal:
-- automate kerning classes generation
-- compute optical kerning between classes (similar to Adobe Optical)
-- provide stable results across weights (Light → Heavy)
-- support Latin first, Cyrillic later
+## Install
 
-## Architecture
-font → glyph filtering → M-calibration →
-edge features → raster features → clustering →
-optical engine → kerning cleanup → export to Glyphs
+Clone this repository to a permanent local folder. Run `scripts/install-glyphs.command` (Terminal or double-click). It creates a local Python environment, installs research dependencies and adds the OptiKern launcher to Glyphs 3's Scripts menu. Install **Vanilla** through Glyphs Plugin Manager. Reload the Scripts menu or restart Glyphs. Python 3 and network access are required for installation. Keep the repository in that folder after installing.
 
-## Status
-Development: Phase 1 (Latin-only engine, calibration layer).
+## Test in Glyphs
+
+1. Open a source font and run **Scripts → OptiKern → OptiKern — Arnheim Kerning Test**.
+2. Select a master or static instance; set Strength (default 35%). To test a particular pair, select exactly two glyph layers before Calculate; otherwise a built-in Latin/Cyrillic/symbol pilot set is used. The reference requires H/H or Н/Н; lowercase n/n or н/н falls back explicitly to the capital reference.
+3. Click **Calculate**. Cancel remains available during the numerical subprocess. Outline preparation currently runs on Glyphs' main thread.
+4. Click **Model preview**. A separate `OptiKern Test` font opens with absolute glyph-pair exceptions and a native Edit View specimen. Click **Original** to restore the test font's original pair records. Save the test font separately if wanted. Source outlines, metrics, groups and kerning are preserved; only the selected target's OptiKern strength metadata is saved in the source.
+
+Only successful, raster-safe results away from search limits can be previewed. Their raster safety is approximate, not a continuous-outline guarantee. Strength scales absolute model correction from unkerned advances (0% = no correction, 100% = model); it does not blend with existing author kerning. Original restores the author's pair records, including absent records and explicit zeros. Pair writes roll back if one fails. The preview uses the geometry snapshot measured at Calculate, even if the source changes afterwards.
+
+## Current scope
+
+This release is a **pair-testing instrument**, not a production whole-font autokerner. It supports static-instance geometry and source masters, numeric/JSON diagnostics, cancellation and native before/after preview on copies. The main engine currently targets unshaped LTR pair tests; joining scripts and complex shaping require separate policies. Group planning is implemented separately and is not yet connected to automatic font-wide kerning or class writes. No guessed group results are exported as verified values.
+
+The existing corpus shows weak proportional-Cyrillic accuracy. Local Python tests do not replace testing inside Glyphs: native window callbacks, interpolation, copied documents and visual kerning refresh still need on-device validation. This revision was not launched inside Glyphs.
+
+## Development
+
+`OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -m unittest discover -s tests -v`
+
+`python -m experiments.class_inventory font.ttf --base-candidates --workers 2 --output groups.json`
+
+[Field model and references](docs/directional-field-equilibrium.md) · [Group planning](docs/representative-analysis.md) · [Whole-font roadmap](docs/kerning-workflow-and-classes.md) · [Corpus results](docs/benchmarks/ofl-corpus.md)

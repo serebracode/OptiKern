@@ -1,6 +1,6 @@
-# MenuTitle: OptiKern Research Preview (read-only)
+# MenuTitle: OptiKern — Arnheim Kerning Test
 # -*- coding: utf-8 -*-
-"""Master or static instance preview. Only OptiKern profile metadata may change."""
+"""Arnheim-inspired field kerning: native preview on a separate test font."""
 import os,json,math,tempfile,subprocess,time,builtins
 from pathlib import Path
 from datetime import datetime
@@ -12,6 +12,10 @@ import vanilla
 # If installed outside the clone, point this to the cloned repository.
 ROOT=Path(os.environ.get('OPTIKERN_ROOT',str(Path(__file__).resolve().parents[1])))
 PYTHON=ROOT/'.venv'/'bin'/'python'
+import sys
+if str(ROOT) not in sys.path: sys.path.insert(0,str(ROOT))
+from optikern.test_output import TestOutput
+
 SIZE=80
 DEFAULT_STRENGTH=35
 CAP_REFERENCE=('H','H')
@@ -34,7 +38,7 @@ def saved_strength(owner):
     return DEFAULT_STRENGTH
 
 
-def build_job(source,target,strength,is_instance):
+def build_job(source,target,strength,is_instance,return_font=False):
     master=target if not is_instance else source.selectedFontMaster
     if not PYTHON.is_file():raise RuntimeError('Create the research venv: '+str(PYTHON))
     if is_instance:
@@ -116,7 +120,7 @@ def build_job(source,target,strength,is_instance):
         except Exception as e:print('Skipped',ga.name,gb.name,e)
     if not pairs:raise RuntimeError('No usable pair outlines')
     data={'size':SIZE,'strength':strength,'upm':upm,'master':master.name,'target':target_info,'references':references,'pairs':pairs}
-    return data
+    return (data,font) if return_font else data
 
 # Keep a single controller alive after the script returns. No editor callbacks
 # or globally floating panel; the source document is explicit and never follows focus.
@@ -129,8 +133,11 @@ class ResearchWindow:
         self.targets=[]
         self.target=None
         self.job=None
+        self.output=None
+        self.output_font=None
+        self.test_tab=None
         self.closed=False
-        self.w=vanilla.Window((510,390),'OptiKern — Research',
+        self.w=vanilla.Window((510,390),'OptiKern — Arnheim Test',
                               minSize=(470,350))
         self.w.font=vanilla.TextBox((14,12,-14,18),str(source.familyName))
         self.w.targetLabel=vanilla.TextBox((14,43,82,20),'Instance')
@@ -145,11 +152,15 @@ class ResearchWindow:
         self.w.percent=vanilla.TextBox((-29,104,15,20),'%')
         self.w.scale=vanilla.TextBox((96,132,-14,18),'0% = no kern · 100% = full model')
         self.w.calculate=vanilla.Button((14,163,120,28),'Calculate',callback=self.calculate)
-        self.w.cancel=vanilla.Button((142,163,84,28),'Cancel',callback=self.cancel)
+        self.w.cancel=vanilla.Button((142,163,70,28),'Cancel',callback=self.cancel)
+        self.w.model=vanilla.Button((220,163,120,28),'Model preview',callback=self.preview_model)
+        self.w.original=vanilla.Button((348,163,-14,28),'Original',callback=self.preview_original)
+        self.w.model.enable(False)
+        self.w.original.enable(False)
         self.w.status=vanilla.TextBox((14,199,-14,20),'')
         self.w.results=vanilla.TextEditor((14,226,-14,-34),'',readOnly=True)
         self.w.footer=vanilla.TextBox((14,-26,-14,17),
-                                      'Preview only · Save font to retain strengths',
+                                      'Preview opens a separate test font · Source kerning preserved',
                                       sizeStyle='small')
         self.w.bind('close',self.close)
         self.w.cancel.enable(False)
@@ -163,6 +174,9 @@ class ResearchWindow:
         if not self.closed:self.w.status.set(message)
 
     def reset_results(self,message='Not calculated for this selection.'):
+        self.output=None
+        self.w.model.enable(False)
+        self.w.original.enable(False)
         self.w.results.set('')
         self.set_status(message)
 
@@ -250,14 +264,17 @@ class ResearchWindow:
             self.set_status('Target no longer exists. Refresh the list.')
             return
         self.stop_job()
-        self.w.results.set('')
-        self.set_status('Preparing geometry…')
+        self.reset_results('Preparing geometry…')
         tmp=None
         err=None
         try:
             if not PYTHON.is_file():raise RuntimeError('Create the research venv: '+str(PYTHON))
             strength=saved_strength(self.target)
-            data=build_job(self.source,self.target,strength,self.is_instance)
+            data,geometry_font=build_job(self.source,self.target,strength,self.is_instance,return_font=True)
+            # Snapshot the SAME geometry that was rasterized. Later source edits
+            # cannot cause old values to be applied to a different master/font.
+            test_font=geometry_font.copy()
+            test_master_id=(test_font.masters[0].id if self.is_instance else self.target.id)
             tmp=tempfile.TemporaryDirectory()
             inp=Path(tmp.name)/'input.json'
             out=Path(tmp.name)/'output.json'
@@ -270,6 +287,7 @@ class ResearchWindow:
                                        str(inp),str(out)],cwd=str(ROOT),env=env,
                                       stdout=subprocess.DEVNULL,stderr=err)
             job={'process':process,'tmp':tmp,'out':out,'err':err,
+                 'test_font':test_font,'master_id':test_master_id,
                  'deadline':time.monotonic()+300}
             self.job=job
             self.w.cancel.enable(True)
@@ -307,6 +325,14 @@ class ResearchWindow:
             folder.mkdir(parents=True,exist_ok=True)
             out=folder/('preview-'+datetime.now().strftime('%Y%m%d-%H%M%S-%f')+'.json')
             out.write_text(json.dumps(report,ensure_ascii=False,indent=2))
+            try:
+                self.output=TestOutput(job['test_font'],job['master_id'],report)
+                self.output_font=job['test_font']
+                self.test_tab=None
+                self.w.model.enable(True)
+                self.w.original.enable(True)
+            except ValueError:
+                self.output=None
             lines=[str(report.get('target',{}).get('name',''))+' · %g%%'%report['strength'],
                    'Pair    Proposed    Raw    Raster check']
             for row in report['pairs']:
@@ -323,6 +349,34 @@ class ResearchWindow:
             self.set_status('Calculation failed; see report.')
             self.w.results.set(str(exc))
         finally:self.stop_job()
+
+    def show_test_font(self):
+        if self.output is None:raise ValueError('Calculate eligible pairs first')
+        font=self.output_font
+        if not any(f==font for f in Glyphs.fonts):
+            font.familyName=str(self.source.familyName)+' OptiKern Test'
+            font.show()
+        if self.test_tab is None or not any(t==self.test_tab for t in font.tabs):
+            text='\n'.join('/'+left+'/'+right for left,right,_ in self.output.rows)
+            self.test_tab=font.newTab(text)
+        self.test_tab.masterIndex=next(i for i,m in enumerate(font.masters) if m.id==self.output.master_id)
+        if "kern" not in self.test_tab.features: self.test_tab.features.append("kern")
+        self.test_tab.redraw()
+        return font
+
+    def preview_model(self,sender=None):
+        try:
+            self.output.apply()
+            self.show_test_font()
+            self.set_status('Model kerning in separate test font. Save it to retain results.')
+        except Exception as exc:self.set_status(str(exc))
+
+    def preview_original(self,sender=None):
+        try:
+            self.output.restore()
+            self.show_test_font()
+            self.set_status('Original kerning restored in test font.')
+        except Exception as exc:self.set_status(str(exc))
 
     def stop_job(self):
         job=self.job
