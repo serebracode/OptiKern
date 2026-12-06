@@ -12,16 +12,22 @@ Related styles and superfamily members are kept together in 20 held-out design g
 
 MAE in units per 1000 em; lower is closer to author kerning:
 
-| Subset | Pairs | Zero | Previous directional 35% | Regularized 35% |
-|---|---:|---:|---:|---:|
-| Proportional | 1075 | 20.61 | 20.01 | 17.94 |
-| Proportional Cyrillic | 510 | 14.20 | 15.64 | 13.54 |
-| Mono (raw model; excluded from tuning) | 165 | 0.00 | 29.56 | 16.15 |
-| Amiri/Padauk Latin subsets (excluded from tuning) | 28 | 3.61 | 25.85 | 16.00 |
+| Subset | Pairs | Zero | Isotropic 35% | Previous directional 35% | Regularized 35% |
+|---|---:|---:|---:|---:|---:|
+| Proportional | 1075 | 20.61 | 19.03 | 20.01 | 17.94 |
+| Proportional Cyrillic | 510 | 14.20 | 15.25 | 15.64 | 13.54 |
+| Mono (raw model; excluded from tuning) | 165 | 0.00 | 29.06 | 29.56 | 16.15 |
+| Amiri/Padauk Latin subsets (excluded from tuning) | 28 | 3.61 | 27.10 | 25.85 | 16.00 |
 
 The Glyphs test build now uses weight 2.0 and records it in the job/report. The research Config default remains zero so previous experiments remain reproducible. Explicit `movement_weight=0` in a worker job recovers the old objective. Fixed-pitch fonts are blocked from optical changes based on declared fixed-pitch intent or equal positive advances across the whole eligible inventory (zero-advance marks excluded). This policy is independent of fitting.
 
-This is an average improvement, not a universal perceptual law. Native author kerning is a comparison target, not perceptual ground truth. The following samples worsen versus the old directional prediction at 35%: Lato, Merriweather, PT Sans Bold, PT Sans Bold Italic, PT Sans Caption Bold, PT Sans Narrow, PT Sans Narrow Bold. The model still needs native Glyphs pair/word review. The isotropic baseline and a matched balance/profile ablation are retained in the raw results.
+This is an average improvement, not a universal perceptual law. Native author kerning is a comparison target, not perceptual ground truth. Pooled MAE hides per-sample regressions, so `experiments.evaluate_corpus` also emits them (`proportional_regressions` in corpus46-evaluation.json):
+
+- Worse than the previous directional prediction at 35% (7 samples): Lato, Merriweather, PT Sans Bold, PT Sans Bold Italic, PT Sans Caption Bold, PT Sans Narrow, PT Sans Narrow Bold.
+- Worse than no kerning at all, of 38 proportional samples (7): Andika, Charis SIL, GFS Neohellenic, Libertinus Sans, PT Sans Narrow Bold, PT Serif Caption Italic, PT Serif Italic. The unregularized directional model is worse than zero on 10.
+- Worse than the isotropic kernel at 35%, of the same 38 (13): Lato, Merriweather, PT Sans Bold, PT Sans Bold Italic, PT Sans Caption Bold, PT Sans Italic, PT Sans Narrow, PT Sans Narrow Bold, PT Serif Bold Italic, PT Serif Caption, PT Serif Caption Italic, PT Serif Italic, Source Sans Pro Bold.
+
+Without the movement penalty, the isotropic kernel has the lower pooled MAE in both proportional subsets (19.03 versus 20.01; Cyrillic 15.25 versus 15.64). The weight was tuned only for the directional model, so an isotropic model with the same penalty is untested. The weight was also selected at a fixed 35% strength; strength and weight both shrink predictions toward zero, and they were not tuned jointly. The model still needs native Glyphs pair/word review. The matched balance/profile ablation is retained in the raw results.
 
 ## Exact field cache
 
@@ -85,6 +91,8 @@ The 46 group inventories reduce logical pair counts by **52.6–80.8%**. **16 sa
 ## Reproduce
 
 Use the exact fixture binaries matching corpus46-manifest.json. A local ZIP of the 46 fixtures was saved with the task artifacts; font binaries are not committed to this repository. Variable fonts were instantiated at wght=400 and the recorded defaults of other axes; source default names can remain in name tables (e.g. Bitter Thin/Merriweather Light), while actual geometry and OS/2 weight are pinned to 400. Python/renderer versions and all parameters are in corpus46-protocol.json.
+
+Thirty-nine fixtures are pinned to a download URL. Seven record a version and SHA-256 but no public location: Inter Regular (4.001;git-66647c0bb), IBM Plex Sans (3.201), Noto Serif Regular (2.007), Spectral Regular (2.001), STIX Two Text (2.13 b171, instantiated at wght=400), PT Mono and PT Mono Bold. PT Mono and PT Mono Bold come from the macOS system collection `/System/Library/Fonts/Supplemental/PTMono.ttc` (recorded as `source_sha256`; faces 1 and 0), but extracting single-face files from it with fontTools 4.60.2 did not reproduce the recorded per-face hashes. Reuse the saved fixture ZIP to reproduce the recorded numbers exactly; other copies of these seven are a new baseline.
 
 ```sh
 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -m experiments.frozen_corpus docs/benchmarks/corpus46-manifest.json --font-dir /path/to/fixtures --output results.json --workers 4

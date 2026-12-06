@@ -47,6 +47,12 @@ def evaluate(manifest, results):
                 'isotropic_35':statistics.mean(abs(.35*r['isotropic']-r['native']) for r in rs),
                 'isotropic_matched_35':statistics.mean(abs(.35*r['isotropic_matched']-r['native']) for r in rs),
                 'regularized_35':statistics.mean(error(r,full) for r in rs)} if rs else None
+    per_font={f['historical_label']:metrics([r for r in rows if r['label']==f['historical_label']]) for f in results}
+    proportional_fonts={r['label'] for r in proportional}
+    # Pooled averages hide per-family regressions, so name the samples where
+    # the regularized model does not beat a simpler alternative.
+    def worse(model,baseline):
+        return sorted(label for label,m in per_font.items() if label in proportional_fonts and m[model]>m[baseline])
     return {'samples':len(results),'control_excluded_observations':len(rows),
             'selected_full_data_weight':float(full),'strength':35,
             'proportional':metrics(proportional),
@@ -55,12 +61,16 @@ def evaluate(manifest, results):
             'latin_subsets':metrics([r for r in rows if r['mode']=='latin subset']),
             'family_held_out':{'families':len(folds),'original_family_mae':statistics.mean(x['original'] for x in folds),
                                'regularized_family_mae':statistics.mean(x['regularized'] for x in folds),'folds':folds},
-            'per_font':[{'font':f['historical_label'],'metrics':metrics([r for r in rows if r['label']==f['historical_label']])} for f in results],
+            'per_font':[{'font':label,'metrics':m} for label,m in per_font.items()],
+            'proportional_regressions':{'fonts':len(proportional_fonts),
+                                        'worse_than_zero':worse('regularized_35','zero'),
+                                        'worse_than_isotropic':worse('regularized_35','isotropic_35')},
             'coverage':statuses,
             'weight_sweep':[{'weight':float(w),'proportional_family_mae':family_error(proportional,w)} for w in weights],
             'limits':['Same curated pair inventory across families; not held-out pair geometries.',
                       'Font binaries differ from historical corpus; this is a frozen new baseline.',
                       'Selected full-data weight is fitted; family-held-out score evaluates fold-specific tuning.',
+                      'Movement weight is tuned at a fixed 35% strength; both shrink predictions toward zero.',
                       'Author kern is a reference, not perceptual ground truth.']}
 
 if __name__=='__main__':

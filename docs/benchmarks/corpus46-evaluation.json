@@ -710,6 +710,33 @@
       }
     }
   ],
+  "proportional_regressions": {
+    "fonts": 38,
+    "worse_than_zero": [
+      "Andika",
+      "Charis SIL",
+      "GFS Neohellenic",
+      "Libertinus Sans",
+      "PT Sans Narrow Bold",
+      "PT Serif Caption Italic",
+      "PT Serif Italic"
+    ],
+    "worse_than_isotropic": [
+      "Lato",
+      "Merriweather",
+      "PT Sans Bold",
+      "PT Sans Bold Italic",
+      "PT Sans Caption Bold",
+      "PT Sans Italic",
+      "PT Sans Narrow",
+      "PT Sans Narrow Bold",
+      "PT Serif Bold Italic",
+      "PT Serif Caption",
+      "PT Serif Caption Italic",
+      "PT Serif Italic",
+      "Source Sans Pro Bold"
+    ]
+  },
   "coverage": [
     {
       "label": "Amiri (Latin subset)",
@@ -1215,6 +1242,7 @@
     "Same curated pair inventory across families; not held-out pair geometries.",
     "Font binaries differ from historical corpus; this is a frozen new baseline.",
     "Selected full-data weight is fitted; family-held-out score evaluates fold-specific tuning.",
+    "Movement weight is tuned at a fixed 35% strength; both shrink predictions toward zero.",
     "Author kern is a reference, not perceptual ground truth."
   ]
 }
