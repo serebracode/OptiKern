@@ -21,6 +21,8 @@ This release is a **pair-testing instrument**, not a production whole-font autok
 
 The frozen 46-sample regression improves average author-kerning error with a measured movement penalty (default 2.0); see [full report](docs/benchmarks/corpus46-report.md). Some families still worsen, and perceptual quality remains experimental. Fixed-pitch fonts preserve advances and are excluded from optical changes. Local Python tests do not replace testing inside Glyphs: native window callbacks, interpolation, copied documents and visual kerning refresh still need on-device validation. This revision was not launched inside Glyphs.
 
+The pair solver uses [exact staged search](docs/staged-search.md): geometry, interaction lower bounds, then local balance only for candidates that can still win. It preserves the original discrete search grid and saves no solver stages.
+
 ## Development
 
 `OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -m unittest discover -s tests -v`

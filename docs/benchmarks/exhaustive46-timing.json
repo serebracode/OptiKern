@@ -1,0 +1,709 @@
+{
+  "mode": "exhaustive",
+  "workers": 4,
+  "samples": 46,
+  "pairs": 1399,
+  "stats": {
+    "candidates": 44768,
+    "geometry_rejected": 13611,
+    "placement_pruned": 0,
+    "energy_evaluated": 31157,
+    "energy_pruned": 0,
+    "balance_evaluated": 31157
+  },
+  "per_font": [
+    {
+      "historical_label": "PT Sans",
+      "sha256": "9cc831490532009bae2b3ce0d39c62adfc889060beb421593bfd9d2396d0f10a",
+      "pairs": 32,
+      "stats": {
+        "candidates": 1024,
+        "geometry_rejected": 271,
+        "placement_pruned": 0,
+        "energy_evaluated": 753,
+        "energy_pruned": 0,
+        "balance_evaluated": 753
+      },
+      "prediction_changes": [],
+      "seconds": 9.242101250000001
+    },
+    {
+      "historical_label": "Inter Regular",
+      "sha256": "3e5f90a0138b38de4cf4d779ad78391974ea1df776b9164842bdcbb60ce383c5",
+      "pairs": 34,
+      "stats": {
+        "candidates": 1088,
+        "geometry_rejected": 252,
+        "placement_pruned": 0,
+        "energy_evaluated": 836,
+        "energy_pruned": 0,
+        "balance_evaluated": 836
+      },
+      "prediction_changes": [],
+      "seconds": 10.796793542
+    },
+    {
+      "historical_label": "Noto Serif Regular",
+      "sha256": "c8f669ceb2c9c60ccf55198b305e08a997ffca79a38cc7eeb551e643cbe66505",
+      "pairs": 34,
+      "stats": {
+        "candidates": 1088,
+        "geometry_rejected": 374,
+        "placement_pruned": 0,
+        "energy_evaluated": 714,
+        "energy_pruned": 0,
+        "balance_evaluated": 714
+      },
+      "prediction_changes": [],
+      "seconds": 9.507818375
+    },
+    {
+      "historical_label": "IBM Plex Sans",
+      "sha256": "8685116dfbcfa639621631c4af0ad62e52ddeb9979acbec0007ccef2e4801a27",
+      "pairs": 34,
+      "stats": {
+        "candidates": 1088,
+        "geometry_rejected": 264,
+        "placement_pruned": 0,
+        "energy_evaluated": 824,
+        "energy_pruned": 0,
+        "balance_evaluated": 824
+      },
+      "prediction_changes": [],
+      "seconds": 10.283795167
+    },
+    {
+      "historical_label": "Spectral Regular",
+      "sha256": "b120405174f38a4d52cceed72dcde32d72678f47920490674e8ee4e434875d40",
+      "pairs": 32,
+      "stats": {
+        "candidates": 1024,
+        "geometry_rejected": 291,
+        "placement_pruned": 0,
+        "energy_evaluated": 733,
+        "energy_pruned": 0,
+        "balance_evaluated": 733
+      },
+      "prediction_changes": [],
+      "seconds": 9.538873042
+    },
+    {
+      "historical_label": "PT Sans Caption",
+      "sha256": "91d763dd9e8284938be814b76919b0bd97510ec342434e7ec7a56f9fc58b36c4",
+      "pairs": 32,
+      "stats": {
+        "candidates": 1024,
+        "geometry_rejected": 251,
+        "placement_pruned": 0,
+        "energy_evaluated": 773,
+        "energy_pruned": 0,
+        "balance_evaluated": 773
+      },
+      "prediction_changes": [],
+      "seconds": 9.828879125
+    },
+    {
+      "historical_label": "PT Sans Caption Bold",
+      "sha256": "f49309c204cc6282831b545d68fb8c58c5e9889e93dd2fc45fc5fbdde1648bd5",
+      "pairs": 32,
+      "stats": {
+        "candidates": 1024,
+        "geometry_rejected": 319,
+        "placement_pruned": 0,
+        "energy_evaluated": 705,
+        "energy_pruned": 0,
+        "balance_evaluated": 705
+      },
+      "prediction_changes": [],
+      "seconds": 9.179677250000001
+    },
+    {
+      "historical_label": "PT Serif",
+      "sha256": "a4951fade06ff8f09b7673aa81ffb65a8cd409e24d3289a6dc670bc4dda2557a",
+      "pairs": 32,
+      "stats": {
+        "candidates": 1024,
+        "geometry_rejected": 375,
+        "placement_pruned": 0,
+        "energy_evaluated": 649,
+        "energy_pruned": 0,
+        "balance_evaluated": 649
+      },
+      "prediction_changes": [],
+      "seconds": 8.539820166000002
+    },
+    {
+      "historical_label": "PT Serif Italic",
+      "sha256": "f57e95ff9dc85691a3b2e193f2028db36f6663939a46c0fc4f286d618b80b7ce",
+      "pairs": 32,
+      "stats": {
+        "candidates": 1024,
+        "geometry_rejected": 395,
+        "placement_pruned": 0,
+        "energy_evaluated": 629,
+        "energy_pruned": 0,
+        "balance_evaluated": 629
+      },
+      "prediction_changes": [],
+      "seconds": 8.263603750000001
+    },
+    {
+      "historical_label": "PT Serif Bold",
+      "sha256": "038ba7336bd7ea14f12ad155bed51a4345cac5153275d521dec3ba04021c526e",
+      "pairs": 32,
+      "stats": {
+        "candidates": 1024,
+        "geometry_rejected": 411,
+        "placement_pruned": 0,
+        "energy_evaluated": 613,
+        "energy_pruned": 0,
+        "balance_evaluated": 613
+      },
+      "prediction_changes": [],
+      "seconds": 8.364064500000001
+    },
+    {
+      "historical_label": "PT Serif Bold Italic",
+      "sha256": "f003788ba08981eb0988b3557a6f224a53dab49c20e283e8b74d5af3c466f8be",
+      "pairs": 32,
+      "stats": {
+        "candidates": 1024,
+        "geometry_rejected": 437,
+        "placement_pruned": 0,
+        "energy_evaluated": 587,
+        "energy_pruned": 0,
+        "balance_evaluated": 587
+      },
+      "prediction_changes": [],
+      "seconds": 7.913091583
+    },
+    {
+      "historical_label": "PT Mono",
+      "sha256": "ef0108f56bb43bdad012b0c8bc7f9e5d4b606485f9d531e108eecd07c6b8edf0",
+      "pairs": 32,
+      "stats": {
+        "candidates": 1024,
+        "geometry_rejected": 267,
+        "placement_pruned": 0,
+        "energy_evaluated": 757,
+        "energy_pruned": 0,
+        "balance_evaluated": 757
+      },
+      "prediction_changes": [],
+      "seconds": 9.240540749999997
+    },
+    {
+      "historical_label": "PT Mono Bold",
+      "sha256": "1f2ea409bd048410c3f611b942046d1a074fc3f9001e04378abe25b7f151134e",
+      "pairs": 32,
+      "stats": {
+        "candidates": 1024,
+        "geometry_rejected": 375,
+        "placement_pruned": 0,
+        "energy_evaluated": 649,
+        "energy_pruned": 0,
+        "balance_evaluated": 649
+      },
+      "prediction_changes": [],
+      "seconds": 7.970966042000001
+    },
+    {
+      "historical_label": "PT Sans Narrow",
+      "sha256": "4102edda03059163771869d258df54ac8563c408fa6e9ef75b2ddc85eabea6f4",
+      "pairs": 32,
+      "stats": {
+        "candidates": 1024,
+        "geometry_rejected": 345,
+        "placement_pruned": 0,
+        "energy_evaluated": 679,
+        "energy_pruned": 0,
+        "balance_evaluated": 679
+      },
+      "prediction_changes": [],
+      "seconds": 7.5910822079999996
+    },
+    {
+      "historical_label": "PT Sans Narrow Bold",
+      "sha256": "e69d83bcf5bd647892b4e2b22f5098dabd55c989413513197722fc156fb9f00e",
+      "pairs": 32,
+      "stats": {
+        "candidates": 1024,
+        "geometry_rejected": 406,
+        "placement_pruned": 0,
+        "energy_evaluated": 618,
+        "energy_pruned": 0,
+        "balance_evaluated": 618
+      },
+      "prediction_changes": [],
+      "seconds": 7.180712708999998
+    },
+    {
+      "historical_label": "PT Sans Italic",
+      "sha256": "5a90fe2d0cd798700935240580bdcc12c0ffc9102c0c7163b3418e13bc21debd",
+      "pairs": 32,
+      "stats": {
+        "candidates": 1024,
+        "geometry_rejected": 302,
+        "placement_pruned": 0,
+        "energy_evaluated": 722,
+        "energy_pruned": 0,
+        "balance_evaluated": 722
+      },
+      "prediction_changes": [],
+      "seconds": 8.775587542
+    },
+    {
+      "historical_label": "PT Sans Bold",
+      "sha256": "3128bd5ecf01816e59a23d54c57a7a6b14615b07db53ff277c77376010265b05",
+      "pairs": 32,
+      "stats": {
+        "candidates": 1024,
+        "geometry_rejected": 339,
+        "placement_pruned": 0,
+        "energy_evaluated": 685,
+        "energy_pruned": 0,
+        "balance_evaluated": 685
+      },
+      "prediction_changes": [],
+      "seconds": 8.553797166000003
+    },
+    {
+      "historical_label": "PT Sans Bold Italic",
+      "sha256": "81ac221cdd02bccfa679c74adb122478e9d092e65a722e31ca11469961483785",
+      "pairs": 32,
+      "stats": {
+        "candidates": 1024,
+        "geometry_rejected": 351,
+        "placement_pruned": 0,
+        "energy_evaluated": 673,
+        "energy_pruned": 0,
+        "balance_evaluated": 673
+      },
+      "prediction_changes": [],
+      "seconds": 8.514685083000003
+    },
+    {
+      "historical_label": "PT Serif Caption",
+      "sha256": "d17d47f44e840eee017f839b27dff3c94c7afe7743eff308d4bd11f7018b69af",
+      "pairs": 32,
+      "stats": {
+        "candidates": 1024,
+        "geometry_rejected": 353,
+        "placement_pruned": 0,
+        "energy_evaluated": 671,
+        "energy_pruned": 0,
+        "balance_evaluated": 671
+      },
+      "prediction_changes": [],
+      "seconds": 9.214483915999999
+    },
+    {
+      "historical_label": "PT Serif Caption Italic",
+      "sha256": "afe69233498676c418383b9defda8aace407eca0e86f4499d9ba4e9f494f9da5",
+      "pairs": 32,
+      "stats": {
+        "candidates": 1024,
+        "geometry_rejected": 377,
+        "placement_pruned": 0,
+        "energy_evaluated": 647,
+        "energy_pruned": 0,
+        "balance_evaluated": 647
+      },
+      "prediction_changes": [],
+      "seconds": 9.053149749999996
+    },
+    {
+      "historical_label": "Amiri (Latin subset)",
+      "sha256": "ab391c4147d054c48976e98322ad0eefe1427aa0e0502a12a4c75d80a70cfcd7",
+      "pairs": 16,
+      "stats": {
+        "candidates": 512,
+        "geometry_rejected": 123,
+        "placement_pruned": 0,
+        "energy_evaluated": 389,
+        "energy_pruned": 0,
+        "balance_evaluated": 389
+      },
+      "prediction_changes": [],
+      "seconds": 4.7311025409999985
+    },
+    {
+      "historical_label": "Andika",
+      "sha256": "202b96b1f174a4a43baefe885b40dacacb81786755efd08ed4b7704e79c45515",
+      "pairs": 32,
+      "stats": {
+        "candidates": 1024,
+        "geometry_rejected": 244,
+        "placement_pruned": 0,
+        "energy_evaluated": 780,
+        "energy_pruned": 0,
+        "balance_evaluated": 780
+      },
+      "prediction_changes": [],
+      "seconds": 9.965270875000002
+    },
+    {
+      "historical_label": "Bitter",
+      "sha256": "e744d43da237516165d404fe7bd708b043ced2aec6610add7f9618985bac4989",
+      "pairs": 32,
+      "stats": {
+        "candidates": 1024,
+        "geometry_rejected": 351,
+        "placement_pruned": 0,
+        "energy_evaluated": 673,
+        "energy_pruned": 0,
+        "balance_evaluated": 673
+      },
+      "prediction_changes": [],
+      "seconds": 8.718270666999999
+    },
+    {
+      "historical_label": "Cascadia Code",
+      "sha256": "9124742e56ad73f842f5eae14dc3f387fc49bc04853c245cfb23fc343467d1ef",
+      "pairs": 34,
+      "stats": {
+        "candidates": 1088,
+        "geometry_rejected": 278,
+        "placement_pruned": 0,
+        "energy_evaluated": 810,
+        "energy_pruned": 0,
+        "balance_evaluated": 810
+      },
+      "prediction_changes": [],
+      "seconds": 9.809040625000002
+    },
+    {
+      "historical_label": "Charis SIL",
+      "sha256": "346337374aa347d64ee015b26d441f1970d8631914e2f3941b00e1c4761e28c5",
+      "pairs": 32,
+      "stats": {
+        "candidates": 1024,
+        "geometry_rejected": 349,
+        "placement_pruned": 0,
+        "energy_evaluated": 675,
+        "energy_pruned": 0,
+        "balance_evaluated": 675
+      },
+      "prediction_changes": [],
+      "seconds": 8.737320708000006
+    },
+    {
+      "historical_label": "Computer Modern Unicode",
+      "sha256": "5089693f81ed5b83435be7167bf2f93c2608ce92fb3a7e13f6be238a733c38f2",
+      "pairs": 34,
+      "stats": {
+        "candidates": 1088,
+        "geometry_rejected": 321,
+        "placement_pruned": 0,
+        "energy_evaluated": 767,
+        "energy_pruned": 0,
+        "balance_evaluated": 767
+      },
+      "prediction_changes": [],
+      "seconds": 10.084264249999997
+    },
+    {
+      "historical_label": "Cooper Hewitt",
+      "sha256": "f4c2f4ed259a3a6ed8b88350b43a1a65b4619a31e68fc2b4569b2faeb735a34f",
+      "pairs": 16,
+      "stats": {
+        "candidates": 512,
+        "geometry_rejected": 99,
+        "placement_pruned": 0,
+        "energy_evaluated": 413,
+        "energy_pruned": 0,
+        "balance_evaluated": 413
+      },
+      "prediction_changes": [],
+      "seconds": 4.987829458
+    },
+    {
+      "historical_label": "Fira Mono",
+      "sha256": "2e00b0cf3106a3d792f35711b7722740b76c02ee7300ea8c60f940584b7a8ac9",
+      "pairs": 34,
+      "stats": {
+        "candidates": 1088,
+        "geometry_rejected": 236,
+        "placement_pruned": 0,
+        "energy_evaluated": 852,
+        "energy_pruned": 0,
+        "balance_evaluated": 852
+      },
+      "prediction_changes": [],
+      "seconds": 10.41929425
+    },
+    {
+      "historical_label": "Fira Sans",
+      "sha256": "c29556a2719bf613ef3d5e070e40d903a8965d9c081beca1375dc1e6e0f93c23",
+      "pairs": 34,
+      "stats": {
+        "candidates": 1088,
+        "geometry_rejected": 277,
+        "placement_pruned": 0,
+        "energy_evaluated": 811,
+        "energy_pruned": 0,
+        "balance_evaluated": 811
+      },
+      "prediction_changes": [],
+      "seconds": 9.763169374999997
+    },
+    {
+      "historical_label": "GFS Neohellenic",
+      "sha256": "14d54dd7f36fdd7140d3f6357c99a8ead988a808b298471e02ba2c0992aa110d",
+      "pairs": 18,
+      "stats": {
+        "candidates": 576,
+        "geometry_rejected": 127,
+        "placement_pruned": 0,
+        "energy_evaluated": 449,
+        "energy_pruned": 0,
+        "balance_evaluated": 449
+      },
+      "prediction_changes": [],
+      "seconds": 5.322365250000004
+    },
+    {
+      "historical_label": "Gentium Plus",
+      "sha256": "845e06bb4673a908a5f3b3b4ac9f38841750a07faa9aa45bfcb5796893346f0b",
+      "pairs": 34,
+      "stats": {
+        "candidates": 1088,
+        "geometry_rejected": 405,
+        "placement_pruned": 0,
+        "energy_evaluated": 683,
+        "energy_pruned": 0,
+        "balance_evaluated": 683
+      },
+      "prediction_changes": [],
+      "seconds": 8.381563082999996
+    },
+    {
+      "historical_label": "Inconsolata",
+      "sha256": "4b9dd4858c4eb31e010e2acc7fe58bd348db14d7d81145ebfd40592f26d81d99",
+      "pairs": 16,
+      "stats": {
+        "candidates": 512,
+        "geometry_rejected": 94,
+        "placement_pruned": 0,
+        "energy_evaluated": 418,
+        "energy_pruned": 0,
+        "balance_evaluated": 418
+      },
+      "prediction_changes": [],
+      "seconds": 4.668181875000002
+    },
+    {
+      "historical_label": "Inria Sans",
+      "sha256": "e213607deb9cf56875540839a1d97944b2bf9ba49f0a510ef368f1d87848d327",
+      "pairs": 16,
+      "stats": {
+        "candidates": 512,
+        "geometry_rejected": 93,
+        "placement_pruned": 0,
+        "energy_evaluated": 419,
+        "energy_pruned": 0,
+        "balance_evaluated": 419
+      },
+      "prediction_changes": [],
+      "seconds": 4.796911374999993
+    },
+    {
+      "historical_label": "Inria Serif",
+      "sha256": "576ba277e3ea1bb7de43724d14c989de92e35eeae204210b0c2a9e7b10dc23fc",
+      "pairs": 16,
+      "stats": {
+        "candidates": 512,
+        "geometry_rejected": 113,
+        "placement_pruned": 0,
+        "energy_evaluated": 399,
+        "energy_pruned": 0,
+        "balance_evaluated": 399
+      },
+      "prediction_changes": [],
+      "seconds": 4.770286958
+    },
+    {
+      "historical_label": "JetBrains Mono",
+      "sha256": "abb638819202906305beb7b2d9ac603e4c36b724b731c39dfbc9f222db57e5f4",
+      "pairs": 34,
+      "stats": {
+        "candidates": 1088,
+        "geometry_rejected": 214,
+        "placement_pruned": 0,
+        "energy_evaluated": 874,
+        "energy_pruned": 0,
+        "balance_evaluated": 874
+      },
+      "prediction_changes": [],
+      "seconds": 10.738362582999997
+    },
+    {
+      "historical_label": "Lato",
+      "sha256": "d636e4683231f931eda222d588e944d082bfd3bdba02f928bee461c0f185b251",
+      "pairs": 34,
+      "stats": {
+        "candidates": 1088,
+        "geometry_rejected": 291,
+        "placement_pruned": 0,
+        "energy_evaluated": 797,
+        "energy_pruned": 0,
+        "balance_evaluated": 797
+      },
+      "prediction_changes": [],
+      "seconds": 10.376153625
+    },
+    {
+      "historical_label": "Libertinus Sans",
+      "sha256": "2d261d21add710a08b2ffbd89072d7fd2f29a19582e872da4b8f8f6d622cd78b",
+      "pairs": 34,
+      "stats": {
+        "candidates": 1088,
+        "geometry_rejected": 269,
+        "placement_pruned": 0,
+        "energy_evaluated": 819,
+        "energy_pruned": 0,
+        "balance_evaluated": 819
+      },
+      "prediction_changes": [],
+      "seconds": 9.970570249999994
+    },
+    {
+      "historical_label": "Libertinus Serif",
+      "sha256": "81ea17858245163742c9f5ddf19e9c54667ee5e026708556fb1bf5dce7f92fae",
+      "pairs": 34,
+      "stats": {
+        "candidates": 1088,
+        "geometry_rejected": 393,
+        "placement_pruned": 0,
+        "energy_evaluated": 695,
+        "energy_pruned": 0,
+        "balance_evaluated": 695
+      },
+      "prediction_changes": [],
+      "seconds": 8.982111125000003
+    },
+    {
+      "historical_label": "Merriweather",
+      "sha256": "ada9334a3fa3e359bbaed991b085fd997f627a1991a721cbf743e85903fc3ce2",
+      "pairs": 33,
+      "stats": {
+        "candidates": 1056,
+        "geometry_rejected": 404,
+        "placement_pruned": 0,
+        "energy_evaluated": 652,
+        "energy_pruned": 0,
+        "balance_evaluated": 652
+      },
+      "prediction_changes": [],
+      "seconds": 9.096250957999999
+    },
+    {
+      "historical_label": "Noto Sans",
+      "sha256": "d89e743e9e5573cd997d352f73a7f1a95fa12a2003c9378a4e06e3718238268d",
+      "pairs": 34,
+      "stats": {
+        "candidates": 1088,
+        "geometry_rejected": 288,
+        "placement_pruned": 0,
+        "energy_evaluated": 800,
+        "energy_pruned": 0,
+        "balance_evaluated": 800
+      },
+      "prediction_changes": [],
+      "seconds": 10.368850500000008
+    },
+    {
+      "historical_label": "Padauk (Latin subset)",
+      "sha256": "c89cf56e572abda9652d9e54203bd729b0c59541c4b569046b9b61acd0b532f3",
+      "pairs": 16,
+      "stats": {
+        "candidates": 512,
+        "geometry_rejected": 108,
+        "placement_pruned": 0,
+        "energy_evaluated": 404,
+        "energy_pruned": 0,
+        "balance_evaluated": 404
+      },
+      "prediction_changes": [],
+      "seconds": 4.796089874999993
+    },
+    {
+      "historical_label": "STIX Two Text",
+      "sha256": "4f8315e7daf87b918cb6531052712af93a91acce867238fa7619c7e10d844eba",
+      "pairs": 34,
+      "stats": {
+        "candidates": 1088,
+        "geometry_rejected": 410,
+        "placement_pruned": 0,
+        "energy_evaluated": 678,
+        "energy_pruned": 0,
+        "balance_evaluated": 678
+      },
+      "prediction_changes": [],
+      "seconds": 8.904916874999998
+    },
+    {
+      "historical_label": "Source Sans Pro Bold",
+      "sha256": "daccddbe3dd60fe10f6e8a785eda187925da6b611141024dffa43626998dfc7c",
+      "pairs": 34,
+      "stats": {
+        "candidates": 1088,
+        "geometry_rejected": 366,
+        "placement_pruned": 0,
+        "energy_evaluated": 722,
+        "energy_pruned": 0,
+        "balance_evaluated": 722
+      },
+      "prediction_changes": [],
+      "seconds": 9.022163167000002
+    },
+    {
+      "historical_label": "Source Sans Pro Italic",
+      "sha256": "d38e0d70cd4f4aa072457c5ae647b987f10c3cea34bff581ee358a7c2a526053",
+      "pairs": 34,
+      "stats": {
+        "candidates": 1088,
+        "geometry_rejected": 332,
+        "placement_pruned": 0,
+        "energy_evaluated": 756,
+        "energy_pruned": 0,
+        "balance_evaluated": 756
+      },
+      "prediction_changes": [],
+      "seconds": 8.78217058300001
+    },
+    {
+      "historical_label": "Source Sans Pro",
+      "sha256": "7134d229b15cdd0827376d8a24f6f531f616eb1b3fecd16e1cf8a86d0bf6bc51",
+      "pairs": 34,
+      "stats": {
+        "candidates": 1088,
+        "geometry_rejected": 309,
+        "placement_pruned": 0,
+        "energy_evaluated": 779,
+        "energy_pruned": 0,
+        "balance_evaluated": 779
+      },
+      "prediction_changes": [],
+      "seconds": 7.871107916
+    },
+    {
+      "historical_label": "Source Serif Pro",
+      "sha256": "199c8adc83479480d9aa5d942afe8f52085af4e6c2093819b190807702fbcfe2",
+      "pairs": 34,
+      "stats": {
+        "candidates": 1088,
+        "geometry_rejected": 362,
+        "placement_pruned": 0,
+        "energy_evaluated": 726,
+        "energy_pruned": 0,
+        "balance_evaluated": 726
+      },
+      "prediction_changes": [],
+      "seconds": 7.817968875000005
+    }
+  ],
+  "wall_seconds": 99.34925974999999,
+  "prediction_changes": 0,
+  "note": "Counts compare one regularized directional fit, not both benchmark variants or all seven weights."
+}

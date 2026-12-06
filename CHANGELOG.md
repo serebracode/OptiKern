@@ -17,3 +17,11 @@
 - Cache exact complete-silhouette fields with a 64 MiB buffer budget per process; confirm unchanged predictions on all 46 samples.
 - Preserve fixed-pitch advances; save model settings in worker reports.
 - Record per-font regressions and limitations; no whole-font class kerning or native Glyphs validation claim.
+
+## 2026-12-06 — Exact staged pair solver
+
+- Split pair search into geometry feasibility, interaction/profile lower bounds and local-balance refinement.
+- Prune only by nonnegative lower bounds; retain the complete search grid, objective and deterministic ties.
+- Build glyph fields lazily and reuse interaction intermediates within a candidate; save no solver stages.
+- Route the Glyphs worker through the shared fit implementation and include search counts in final reports.
+- Match frozen exhaustive shifts and boundary flags on all 46 samples / 1,399 pair observations.

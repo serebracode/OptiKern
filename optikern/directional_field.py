@@ -170,63 +170,135 @@ class PairModel:
         self.normals = _normals(cfg)
         dot = self.normals @ self.normals.T
         self.weights = ((1-np.clip(dot, -1, 1))/2)**2 if cfg.directional else np.ones_like(dot)
-        self.a = _field(self.left, cfg, self.normals)
-        self.b = _field(self.right, cfg, self.normals)
+        # Geometry can reject an entire pair without constructing any fields.
+        self.a = self.b = None
+        self._clearances = {}
+        self.search_stats = {}
 
-    def measure(self, dx):
+    def _placement(self, dx):
         if dx not in self.shifts:
             raise ValueError('Shift not registered')
+        if dx in self._clearances and self._clearances[dx] is None:
+            return None
         right = _shift(self.right, dx)
-        if np.any(self.left & right):
+        if dx not in self._clearances:
+            if np.any(self.left & right):
+                self._clearances[dx] = None
+                return None
+            clearance = float(self.distance[right].min() - 1)
+            self._clearances[dx] = clearance if clearance >= self.cfg.min_clearance else None
+        clearance = self._clearances[dx]
+        return None if clearance is None else (right, clearance)
+
+    def _interaction(self, dx):
+        placement = self._placement(dx)
+        if placement is None:
             return None
-        clearance = float(self.distance[right].min() - 1)
-        if clearance < self.cfg.min_clearance:
-            return None
+        right, clearance = placement
+        if self.a is None:
+            self.a = _field(self.left, self.cfg, self.normals)
+            self.b = _field(self.right, self.cfg, self.normals)
         white = ~(self.left | right)
-        energy, raw, imbalance = 0., 0., 0.
+        energy, raw = 0., 0.
         vertical = np.zeros(3)
-        orientations = np.zeros(self.cfg.directions)
-        yy = np.arange(white.shape[0])
-        zones = np.digitize(yy, self.splits)
+        zones = np.digitize(np.arange(white.shape[0]), self.splits)
+        parts = []
         for sigma, a, b0 in zip(self.cfg.sigmas, self.a, self.b):
             b = _shift(b0, dx)
-            # Contributions of each source direction to joint interaction.
             ca = a * np.einsum('ij,jyx->iyx', self.weights, b, optimize=True) * white
-            cb = b * np.einsum('ij,iyx->jyx', self.weights, a, optimize=True) * white
             m = ca.sum(axis=0)
             norm = self.height * sigma * len(self.cfg.sigmas)
             raw += m.sum()/norm
-            # Attention-normalized intensity avoids rewarding a wider gap merely
-            # for containing more white pixels. This is a modeling hypothesis.
             attention = np.sqrt(m).sum()
             energy += (m.sum()/attention if attention > 1e-12 else 0.)/len(self.cfg.sigmas)
-            net = np.einsum('ic,iyx->cyx', self.normals, ca+cb, optimize=True)
-            imbalance += np.hypot(net[0], net[1]).sum()/(2*norm)
-            rows = m.sum(axis=1)/norm
-            vertical += np.bincount(zones, weights=rows, minlength=3)
-            orientations += (ca+cb).sum(axis=(1,2))/(2*norm)
+            vertical += np.bincount(zones, weights=m.sum(axis=1)/norm, minlength=3)
+            # Reuse this exact interaction in refinement; no recomputation or
+            # resolution change. Retained only for the current candidate.
+            parts.append((a, b, ca, norm))
+        if raw <= 1e-12:
+            return (0., 0., np.zeros(3), clearance, white, [])
+        return (float(energy), float(raw), vertical/raw, clearance, white, parts)
+
+    def _complete(self, partial):
+        energy, raw, vertical, clearance, white, parts = partial
         if raw <= 1e-12:
             return Metrics(0., 0., (0.,)*3, (0.,)*self.cfg.directions, clearance)
-        return Metrics(float(energy), float(imbalance/raw),
-                       tuple(vertical/raw), tuple(orientations/raw), clearance)
+        imbalance = 0.
+        orientations = np.zeros(self.cfg.directions)
+        for a, b, ca, norm in parts:
+            cb = b * np.einsum('ij,iyx->jyx', self.weights, a, optimize=True) * white
+            net = np.einsum('ic,iyx->cyx', self.normals, ca+cb, optimize=True)
+            imbalance += np.hypot(net[0], net[1]).sum()/(2*norm)
+            orientations += (ca+cb).sum(axis=(1,2))/(2*norm)
+        return Metrics(energy, float(imbalance/raw), tuple(vertical),
+                       tuple(orientations/raw), clearance)
 
-    def fit(self, reference):
-        """Return (shift, metrics, objective) for the best safe candidate."""
+    def measure(self, dx):
+        partial = self._interaction(dx)
+        return None if partial is None else self._complete(partial)
+
+    def _placement_penalty(self, dx, clearance):
+        return (self.cfg.clearance_weight * max(0., 1-clearance/min(self.cfg.sigmas))**2
+                + self.cfg.movement_weight * abs(dx) / self.height)
+
+    def _objective(self, m, reference, dx):
+        # Keep the original addition order for comparison with old experiments.
+        error = abs(math.log(max(m.energy, 1e-12)/reference.energy))
+        error += self.cfg.balance_weight * m.residual
+        error += self.cfg.profile_weight * sum(abs(a-b) for a,b in zip(m.vertical, reference.vertical))
+        error += self.cfg.clearance_weight * max(0., 1-m.clearance/min(self.cfg.sigmas))**2
+        error += self.cfg.movement_weight * abs(dx) / self.height
+        return error
+
+    @staticmethod
+    def _cannot_improve(bound, best):
+        # Preserve ties and leave a conservative margin for floating arithmetic.
+        margin = 64*np.finfo(float).eps*max(1., abs(bound), abs(best))
+        return bound > best + margin
+
+    def fit(self, reference, staged=True):
+        """Exact discrete minimization with optional lower-bound pruning.
+
+        No unimodality assumption, coarse raster or restricted search window.
+        All objective terms are nonnegative, so partial sums bound the final
+        objective below. Equal bounds are retained for deterministic tie breaks.
+        State exists only during this in-memory calculation, with no checkpoints.
+        """
         if reference.energy <= 1e-12 or not math.isfinite(reference.energy):
             raise ValueError('Reference must have positive finite interaction')
-        best = None
+        stats = dict(candidates=len(self.shifts), geometry_rejected=0,
+                     placement_pruned=0, energy_evaluated=0,
+                     energy_pruned=0, balance_evaluated=0)
+        self.search_stats = stats
+        candidates = []
         for dx in self.shifts:
-            m = self.measure(dx)
-            if m is None:
+            placement = self._placement(dx)
+            if placement is None:
+                stats['geometry_rejected'] += 1
                 continue
-            error = abs(math.log(max(m.energy, 1e-12)/reference.energy))
-            # Residual is local, so opposing imbalances cannot cancel globally.
-            # Profile match is a soft hypothesis, never a hard equality.
-            error += self.cfg.balance_weight * m.residual
-            error += self.cfg.profile_weight * sum(abs(a-b) for a,b in zip(m.vertical, reference.vertical))
-            # Close-gap ambiguity: prefer avoiding very close contours.
-            error += self.cfg.clearance_weight * max(0., 1-m.clearance/min(self.cfg.sigmas))**2
-            error += self.cfg.movement_weight * abs(dx) / self.height
+            bound = self._placement_penalty(dx, placement[1])
+            candidates.append((bound, abs(dx), dx))
+        # Lower-bound-first order tends to establish a useful incumbent early.
+        # It never excludes a position by proximity to a guessed minimum.
+        if staged:
+            candidates.sort()
+        best = None
+        for placement_bound, _, dx in candidates:
+            if staged and best is not None and self._cannot_improve(placement_bound, best[0][0]):
+                stats['placement_pruned'] += 1
+                continue
+            partial = self._interaction(dx)
+            stats['energy_evaluated'] += 1
+            energy, _, vertical, clearance, _, _ = partial
+            bound = abs(math.log(max(energy, 1e-12)/reference.energy))
+            bound += self.cfg.profile_weight * sum(abs(a-b) for a,b in zip(vertical, reference.vertical))
+            bound += self._placement_penalty(dx, clearance)
+            if staged and best is not None and self._cannot_improve(bound, best[0][0]):
+                stats['energy_pruned'] += 1
+                continue
+            m = self._complete(partial)
+            stats['balance_evaluated'] += 1
+            error = self._objective(m, reference, dx)
             rank = (error, abs(dx), dx)
             if best is None or rank < best[0]:
                 best = (rank, dx, m, error)

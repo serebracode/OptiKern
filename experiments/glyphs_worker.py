@@ -21,15 +21,8 @@ def solve(data):
     for item in data['pairs']:
         row={'names':item['names']}
         try:
-            ref=refs[item['reference']]; p=model(item,shifts); candidates=[]
-            for k in shifts:
-                m=p.measure(k)
-                if m is None:continue
-                err=abs(math.log(max(m.energy,1e-12)/ref.energy))+cfg.balance_weight*m.residual+cfg.profile_weight*sum(abs(a-b) for a,b in zip(m.vertical,ref.vertical))+cfg.clearance_weight*max(0.,1-m.clearance/min(cfg.sigmas))**2
-                err+=cfg.movement_weight*abs(k)/p.height
-                candidates.append((err,abs(k),k,m))
-            if not candidates:raise ValueError('No safe candidate')
-            err,_,k,m=min(candidates,key=lambda x:x[:3])
+            ref=refs[item['reference']]; p=model(item,shifts)
+            k,m,err=p.fit(ref)
             raw=k*float(data['upm'])/size
             baseline=float(item.get('baseline',0))
             value=blend(raw,strength,baseline)
@@ -38,11 +31,11 @@ def solve(data):
             neighbors={math.floor(pixel+1e-9),math.ceil(pixel-1e-9)}
             safe=all(d in shifts and p.measure(d) is not None for d in neighbors)
             row.update(value=round(value,2),raw_value=round(raw,2),baseline=baseline,
-                       strength=strength,scaled_raster_check=safe,energy_ratio=m.energy/ref.energy,
+                       strength=strength,search_stats=dict(p.search_stats),scaled_raster_check=safe,energy_ratio=m.energy/ref.energy,
                        clearance=m.clearance,objective=float(err),boundary=k in (shifts.start,shifts.stop-1))
         except Exception as e:row['error']=str(e)
         results.append(row)
-    return {'model':{'revision':'directional-field-regularized-v1','movement_weight':cfg.movement_weight,'sigmas':cfg.sigmas,'directions':cfg.directions},'upm':data['upm'],'master':data.get('master'),'target':data.get('target'),'strength':strength,'pairs':results}
+    return {'model':{'revision':'directional-field-regularized-v1','search':'exact-staged-bounds-v1','movement_weight':cfg.movement_weight,'sigmas':cfg.sigmas,'directions':cfg.directions},'upm':data['upm'],'master':data.get('master'),'target':data.get('target'),'strength':strength,'pairs':results}
 
 
 if __name__=='__main__':

@@ -1,0 +1,13 @@
+{
+  "samples": 46,
+  "pair_observations": 1399,
+  "prediction_changes": 0,
+  "workers": 4,
+  "baseline_sha256": "c1750ede1b13fa230792f5a9e471be00007e9b4a7821946eff5163b1e6f403fc",
+  "staged_wall_seconds": 35.448606084,
+  "exhaustive_wall_seconds": 99.34925974999999,
+  "observed_speedup": 2.8026281065771452,
+  "energy_evaluation_reduction": 0.5082966909522739,
+  "balance_evaluation_reduction": 0.8096093975671599,
+  "note": "One same-corpus timing comparison with four workers; not a universal speed guarantee. No stage checkpoints."
+}
