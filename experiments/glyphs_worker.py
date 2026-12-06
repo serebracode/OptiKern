@@ -30,6 +30,7 @@ def solve(data, progress=None):
         emit({'stage':'pair_start','fraction':0})
         row={'names':item['names']}
         try:
+            if item['reference'] not in refs:raise ValueError('Unknown reference: '+str(item['reference']))
             ref=refs[item['reference']]; p=model(item,shifts)
             def on_search(event):
                 emit({**event,'fraction':event['fraction']*(2*len(shifts))/(2*len(shifts)+2)})
@@ -45,7 +46,9 @@ def solve(data, progress=None):
             row.update(value=round(value,2),raw_value=round(raw,2),baseline=baseline,
                        strength=strength,search_stats=dict(p.search_stats),scaled_raster_check=safe,energy_ratio=m.energy/ref.energy,
                        clearance=m.clearance,objective=float(err),boundary=k in (shifts.start,shifts.stop-1))
-        except Exception as e:row['error']=str(e)
+        # Expected geometry/data problems stay per-pair rows; anything else is a
+        # bug and aborts the worker with its traceback.
+        except ValueError as e:row['error']=str(e)
         results.append(row)
         emit({'stage':'pair_complete','fraction':1})
     if progress:progress({'stage':'finishing','completed':total,'total':total})

@@ -1,7 +1,9 @@
 import json
 import unittest
+from unittest.mock import patch
 import numpy as np
 from experiments.glyphs_worker import solve
+from optikern.directional_field import PairModel
 from tests.test_directional_field import stems
 
 
@@ -29,3 +31,11 @@ class WorkerTests(unittest.TestCase):
                       'pairs':[bad,item(['left','right'])]})
         self.assertIn('error',report['pairs'][0])
         self.assertNotIn('error',report['pairs'][1])
+
+    def test_unknown_reference_is_a_pair_error_but_bugs_abort_the_worker(self):
+        report=solve({'size':80,'upm':1000,'references':{'cap':item(['H','H'],8)},
+                      'pairs':[{**item(['A','V']),'reference':'missing'}]})
+        self.assertEqual(report['pairs'][0]['error'],'Unknown reference: missing')
+        with patch.object(PairModel,'fit',side_effect=TypeError('bug')):
+            with self.assertRaises(TypeError):
+                solve({'size':80,'upm':1000,'references':{'cap':item(['H','H'],8)},'pairs':[item(['A','V'])]})

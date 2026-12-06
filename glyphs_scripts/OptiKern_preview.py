@@ -15,7 +15,7 @@ PYTHON=ROOT/'.venv'/'bin'/'python'
 import sys
 if str(ROOT) not in sys.path: sys.path.insert(0,str(ROOT))
 from optikern.test_output import TestOutput
-from optikern.font_policy import fixed_pitch
+from optikern.font_policy import fixed_pitch_reason
 from optikern.settings import RASTER_SIZE, DEFAULT_STRENGTH, MOVEMENT_WEIGHT
 from optikern.progress import ProgressMailbox,read_progress
 
@@ -70,8 +70,8 @@ def prepare_job(source,target,strength,is_instance):
             except ValueError:pass
         if index%64==0 or index==glyph_count:
             yield {'stage':'inventory','completed':index,'total':glyph_count}
-    if fixed_pitch(widths,font.customParameters['isFixedPitch']):
-        raise ValueError('Fixed-pitch font: preserve advances; optical kerning is not applied.')
+    reason=fixed_pitch_reason(widths,font.customParameters['isFixedPitch'])
+    if reason:raise ValueError('Fixed-pitch font (%s): preserve advances; optical kerning is not applied.'%reason)
     total=len(candidates)+2
 
     def lookup(key):
@@ -144,15 +144,6 @@ def prepare_job(source,target,strength,is_instance):
           'master':master.name,'target':target_info,'references':{'cap':cap,'lower':lower},'pairs':pairs}
     return data,font,master.id
 
-
-def build_job(source,target,strength,is_instance,return_font=False):
-    """Blocking compatibility wrapper; the UI consumes prepare_job cooperatively."""
-    steps=prepare_job(source,target,strength,is_instance)
-    while True:
-        try:next(steps)
-        except StopIteration as finished:
-            data,font,_=finished.value
-            return (data,font) if return_font else data
 
 # Keep a single controller alive after the script returns. No editor callbacks
 # or globally floating panel; the source document is explicit and never follows focus.

@@ -3,7 +3,7 @@ import ast,copy,inspect,math,sys,time
 from pathlib import Path
 from types import SimpleNamespace as NS
 import unittest
-from optikern.font_policy import fixed_pitch
+from optikern.font_policy import fixed_pitch_reason
 
 
 class Collection(list):
@@ -48,7 +48,7 @@ def load_definitions(source):
     scheduled=[]
     namespace=dict(PYTHON=Path(sys.executable),SIZE=80,DEFAULT_STRENGTH=35,MOVEMENT_WEIGHT=2,
                    PROFILE_KEY='strength',CAP_REFERENCE=('H','H'),LOWER_REFERENCE=('n','n'),
-                   CUSTOM_PAIRS=[],DEFAULT=['AV'],fixed_pitch=fixed_pitch,NSPoint=lambda x,y:(x,y),
+                   CUSTOM_PAIRS=[],DEFAULT=['AV'],fixed_pitch_reason=fixed_pitch_reason,NSPoint=lambda x,y:(x,y),
                    math=math,time=time,Glyphs=NS(fonts=[source]),
                    AppHelper=NS(callLater=lambda delay,fn,*args:scheduled.append((fn,args))))
     exec(compile(ast.Module(body=functions,type_ignores=[]),str(path),'exec'),namespace)
@@ -70,6 +70,15 @@ class PreparationTests(unittest.TestCase):
         self.assertIsNot(font,source);self.assertEqual(font.glyphs['A'].layers['master'].width,650)
         self.assertEqual(master_id,'master');self.assertEqual(data['pairs'][0]['names'],['A','V'])
         self.assertEqual(events[-1]['completed'],events[-1]['total'])
+
+    def test_fixed_pitch_refusal_says_whether_it_was_declared_or_inferred(self):
+        source=Font();namespace,_=load_definitions(source)
+        for glyph in source.glyphs:glyph.layers['master'].width=600
+        with self.assertRaisesRegex(ValueError,'inferred from 4 equal advances'):
+            list(namespace['prepare_job'](source,source.masters[0],35,False))
+        source.customParameters['isFixedPitch']=True
+        with self.assertRaisesRegex(ValueError,'declared by the font'):
+            list(namespace['prepare_job'](source,source.masters[0],35,False))
 
     def test_cancel_before_scheduled_preparation_prevents_snapshot_and_stale_updates(self):
         source=Font();namespace,scheduled=load_definitions(source)
