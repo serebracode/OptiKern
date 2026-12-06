@@ -27,6 +27,8 @@ The pair solver uses [exact staged search](docs/staged-search.md): geometry, int
 
 `OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -m unittest discover -s tests -v`
 
+`ruff check .` reports syntax errors, undefined names and unused imports. CI runs both on macOS and Linux; [setup.md](setup.md) describes the layout.
+
 `python -m experiments.class_inventory font.ttf --base-candidates --workers 2 --output groups.json`
 
 [Field model and references](docs/directional-field-equilibrium.md) · [Group planning](docs/representative-analysis.md) · [Whole-font roadmap](docs/kerning-workflow-and-classes.md) · [Frozen 46-sample results](docs/benchmarks/corpus46-report.md) · [Historical corpus](docs/benchmarks/ofl-corpus.md)

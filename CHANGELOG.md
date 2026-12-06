@@ -1,5 +1,16 @@
 # Changelog
 
+## Unreleased — audit fixes
+
+- Remove the early class-export prototype (`OptiKern_run.py`) and its placeholder modules. It wrote two all-glyph `OK_*` classes into the open font without optical analysis.
+- Name the proportional samples where the regularized model is worse than no kerning and than the isotropic kernel. `experiments.evaluate_corpus` emits both lists and the corpus report gains an isotropic column.
+- Keep expected geometry problems as per-pair rows in the worker; any other exception aborts with its traceback.
+- Say whether the fixed-pitch refusal comes from the font or from equal advances.
+- Document the seven corpus fixtures that have no download URL.
+- Add CI for the unit tests and a minimal `ruff` check; ignore font binaries and default experiment outputs.
+- Bring setup, instance-strength and field-model notes in line with the current build.
+- 57 Python tests pass; Glyphs execution still requires on-device validation.
+
 ## 2026-12-06 — Glyphs pair-testing build
 
 - Bring directional-field research, shape descriptors, benchmarks and instance UI into main.
@@ -7,7 +18,7 @@
 - Add native Model/Original comparison in a separate geometry-snapshot font copy.
 - Exclude unsafe and search-boundary pair results; preserve explicit zeros and roll back failed writes.
 - Add Glyphs 3 installer and setup/test instructions.
-- 28 Python tests pass; actual Glyphs execution remains to be validated locally.
+- 28 Python tests passed at that build; actual Glyphs execution remains to be validated locally.
 
 ## 2026-12-06 — Frozen 46-sample validation
 
