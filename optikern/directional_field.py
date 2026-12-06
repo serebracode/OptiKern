@@ -256,7 +256,7 @@ class PairModel:
         margin = 64*np.finfo(float).eps*max(1., abs(bound), abs(best))
         return bound > best + margin
 
-    def fit(self, reference, staged=True):
+    def fit(self, reference, staged=True, progress=None):
         """Exact discrete minimization with optional lower-bound pruning.
 
         No unimodality assumption, coarse raster or restricted search window.
@@ -271,37 +271,51 @@ class PairModel:
                      energy_pruned=0, balance_evaluated=0)
         self.search_stats = stats
         candidates = []
-        for dx in self.shifts:
+        work_total = 2*len(self.shifts)
+        def notify(stage, completed, total, work_done):
+            if progress is not None:
+                progress({'stage':stage,'completed':completed,'total':total,
+                          'fraction':work_done/work_total})
+        for position, dx in enumerate(self.shifts,1):
             placement = self._placement(dx)
             if placement is None:
                 stats['geometry_rejected'] += 1
+                notify('geometry',position,len(self.shifts),position+stats['geometry_rejected'])
                 continue
             bound = self._placement_penalty(dx, placement[1])
             candidates.append((bound, abs(dx), dx))
+            notify('geometry',position,len(self.shifts),position+stats['geometry_rejected'])
         # Lower-bound-first order tends to establish a useful incumbent early.
         # It never excludes a position by proximity to a guessed minimum.
         if staged:
             candidates.sort()
         best = None
-        for placement_bound, _, dx in candidates:
-            if staged and best is not None and self._cannot_improve(placement_bound, best[0][0]):
-                stats['placement_pruned'] += 1
-                continue
-            partial = self._interaction(dx)
-            stats['energy_evaluated'] += 1
-            energy, _, vertical, clearance, _, _ = partial
-            bound = abs(math.log(max(energy, 1e-12)/reference.energy))
-            bound += self.cfg.profile_weight * sum(abs(a-b) for a,b in zip(vertical, reference.vertical))
-            bound += self._placement_penalty(dx, clearance)
-            if staged and best is not None and self._cannot_improve(bound, best[0][0]):
-                stats['energy_pruned'] += 1
-                continue
-            m = self._complete(partial)
-            stats['balance_evaluated'] += 1
-            error = self._objective(m, reference, dx)
-            rank = (error, abs(dx), dx)
-            if best is None or rank < best[0]:
-                best = (rank, dx, m, error)
+        geometry_work = len(self.shifts)+stats['geometry_rejected']
+        for position, (placement_bound, _, dx) in enumerate(candidates,1):
+            try:
+                if staged and best is not None and self._cannot_improve(placement_bound, best[0][0]):
+                    stats['placement_pruned'] += 1
+                    continue
+                notify('fields' if self.a is None else 'interaction',position-1,len(candidates),geometry_work+position-1)
+                partial = self._interaction(dx)
+                stats['energy_evaluated'] += 1
+                energy, _, vertical, clearance, _, _ = partial
+                bound = abs(math.log(max(energy, 1e-12)/reference.energy))
+                bound += self.cfg.profile_weight * sum(abs(a-b) for a,b in zip(vertical, reference.vertical))
+                bound += self._placement_penalty(dx, clearance)
+                if staged and best is not None and self._cannot_improve(bound, best[0][0]):
+                    stats['energy_pruned'] += 1
+                    continue
+                notify('balance',position-1,len(candidates),geometry_work+position-1)
+                m = self._complete(partial)
+                stats['balance_evaluated'] += 1
+                error = self._objective(m, reference, dx)
+                rank = (error, abs(dx), dx)
+                if best is None or rank < best[0]:
+                    best = (rank, dx, m, error)
+            finally:
+                notify('interaction',position,len(candidates),geometry_work+position)
         if best is None:
             raise ValueError('All candidates collide')
+        notify('search_complete',len(self.shifts),len(self.shifts),work_total)
         return best[1:]

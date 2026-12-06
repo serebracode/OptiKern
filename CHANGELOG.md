@@ -25,3 +25,11 @@
 - Build glyph fields lazily and reuse interaction intermediates within a candidate; save no solver stages.
 - Route the Glyphs worker through the shared fit implementation and include search counts in final reports.
 - Match frozen exhaustive shifts and boundary flags on all 46 samples / 1,399 pair observations.
+
+## 2026-12-06 — Live calculation progress
+
+- Add phase/pair progress, percent, activity spinner and elapsed time to the Glyphs window.
+- Yield during main-thread glyph inventory/raster preparation and freeze source geometry before yielding.
+- Stream transient numerical progress over stdout through a bounded latest-event mailbox; save no stage checkpoints.
+- Support preparation cancellation and reject stale/reentrant callbacks; replace older open UI versions on relaunch.
+- Audit monotonic progress on all 46 samples / 1,399 pairs without changing predictions.

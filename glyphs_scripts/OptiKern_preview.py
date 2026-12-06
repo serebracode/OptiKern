@@ -1,7 +1,7 @@
 # MenuTitle: OptiKern — Arnheim Kerning Test
 # -*- coding: utf-8 -*-
 """Arnheim-inspired field kerning: native preview on a separate test font."""
-import os,json,math,tempfile,subprocess,time,builtins
+import os,json,math,tempfile,subprocess,time,builtins,threading
 from pathlib import Path
 from datetime import datetime
 from GlyphsApp import Glyphs, INSTANCETYPESINGLE
@@ -17,6 +17,7 @@ if str(ROOT) not in sys.path: sys.path.insert(0,str(ROOT))
 from optikern.test_output import TestOutput
 from optikern.font_policy import fixed_pitch
 from optikern.settings import RASTER_SIZE, DEFAULT_STRENGTH, MOVEMENT_WEIGHT
+from optikern.progress import ProgressMailbox,read_progress
 
 SIZE=RASTER_SIZE
 CAP_REFERENCE=('H','H')
@@ -39,36 +40,46 @@ def saved_strength(owner):
     return DEFAULT_STRENGTH
 
 
-def build_job(source,target,strength,is_instance,return_font=False):
-    master=target if not is_instance else source.selectedFontMaster
+def prepare_job(source,target,strength,is_instance):
+    """Yield short main-thread preparation steps, returning a frozen font/job."""
     if not PYTHON.is_file():raise RuntimeError('Create the research venv: '+str(PYTHON))
+    selected_layers=source.selectedLayers or []
+    selected=[layer.parent.name for layer in selected_layers] if len(selected_layers)==2 else []
+    candidates=(list(CUSTOM_PAIRS) if CUSTOM_PAIRS else
+                [tuple(selected)] if len(selected)==2 else [tuple(p) for p in DEFAULT])
+    target_info={'kind':'instance' if is_instance else 'master','name':str(target.name),
+                 'axes':[float(v) for v in target.axes]}
+    yield {'stage':'snapshot','completed':None,'total':None}
+    # Glyphs objects stay on the main thread. Freeze geometry before yielding
+    # during rasterization, so edits/focus changes cannot mix source versions.
     if is_instance:
-        # Interpolate once. Never modify the source masters or their kerning.
         font=target.interpolatedFont
         if font is None or len(font.masters)!=1:
             raise RuntimeError('Instance interpolation did not yield one master')
         master=font.masters[0]
     else:
-        font=source
-    widths=[float(g.layers[master.id].width) for g in font.glyphs
-            if g.export and g.layers[master.id] is not None]
-    declared=font.customParameters['isFixedPitch']
-    if fixed_pitch(widths,declared):
-        raise ValueError('Fixed-pitch font: preserve advances; optical kerning is not applied.')
-    target_info={'kind':'instance' if is_instance else 'master','name':str(target.name),
-                 'axes':[float(v) for v in target.axes]}
-    upm=float(font.upm); scale=SIZE/upm
-    cmap={}
-    for g in font.glyphs:
+        font=source.copy()
+        master=font.masters[target.id]
+    upm=float(font.upm);scale=SIZE/upm
+    widths=[];cmap={};glyph_count=len(font.glyphs)
+    for index,g in enumerate(font.glyphs,1):
+        layer=g.layers[master.id]
+        if g.export and layer is not None:widths.append(float(layer.width))
         if g.unicode:
             try:cmap[chr(int(g.unicode,16))]=g
             except ValueError:pass
+        if index%64==0 or index==glyph_count:
+            yield {'stage':'inventory','completed':index,'total':glyph_count}
+    if fixed_pitch(widths,font.customParameters['isFixedPitch']):
+        raise ValueError('Fixed-pitch font: preserve advances; optical kerning is not applied.')
+    total=len(candidates)+2
 
     def lookup(key):
         if len(key)==1 and key in cmap:return cmap[key]
         return font.glyphs[key]
 
-    def item(ga,gb,reference):
+    def item(ga,gb,reference,unit):
+        yield {'stage':'prepare','completed':unit,'total':total,'names':[ga.name,gb.name],'yield_to_ui':True}
         layers=[g.layers[master.id] for g in (ga,gb)]
         paths=[]
         for layer in layers:
@@ -83,50 +94,65 @@ def build_job(source,target,strength,is_instance,return_font=False):
         y0=math.floor(min(0.,*(b.origin.y for b in bounds))*scale)-2
         y1=math.ceil(max(.7*upm,*(b.origin.y+b.size.height for b in bounds))*scale)+2
         if (x1-x0)*(y1-y0)>250000:raise ValueError('Raster too large for research pilot')
-        masks=[]
+        masks=[];done=0;pixels=2*(x1-x0)*(y1-y0)
         for p,o in zip(paths,offsets):
             mask=[]
             for row in range(y1-y0):
-                y=(y1-row-.5)/scale
-                mask.append([int(p.containsPoint_(NSPoint((x+.5)/scale-o,y))) for x in range(x0,x1)])
+                y=(y1-row-.5)/scale;line=[]
+                for x in range(x0,x1):
+                    line.append(int(p.containsPoint_(NSPoint((x+.5)/scale-o,y))))
+                    done+=1
+                    if done%256==0:
+                        yield {'stage':'prepare','completed':unit+done/pixels,'total':total,
+                               'names':[ga.name,gb.name]}
+                mask.append(line)
             if not any(map(any,mask)):raise ValueError('Empty raster')
             masks.append(mask)
+        yield {'stage':'prepare','completed':unit+1,'total':total,'names':[ga.name,gb.name]}
         return {'names':[ga.name,gb.name],'reference':reference,'band':[y1-round(.7*SIZE),y1],'masks':masks}
 
-    def ref(keys,fallback=None):
+    def ref(keys,fallback,unit):
         gs=[lookup(k) for k in keys]
-        if not all(gs) and fallback:gs=[lookup(k) for k in fallback]
+        if not all(gs):gs=[lookup(k) for k in fallback]
         if not all(gs):return None
-        return item(*gs,'cap')
+        return (yield from item(*gs,'cap',unit))
 
-    cap=ref(CAP_REFERENCE,('Н','Н'))
+    cap=yield from ref(CAP_REFERENCE,('Н','Н'),0)
     if cap is None:raise RuntimeError('Choose CAP_REFERENCE glyph names present in this font')
-    lower=ref(LOWER_REFERENCE,('н','н'))
+    lower=yield from ref(LOWER_REFERENCE,('н','н'),1)
     if lower is None:
         lower=cap
         print('No lower reference; using cap reference explicitly')
-    references={'cap':cap,'lower':lower}
-    selected=list(source.selectedLayers or [])
-    if CUSTOM_PAIRS:
-        candidates=CUSTOM_PAIRS
-    elif len(selected)==2:
-        candidates=[(selected[0].parent.name,selected[1].parent.name)]
-    else:
-        candidates=[tuple(p) for p in DEFAULT]
+        yield {'stage':'prepare','completed':2,'total':total}
     pairs=[]
-    for ka,kb in candidates:
+    for index,(ka,kb) in enumerate(candidates,2):
         ga,gb=lookup(ka),lookup(kb)
         if ga is None or gb is None:
-            print('Skipped missing:',ka,kb);continue
+            print('Skipped missing:',ka,kb)
+            yield {'stage':'prepare','completed':index+1,'total':total}
+            continue
         def lower_case(g):
             try:return chr(int(g.unicode,16)).islower()
             except (ValueError,TypeError):return False
         reference='lower' if lower_case(ga) and lower_case(gb) else 'cap'
-        try:pairs.append(item(ga,gb,reference))
-        except Exception as e:print('Skipped',ga.name,gb.name,e)
+        try:pairs.append((yield from item(ga,gb,reference,index)))
+        except Exception as exc:
+            print('Skipped',ga.name,gb.name,exc)
+            yield {'stage':'prepare','completed':index+1,'total':total}
     if not pairs:raise RuntimeError('No usable pair outlines')
-    data={'size':SIZE,'movement_weight':MOVEMENT_WEIGHT,'strength':strength,'upm':upm,'master':master.name,'target':target_info,'references':references,'pairs':pairs}
-    return (data,font) if return_font else data
+    data={'size':SIZE,'movement_weight':MOVEMENT_WEIGHT,'strength':strength,'upm':upm,
+          'master':master.name,'target':target_info,'references':{'cap':cap,'lower':lower},'pairs':pairs}
+    return data,font,master.id
+
+
+def build_job(source,target,strength,is_instance,return_font=False):
+    """Blocking compatibility wrapper; the UI consumes prepare_job cooperatively."""
+    steps=prepare_job(source,target,strength,is_instance)
+    while True:
+        try:next(steps)
+        except StopIteration as finished:
+            data,font,_=finished.value
+            return (data,font) if return_font else data
 
 # Keep a single controller alive after the script returns. No editor callbacks
 # or globally floating panel; the source document is explicit and never follows focus.
@@ -135,6 +161,7 @@ CONTROLLER_KEY='_optikern_research_window_v2'
 
 class ResearchWindow:
     def __init__(self, source):
+        self.interface_version=3
         self.source=source
         self.targets=[]
         self.target=None
@@ -143,8 +170,8 @@ class ResearchWindow:
         self.output_font=None
         self.test_tab=None
         self.closed=False
-        self.w=vanilla.Window((510,390),'OptiKern — Arnheim Test',
-                              minSize=(470,350))
+        self.w=vanilla.Window((510,450),'OptiKern — Arnheim Test',
+                              minSize=(470,410))
         self.w.font=vanilla.TextBox((14,12,-14,18),str(source.familyName))
         self.w.targetLabel=vanilla.TextBox((14,43,82,20),'Instance')
         self.w.target=vanilla.PopUpButton((96,40,-96,25),[],callback=self.switch)
@@ -164,7 +191,12 @@ class ResearchWindow:
         self.w.model.enable(False)
         self.w.original.enable(False)
         self.w.status=vanilla.TextBox((14,199,-14,20),'')
-        self.w.results=vanilla.TextEditor((14,226,-14,-34),'',readOnly=True)
+        self.w.progress=vanilla.ProgressBar((14,225,-58,16),minValue=0,maxValue=100)
+        self.w.progressValue=vanilla.TextBox((-50,222,38,20),'0%',sizeStyle='small')
+        self.w.activity=vanilla.ProgressBar((14,249,16,16),isIndeterminate=True,progressStyle='spinning')
+        self.w.detail=vanilla.TextBox((38,247,-108,20),'',sizeStyle='small')
+        self.w.elapsed=vanilla.TextBox((-96,247,82,20),'',sizeStyle='small')
+        self.w.results=vanilla.TextEditor((14,276,-14,-34),'',readOnly=True)
         self.w.footer=vanilla.TextBox((14,-26,-14,17),
                                       'Preview opens a separate test font · Source kerning preserved',
                                       sizeStyle='small')
@@ -184,6 +216,10 @@ class ResearchWindow:
         self.w.model.enable(False)
         self.w.original.enable(False)
         self.w.results.set('')
+        self.w.progress.set(0)
+        self.w.progressValue.set('0%')
+        self.w.detail.set('')
+        self.w.elapsed.set('')
         self.set_status(message)
 
     def refresh(self,sender=None):
@@ -265,47 +301,108 @@ class ResearchWindow:
             if self.target is not None:sender.set('%g'%saved_strength(self.target))
             self.set_status('Enter a strength between 0 and 100.')
 
+    def show_progress(self,job,event=None):
+        if self.closed or self.job is not job:return
+        if event is not None:job['last_progress']=event
+        event=job.get('last_progress',{'stage':'snapshot'})
+        stage=event.get('stage')
+        labels={'snapshot':'Creating font snapshot','inventory':'Reading glyphs',
+                'prepare':'Preparing outlines','calibration':'Measuring references',
+                'pair_start':'Calculating kerning','geometry':'Checking distances',
+                'fields':'Analyzing shapes','interaction':'Comparing spacing',
+                'balance':'Checking visual balance','search_complete':'Checking result',
+                'validation':'Checking result','pair_complete':'Calculating kerning',
+                'finishing':'Preparing preview','complete':'Preparing preview'}
+        label=labels.get(stage,'Calculating')
+        if 'pair_index' in event:
+            index=int(event['pair_index']);total=int(event['pair_total'])
+            fraction=max(0.,min(1.,float(event.get('fraction',0))))
+            work=int(event.get('pair_work_total',1))
+            job['total_work']=total*work+1
+            percent=100*(index+fraction)*work/job['total_work']
+            self.set_status('Kerning · pair %d of %d'%(index+1,total))
+        else:
+            done,total=event.get('completed'),event.get('total')
+            percent=100*float(done)/float(total) if done is not None and total else None
+            if stage in ('finishing','complete') and job.get('total_work'):
+                percent=100*(job['total_work']-1)/job['total_work']
+            self.set_status(label+(' · %d of %d'%(int(done),int(total)) if done is not None and total else ''))
+        if percent is not None:
+            percent=max(0.,min(100.,percent))
+            self.w.progress.set(percent)
+            self.w.progressValue.set('%d%%'%percent)
+        else:self.w.progressValue.set('…')
+        names=event.get('names') or []
+        elapsed=time.monotonic()-job['started']
+        detail=label+(' · '+' / '.join(names) if names else '')
+        self.w.detail.set(detail)
+        self.w.elapsed.set('%ds elapsed'%elapsed)
+
     def calculate(self,sender):
         if not self.valid_target():
             self.set_status('Target no longer exists. Refresh the list.')
             return
         self.stop_job()
         self.reset_results('Preparing geometry…')
-        tmp=None
-        err=None
+        job={'process':None,'steps':prepare_job(self.source,self.target,saved_strength(self.target),self.is_instance),
+             'started':time.monotonic(),'last_progress':{'stage':'snapshot'}}
+        self.job=job
+        self.w.activity.start()
+        self.w.cancel.enable(True)
+        self.w.calculate.enable(False)
+        self.show_progress(job)
+        # Yield to AppKit before the first native interpolation/copy call.
+        AppHelper.callLater(.02,self.prepare_step,job)
+
+    def prepare_step(self,job):
+        if self.closed or self.job is not job:return
+        if not self.valid_target():
+            self.stop_job();self.reset_results('Target closed or removed. Refresh.');return
+        deadline=time.monotonic()+.012
+        latest=None
         try:
-            if not PYTHON.is_file():raise RuntimeError('Create the research venv: '+str(PYTHON))
-            strength=saved_strength(self.target)
-            data,geometry_font=build_job(self.source,self.target,strength,self.is_instance,return_font=True)
-            # Snapshot the SAME geometry that was rasterized. Later source edits
-            # cannot cause old values to be applied to a different master/font.
-            test_font=geometry_font.copy()
-            test_master_id=(test_font.masters[0].id if self.is_instance else self.target.id)
-            tmp=tempfile.TemporaryDirectory()
-            inp=Path(tmp.name)/'input.json'
-            out=Path(tmp.name)/'output.json'
-            inp.write_text(json.dumps(data))
-            env=os.environ.copy()
-            env['OPENBLAS_NUM_THREADS']='1'
-            env['OMP_NUM_THREADS']='1'
-            err=open(Path(tmp.name)/'stderr.log','w+')
-            process=subprocess.Popen([str(PYTHON),'-m','experiments.glyphs_worker',
-                                       str(inp),str(out)],cwd=str(ROOT),env=env,
-                                      stdout=subprocess.DEVNULL,stderr=err)
-            job={'process':process,'tmp':tmp,'out':out,'err':err,
-                 'test_font':test_font,'master_id':test_master_id,
-                 'deadline':time.monotonic()+300}
-            self.job=job
-            self.w.cancel.enable(True)
-            self.set_status('Calculating '+str(self.target.name)+'…')
-            AppHelper.callLater(.15,self.poll,job)
+            while time.monotonic()<deadline:
+                latest=next(job['steps'])
+                if self.closed or self.job is not job:
+                    job['steps'].close()
+                    return
+                if latest['stage']=='snapshot' or latest.get('yield_to_ui'):break
+        except StopIteration as finished:
+            if self.closed or self.job is not job:return
+            data,font,master_id=finished.value
+            job['steps']=None
+            try:self.launch_worker(job,data,font,master_id)
+            except Exception as exc:self.fail_job(job,exc)
+            return
         except Exception as exc:
-            if self.job is not None:self.stop_job()
-            else:
-                if err is not None:err.close()
-                if tmp is not None:tmp.cleanup()
-            self.set_status('Calculation failed; see report.')
-            self.w.results.set(str(exc))
+            self.fail_job(job,exc);return
+        self.show_progress(job,latest)
+        AppHelper.callLater(.001,self.prepare_step,job)
+
+    def launch_worker(self,job,data,test_font,master_id):
+        if self.closed or self.job is not job:return
+        if not self.valid_target():
+            self.stop_job();self.reset_results('Target closed or removed. Refresh.');return
+        tmp=tempfile.TemporaryDirectory()
+        job['tmp']=tmp
+        inp=Path(tmp.name)/'input.json';out=Path(tmp.name)/'output.json'
+        inp.write_text(json.dumps(data))
+        env=os.environ.copy();env['OPENBLAS_NUM_THREADS']='1';env['OMP_NUM_THREADS']='1';env['PYTHONIOENCODING']='utf-8'
+        err=open(Path(tmp.name)/'stderr.log','w+',encoding='utf-8')
+        job.update(out=out,err=err,test_font=test_font,master_id=master_id,
+                   deadline=time.monotonic()+300,mailbox=ProgressMailbox())
+        job['process']=subprocess.Popen([str(PYTHON),'-m','experiments.glyphs_worker',str(inp),str(out)],
+                cwd=str(ROOT),env=env,stdout=subprocess.PIPE,stderr=err,text=True,encoding='utf-8')
+        reader=threading.Thread(target=read_progress,args=(job['process'].stdout,job['mailbox']),daemon=True)
+        reader.start()
+        self.show_progress(job,{'stage':'calibration','completed':0,'total':2})
+        AppHelper.callLater(.1,self.poll,job)
+
+    def fail_job(self,job,exc):
+        if self.closed or self.job is not job:return
+        self.stop_job()
+        self.set_status('Calculation failed; see report.')
+        self.w.results.set(str(exc))
 
     def poll(self,job):
         # A cancelled or superseded job can never publish stale results.
@@ -315,6 +412,8 @@ class ResearchWindow:
             self.stop_job()
             self.reset_results('Target closed or removed. Refresh.')
             return
+        event=job['mailbox'].take()
+        self.show_progress(job,event)
         code=process.poll()
         if code is None:
             if time.monotonic()>=job['deadline']:
@@ -350,6 +449,10 @@ class ResearchWindow:
                     lines.append('%s    %+.2f    %+.2f    %s'%(name,row['value'],row['raw_value'],check))
             lines.extend(['','Absolute values from unkerned advances.','JSON: '+str(out)])
             self.w.results.set('\n'.join(lines))
+            self.w.progress.set(100)
+            self.w.progressValue.set('100%')
+            self.w.detail.set('Completed')
+            self.w.elapsed.set('%ds elapsed'%(time.monotonic()-job['started']))
             self.set_status('%d pairs · %s'%(len(report['pairs']),str(self.target.name)))
         except Exception as exc:
             self.set_status('Calculation failed; see report.')
@@ -388,21 +491,30 @@ class ResearchWindow:
         job=self.job
         self.job=None
         if job is not None:
-            proc=job['process']
-            if proc.poll() is None:
-                proc.kill()
-                proc.wait()
-            job['err'].close()
-            job['tmp'].cleanup()
-        if not self.closed:self.w.cancel.enable(False)
+            steps=job.get('steps')
+            if steps is not None:
+                try:steps.close()
+                except ValueError:
+                    # A native Glyphs call can reenter AppKit while next() is
+                    # active. The preparation callback closes it on returning.
+                    pass
+            proc=job.get('process')
+            if proc is not None and proc.poll() is None:
+                proc.kill();proc.wait()
+            if job.get('err') is not None:job['err'].close()
+            if job.get('tmp') is not None:job['tmp'].cleanup()
+        if not self.closed:
+            self.w.activity.stop()
+            self.w.cancel.enable(False)
+            self.w.calculate.enable(self.valid_target())
 
     def cancel(self,sender):
         self.stop_job()
         self.reset_results('Calculation cancelled.')
 
     def close(self,sender):
-        self.closed=True
         self.stop_job()
+        self.closed=True
         if getattr(builtins,CONTROLLER_KEY,None) is self:
             delattr(builtins,CONTROLLER_KEY)
 
@@ -412,7 +524,7 @@ def main():
     if source is None:raise RuntimeError('Open a font first')
     old=getattr(builtins,CONTROLLER_KEY,None)
     if old is not None and not old.closed:
-        if old.source==source:
+        if old.source==source and getattr(old,'interface_version',0)==3:
             old.w.getNSWindow().makeKeyAndOrderFront_(None)
             return
         old.w.close()
