@@ -5,3 +5,5 @@ fonttools>=4
 scikit-image>=0.23
 
 freetype-py>=2.4
+
+uharfbuzz>=0.39

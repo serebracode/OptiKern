@@ -1,0 +1,92 @@
+{
+  "historical_exact_files": [
+    {
+      "description": "PT Sans Regular 2.005",
+      "sha256": "3bbff9ab698453a4c705ec9ab9d8f528d21562a684bb6816f157163637eac914"
+    },
+    {
+      "description": "IBM Plex Sans 3.1",
+      "sha256": "dd58324f8a1964b311908e70815323d7fc89f2ef00c24002eb3ef6099258ed4f"
+    },
+    {
+      "description": "Spectral Regular 2.001",
+      "sha256": "0f14ec5be8cbe662a450900546974f425c5b1879d8f9994c8a46f91eea111c78"
+    },
+    {
+      "description": "Inter Regular 4.001 git-9221beed3",
+      "sha256": "d4f2b9e148059a15f014cb0f0b8fea8cd11bfa447dd483bedf1b0adc0e2ba799"
+    },
+    {
+      "description": "Noto Serif Regular 2.004",
+      "sha256": "9d7583b7dc9e812afd32a14280c5cac3160012efe50c8d08938f4fea266ff67f"
+    }
+  ],
+  "repeat_files": [
+    {
+      "file": "IBMPlexSans-Regular.ttf",
+      "font": "IBM Plex Sans Regular",
+      "version": "Version 3.201",
+      "sha256": "8685116dfbcfa639621631c4af0ad62e52ddeb9979acbec0007ccef2e4801a27",
+      "exact_historical_sha_match": null,
+      "source": "locally installed user font; binaries not committed"
+    },
+    {
+      "file": "Inter_18pt-Regular.ttf",
+      "font": "Inter 18pt Regular",
+      "version": "Version 4.001;git-66647c0bb",
+      "sha256": "3e5f90a0138b38de4cf4d779ad78391974ea1df776b9164842bdcbb60ce383c5",
+      "exact_historical_sha_match": null,
+      "source": "locally installed user font; binaries not committed"
+    },
+    {
+      "file": "Spectral-Regular.ttf",
+      "font": "Spectral Regular",
+      "version": "Version 2.001",
+      "sha256": "b120405174f38a4d52cceed72dcde32d72678f47920490674e8ee4e434875d40",
+      "exact_historical_sha_match": null,
+      "source": "locally installed user font; binaries not committed"
+    },
+    {
+      "file": "NotoSerif-Regular.ttf",
+      "font": "Noto Serif Regular",
+      "version": "Version 2.007; ttfautohint (v1.8) -l 8 -r 50 -G 200 -x 14 -D latn -f none -a qsq -X \"\"",
+      "sha256": "c8f669ceb2c9c60ccf55198b305e08a997ffca79a38cc7eeb551e643cbe66505",
+      "exact_historical_sha_match": null,
+      "download_url": "https://raw.githubusercontent.com/notofonts/noto-fonts/main/hinted/ttf/NotoSerif/NotoSerif-Regular.ttf"
+    },
+    {
+      "file": "PTSans-Regular.ttf",
+      "font": "PT Sans",
+      "version": "Version 2.003W OFL",
+      "sha256": "9cc831490532009bae2b3ce0d39c62adfc889060beb421593bfd9d2396d0f10a",
+      "exact_historical_sha_match": null,
+      "download_url": "https://raw.githubusercontent.com/google/fonts/main/ofl/ptsans/PT_Sans-Web-Regular.ttf"
+    }
+  ],
+  "environment": {
+    "python": "3.9.6",
+    "platform": "macOS-26.4-arm64-arm-64bit",
+    "packages": {
+      "numpy": "2.0.2",
+      "scipy": "1.13.1",
+      "Pillow": "11.3.0",
+      "fonttools": "4.60.2",
+      "uharfbuzz": "0.51.7",
+      "freetype-py": "2.5.1"
+    }
+  },
+  "protocol": {
+    "size": 80,
+    "strength": 35,
+    "excluded_controls": [
+      "HH",
+      "nn",
+      "НН"
+    ],
+    "pair_inventory_module": "experiments.font_benchmark.PAIRS",
+    "group_size": 128,
+    "group_depth": 12,
+    "group_tolerance_pixels": 1,
+    "base_candidates": true
+  }
+}

@@ -11,6 +11,7 @@ import contextlib
 import hashlib
 import json
 import os
+import time
 from concurrent.futures import ProcessPoolExecutor, as_completed
 from pathlib import Path
 
@@ -18,6 +19,7 @@ from pathlib import Path
 def run_one(path,size):
     from fontTools.ttLib import TTFont
     from experiments.font_benchmark import benchmark
+    started=time.monotonic()
     row={'path':str(path),'sha256':hashlib.sha256(Path(path).read_bytes()).hexdigest()}
     try:
         with TTFont(path) as tt:
@@ -31,7 +33,7 @@ def run_one(path,size):
                 return {**row,'status':'unsupported reference glyphs'}
         with open(os.devnull,'w') as f, contextlib.redirect_stdout(f):
             data=benchmark(str(path),size)
-        return {**row,**data,'status':'ok'}
+        return {**row,**data,'seconds':round(time.monotonic()-started,3),'status':'ok'}
     except Exception as exc:
         return {**row,'status':'failed','error':f'{type(exc).__name__}: {exc}'}
 

@@ -12,13 +12,14 @@ OFF=['-kern','-liga','-clig']
 ON=['-liga','-clig']
 
 
-def render_pair(font,pair,size):
+def render_pair(font,pair,size,advance=None,raqm=True):
     baseline=round(size*1.35); x=round(size*.6)
-    advance=font.getlength(pair[0],features=OFF)
+    if advance is None: advance=font.getlength(pair[0],features=OFF)
+    draw_options={"features":OFF} if raqm else {}
     masks=[]
     for char,offset in zip(pair,[0,advance]):
         im=Image.new('L',(round(size*3.3),round(size*2.0)))
-        ImageDraw.Draw(im).text((x+offset,baseline),char,font=font,fill=255,anchor='ls',features=OFF)
+        ImageDraw.Draw(im).text((x+offset,baseline),char,font=font,fill=255,anchor='ls',**draw_options)
         masks.append(np.asarray(im)>=128)
     union=masks[0]|masks[1]; yy,xx=np.where(union)
     top=max(0,min(yy.min(),baseline-round(size*.7))-2)
@@ -35,24 +36,34 @@ def loss(m,ref,cfg,variant):
 
 
 def benchmark(path,size=80):
-    if not features.check('raqm'):
-        raise RuntimeError('Pillow with RAQM is required to measure native kerning')
+    raqm=features.check('raqm')
     with TTFont(path) as tt:
-        cmap=tt.getBestCmap();name=tt['name'].getDebugName(4);version=tt['name'].getDebugName(5)
-    f=ImageFont.truetype(path,size,layout_engine=ImageFont.Layout.RAQM)
-    high=ImageFont.truetype(path,1000,layout_engine=ImageFont.Layout.RAQM)
+        cmap=tt.getBestCmap();name=tt['name'].getDebugName(4);version=tt['name'].getDebugName(5);upm=tt['head'].unitsPerEm
+    layout=ImageFont.Layout.RAQM if raqm else ImageFont.Layout.BASIC
+    f=ImageFont.truetype(path,size,layout_engine=layout)
+    high=ImageFont.truetype(path,1000,layout_engine=layout)
+    if not raqm:
+        import uharfbuzz as hb
+        hbfont=hb.Font(hb.Face(open(path,'rb').read())); hbfont.scale=(upm,upm)
+        def length(text,kern):
+            buf=hb.Buffer();buf.add_str(text);buf.guess_segment_properties()
+            hb.shape(hbfont,buf,{'kern':kern,'liga':False,'clig':False})
+            return sum(p.x_advance for p in buf.glyph_positions)/upm
+    def render(pair):
+        advance=None if raqm else length(pair[0],False)*size
+        return render_pair(f,pair,size,advance=advance,raqm=raqm)
     rows=[];skipped=[]
     cfgs={n:Config(sigmas=(size/16,size/8),directional=n!='isotropic') for n in ('directional','isotropic')}
     refs={}
     for p in ['HH','nn']:
-        masks,band=render_pair(f,p,size)
+        masks,band=render(p)
         refs[p]={n:PairModel(*masks,band,[0],cfg).measure(0) for n,cfg in cfgs.items()}
     shifts=range(round(-.24*size),round(.15*size)+1)
     for p in PAIRS:
         if not all(ord(c) in cmap for c in p):
             skipped.append(p);continue
-        actual=high.getlength(p,features=ON)-high.getlength(p,features=OFF)
-        masks,band=render_pair(f,p,size)
+        actual=(high.getlength(p,features=ON)-high.getlength(p,features=OFF) if raqm else 1000*(length(p,True)-length(p,False)))
+        masks,band=render(p)
         refkey='nn' if p[0].islower() and p[1].islower() else 'HH'
         row={'pair':p,'reference':refkey,'native':round(actual,2)}
         for n,cfg in cfgs.items():
@@ -67,7 +78,7 @@ def benchmark(path,size=80):
             row[n+'_energy_ratio']=round(m.energy/ref.energy,4)
             row[n+'_boundary']=k in (shifts.start,shifts.stop-1)
         print(row,flush=True);rows.append(row)
-    return {'font':name,'version':version,'sha256':hashlib.sha256(open(path,'rb').read()).hexdigest(),'size':size,'rows':rows,'skipped':skipped}
+    return {'backend':'pillow-raqm' if raqm else 'pillow-basic-harfbuzz-advances','font':name,'version':version,'sha256':hashlib.sha256(open(path,'rb').read()).hexdigest(),'size':size,'rows':rows,'skipped':skipped}
 
 
 if __name__=='__main__':
