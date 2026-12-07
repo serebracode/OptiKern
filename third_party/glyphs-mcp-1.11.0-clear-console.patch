@@ -1,0 +1,90 @@
+diff --git a/src/glyphs-mcp/Glyphs MCP.glyphsPlugin/Contents/Resources/code_execution.py b/src/glyphs-mcp/Glyphs MCP.glyphsPlugin/Contents/Resources/code_execution.py
+index a9d6387..f9a5d67 100644
+--- a/src/glyphs-mcp/Glyphs MCP.glyphsPlugin/Contents/Resources/code_execution.py	
++++ b/src/glyphs-mcp/Glyphs MCP.glyphsPlugin/Contents/Resources/code_execution.py	
+@@ -26,7 +26,7 @@ from mcp_tool_helpers import _font_context_source, _font_resolution_error, _reso
+ 
+ _SCRIPT_PAYLOAD_PREFIX = "__glyphs_mcp_payload__:"
+ _USER_CODE_FILENAME = "<glyphs-mcp-user-code>"
+-_OBJC_BRIDGE_ABI = 2
++_OBJC_BRIDGE_ABI = 3
+ _OBJC_OUTPUT_COLLECTOR_CLASS_NAME = "GlyphsMCPOutputCollectorV{}".format(_OBJC_BRIDGE_ABI)
+ _OBJC_SCRIPT_RUNNER_CLASS_NAME = "GlyphsMCPScriptRunnerV{}".format(_OBJC_BRIDGE_ABI)
+ _OBJC_OUTPUT_COLLECTOR_CLASS = None
+@@ -386,6 +386,10 @@ def _build_output_collector_class(class_name: str):
+     def setWriteError_(self, text):
+         self.stderr_chunks.append(str(text))
+ 
++    def clearConsole(self):
++        self.stdout_chunks.clear()
++        self.stderr_chunks.clear()
++
+     return type(
+         class_name,
+         (NSObject,),
+@@ -394,6 +398,7 @@ def _build_output_collector_class(class_name: str):
+             "init": init,
+             "setWrite_": setWrite_,
+             "setWriteError_": setWriteError_,
++            "clearConsole": objc.selector(clearConsole, signature=b"v@:"),
+         },
+     )
+ 
+@@ -433,7 +438,7 @@ def _get_output_collector_class():
+     return _get_or_create_objc_helper_class(
+         cache_attr="_OBJC_OUTPUT_COLLECTOR_CLASS",
+         class_name=_OBJC_OUTPUT_COLLECTOR_CLASS_NAME,
+-        required_methods=("setWrite_", "setWriteError_"),
++        required_methods=("setWrite_", "setWriteError_", "clearConsole"),
+         builder=_build_output_collector_class,
+     )
+ 
+@@ -463,6 +468,10 @@ def _make_output_collector():
+         def setWriteError_(self, text):
+             self.stderr_chunks.append(str(text))
+ 
++        def clearConsole(self):
++            self.stdout_chunks.clear()
++            self.stderr_chunks.clear()
++
+     return _Collector()
+ 
+ 
+diff --git a/src/glyphs-mcp/tests/test_code_execution.py b/src/glyphs-mcp/tests/test_code_execution.py
+index afd37ff..f21c87e 100644
+--- a/src/glyphs-mcp/tests/test_code_execution.py
++++ b/src/glyphs-mcp/tests/test_code_execution.py
+@@ -56,6 +56,10 @@ class _FakeNSObject(metaclass=_FakeObjCMeta):
+ 
+ 
+ class _FakeObjCModule:
++    @staticmethod
++    def selector(method, **kwargs):
++        return method
++
+     @staticmethod
+     def super(cls, obj):
+         return super(cls, obj)
+@@ -68,6 +72,22 @@ class _FakeObjCModule:
+ 
+ 
+ class CodeExecutionTests(unittest.TestCase):
++    def test_collector_supports_native_clear_console(self):
++        for native in (False, True):
++            module, _handler = self._load_module()
++            if native:
++                self._configure_fake_objc(module, reset_registry=True)
++            else:
++                module.objc = None
++            collector = module._make_output_collector()
++            collector.setWrite_('old output')
++            collector.setWriteError_('old error')
++            collector.clearConsole()
++            self.assertEqual(collector.stdout_chunks, [])
++            self.assertEqual(collector.stderr_chunks, [])
++            collector.setWrite_('new output')
++            self.assertEqual(collector.stdout_chunks, ['new output'])
++
+     def _load_module(self, module_name: str = "glyphs_mcp_test_code_execution", broken_fonts: bool = False):
+         fake_layer = types.SimpleNamespace(name="Regular")
+         fake_master = types.SimpleNamespace(id="m1")
