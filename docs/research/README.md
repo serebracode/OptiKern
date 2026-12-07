@@ -141,3 +141,10 @@ all fonts. It is an explicit diagnostic to test new hypotheses. No private
 outlines or source paths are stored, and the historical model values are not
 mislabelled as a fresh inference run. Raw and integer-output values are kept
 distinct in the record. The test document was neither changed nor saved.
+
+## D02 — next manual observations
+
+[Predeclared calibration and held-out pairs](manual-calibration-plan.md).
+This distinguishes accepted zero intervals, parameter fitting and subsequent
+within-font validation before the additional preference values are collected.
+The requested meaning of the 50% slider midpoint is pending clarification.
