@@ -24,6 +24,14 @@ class WorkerTests(unittest.TestCase):
                 self.assertEqual(updated['pairs'][0][key],fresh['pairs'][0][key])
             self.assertEqual(updated['proof_text'],'AV')
 
+    def test_stale_model_cannot_reuse_old_raw_optima(self):
+        data={'size':80,'upm':1000,'references':{'cap':item(['H','H'],8)},'pairs':[item(['A','V'])]}
+        previous=solve(data)
+        self.assertIn('white_space',previous['pairs'][0])
+        previous['model']['revision']='directional-field-regularized-v1'
+        with self.assertRaisesRegex(ValueError,'Calculate again'):
+            solve({**data,'strength':89,'rescale_report':previous})
+
     def test_preparation_diagnostics_reach_the_report(self):
         skipped=[{'names':['missing','V'],'reason':'Glyph missing from this font'}]
         report=solve({'size':80,'upm':1000,'references':{'cap':item(['H','H'],8)},
@@ -39,7 +47,7 @@ class WorkerTests(unittest.TestCase):
         self.assertEqual(row['value'],-25)
         self.assertTrue(row['scaled_raster_check'])
         self.assertEqual(report['model']['search'],'exact-staged-bounds-v1')
-        self.assertEqual(row['search_stats']['candidates'],32)
+        self.assertGreaterEqual(row['search_stats']['candidates'],32)
         json.dumps(report)
 
     def test_colliding_pair_does_not_abort_following_pair(self):

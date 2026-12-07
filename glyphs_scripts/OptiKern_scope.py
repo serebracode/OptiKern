@@ -120,7 +120,7 @@ class ScopeWindow(ResearchWindow):
     worker_module='experiments.scope_worker'
     worker_timeout=86400
     worker_process_group=True
-    interface_version=9
+    interface_version=10
 
     def __init__(self,source):
         self.source=source;self.target=source.selectedFontMaster;self.job=None;self.closed=False
@@ -345,7 +345,7 @@ def main():
     if source is None:raise RuntimeError('Open a source font first')
     old=getattr(builtins,CONTROLLER_KEY,None)
     if old is not None and not old.closed:
-        if source in (old.source,getattr(old,'output_font',None)) and getattr(old,'interface_version',0)==9:
+        if source in (old.source,getattr(old,'output_font',None)) and getattr(old,'interface_version',0)==10:
             old.w.getNSWindow().makeKeyAndOrderFront_(None);return
         old.w.close()
     controller=ScopeWindow(source);setattr(builtins,CONTROLLER_KEY,controller)

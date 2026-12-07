@@ -46,6 +46,11 @@ switch is currently showing the zero baseline.
 [Compact panel](docs/compact-glyphs-panel.md) ·
 [Diacritics and eligibility policy](docs/kerning-eligibility.md)
 
+The current test build adds a bounded white-space rhythm correction for sustained
+corridors, shared by both modes. It improves the frozen author comparison at
+35% but regresses at 89-100%; native review remains necessary.
+[Formula, research and full results](docs/white-space-rhythm.md).
+
 ## Calculation and limits
 
 Each glyph is rasterized once. Representative classes use existing group seeds,

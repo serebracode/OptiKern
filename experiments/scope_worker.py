@@ -5,8 +5,8 @@ from pathlib import Path
 import numpy as np
 from optikern.scope import class_plan,group_safe_shift,glyph_envelopes
 from optikern.directional_field import Config,PairInputError,NoSafePlacementError
-from optikern.scope_model import ScopePairModel as PairModel
-from optikern.settings import MOVEMENT_WEIGHT
+from optikern.white_space import WhiteSpacePairModel as PairModel
+from optikern.settings import MOVEMENT_WEIGHT,WHITE_SPACE_WEIGHT,MODEL_REVISION
 from optikern.strength import blend
 from optikern.progress import ProgressEmitter
 
@@ -57,8 +57,12 @@ def fit_member(ra,lb,minimum):
         masks,band=pair_item(data['glyphs'],ra,lb,size)
         model=PairModel(*masks,band,shifts,_STATE['cfg'])
         kind='lower' if data['glyphs'][ra]['lower'] and data['glyphs'][lb]['lower'] else 'cap'
-        k,metrics,objective=model.fit(_STATE['refs'][kind])
-        row.update(raw_shift=k,raw_value=k*upm/size,boundary=k in (shifts.start,shifts.stop-1),objective=objective)
+        reference=_STATE['refs'][kind]
+        k,metrics,objective=model.fit(reference)
+        row.update(raw_shift=k,raw_value=k*upm/size,boundary=k in (shifts.start,shifts.stop-1),objective=objective,
+                   white_space={'supported':model.rhythm_supported(reference),'gap':metrics.white_gap,
+                                'reference_gap':reference.white_gap,'coverage':metrics.white_coverage,
+                                'field_shift':model.search_stats.get('field_shift',k)})
         row=update_row(row,data['strength'],data)
     except (PairInputError,NoSafePlacementError) as exc:row['error']=str(exc)
     return row
@@ -97,6 +101,8 @@ def solve_pair(task):
 def solve_scope(data,progress=None,workers=None):
     previous=data.get('rescale_report')
     if previous:
+        if previous.get('kernel_revision')!=MODEL_REVISION:
+            raise ValueError('Model changed. Calculate again before changing Strength.')
         plan=previous['classes'];initialize({**data,'class_plan':plan})
         rows=[];cache=dict(previous.get('member_results',{}));blend(0,data['strength'])
         bases=[r for r in previous['pairs'] if not r.get('exception')]
@@ -126,7 +132,7 @@ def solve_scope(data,progress=None,workers=None):
     for side in ('left','right'):
         for group in plan[side].values():group.pop('envelope',None)
     return {'classes':plan,'pairs':rows,'member_results':cache,'whole_font':True,'upm':data['upm'],'size':data['size'],'strength':data['strength'],
-            'target':data['target'],'skipped':data.get('skipped',[]),'model':'class-representative-v1',
+            'target':data['target'],'skipped':data.get('skipped',[]),'model':'class-representative-rhythm-v2','kernel_revision':MODEL_REVISION,'white_space_weight':WHITE_SPACE_WEIGHT,
             'limits':['Class values are representative estimates, not proven full-field equivalences.',
                       'Full outlines guard all members; unsafe inherited values trigger individual fits or explicit zero exceptions.',
                       'LTR unshaped glyphs only; visual quality requires review.']}

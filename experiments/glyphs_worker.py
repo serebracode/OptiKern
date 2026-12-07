@@ -1,9 +1,10 @@
 """Read-only worker for Glyphs raster export. Run in external venv."""
 import argparse,json,math,sys
 from pathlib import Path
-from optikern.directional_field import Config, PairModel, PairInputError, NoSafePlacementError
+from optikern.directional_field import Config, PairInputError, NoSafePlacementError
 from optikern.strength import blend
-from optikern.settings import MOVEMENT_WEIGHT
+from optikern.white_space import WhiteSpacePairModel as PairModel
+from optikern.settings import MOVEMENT_WEIGHT,WHITE_SPACE_WEIGHT,MODEL_REVISION
 from optikern.progress import ProgressEmitter
 
 
@@ -50,18 +51,20 @@ def solve(data, progress=None):
             safe=all(d in shifts and p.measure(d) is not None for d in neighbors)
             row.update(value=round(value,2),raw_value=round(raw,2),raw_shift=k,baseline=baseline,
                        strength=strength,search_stats=dict(p.search_stats),scaled_raster_check=safe,energy_ratio=m.energy/ref.energy,
-                       clearance=m.clearance,objective=float(err),boundary=k in (shifts.start,shifts.stop-1))
+                       clearance=m.clearance,white_space={'supported':p.rhythm_supported(ref),'gap':m.white_gap,'reference_gap':ref.white_gap,'coverage':m.white_coverage,'field_shift':p.search_stats.get('field_shift',k)},objective=float(err),boundary=k in (shifts.start,shifts.stop-1))
         # Expected geometry/data problems stay per-pair rows; anything else is a
         # bug and aborts the worker with its traceback.
         except (PairInputError,NoSafePlacementError) as e:row['error']=str(e)
         results.append(row)
         emit({'stage':'pair_complete','fraction':1})
     if progress:progress({'stage':'finishing','completed':total,'total':total})
-    return {'model':{'revision':'directional-field-regularized-v1','search':'exact-staged-bounds-v1','movement_weight':cfg.movement_weight,'sigmas':cfg.sigmas,'directions':cfg.directions},'upm':data['upm'],'master':data.get('master'),'target':data.get('target'),'strength':strength,'pairs':results,'skipped':data.get('skipped',[]),'proof_text':data.get('proof_text')}
+    return {'model':{'revision':MODEL_REVISION,'white_space_weight':WHITE_SPACE_WEIGHT,'search':'exact-staged-bounds-v1','movement_weight':cfg.movement_weight,'sigmas':cfg.sigmas,'directions':cfg.directions},'upm':data['upm'],'master':data.get('master'),'target':data.get('target'),'strength':strength,'pairs':results,'skipped':data.get('skipped',[]),'proof_text':data.get('proof_text')}
 
 
 def rescale(data,previous,progress=None):
     """Reuse a frozen raw optimum; recheck every newly scaled placement."""
+    if previous.get('model',{}).get('revision')!=MODEL_REVISION:
+        raise ValueError('Model changed. Calculate again before changing Strength.')
     size=float(data['size']);upm=float(data['upm']);strength=float(data['strength'])
     blend(0,strength)
     cfg=Config(sigmas=(size/16,size/8),movement_weight=float(data.get('movement_weight',MOVEMENT_WEIGHT)))

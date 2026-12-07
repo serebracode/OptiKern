@@ -42,6 +42,10 @@ def glyph(mask,advance=24):
 
 
 class ScopeTests(unittest.TestCase):
+    def test_stale_scope_kernel_requires_recalculation(self):
+        with self.assertRaisesRegex(ValueError,'Calculate again'):
+            solve_scope({'rescale_report':{'kernel_revision':'old'}})
+
     def test_only_nonzero_used_classes_are_assigned_in_a_single_master_font(self):
         font=fake_font();font.kerning={'m1':font.kerning['m1']}
         r=report(-50);r['whole_font']=True
