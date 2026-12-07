@@ -42,6 +42,14 @@ def glyph(mask,advance=24):
 
 
 class ScopeTests(unittest.TestCase):
+    def test_integer_rounding_is_checked_against_clearance(self):
+        row={'raw_shift':-3,'minimum_shift':-3}
+        # UPM 101, raster 80: -3.7875 font units rounds to -4. Its sampled
+        # floor becomes -4 pixels, outside the known-safe minimum of -3.
+        updated=update_row(row,100,{'upm':101,'size':80})
+        self.assertEqual(updated['value'],-4)
+        self.assertFalse(updated['scaled_raster_check'])
+
     def test_stale_scope_kernel_requires_recalculation(self):
         with self.assertRaisesRegex(ValueError,'Calculate again'):
             solve_scope({'rescale_report':{'kernel_revision':'old'}})
@@ -76,7 +84,7 @@ class ScopeTests(unittest.TestCase):
     def test_safety_uses_the_rounded_value_that_will_be_written(self):
         old={'raw_shift':10,'minimum_shift':10}
         row=update_row(old,100,{'upm':833,'size':80})
-        self.assertEqual(row['value'],104.12)
+        self.assertEqual(row['value'],104)
         self.assertFalse(row['scaled_raster_check'])
 
     def test_whole_font_replaces_every_old_ltr_value_in_the_target_master(self):

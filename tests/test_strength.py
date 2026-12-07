@@ -1,5 +1,5 @@
 import unittest
-from optikern.strength import blend
+from optikern.strength import blend,quantize_kerning
 
 
 class StrengthTests(unittest.TestCase):
@@ -16,3 +16,12 @@ class StrengthTests(unittest.TestCase):
         for v in (-1,101,float('nan'),float('inf')):
             with self.assertRaises(ValueError): blend(0,v)
         with self.assertRaises(ValueError): blend(float('nan'),50)
+
+
+class QuantizationTests(unittest.TestCase):
+    def test_signed_halves_and_small_corrections(self):
+        for original,expected in [(77.88,78),(-77.88,-78),(1.5,2),(-1.5,-2),(.49,0),(-.49,0),(-.5,-1)]:
+            self.assertEqual(quantize_kerning(original),expected)
+            self.assertIsInstance(quantize_kerning(original),int)
+        for invalid in [float('nan'),float('inf')]:
+            with self.assertRaises(ValueError):quantize_kerning(invalid)

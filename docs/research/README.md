@@ -117,3 +117,11 @@ search implementation or a full-font class-matrix validation.
 The current work improves evidence, reproducibility and default behavior by
 removing an unsupported conditional correction. It does not resolve AVA/ATA
 or establish a universally best perceptual kerning model.
+
+## Output quantization
+
+Only the final font-unit correction after Strength is rounded to an integer,
+with exact halves away from zero. Collision/clearance validation uses that
+rounded value. Raster metrics and raw optima are unchanged. The tables above
+compare unquantized blended predictions, as did their recorded baselines;
+they are not a fresh benchmark of applied integer values.

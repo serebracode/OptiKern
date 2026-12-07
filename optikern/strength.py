@@ -12,3 +12,10 @@ def blend(model, strength=35, baseline=0):
     if strength == 100:
         return model
     return baseline + (model - baseline) * strength / 100
+
+
+def quantize_kerning(value):
+    """Nearest font unit; exact halves away from zero, symmetrically."""
+    value=float(value)
+    if not math.isfinite(value):raise ValueError('Finite kerning required')
+    return int(math.copysign(math.floor(abs(value)+.5),value))
