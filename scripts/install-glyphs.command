@@ -26,7 +26,7 @@ launcher_path="$glyphs_scripts/OptiKern.py"
 from pathlib import Path
 import sys
 root, target = map(Path, sys.argv[1:])
-script = root / 'glyphs_scripts' / 'OptiKern_preview.py'
+script = root / 'glyphs_scripts' / 'OptiKern_scope.py'
 Path(target).write_text('# MenuTitle: OptiKern — Arnheim Kerning Test\n'
                         'import runpy\nrunpy.run_path('+repr(str(script))+', run_name="__main__")\n')
 PY

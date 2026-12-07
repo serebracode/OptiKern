@@ -1,35 +1,85 @@
 # OptiKern — Arnheim Kerning Test
 
-A testable optical-kerning tool for Glyphs 3. The experimental model treats contours as directional visual fields, searching for balance relative to measured reference pairs. Rudolf Arnheim's ideas of visual balance and tension motivate the approach; the numerical formula is an implementation hypothesis, not a formula established by Arnheim.
+An experimental optical-kerning instrument for Glyphs 3. It treats contours as
+directional visual fields and compares spacing against measured references.
+Arnheim's ideas motivate the model; this numerical formula is an implementation
+hypothesis, not a formula established by Arnheim.
 
 ## Install
 
-Run `scripts/install-glyphs.command` (Terminal or double-click). It copies the tool into `~/Library/Application Support/OptiKern/app`, creates its Python environment, installs research dependencies and adds the OptiKern launcher to Glyphs 3's Script menu. Install **Vanilla** through Glyphs Plugin Manager. Hold Option and choose **Script → Reload Scripts**. Python 3 and network access are required for installation. The installed tool runs independently of the source checkout. Run the installer again to update it.
+Run `scripts/install-glyphs.command`. The installer copies the tool into
+`~/Library/Application Support/OptiKern/app`, creates its external Python
+environment and adds **Script → OptiKern → OptiKern — Arnheim Kerning Test**.
+Vanilla must be installed in Glyphs. Hold Option and choose **Script → Reload
+Scripts** after the first installation. The installed tool is independent of
+the checkout. Run the installer again to update it.
 
-## Test in Glyphs
+## Use
 
-1. Open a source font and run **Scripts → OptiKern → OptiKern — Arnheim Kerning Test**.
-2. Select a master or static instance; set Strength (default 35%). Choose a Mixed, Latin or Cyrillic sample, edit **Proof text**, or use **From active tab** to copy text from the source/test font. The reference requires H/H or Н/Н; lowercase n/n or н/н falls back explicitly to the capital reference.
-3. Click **Calculate**. Only distinct adjacent pairs in that text are measured; spaces and line breaks separate words. Calculation controls appear when work starts and the spinner is hidden at rest. The progress bar shows the current phase, pair count and elapsed time. Cancel works during cooperative preparation and numerical calculation. See [progress behavior](docs/progress-ui.md).
-4. The completed model opens automatically in a separate `OptiKern Test` font, showing the same proof text. Use **Original** and **Model preview** to compare in that tab. The floating panel stays above Glyphs document windows. Changing **Strength** automatically updates the same preview using cached raw optima and freshly checked scaled placements, without rerasterizing or refitting every pair.
-5. To test another text, edit the field or type in the test tab and click **From active tab**, then **Calculate**. Unmeasured pairs in arbitrary new text have not been calculated. Save the test font separately if wanted. Source outlines, metrics, groups and kerning are preserved; only the target's Strength metadata is stored in the source.
+1. Open a source font and launch OptiKern. A multi-master font shows a master
+   selector; a single-master font omits that row.
+2. Click **Calculate**. The entire eligible exported glyph inventory is scanned,
+   including letters, proportional figures, punctuation, symbols, unencoded
+   alternates and ligatures. There are no fragment or script selectors.
+3. The tool builds independently prefixed left/right classes (`OK_` temporarily)
+   and computes their combinations from zero. A separate test font opens when
+   the result is ready. Type arbitrary text from that inventory in native Edit
+   View; calculation is not limited to a previously entered sample.
+4. Change **Strength** and compare **No kerning / Model**. The floating panel
+   stays available above document windows; the same test tab is updated.
+5. Click **Apply** to replace the selected source master's LTR kerning with the
+   new result and assign its classes. A source backup is saved first. The source
+   is edited in memory; save it in Glyphs to retain the changes. There is no
+   existing-kerning refinement or additive mode.
 
-Only successful, raster-safe results away from search limits can be previewed. Their raster safety is approximate, not a continuous-outline guarantee. Strength scales absolute model correction from unkerned advances (0% = no correction, 100% = model); it does not blend with existing author kerning. Original restores the author's pair records, including absent records and explicit zeros. Pair writes roll back if one fails. The preview uses the geometry snapshot measured at Calculate, even if the source changes afterwards.
+Source contours and advances are not changed. Before Apply, neither source
+kerning nor source groups are changed. Changes to source geometry, kerning,
+groups or features after calculation require recalculation before Apply.
+Other masters' effective inherited kerning is preserved when source groups
+are split/renamed. **Apply always applies the model**, even if the comparison
+switch is currently showing the zero baseline.
 
-## Current scope
+[Russian instructions](docs/testing-ru.md) ·
+[Compact panel](docs/compact-glyphs-panel.md) ·
+[Diacritics and eligibility policy](docs/kerning-eligibility.md)
 
-This release is a **text-proofing instrument**, not a production whole-font autokerner. It supports static-instance geometry and source masters, numeric/JSON diagnostics, cancellation and native before/after preview on copies. Proofs are limited to 12,000 characters and 512 distinct adjacent pairs; repeated pairs are solved once, without a Cartesian font scan. Slash-escaped glyph names are supported. Joining scripts, shaping substitutions and combining-mark sequences need separate policies; combining marks break the tested adjacency. Group planning remains separate from automatic font-wide kerning or class writes.
+## Calculation and limits
 
-The frozen 46-sample regression improves average author-kerning error with a measured movement penalty (default 2.0); see [full report](docs/benchmarks/corpus46-report.md). Some families still worsen, and perceptual quality remains experimental. Fixed-pitch fonts preserve advances and are excluded from optical changes. Native Glyphs 3.5 validation covers eight PT Sans/PT Serif styles, with master and static-instance paths, progress, model preview and exact restore: [native checks](docs/native-glyphs-validation.md). This does not establish perceptual quality or multi-master interpolation compatibility for every source font. [Russian testing instructions](docs/testing-ru.md).
+Each glyph is rasterized once. Representative classes use existing group seeds,
+aligned base components, then geometric candidates for remaining sides. Class
+values are estimates, not proven equivalences of the nonlocal field model.
+Full outlines, including diacritics, guard every member combination. A risky
+inherited value triggers a separately fitted glyph exception; unresolved values
+get explicit zero exceptions rather than suppressing the entire base group.
 
-The pair solver uses [exact staged search](docs/staged-search.md): geometry, interaction lower bounds, then local balance only for candidates that can still win. It preserves the original discrete search grid and saves no solver stages.
+The worker uses up to seven processes on an eight-core machine and avoids BLAS
+thread oversubscription. Progress and Cancel remain in the same compact panel;
+there are no saved solver stages or resume checkpoints. Strength reuses raw
+optima and checks scaled placements, fitting newly necessary exceptions only.
+Large inventories can still require a long calculation. This is a functional
+whole-font test build, not a claim of production-speed autokerning.
+
+Combining marks, controls, empty/nonpositive advances, tabular figures and
+specialized fixed-width layouts have separate policies. Unsupported shaping
+and directions are reported, not silently handled as ordinary LTR pairs.
+Raster safety is approximate; it is not a continuous-outline guarantee. The
+current references remain H/H or Н/Н and n/n or н/н; a configurable multi-pair
+metrics-calibration system is not part of this interface revision.
+
+The unchanged numerical grid has a frozen 46-font regression corpus. The new
+orientation-mixing reuse preserves all 1,399 recorded optima:
+[validation](docs/benchmarks/scope-mixing46-validation.json). This is not a
+validation of all possible class/member combinations or perceptual quality.
+Some fonts remain worse than simpler baselines; see the
+[corpus report](docs/benchmarks/corpus46-report.md).
 
 ## Development
 
-`OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -m unittest discover -s tests -v`
+```sh
+OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -m unittest discover -s tests -v
+.venv/bin/ruff check .
+```
 
-`ruff check .` reports syntax errors, undefined names and unused imports. CI runs both on macOS and Linux; [setup.md](setup.md) describes the layout.
-
-`python -m experiments.class_inventory font.ttf --base-candidates --workers 2 --output groups.json`
-
-[Field model and references](docs/directional-field-equilibrium.md) · [Group planning](docs/representative-analysis.md) · [Whole-font roadmap](docs/kerning-workflow-and-classes.md) · [Frozen 46-sample results](docs/benchmarks/corpus46-report.md) · [Historical corpus](docs/benchmarks/ofl-corpus.md)
+[Setup](setup.md) · [Model](docs/directional-field-equilibrium.md) ·
+[Class design](docs/kerning-workflow-and-classes.md) ·
+[Native validation](docs/native-glyphs-validation.md)

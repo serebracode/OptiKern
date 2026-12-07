@@ -1,7 +1,7 @@
 # MenuTitle: OptiKern — Arnheim Kerning Test
 # -*- coding: utf-8 -*-
 """Arnheim-inspired field kerning: native preview on a separate test font."""
-import os,json,math,tempfile,subprocess,time,builtins,threading
+import os,json,math,tempfile,subprocess,time,builtins,threading,signal
 from pathlib import Path
 from datetime import datetime
 from GlyphsApp import Glyphs, INSTANCETYPESINGLE
@@ -441,12 +441,15 @@ class ResearchWindow:
         job['tmp']=tmp
         inp=Path(tmp.name)/'input.json';out=Path(tmp.name)/'output.json'
         inp.write_text(json.dumps(data))
-        env=os.environ.copy();env['OPENBLAS_NUM_THREADS']='1';env['OMP_NUM_THREADS']='1';env['PYTHONIOENCODING']='utf-8'
+        env=os.environ.copy()
+        for key in ('OPENBLAS_NUM_THREADS','OMP_NUM_THREADS','MKL_NUM_THREADS','VECLIB_MAXIMUM_THREADS'):env[key]='1'
+        env['PYTHONIOENCODING']='utf-8'
         err=open(Path(tmp.name)/'stderr.log','w+',encoding='utf-8')
         job.update(out=out,err=err,test_font=test_font,master_id=master_id,
-                   deadline=time.monotonic()+300,mailbox=ProgressMailbox())
-        job['process']=subprocess.Popen([str(PYTHON),'-m','experiments.glyphs_worker',str(inp),str(out)],
-                cwd=str(ROOT),env=env,stdout=subprocess.PIPE,stderr=err,text=True,encoding='utf-8')
+                   deadline=time.monotonic()+getattr(self,'worker_timeout',300),mailbox=ProgressMailbox())
+        job['process']=subprocess.Popen([str(PYTHON),'-m',getattr(self,'worker_module','experiments.glyphs_worker'),str(inp),str(out)],
+                cwd=str(ROOT),env=env,stdout=subprocess.PIPE,stderr=err,text=True,encoding='utf-8',
+                start_new_session=getattr(self,'worker_process_group',False))
         reader=threading.Thread(target=read_progress,args=(job['process'].stdout,job['mailbox']),daemon=True)
         reader.start()
         self.show_progress(job,{'stage':'calibration','completed':0,'total':2})
@@ -564,7 +567,11 @@ class ResearchWindow:
                     pass
             proc=job.get('process')
             if proc is not None and proc.poll() is None:
-                proc.kill();proc.wait()
+                if getattr(self,'worker_process_group',False):
+                    try:os.killpg(proc.pid,signal.SIGTERM)
+                    except ProcessLookupError:pass
+                else:proc.kill()
+                proc.wait()
             if job.get('err') is not None:job['err'].close()
             if job.get('tmp') is not None:job['tmp'].cleanup()
         if not self.closed:
@@ -597,8 +604,9 @@ def main():
     setattr(builtins,CONTROLLER_KEY,controller)
 
 
-try:main()
-except Exception:
-    Glyphs.showMacroWindow()
-    import traceback
-    traceback.print_exc()
+if __name__=='__main__':
+    try:main()
+    except Exception:
+        Glyphs.showMacroWindow()
+        import traceback
+        traceback.print_exc()
