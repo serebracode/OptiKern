@@ -8,6 +8,8 @@ from optikern.progress import ProgressEmitter
 
 
 def solve(data, progress=None):
+    if 'rescale_report' in data:
+        return rescale(data,data['rescale_report'],progress)
     size=float(data['size']); cfg=Config(sigmas=(size/16,size/8),movement_weight=float(data.get('movement_weight',MOVEMENT_WEIGHT)))
     strength=float(data.get('strength',35)); blend(0,strength)
     cap=data['references']['cap']; lower=data['references'].get('lower',cap)
@@ -46,7 +48,7 @@ def solve(data, progress=None):
             neighbors={math.floor(pixel+1e-9),math.ceil(pixel-1e-9)}
             emit({'stage':'validation','fraction':(2*len(shifts))/(2*len(shifts)+2)})
             safe=all(d in shifts and p.measure(d) is not None for d in neighbors)
-            row.update(value=round(value,2),raw_value=round(raw,2),baseline=baseline,
+            row.update(value=round(value,2),raw_value=round(raw,2),raw_shift=k,baseline=baseline,
                        strength=strength,search_stats=dict(p.search_stats),scaled_raster_check=safe,energy_ratio=m.energy/ref.energy,
                        clearance=m.clearance,objective=float(err),boundary=k in (shifts.start,shifts.stop-1))
         # Expected geometry/data problems stay per-pair rows; anything else is a
@@ -55,7 +57,32 @@ def solve(data, progress=None):
         results.append(row)
         emit({'stage':'pair_complete','fraction':1})
     if progress:progress({'stage':'finishing','completed':total,'total':total})
-    return {'model':{'revision':'directional-field-regularized-v1','search':'exact-staged-bounds-v1','movement_weight':cfg.movement_weight,'sigmas':cfg.sigmas,'directions':cfg.directions},'upm':data['upm'],'master':data.get('master'),'target':data.get('target'),'strength':strength,'pairs':results,'skipped':data.get('skipped',[])}
+    return {'model':{'revision':'directional-field-regularized-v1','search':'exact-staged-bounds-v1','movement_weight':cfg.movement_weight,'sigmas':cfg.sigmas,'directions':cfg.directions},'upm':data['upm'],'master':data.get('master'),'target':data.get('target'),'strength':strength,'pairs':results,'skipped':data.get('skipped',[]),'proof_text':data.get('proof_text')}
+
+
+def rescale(data,previous,progress=None):
+    """Reuse a frozen raw optimum; recheck every newly scaled placement."""
+    size=float(data['size']);upm=float(data['upm']);strength=float(data['strength'])
+    blend(0,strength)
+    cfg=Config(sigmas=(size/16,size/8),movement_weight=float(data.get('movement_weight',MOVEMENT_WEIGHT)))
+    shifts=range(round(-.24*size),round(.15*size)+1)
+    if len(data['pairs'])!=len(previous['pairs']):raise ValueError('Cached pair count changed')
+    rows=[];total=len(data['pairs'])
+    for index,(item,old) in enumerate(zip(data['pairs'],previous['pairs'])):
+        if item['names']!=old['names']:raise ValueError('Cached pair identity changed')
+        if progress:progress({'stage':'validation','pair_index':index,'pair_total':total,'fraction':0,'names':item['names']})
+        row=dict(old)
+        if 'error' not in row:
+            raw=int(row['raw_shift'])*upm/size
+            value=blend(raw,strength,row['baseline'])
+            pixel=value*size/upm
+            neighbors={math.floor(pixel+1e-9),math.ceil(pixel-1e-9)}
+            model=PairModel(*item['masks'],tuple(item['band']),shifts,cfg)
+            safe=all(d in shifts and model.measure(d) is not None for d in neighbors)
+            row.update(value=round(value,2),strength=strength,scaled_raster_check=safe)
+        rows.append(row)
+        if progress:progress({'stage':'pair_complete','pair_index':index,'pair_total':total,'fraction':1,'names':item['names']})
+    return {**previous,'strength':strength,'pairs':rows}
 
 
 if __name__=='__main__':

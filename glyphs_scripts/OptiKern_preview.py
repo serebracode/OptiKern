@@ -18,6 +18,7 @@ from optikern.test_output import TestOutput
 from optikern.font_policy import fixed_pitch_reason
 from optikern.settings import RASTER_SIZE, DEFAULT_STRENGTH, MOVEMENT_WEIGHT
 from optikern.progress import ProgressMailbox,read_progress
+from optikern.proofing import proof_pairs,SAMPLES
 
 SIZE=RASTER_SIZE
 CAP_REFERENCE=('H','H')
@@ -40,12 +41,12 @@ def saved_strength(owner):
     return DEFAULT_STRENGTH
 
 
-def prepare_job(source,target,strength,is_instance):
+def prepare_job(source,target,strength,is_instance,proof_text=None):
     """Yield short main-thread preparation steps, returning a frozen font/job."""
     if not PYTHON.is_file():raise RuntimeError('Create the research venv: '+str(PYTHON))
     selected_layers=source.selectedLayers or []
     selected=[layer.parent.name for layer in selected_layers] if len(selected_layers)==2 else []
-    candidates=(list(CUSTOM_PAIRS) if CUSTOM_PAIRS else
+    candidates=(proof_pairs(proof_text) if proof_text is not None else list(CUSTOM_PAIRS) if CUSTOM_PAIRS else
                 [tuple(selected)] if len(selected)==2 else [tuple(p) for p in DEFAULT])
     target_info={'kind':'instance' if is_instance else 'master','name':str(target.name),
                  'axes':[float(v) for v in target.axes]}
@@ -124,7 +125,7 @@ def prepare_job(source,target,strength,is_instance):
         lower=cap
         print('No lower reference; using cap reference explicitly')
         yield {'stage':'prepare','completed':2,'total':total}
-    pairs=[];skipped=[]
+    pairs=[];skipped=[];seen=set()
     for index,(ka,kb) in enumerate(candidates,2):
         ga,gb=lookup(ka),lookup(kb)
         if ga is None or gb is None:
@@ -136,6 +137,11 @@ def prepare_job(source,target,strength,is_instance):
             try:return chr(int(g.unicode,16)).islower()
             except (ValueError,TypeError):return False
         reference='lower' if lower_case(ga) and lower_case(gb) else 'cap'
+        names=(ga.name,gb.name)
+        if names in seen:
+            yield {'stage':'prepare','completed':index+1,'total':total}
+            continue
+        seen.add(names)
         try:pairs.append((yield from item(ga,gb,reference,index)))
         except Exception as exc:
             print('Skipped',ga.name,gb.name,exc)
@@ -143,18 +149,18 @@ def prepare_job(source,target,strength,is_instance):
             yield {'stage':'prepare','completed':index+1,'total':total}
     if not pairs:raise RuntimeError('No usable pair outlines')
     data={'size':SIZE,'movement_weight':MOVEMENT_WEIGHT,'strength':strength,'upm':upm,
-          'master':master.name,'target':target_info,'references':{'cap':cap,'lower':lower},'pairs':pairs,'skipped':skipped}
+          'master':master.name,'target':target_info,'references':{'cap':cap,'lower':lower},'pairs':pairs,'skipped':skipped,'proof_text':proof_text}
     return data,font,master.id
 
 
 # Keep a single controller alive after the script returns. No editor callbacks
-# or globally floating panel; the source document is explicit and never follows focus.
+# The source document is explicit and never follows editor focus.
 CONTROLLER_KEY='_optikern_research_window_v2'
 
 
 class ResearchWindow:
     def __init__(self, source):
-        self.interface_version=5
+        self.interface_version=7
         self.source=source
         self.targets=[]
         self.target=None
@@ -163,8 +169,8 @@ class ResearchWindow:
         self.output_font=None
         self.test_tab=None
         self.closed=False
-        self.w=vanilla.Window((510,450),'OptiKern — Arnheim Test',
-                              minSize=(470,410))
+        self.w=vanilla.FloatingWindow((550,620),'OptiKern — Arnheim Test',
+                              minSize=(510,398))
         self.w.font=vanilla.TextBox((14,12,-14,18),str(source.familyName))
         self.w.targetLabel=vanilla.TextBox((14,43,82,20),'Target')
         self.w.target=vanilla.PopUpButton((96,40,-96,25),[],callback=self.switch)
@@ -177,19 +183,23 @@ class ResearchWindow:
                                       callback=self.edit)
         self.w.percent=vanilla.TextBox((-29,104,15,20),'%')
         self.w.scale=vanilla.TextBox((96,132,-14,18),'0% = no kern · 100% = full model')
-        self.w.calculate=vanilla.Button((14,163,120,28),'Calculate',callback=self.calculate)
-        self.w.cancel=vanilla.Button((142,163,70,28),'Cancel',callback=self.cancel)
-        self.w.model=vanilla.Button((220,163,120,28),'Model preview',callback=self.preview_model)
-        self.w.original=vanilla.Button((348,163,-14,28),'Original',callback=self.preview_original)
+        self.w.proofLabel=vanilla.TextBox((14,165,82,20),'Proof text')
+        self.w.sample=vanilla.PopUpButton((96,160,180,25),[name for name,_ in SAMPLES],callback=self.choose_sample)
+        self.w.fromTab=vanilla.Button((-138,160,-14,25),'From active tab',callback=self.from_tab)
+        self.w.proof=vanilla.TextEditor((14,194,-14,100),SAMPLES[0][1],callback=self.proof_changed)
+        self.w.calculate=vanilla.Button((14,306,120,28),'Calculate',callback=self.calculate)
+        self.w.cancel=vanilla.Button((142,306,70,28),'Cancel',callback=self.cancel)
+        self.w.model=vanilla.Button((220,306,120,28),'Model preview',callback=self.preview_model)
+        self.w.original=vanilla.Button((348,306,-14,28),'Original',callback=self.preview_original)
         self.w.model.enable(False)
         self.w.original.enable(False)
-        self.w.status=vanilla.TextBox((14,199,-14,20),'')
-        self.w.progress=vanilla.ProgressBar((14,225,-58,16),minValue=0,maxValue=100)
-        self.w.progressValue=vanilla.TextBox((-50,222,38,20),'0%',sizeStyle='small')
-        self.w.activity=vanilla.ProgressBar((14,249,16,16),isIndeterminate=True,progressStyle='spinning')
-        self.w.detail=vanilla.TextBox((38,247,-108,20),'',sizeStyle='small')
-        self.w.elapsed=vanilla.TextBox((-96,247,82,20),'',sizeStyle='small')
-        self.w.results=vanilla.TextEditor((14,276,-14,-34),'',readOnly=True)
+        self.w.status=vanilla.TextBox((14,342,-14,20),'')
+        self.w.progress=vanilla.ProgressBar((14,370,-58,16),minValue=0,maxValue=100)
+        self.w.progressValue=vanilla.TextBox((-50,367,38,20),'0%',sizeStyle='small')
+        self.w.activity=vanilla.ProgressBar((14,394,16,16),isIndeterminate=True,progressStyle='spinning')
+        self.w.detail=vanilla.TextBox((38,392,-108,20),'',sizeStyle='small')
+        self.w.elapsed=vanilla.TextBox((-96,392,82,20),'',sizeStyle='small')
+        self.w.results=vanilla.TextEditor((14,422,-14,-34),'',readOnly=True)
         self.w.footer=vanilla.TextBox((14,-26,-14,17),
                                       'Preview opens a separate test font · Source kerning preserved',
                                       sizeStyle='small')
@@ -204,8 +214,25 @@ class ResearchWindow:
     def set_status(self,message):
         if not self.closed:self.w.status.set(message)
 
-    def reset_results(self,message='Not calculated for this selection.'):
+    def show_calculation(self,visible):
+        self.w.getNSWindow().setContentMinSize_((510,580 if visible else 398))
+        for name in ('progress','progressValue','detail','elapsed','results'):
+            getattr(self.w,name).show(visible)
+        x,y,width,height=self.w.getPosSize()
+        if visible:
+            self.w.setPosSize((x,y,width,max(620,getattr(self,'expanded_height',620))))
+            self.w.results.setPosSize((14,422,-14,-34))
+        else:
+            self.w.activity.show(False)
+            self.expanded_height=max(620,height)
+            # Keep a valid hidden editor frame while the window is compact.
+            self.w.results.setPosSize((14,422,-14,140))
+            self.w.setPosSize((x,y,width,398))
+
+    def reset_results(self,message='Ready. Press Calculate.'):
         self.output=None
+        self.cached_data=None
+        self.cached_report=None
         self.w.model.enable(False)
         self.w.original.enable(False)
         self.w.results.set('')
@@ -213,7 +240,24 @@ class ResearchWindow:
         self.w.progressValue.set('0%')
         self.w.detail.set('')
         self.w.elapsed.set('')
+        self.show_calculation(False)
         self.set_status(message)
+
+    def proof_changed(self,sender=None):
+        self.stop_job()
+        self.reset_results('Text changed. Press Calculate.')
+
+    def choose_sample(self,sender):
+        self.w.proof.set(SAMPLES[sender.get()][1])
+        self.proof_changed()
+
+    def from_tab(self,sender=None):
+        font=Glyphs.font
+        if font not in (self.source,self.output_font) or font.currentTab is None:
+            self.set_status('Open a text tab in the source or test font first.')
+            return
+        self.w.proof.set(str(font.currentTab.text))
+        self.proof_changed()
 
     def refresh(self,sender=None):
         self.stop_job()
@@ -283,7 +327,21 @@ class ResearchWindow:
         self.target.userData[PROFILE_KEY]=value
         self.w.slider.set(value)
         self.w.amount.set('%g'%value)
-        self.reset_results('Strength saved. Calculate to update preview.')
+        if self.cached_data is not None and self.cached_report is not None:
+            self.rescale_preview(value)
+        else:self.reset_results('Strength saved. Press Calculate.')
+
+    def rescale_preview(self,value):
+        self.stop_job()
+        data={**self.cached_data,'strength':value,'rescale_report':self.cached_report}
+        job={'process':None,'steps':None,'started':time.monotonic(),'rescale':True}
+        self.job=job
+        self.show_calculation(True)
+        self.w.activity.show(True);self.w.activity.start()
+        self.w.cancel.enable(True);self.w.calculate.enable(False)
+        self.w.model.enable(False);self.w.original.enable(False)
+        try:self.launch_worker(job,data,self.output_font,self.output_master_id)
+        except Exception as exc:self.fail_job(job,exc)
 
     def slide(self,sender):
         self.store(float(round(sender.get())))
@@ -337,9 +395,11 @@ class ResearchWindow:
             return
         self.stop_job()
         self.reset_results('Preparing geometry…')
-        job={'process':None,'steps':prepare_job(self.source,self.target,saved_strength(self.target),self.is_instance),
+        job={'process':None,'steps':prepare_job(self.source,self.target,saved_strength(self.target),self.is_instance,self.w.proof.get()),
              'started':time.monotonic(),'last_progress':{'stage':'snapshot'}}
         self.job=job
+        self.show_calculation(True)
+        self.w.activity.show(True)
         self.w.activity.start()
         self.w.cancel.enable(True)
         self.w.calculate.enable(False)
@@ -376,6 +436,7 @@ class ResearchWindow:
         if self.closed or self.job is not job:return
         if not self.valid_target():
             self.stop_job();self.reset_results('Target closed or removed. Refresh.');return
+        job['data']=data
         tmp=tempfile.TemporaryDirectory()
         job['tmp']=tmp
         inp=Path(tmp.name)/'input.json';out=Path(tmp.name)/'output.json'
@@ -423,10 +484,15 @@ class ResearchWindow:
             folder.mkdir(parents=True,exist_ok=True)
             out=folder/('preview-'+datetime.now().strftime('%Y%m%d-%H%M%S-%f')+'.json')
             out.write_text(json.dumps(report,ensure_ascii=False,indent=2))
+            if job.get('rescale') and self.output is not None:self.output.restore()
+            self.cached_data={k:v for k,v in job['data'].items() if k!='rescale_report'}
+            self.cached_report=report
+            self.output_master_id=job['master_id']
+            self.output_text=report.get('proof_text')
+            self.output_font=job['test_font']
+            if not job.get('rescale'):self.test_tab=None
             try:
                 self.output=TestOutput(job['test_font'],job['master_id'],report)
-                self.output_font=job['test_font']
-                self.test_tab=None
                 self.w.model.enable(True)
                 self.w.original.enable(True)
             except ValueError:
@@ -453,6 +519,7 @@ class ResearchWindow:
             self.set_status('Calculation failed; see report.')
             self.w.results.set(str(exc))
         finally:self.stop_job()
+        if self.output is not None:self.preview_model()
 
     def show_test_font(self):
         if self.output is None:raise ValueError('Calculate eligible pairs first')
@@ -461,7 +528,7 @@ class ResearchWindow:
             font.familyName=str(self.source.familyName)+' OptiKern Test'
             font.show()
         if self.test_tab is None or not any(t==self.test_tab for t in font.tabs):
-            text='\n'.join('/'+left+'/'+right for left,right,_ in self.output.rows)
+            text=getattr(self,'output_text',None) or '\n'.join('/'+left+'/'+right for left,right,_ in self.output.rows)
             self.test_tab=font.newTab(text)
         self.test_tab.masterIndex=next(i for i,m in enumerate(font.masters) if m.id==self.output.master_id)
         # Native kerning is an Edit view setting, not a font feature entry.
@@ -473,7 +540,8 @@ class ResearchWindow:
         try:
             self.output.apply()
             self.show_test_font()
-            self.set_status('Model kerning in separate test font. Save it to retain results.')
+            self.set_status('%d pairs applied · Strength %g%% · separate test font'%(
+                len(self.output.rows),self.cached_report['strength']))
         except Exception as exc:self.set_status(str(exc))
 
     def preview_original(self,sender=None):
@@ -501,6 +569,7 @@ class ResearchWindow:
             if job.get('tmp') is not None:job['tmp'].cleanup()
         if not self.closed:
             self.w.activity.stop()
+            self.w.activity.show(False)
             self.w.cancel.enable(False)
             self.w.calculate.enable(self.valid_target())
 
@@ -520,7 +589,7 @@ def main():
     if source is None:raise RuntimeError('Open a font first')
     old=getattr(builtins,CONTROLLER_KEY,None)
     if old is not None and not old.closed:
-        if old.source==source and getattr(old,'interface_version',0)==5:
+        if old.source==source and getattr(old,'interface_version',0)==7:
             old.w.getNSWindow().makeKeyAndOrderFront_(None)
             return
         old.w.close()

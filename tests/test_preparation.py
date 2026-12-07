@@ -4,6 +4,7 @@ from pathlib import Path
 from types import SimpleNamespace as NS
 import unittest
 from optikern.font_policy import fixed_pitch_reason
+from optikern.proofing import proof_pairs
 
 
 class Collection(list):
@@ -34,11 +35,21 @@ class Font:
 
 
 class Control:
-    def __init__(self):self.value=None;self.enabled=True;self.running=False
+    def __init__(self):self.value=None;self.enabled=True;self.running=False;self.visible=True
     def set(self,v):self.value=v
+    def get(self):return self.value
     def enable(self,v):self.enabled=v
     def start(self):self.running=True
     def stop(self):self.running=False
+    def show(self,v):self.visible=v
+    def setPosSize(self,v):self.position=v
+
+
+class Window(NS):
+    def getPosSize(self):return getattr(self,'position',(0,0,510,450))
+    def setPosSize(self,v):self.position=v
+    def getNSWindow(self):return self
+    def setContentMinSize_(self,v):self.minimum=v
 
 
 def load_definitions(source):
@@ -48,7 +59,7 @@ def load_definitions(source):
     scheduled=[]
     namespace=dict(PYTHON=Path(sys.executable),SIZE=80,DEFAULT_STRENGTH=35,MOVEMENT_WEIGHT=2,
                    PROFILE_KEY='strength',CAP_REFERENCE=('H','H'),LOWER_REFERENCE=('n','n'),
-                   CUSTOM_PAIRS=[],DEFAULT=['AV'],fixed_pitch_reason=fixed_pitch_reason,NSPoint=lambda x,y:(x,y),
+                   CUSTOM_PAIRS=[],DEFAULT=['AV'],proof_pairs=proof_pairs,fixed_pitch_reason=fixed_pitch_reason,NSPoint=lambda x,y:(x,y),
                    math=math,time=time,Glyphs=NS(fonts=[source]),
                    AppHelper=NS(callLater=lambda delay,fn,*args:scheduled.append((fn,args))))
     exec(compile(ast.Module(body=functions,type_ignores=[]),str(path),'exec'),namespace)
@@ -56,6 +67,16 @@ def load_definitions(source):
 
 
 class PreparationTests(unittest.TestCase):
+    def test_proof_text_overrides_selection_and_deduplicates_pairs(self):
+        source=Font();namespace,_=load_definitions(source)
+        text='AVAVA AV'
+        steps=namespace['prepare_job'](source,source.masters[0],35,False,text)
+        while True:
+            try:next(steps)
+            except StopIteration as done:data,_,_=done.value;break
+        self.assertEqual([p['names'] for p in data['pairs']],[['A','V'],['V','A']])
+        self.assertEqual(data['proof_text'],text)
+
     def test_missing_pairs_are_retained_as_reportable_diagnostics(self):
         source=Font();namespace,_=load_definitions(source)
         namespace['CUSTOM_PAIRS']=[('A','V'),('missing','V')]
@@ -108,15 +129,26 @@ class PreparationTests(unittest.TestCase):
         controller=namespace['ResearchWindow'].__new__(namespace['ResearchWindow'])
         controller.source=source;controller.target=source.masters[0];controller.is_instance=False
         controller.job=None;controller.closed=False
-        controller.w=NS(**{n:Control() for n in ['model','original','results','status','progress','progressValue','detail','elapsed','activity','cancel','calculate']})
+        controller.w=Window(**{n:Control() for n in ['model','original','results','status','progress','progressValue','detail','elapsed','activity','cancel','calculate','proof']})
+        controller.reset_results()
+        self.assertFalse(controller.w.progress.visible)
+        self.assertFalse(controller.w.results.visible)
+        self.assertFalse(controller.w.activity.visible)
+        self.assertEqual(controller.w.getPosSize()[3],398)
         controller.calculate(None);old=controller.job
         self.assertTrue(controller.w.activity.running)
+        self.assertTrue(controller.w.activity.visible)
+        self.assertTrue(controller.w.progress.visible)
+        self.assertTrue(controller.w.results.visible)
+        self.assertEqual(controller.w.getPosSize()[3],620)
         controller.cancel(None)
         self.assertEqual(inspect.getgeneratorstate(old['steps']),'GEN_CLOSED')
         for fn,args in scheduled:fn(*args)
         controller.poll(old);controller.show_progress(old,{'stage':'complete'})
         self.assertIsNone(controller.job);self.assertEqual(source.copies,0)
         self.assertFalse(controller.w.activity.running)
+        self.assertFalse(controller.w.activity.visible)
+        self.assertFalse(controller.w.results.visible)
         self.assertEqual(controller.w.status.value,'Calculation cancelled.')
 
     def test_reentrant_cancel_during_native_step_cannot_launch_worker(self):
@@ -124,7 +156,7 @@ class PreparationTests(unittest.TestCase):
         controller=namespace['ResearchWindow'].__new__(namespace['ResearchWindow'])
         controller.source=source;controller.target=source.masters[0];controller.is_instance=False
         controller.closed=False
-        controller.w=NS(**{n:Control() for n in ['model','original','results','status','progress','progressValue','detail','elapsed','activity','cancel','calculate']})
+        controller.w=Window(**{n:Control() for n in ['model','original','results','status','progress','progressValue','detail','elapsed','activity','cancel','calculate']})
         def native_step():
             controller.cancel(None)
             yield {'stage':'prepare','completed':1,'total':2}

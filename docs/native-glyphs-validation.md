@@ -40,3 +40,18 @@ The eight compiled fonts each import as a single master. Their static-instance
 tests exercise the interpolation API but do not validate blending distinct
 source masters. These checks do not establish perceptual quality. The existing
 46-font numerical results remain separate evidence; the solver did not change.
+
+## Text proofing and floating controls
+
+The text-proofing UI was validated on a separate local source-font copy:
+37 distinct mixed Latin/Cyrillic pairs, automatic preview of the same full text,
+then an automatic Strength update from 35 to 70. The output font and tab remained
+the same objects. Original restored zero pair records and the original source
+also retained zero records. Copying a newly edited test-tab paragraph back into
+the panel invalidated the cache and returned to the compact idle state.
+
+Native panel level was 3 (floating); the panel remained visible. Idle height
+was 398 with progress and spinner hidden. Calculate revealed both; completion
+hid the spinner. Strength updates use the existing raw optimum, not a new fit;
+unit tests compare their values and safety flags against fresh searches at
+0, 20, 70 and 100 percent, including a non-1000 UPM font.

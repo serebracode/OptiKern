@@ -12,6 +12,18 @@ def item(names,gap=11):
 
 
 class WorkerTests(unittest.TestCase):
+    def test_strength_updates_match_fresh_search_without_fitting_again(self):
+        data={'size':80,'upm':2048,'strength':35,'proof_text':'AV',
+              'references':{'cap':item(['H','H'],8)},'pairs':[item(['A','V'])]}
+        previous=solve(data)
+        for strength in (0,20,70,100):
+            fresh=solve({**data,'strength':strength})
+            with patch.object(PairModel,'fit',side_effect=AssertionError('Must reuse raw optimum')):
+                updated=solve({**data,'strength':strength,'rescale_report':previous})
+            for key in ('value','raw_value','raw_shift','baseline','strength','scaled_raster_check','boundary'):
+                self.assertEqual(updated['pairs'][0][key],fresh['pairs'][0][key])
+            self.assertEqual(updated['proof_text'],'AV')
+
     def test_preparation_diagnostics_reach_the_report(self):
         skipped=[{'names':['missing','V'],'reason':'Glyph missing from this font'}]
         report=solve({'size':80,'upm':1000,'references':{'cap':item(['H','H'],8)},

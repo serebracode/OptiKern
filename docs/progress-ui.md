@@ -2,6 +2,13 @@
 
 The modeless window shows a 0–100% bar, the named phase, current pair/total pair count, glyph names, an activity spinner and a separate elapsed-time label. The spinner and elapsed timer continue during subprocess operations even when a numeric step has not finished. The percentage reports accounted work, not an estimated duration. It is not animated forward by a timer.
 
+The floating panel initially shows settings and proof text in a compact window.
+The calculation/report section opens only after Calculate. The spinner is both
+stopped and hidden at rest; a completed report remains visible. Target/text
+changes or cancellation return to the compact state. Strength updates reuse
+the frozen proof inputs and raw optima, check newly scaled placements in the
+worker, and update the same native test tab. No calculation checkpoints are saved.
+
 Preparation has named phase counters: a font snapshot (unknown amount, shown as an ellipsis), glyph inventory, then reference/pair rasterization. The percentage resets when the named preparation phase changes. Numerical calculation shows overall pair progress, including progress within the active pair. Each pair budgets two classifications per registered position (geometry and final evaluation/pruning) plus two final-placement validation slots and one final report-processing slot; rejected/pruned positions count as resolved work. Error pairs also resolve their slots and remain explicit errors in the final report. The numerical calculation bar reaches 100% only after the final report is processed.
 
 The Glyphs preparation code runs as a cooperative main-thread generator with a 12 ms pump budget. It yields every 256 raster samples and every 64 glyphs, and returns to AppKit before native snapshot/path calls. Source masters are copied before rasterization; a static instance is interpolated once and retained. User edits during preparation cannot mix geometry versions. All Glyphs/AppKit object access stays on the main thread. Native full-instance interpolation, font copying and outline resolution are individual Glyphs API calls that cannot be interrupted internally; the phase/activity indication is shown before them. Native behavior still requires local Glyphs validation.
