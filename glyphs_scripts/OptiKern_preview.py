@@ -41,7 +41,7 @@ def saved_strength(owner):
     return DEFAULT_STRENGTH
 
 
-def prepare_job(source,target,strength,is_instance,proof_text=None):
+def prepare_job(source,target,strength,is_instance,proof_text=None,allowed_names=None):
     """Yield short main-thread preparation steps, returning a frozen font/job."""
     if not PYTHON.is_file():raise RuntimeError('Create the research venv: '+str(PYTHON))
     selected_layers=source.selectedLayers or []
@@ -62,6 +62,7 @@ def prepare_job(source,target,strength,is_instance,proof_text=None):
         font=source.copy()
         master=font.masters[target.id]
     upm=float(font.upm);scale=SIZE/upm
+    if callable(allowed_names):allowed_names=set(allowed_names(font,master.id))
     widths=[];cmap={};glyph_count=len(font.glyphs)
     for index,g in enumerate(font.glyphs,1):
         layer=g.layers[master.id]
@@ -131,6 +132,10 @@ def prepare_job(source,target,strength,is_instance,proof_text=None):
         if ga is None or gb is None:
             print('Skipped missing:',ka,kb)
             skipped.append({'names':[ka,kb],'reason':'Glyph missing from this font'})
+            yield {'stage':'prepare','completed':index+1,'total':total}
+            continue
+        if allowed_names is not None and (ga.name not in allowed_names or gb.name not in allowed_names):
+            skipped.append({'names':[ga.name,gb.name],'reason':'Not eligible for this optical pair model'})
             yield {'stage':'prepare','completed':index+1,'total':total}
             continue
         def lower_case(g):

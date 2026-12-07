@@ -3,7 +3,7 @@ import unittest
 from types import SimpleNamespace as NS
 import numpy as np
 from unittest.mock import patch
-from optikern.scope import select_names,class_plan,group_safe_shift,ScopedOutput
+from optikern.scope import select_names,class_plan,group_safe_shift,ScopedOutput,preview_report
 from experiments.scope_worker import solve_scope,exceptions_for,update_row
 
 
@@ -42,6 +42,33 @@ def glyph(mask,advance=24):
 
 
 class ScopeTests(unittest.TestCase):
+    def test_only_nonzero_used_classes_are_assigned_in_a_single_master_font(self):
+        font=fake_font();font.kerning={'m1':font.kerning['m1']}
+        r=report(-50);r['whole_font']=True
+        output=ScopedOutput(font,'m1',r);output.apply()
+        self.assertEqual(font.glyphs['A'].rightKerningGroup,'OK_right_A')
+        self.assertEqual(font.glyphs['V'].leftKerningGroup,'OK_left_V')
+        self.assertIsNone(font.glyphs['A'].leftKerningGroup)
+        self.assertIsNone(font.glyphs['V'].rightKerningGroup)
+        self.assertIsNone(font.glyphs['W'].leftKerningGroup)
+        self.assertEqual(len(output.used_classes),2)
+
+    def test_all_zero_result_creates_no_classes(self):
+        font=fake_font();font.kerning={'m1':font.kerning['m1']}
+        r=report(0);r['whole_font']=True
+        output=ScopedOutput(font,'m1',r);output.apply()
+        self.assertEqual(output.used_classes,set())
+        self.assertTrue(all(g.leftKerningGroup is None and g.rightKerningGroup is None for g in font.glyphs))
+
+    def test_text_preview_writes_only_measured_glyph_pairs_without_classes(self):
+        font=fake_font();font.kerning={'m1':font.kerning['m1']}
+        raw={'proof_text':'AV','pairs':[{'names':['A','V'],'value':-25,'scaled_raster_check':True,'boundary':False}]}
+        display=preview_report(raw)
+        self.assertTrue(display['test_only']);self.assertEqual(display['classes']['left'],{})
+        output=ScopedOutput(font,'m1',display);output.apply()
+        self.assertEqual(font.kerning,{'m1':{'A':{'V':-25}}})
+        self.assertEqual(output.used_classes,set())
+
     def test_safety_uses_the_rounded_value_that_will_be_written(self):
         old={'raw_shift':10,'minimum_shift':10}
         row=update_row(old,100,{'upm':833,'size':80})

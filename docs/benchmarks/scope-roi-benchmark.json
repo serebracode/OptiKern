@@ -1,0 +1,1494 @@
+{
+  "before_ref": "5a8439e",
+  "samples": 46,
+  "workers": 4,
+  "runs": {
+    "before": {
+      "seconds": 43.691729,
+      "pairs": 1399,
+      "prediction_changes": 0,
+      "per_font": [
+        {
+          "historical_label": "PT Sans",
+          "sha256": "9cc831490532009bae2b3ce0d39c62adfc889060beb421593bfd9d2396d0f10a",
+          "pairs": 32,
+          "progress_events": 0,
+          "stats": {
+            "candidates": 1024,
+            "geometry_rejected": 271,
+            "placement_pruned": 395,
+            "energy_evaluated": 358,
+            "energy_pruned": 214,
+            "balance_evaluated": 144
+          },
+          "prediction_changes": [],
+          "seconds": 4.910510125
+        },
+        {
+          "historical_label": "Inter Regular",
+          "sha256": "3e5f90a0138b38de4cf4d779ad78391974ea1df776b9164842bdcbb60ce383c5",
+          "pairs": 34,
+          "progress_events": 0,
+          "stats": {
+            "candidates": 1088,
+            "geometry_rejected": 252,
+            "placement_pruned": 388,
+            "energy_evaluated": 448,
+            "energy_pruned": 250,
+            "balance_evaluated": 198
+          },
+          "prediction_changes": [],
+          "seconds": 6.648319375
+        },
+        {
+          "historical_label": "Noto Serif Regular",
+          "sha256": "c8f669ceb2c9c60ccf55198b305e08a997ffca79a38cc7eeb551e643cbe66505",
+          "pairs": 34,
+          "progress_events": 0,
+          "stats": {
+            "candidates": 1088,
+            "geometry_rejected": 374,
+            "placement_pruned": 420,
+            "energy_evaluated": 294,
+            "energy_pruned": 171,
+            "balance_evaluated": 123
+          },
+          "prediction_changes": [],
+          "seconds": 4.700193709
+        },
+        {
+          "historical_label": "IBM Plex Sans",
+          "sha256": "8685116dfbcfa639621631c4af0ad62e52ddeb9979acbec0007ccef2e4801a27",
+          "pairs": 34,
+          "progress_events": 0,
+          "stats": {
+            "candidates": 1088,
+            "geometry_rejected": 264,
+            "placement_pruned": 425,
+            "energy_evaluated": 399,
+            "energy_pruned": 227,
+            "balance_evaluated": 172
+          },
+          "prediction_changes": [],
+          "seconds": 5.411250417
+        },
+        {
+          "historical_label": "Spectral Regular",
+          "sha256": "b120405174f38a4d52cceed72dcde32d72678f47920490674e8ee4e434875d40",
+          "pairs": 32,
+          "progress_events": 0,
+          "stats": {
+            "candidates": 1024,
+            "geometry_rejected": 291,
+            "placement_pruned": 466,
+            "energy_evaluated": 267,
+            "energy_pruned": 134,
+            "balance_evaluated": 133
+          },
+          "prediction_changes": [],
+          "seconds": 4.0270495
+        },
+        {
+          "historical_label": "PT Sans Caption",
+          "sha256": "91d763dd9e8284938be814b76919b0bd97510ec342434e7ec7a56f9fc58b36c4",
+          "pairs": 32,
+          "progress_events": 0,
+          "stats": {
+            "candidates": 1024,
+            "geometry_rejected": 251,
+            "placement_pruned": 360,
+            "energy_evaluated": 413,
+            "energy_pruned": 246,
+            "balance_evaluated": 167
+          },
+          "prediction_changes": [],
+          "seconds": 5.381625292000001
+        },
+        {
+          "historical_label": "PT Sans Caption Bold",
+          "sha256": "f49309c204cc6282831b545d68fb8c58c5e9889e93dd2fc45fc5fbdde1648bd5",
+          "pairs": 32,
+          "progress_events": 0,
+          "stats": {
+            "candidates": 1024,
+            "geometry_rejected": 319,
+            "placement_pruned": 300,
+            "energy_evaluated": 405,
+            "energy_pruned": 278,
+            "balance_evaluated": 127
+          },
+          "prediction_changes": [],
+          "seconds": 5.1420939169999995
+        },
+        {
+          "historical_label": "PT Serif",
+          "sha256": "a4951fade06ff8f09b7673aa81ffb65a8cd409e24d3289a6dc670bc4dda2557a",
+          "pairs": 32,
+          "progress_events": 0,
+          "stats": {
+            "candidates": 1024,
+            "geometry_rejected": 375,
+            "placement_pruned": 283,
+            "energy_evaluated": 366,
+            "energy_pruned": 233,
+            "balance_evaluated": 133
+          },
+          "prediction_changes": [],
+          "seconds": 4.474019625
+        },
+        {
+          "historical_label": "PT Serif Italic",
+          "sha256": "f57e95ff9dc85691a3b2e193f2028db36f6663939a46c0fc4f286d618b80b7ce",
+          "pairs": 32,
+          "progress_events": 0,
+          "stats": {
+            "candidates": 1024,
+            "geometry_rejected": 395,
+            "placement_pruned": 289,
+            "energy_evaluated": 340,
+            "energy_pruned": 231,
+            "balance_evaluated": 109
+          },
+          "prediction_changes": [],
+          "seconds": 3.913009291
+        },
+        {
+          "historical_label": "PT Serif Bold",
+          "sha256": "038ba7336bd7ea14f12ad155bed51a4345cac5153275d521dec3ba04021c526e",
+          "pairs": 32,
+          "progress_events": 0,
+          "stats": {
+            "candidates": 1024,
+            "geometry_rejected": 411,
+            "placement_pruned": 257,
+            "energy_evaluated": 356,
+            "energy_pruned": 239,
+            "balance_evaluated": 117
+          },
+          "prediction_changes": [],
+          "seconds": 4.23713025
+        },
+        {
+          "historical_label": "PT Serif Bold Italic",
+          "sha256": "f003788ba08981eb0988b3557a6f224a53dab49c20e283e8b74d5af3c466f8be",
+          "pairs": 32,
+          "progress_events": 0,
+          "stats": {
+            "candidates": 1024,
+            "geometry_rejected": 437,
+            "placement_pruned": 238,
+            "energy_evaluated": 349,
+            "energy_pruned": 245,
+            "balance_evaluated": 104
+          },
+          "prediction_changes": [],
+          "seconds": 4.034765667
+        },
+        {
+          "historical_label": "PT Mono",
+          "sha256": "ef0108f56bb43bdad012b0c8bc7f9e5d4b606485f9d531e108eecd07c6b8edf0",
+          "pairs": 32,
+          "progress_events": 0,
+          "stats": {
+            "candidates": 1024,
+            "geometry_rejected": 267,
+            "placement_pruned": 290,
+            "energy_evaluated": 467,
+            "energy_pruned": 301,
+            "balance_evaluated": 166
+          },
+          "prediction_changes": [],
+          "seconds": 4.667883500000002
+        },
+        {
+          "historical_label": "PT Mono Bold",
+          "sha256": "1f2ea409bd048410c3f611b942046d1a074fc3f9001e04378abe25b7f151134e",
+          "pairs": 32,
+          "progress_events": 0,
+          "stats": {
+            "candidates": 1024,
+            "geometry_rejected": 375,
+            "placement_pruned": 283,
+            "energy_evaluated": 366,
+            "energy_pruned": 261,
+            "balance_evaluated": 105
+          },
+          "prediction_changes": [],
+          "seconds": 3.625376749999999
+        },
+        {
+          "historical_label": "PT Sans Narrow",
+          "sha256": "4102edda03059163771869d258df54ac8563c408fa6e9ef75b2ddc85eabea6f4",
+          "pairs": 32,
+          "progress_events": 0,
+          "stats": {
+            "candidates": 1024,
+            "geometry_rejected": 345,
+            "placement_pruned": 395,
+            "energy_evaluated": 284,
+            "energy_pruned": 187,
+            "balance_evaluated": 97
+          },
+          "prediction_changes": [],
+          "seconds": 2.801476499999998
+        },
+        {
+          "historical_label": "PT Sans Narrow Bold",
+          "sha256": "e69d83bcf5bd647892b4e2b22f5098dabd55c989413513197722fc156fb9f00e",
+          "pairs": 32,
+          "progress_events": 0,
+          "stats": {
+            "candidates": 1024,
+            "geometry_rejected": 406,
+            "placement_pruned": 366,
+            "energy_evaluated": 252,
+            "energy_pruned": 177,
+            "balance_evaluated": 75
+          },
+          "prediction_changes": [],
+          "seconds": 2.517330833000001
+        },
+        {
+          "historical_label": "PT Sans Italic",
+          "sha256": "5a90fe2d0cd798700935240580bdcc12c0ffc9102c0c7163b3418e13bc21debd",
+          "pairs": 32,
+          "progress_events": 0,
+          "stats": {
+            "candidates": 1024,
+            "geometry_rejected": 302,
+            "placement_pruned": 385,
+            "energy_evaluated": 337,
+            "energy_pruned": 212,
+            "balance_evaluated": 125
+          },
+          "prediction_changes": [],
+          "seconds": 3.3839197910000003
+        },
+        {
+          "historical_label": "PT Sans Bold",
+          "sha256": "3128bd5ecf01816e59a23d54c57a7a6b14615b07db53ff277c77376010265b05",
+          "pairs": 32,
+          "progress_events": 0,
+          "stats": {
+            "candidates": 1024,
+            "geometry_rejected": 339,
+            "placement_pruned": 326,
+            "energy_evaluated": 359,
+            "energy_pruned": 248,
+            "balance_evaluated": 111
+          },
+          "prediction_changes": [],
+          "seconds": 3.456820499999999
+        },
+        {
+          "historical_label": "PT Sans Bold Italic",
+          "sha256": "81ac221cdd02bccfa679c74adb122478e9d092e65a722e31ca11469961483785",
+          "pairs": 32,
+          "progress_events": 0,
+          "stats": {
+            "candidates": 1024,
+            "geometry_rejected": 351,
+            "placement_pruned": 351,
+            "energy_evaluated": 322,
+            "energy_pruned": 223,
+            "balance_evaluated": 99
+          },
+          "prediction_changes": [],
+          "seconds": 3.2228065420000007
+        },
+        {
+          "historical_label": "PT Serif Caption",
+          "sha256": "d17d47f44e840eee017f839b27dff3c94c7afe7743eff308d4bd11f7018b69af",
+          "pairs": 32,
+          "progress_events": 0,
+          "stats": {
+            "candidates": 1024,
+            "geometry_rejected": 353,
+            "placement_pruned": 330,
+            "energy_evaluated": 341,
+            "energy_pruned": 213,
+            "balance_evaluated": 128
+          },
+          "prediction_changes": [],
+          "seconds": 3.8094456659999985
+        },
+        {
+          "historical_label": "PT Serif Caption Italic",
+          "sha256": "afe69233498676c418383b9defda8aace407eca0e86f4499d9ba4e9f494f9da5",
+          "pairs": 32,
+          "progress_events": 0,
+          "stats": {
+            "candidates": 1024,
+            "geometry_rejected": 377,
+            "placement_pruned": 296,
+            "energy_evaluated": 351,
+            "energy_pruned": 233,
+            "balance_evaluated": 118
+          },
+          "prediction_changes": [],
+          "seconds": 3.932561959000001
+        },
+        {
+          "historical_label": "Amiri (Latin subset)",
+          "sha256": "ab391c4147d054c48976e98322ad0eefe1427aa0e0502a12a4c75d80a70cfcd7",
+          "pairs": 16,
+          "progress_events": 0,
+          "stats": {
+            "candidates": 512,
+            "geometry_rejected": 123,
+            "placement_pruned": 208,
+            "energy_evaluated": 181,
+            "energy_pruned": 99,
+            "balance_evaluated": 82
+          },
+          "prediction_changes": [],
+          "seconds": 1.920856999999998
+        },
+        {
+          "historical_label": "Andika",
+          "sha256": "202b96b1f174a4a43baefe885b40dacacb81786755efd08ed4b7704e79c45515",
+          "pairs": 32,
+          "progress_events": 0,
+          "stats": {
+            "candidates": 1024,
+            "geometry_rejected": 244,
+            "placement_pruned": 360,
+            "energy_evaluated": 420,
+            "energy_pruned": 242,
+            "balance_evaluated": 178
+          },
+          "prediction_changes": [],
+          "seconds": 4.431589332999998
+        },
+        {
+          "historical_label": "Bitter",
+          "sha256": "e744d43da237516165d404fe7bd708b043ced2aec6610add7f9618985bac4989",
+          "pairs": 32,
+          "progress_events": 0,
+          "stats": {
+            "candidates": 1024,
+            "geometry_rejected": 351,
+            "placement_pruned": 439,
+            "energy_evaluated": 234,
+            "energy_pruned": 133,
+            "balance_evaluated": 101
+          },
+          "prediction_changes": [],
+          "seconds": 2.8884403329999984
+        },
+        {
+          "historical_label": "Cascadia Code",
+          "sha256": "9124742e56ad73f842f5eae14dc3f387fc49bc04853c245cfb23fc343467d1ef",
+          "pairs": 34,
+          "progress_events": 0,
+          "stats": {
+            "candidates": 1088,
+            "geometry_rejected": 278,
+            "placement_pruned": 360,
+            "energy_evaluated": 450,
+            "energy_pruned": 278,
+            "balance_evaluated": 172
+          },
+          "prediction_changes": [],
+          "seconds": 4.426948291999999
+        },
+        {
+          "historical_label": "Charis SIL",
+          "sha256": "346337374aa347d64ee015b26d441f1970d8631914e2f3941b00e1c4761e28c5",
+          "pairs": 32,
+          "progress_events": 0,
+          "stats": {
+            "candidates": 1024,
+            "geometry_rejected": 349,
+            "placement_pruned": 273,
+            "energy_evaluated": 402,
+            "energy_pruned": 269,
+            "balance_evaluated": 133
+          },
+          "prediction_changes": [],
+          "seconds": 3.9491247089999995
+        },
+        {
+          "historical_label": "Computer Modern Unicode",
+          "sha256": "5089693f81ed5b83435be7167bf2f93c2608ce92fb3a7e13f6be238a733c38f2",
+          "pairs": 34,
+          "progress_events": 0,
+          "stats": {
+            "candidates": 1088,
+            "geometry_rejected": 321,
+            "placement_pruned": 328,
+            "energy_evaluated": 439,
+            "energy_pruned": 264,
+            "balance_evaluated": 175
+          },
+          "prediction_changes": [],
+          "seconds": 4.653394166000002
+        },
+        {
+          "historical_label": "Cooper Hewitt",
+          "sha256": "f4c2f4ed259a3a6ed8b88350b43a1a65b4619a31e68fc2b4569b2faeb735a34f",
+          "pairs": 16,
+          "progress_events": 0,
+          "stats": {
+            "candidates": 512,
+            "geometry_rejected": 99,
+            "placement_pruned": 195,
+            "energy_evaluated": 218,
+            "energy_pruned": 135,
+            "balance_evaluated": 83
+          },
+          "prediction_changes": [],
+          "seconds": 2.1712503749999996
+        },
+        {
+          "historical_label": "Fira Mono",
+          "sha256": "2e00b0cf3106a3d792f35711b7722740b76c02ee7300ea8c60f940584b7a8ac9",
+          "pairs": 34,
+          "progress_events": 0,
+          "stats": {
+            "candidates": 1088,
+            "geometry_rejected": 236,
+            "placement_pruned": 375,
+            "energy_evaluated": 477,
+            "energy_pruned": 240,
+            "balance_evaluated": 237
+          },
+          "prediction_changes": [],
+          "seconds": 4.861017041999997
+        },
+        {
+          "historical_label": "Fira Sans",
+          "sha256": "c29556a2719bf613ef3d5e070e40d903a8965d9c081beca1375dc1e6e0f93c23",
+          "pairs": 34,
+          "progress_events": 0,
+          "stats": {
+            "candidates": 1088,
+            "geometry_rejected": 277,
+            "placement_pruned": 563,
+            "energy_evaluated": 248,
+            "energy_pruned": 131,
+            "balance_evaluated": 117
+          },
+          "prediction_changes": [],
+          "seconds": 2.878351791
+        },
+        {
+          "historical_label": "GFS Neohellenic",
+          "sha256": "14d54dd7f36fdd7140d3f6357c99a8ead988a808b298471e02ba2c0992aa110d",
+          "pairs": 18,
+          "progress_events": 0,
+          "stats": {
+            "candidates": 576,
+            "geometry_rejected": 127,
+            "placement_pruned": 173,
+            "energy_evaluated": 276,
+            "energy_pruned": 157,
+            "balance_evaluated": 119
+          },
+          "prediction_changes": [],
+          "seconds": 2.634461415999997
+        },
+        {
+          "historical_label": "Gentium Plus",
+          "sha256": "845e06bb4673a908a5f3b3b4ac9f38841750a07faa9aa45bfcb5796893346f0b",
+          "pairs": 34,
+          "progress_events": 0,
+          "stats": {
+            "candidates": 1088,
+            "geometry_rejected": 405,
+            "placement_pruned": 309,
+            "energy_evaluated": 374,
+            "energy_pruned": 245,
+            "balance_evaluated": 129
+          },
+          "prediction_changes": [],
+          "seconds": 3.626788042000001
+        },
+        {
+          "historical_label": "Inconsolata",
+          "sha256": "4b9dd4858c4eb31e010e2acc7fe58bd348db14d7d81145ebfd40592f26d81d99",
+          "pairs": 16,
+          "progress_events": 0,
+          "stats": {
+            "candidates": 512,
+            "geometry_rejected": 94,
+            "placement_pruned": 155,
+            "energy_evaluated": 263,
+            "energy_pruned": 148,
+            "balance_evaluated": 115
+          },
+          "prediction_changes": [],
+          "seconds": 2.399624583999998
+        },
+        {
+          "historical_label": "Inria Sans",
+          "sha256": "e213607deb9cf56875540839a1d97944b2bf9ba49f0a510ef368f1d87848d327",
+          "pairs": 16,
+          "progress_events": 0,
+          "stats": {
+            "candidates": 512,
+            "geometry_rejected": 93,
+            "placement_pruned": 303,
+            "energy_evaluated": 116,
+            "energy_pruned": 60,
+            "balance_evaluated": 56
+          },
+          "prediction_changes": [],
+          "seconds": 1.3735236670000006
+        },
+        {
+          "historical_label": "Inria Serif",
+          "sha256": "576ba277e3ea1bb7de43724d14c989de92e35eeae204210b0c2a9e7b10dc23fc",
+          "pairs": 16,
+          "progress_events": 0,
+          "stats": {
+            "candidates": 512,
+            "geometry_rejected": 113,
+            "placement_pruned": 257,
+            "energy_evaluated": 142,
+            "energy_pruned": 71,
+            "balance_evaluated": 71
+          },
+          "prediction_changes": [],
+          "seconds": 1.6201941250000012
+        },
+        {
+          "historical_label": "JetBrains Mono",
+          "sha256": "abb638819202906305beb7b2d9ac603e4c36b724b731c39dfbc9f222db57e5f4",
+          "pairs": 34,
+          "progress_events": 0,
+          "stats": {
+            "candidates": 1088,
+            "geometry_rejected": 214,
+            "placement_pruned": 389,
+            "energy_evaluated": 485,
+            "energy_pruned": 257,
+            "balance_evaluated": 228
+          },
+          "prediction_changes": [],
+          "seconds": 5.011784124999998
+        },
+        {
+          "historical_label": "Lato",
+          "sha256": "d636e4683231f931eda222d588e944d082bfd3bdba02f928bee461c0f185b251",
+          "pairs": 34,
+          "progress_events": 0,
+          "stats": {
+            "candidates": 1088,
+            "geometry_rejected": 291,
+            "placement_pruned": 362,
+            "energy_evaluated": 435,
+            "energy_pruned": 266,
+            "balance_evaluated": 169
+          },
+          "prediction_changes": [],
+          "seconds": 4.535722374999999
+        },
+        {
+          "historical_label": "Libertinus Sans",
+          "sha256": "2d261d21add710a08b2ffbd89072d7fd2f29a19582e872da4b8f8f6d622cd78b",
+          "pairs": 34,
+          "progress_events": 0,
+          "stats": {
+            "candidates": 1088,
+            "geometry_rejected": 269,
+            "placement_pruned": 457,
+            "energy_evaluated": 362,
+            "energy_pruned": 204,
+            "balance_evaluated": 158
+          },
+          "prediction_changes": [],
+          "seconds": 3.8717254170000004
+        },
+        {
+          "historical_label": "Libertinus Serif",
+          "sha256": "81ea17858245163742c9f5ddf19e9c54667ee5e026708556fb1bf5dce7f92fae",
+          "pairs": 34,
+          "progress_events": 0,
+          "stats": {
+            "candidates": 1088,
+            "geometry_rejected": 393,
+            "placement_pruned": 259,
+            "energy_evaluated": 436,
+            "energy_pruned": 282,
+            "balance_evaluated": 154
+          },
+          "prediction_changes": [],
+          "seconds": 4.296060167
+        },
+        {
+          "historical_label": "Merriweather",
+          "sha256": "ada9334a3fa3e359bbaed991b085fd997f627a1991a721cbf743e85903fc3ce2",
+          "pairs": 33,
+          "progress_events": 0,
+          "stats": {
+            "candidates": 1056,
+            "geometry_rejected": 404,
+            "placement_pruned": 361,
+            "energy_evaluated": 291,
+            "energy_pruned": 194,
+            "balance_evaluated": 97
+          },
+          "prediction_changes": [],
+          "seconds": 3.4258388749999966
+        },
+        {
+          "historical_label": "Noto Sans",
+          "sha256": "d89e743e9e5573cd997d352f73a7f1a95fa12a2003c9378a4e06e3718238268d",
+          "pairs": 34,
+          "progress_events": 0,
+          "stats": {
+            "candidates": 1088,
+            "geometry_rejected": 288,
+            "placement_pruned": 473,
+            "energy_evaluated": 327,
+            "energy_pruned": 184,
+            "balance_evaluated": 143
+          },
+          "prediction_changes": [],
+          "seconds": 3.7449618339999944
+        },
+        {
+          "historical_label": "Padauk (Latin subset)",
+          "sha256": "c89cf56e572abda9652d9e54203bd729b0c59541c4b569046b9b61acd0b532f3",
+          "pairs": 16,
+          "progress_events": 0,
+          "stats": {
+            "candidates": 512,
+            "geometry_rejected": 108,
+            "placement_pruned": 185,
+            "energy_evaluated": 219,
+            "energy_pruned": 134,
+            "balance_evaluated": 85
+          },
+          "prediction_changes": [],
+          "seconds": 2.1096186669999994
+        },
+        {
+          "historical_label": "STIX Two Text",
+          "sha256": "4f8315e7daf87b918cb6531052712af93a91acce867238fa7619c7e10d844eba",
+          "pairs": 34,
+          "progress_events": 0,
+          "stats": {
+            "candidates": 1088,
+            "geometry_rejected": 410,
+            "placement_pruned": 397,
+            "energy_evaluated": 281,
+            "energy_pruned": 171,
+            "balance_evaluated": 110
+          },
+          "prediction_changes": [],
+          "seconds": 3.240783333000003
+        },
+        {
+          "historical_label": "Source Sans Pro Bold",
+          "sha256": "daccddbe3dd60fe10f6e8a785eda187925da6b611141024dffa43626998dfc7c",
+          "pairs": 34,
+          "progress_events": 0,
+          "stats": {
+            "candidates": 1088,
+            "geometry_rejected": 366,
+            "placement_pruned": 426,
+            "energy_evaluated": 296,
+            "energy_pruned": 200,
+            "balance_evaluated": 96
+          },
+          "prediction_changes": [],
+          "seconds": 3.056970458000002
+        },
+        {
+          "historical_label": "Source Sans Pro Italic",
+          "sha256": "d38e0d70cd4f4aa072457c5ae647b987f10c3cea34bff581ee358a7c2a526053",
+          "pairs": 34,
+          "progress_events": 0,
+          "stats": {
+            "candidates": 1088,
+            "geometry_rejected": 332,
+            "placement_pruned": 465,
+            "energy_evaluated": 291,
+            "energy_pruned": 164,
+            "balance_evaluated": 127
+          },
+          "prediction_changes": [],
+          "seconds": 3.0165035420000024
+        },
+        {
+          "historical_label": "Source Sans Pro",
+          "sha256": "7134d229b15cdd0827376d8a24f6f531f616eb1b3fecd16e1cf8a86d0bf6bc51",
+          "pairs": 34,
+          "progress_events": 0,
+          "stats": {
+            "candidates": 1088,
+            "geometry_rejected": 309,
+            "placement_pruned": 465,
+            "energy_evaluated": 314,
+            "energy_pruned": 179,
+            "balance_evaluated": 135
+          },
+          "prediction_changes": [],
+          "seconds": 2.9755479589999965
+        },
+        {
+          "historical_label": "Source Serif Pro",
+          "sha256": "199c8adc83479480d9aa5d942afe8f52085af4e6c2093819b190807702fbcfe2",
+          "pairs": 34,
+          "progress_events": 0,
+          "stats": {
+            "candidates": 1088,
+            "geometry_rejected": 362,
+            "placement_pruned": 457,
+            "energy_evaluated": 269,
+            "energy_pruned": 158,
+            "balance_evaluated": 111
+          },
+          "prediction_changes": [],
+          "seconds": 2.7750085839999983
+        }
+      ]
+    },
+    "after": {
+      "seconds": 19.330004958000004,
+      "pairs": 1399,
+      "prediction_changes": 0,
+      "per_font": [
+        {
+          "historical_label": "PT Sans",
+          "sha256": "9cc831490532009bae2b3ce0d39c62adfc889060beb421593bfd9d2396d0f10a",
+          "pairs": 32,
+          "progress_events": 0,
+          "stats": {
+            "candidates": 1024,
+            "geometry_rejected": 271,
+            "placement_pruned": 395,
+            "energy_evaluated": 358,
+            "energy_pruned": 214,
+            "balance_evaluated": 144
+          },
+          "prediction_changes": [],
+          "seconds": 1.8109548329999998
+        },
+        {
+          "historical_label": "Inter Regular",
+          "sha256": "3e5f90a0138b38de4cf4d779ad78391974ea1df776b9164842bdcbb60ce383c5",
+          "pairs": 34,
+          "progress_events": 0,
+          "stats": {
+            "candidates": 1088,
+            "geometry_rejected": 252,
+            "placement_pruned": 388,
+            "energy_evaluated": 448,
+            "energy_pruned": 250,
+            "balance_evaluated": 198
+          },
+          "prediction_changes": [],
+          "seconds": 2.220071375
+        },
+        {
+          "historical_label": "Noto Serif Regular",
+          "sha256": "c8f669ceb2c9c60ccf55198b305e08a997ffca79a38cc7eeb551e643cbe66505",
+          "pairs": 34,
+          "progress_events": 0,
+          "stats": {
+            "candidates": 1088,
+            "geometry_rejected": 374,
+            "placement_pruned": 420,
+            "energy_evaluated": 294,
+            "energy_pruned": 171,
+            "balance_evaluated": 123
+          },
+          "prediction_changes": [],
+          "seconds": 1.850595042
+        },
+        {
+          "historical_label": "IBM Plex Sans",
+          "sha256": "8685116dfbcfa639621631c4af0ad62e52ddeb9979acbec0007ccef2e4801a27",
+          "pairs": 34,
+          "progress_events": 0,
+          "stats": {
+            "candidates": 1088,
+            "geometry_rejected": 264,
+            "placement_pruned": 425,
+            "energy_evaluated": 399,
+            "energy_pruned": 227,
+            "balance_evaluated": 172
+          },
+          "prediction_changes": [],
+          "seconds": 2.0286937500000004
+        },
+        {
+          "historical_label": "Spectral Regular",
+          "sha256": "b120405174f38a4d52cceed72dcde32d72678f47920490674e8ee4e434875d40",
+          "pairs": 32,
+          "progress_events": 0,
+          "stats": {
+            "candidates": 1024,
+            "geometry_rejected": 291,
+            "placement_pruned": 466,
+            "energy_evaluated": 267,
+            "energy_pruned": 134,
+            "balance_evaluated": 133
+          },
+          "prediction_changes": [],
+          "seconds": 1.5829944999999999
+        },
+        {
+          "historical_label": "PT Sans Caption",
+          "sha256": "91d763dd9e8284938be814b76919b0bd97510ec342434e7ec7a56f9fc58b36c4",
+          "pairs": 32,
+          "progress_events": 0,
+          "stats": {
+            "candidates": 1024,
+            "geometry_rejected": 251,
+            "placement_pruned": 360,
+            "energy_evaluated": 413,
+            "energy_pruned": 246,
+            "balance_evaluated": 167
+          },
+          "prediction_changes": [],
+          "seconds": 1.9476206249999994
+        },
+        {
+          "historical_label": "PT Sans Caption Bold",
+          "sha256": "f49309c204cc6282831b545d68fb8c58c5e9889e93dd2fc45fc5fbdde1648bd5",
+          "pairs": 32,
+          "progress_events": 0,
+          "stats": {
+            "candidates": 1024,
+            "geometry_rejected": 319,
+            "placement_pruned": 300,
+            "energy_evaluated": 405,
+            "energy_pruned": 278,
+            "balance_evaluated": 127
+          },
+          "prediction_changes": [],
+          "seconds": 1.7666000419999999
+        },
+        {
+          "historical_label": "PT Serif",
+          "sha256": "a4951fade06ff8f09b7673aa81ffb65a8cd409e24d3289a6dc670bc4dda2557a",
+          "pairs": 32,
+          "progress_events": 0,
+          "stats": {
+            "candidates": 1024,
+            "geometry_rejected": 375,
+            "placement_pruned": 283,
+            "energy_evaluated": 366,
+            "energy_pruned": 233,
+            "balance_evaluated": 133
+          },
+          "prediction_changes": [],
+          "seconds": 1.9321794579999998
+        },
+        {
+          "historical_label": "PT Serif Italic",
+          "sha256": "f57e95ff9dc85691a3b2e193f2028db36f6663939a46c0fc4f286d618b80b7ce",
+          "pairs": 32,
+          "progress_events": 0,
+          "stats": {
+            "candidates": 1024,
+            "geometry_rejected": 395,
+            "placement_pruned": 289,
+            "energy_evaluated": 340,
+            "energy_pruned": 231,
+            "balance_evaluated": 109
+          },
+          "prediction_changes": [],
+          "seconds": 1.994493167
+        },
+        {
+          "historical_label": "PT Serif Bold",
+          "sha256": "038ba7336bd7ea14f12ad155bed51a4345cac5153275d521dec3ba04021c526e",
+          "pairs": 32,
+          "progress_events": 0,
+          "stats": {
+            "candidates": 1024,
+            "geometry_rejected": 411,
+            "placement_pruned": 257,
+            "energy_evaluated": 356,
+            "energy_pruned": 239,
+            "balance_evaluated": 117
+          },
+          "prediction_changes": [],
+          "seconds": 1.9171635
+        },
+        {
+          "historical_label": "PT Serif Bold Italic",
+          "sha256": "f003788ba08981eb0988b3557a6f224a53dab49c20e283e8b74d5af3c466f8be",
+          "pairs": 32,
+          "progress_events": 0,
+          "stats": {
+            "candidates": 1024,
+            "geometry_rejected": 437,
+            "placement_pruned": 238,
+            "energy_evaluated": 349,
+            "energy_pruned": 245,
+            "balance_evaluated": 104
+          },
+          "prediction_changes": [],
+          "seconds": 1.8781669579999996
+        },
+        {
+          "historical_label": "PT Mono",
+          "sha256": "ef0108f56bb43bdad012b0c8bc7f9e5d4b606485f9d531e108eecd07c6b8edf0",
+          "pairs": 32,
+          "progress_events": 0,
+          "stats": {
+            "candidates": 1024,
+            "geometry_rejected": 267,
+            "placement_pruned": 290,
+            "energy_evaluated": 467,
+            "energy_pruned": 301,
+            "balance_evaluated": 166
+          },
+          "prediction_changes": [],
+          "seconds": 1.9574544999999999
+        },
+        {
+          "historical_label": "PT Mono Bold",
+          "sha256": "1f2ea409bd048410c3f611b942046d1a074fc3f9001e04378abe25b7f151134e",
+          "pairs": 32,
+          "progress_events": 0,
+          "stats": {
+            "candidates": 1024,
+            "geometry_rejected": 375,
+            "placement_pruned": 283,
+            "energy_evaluated": 366,
+            "energy_pruned": 261,
+            "balance_evaluated": 105
+          },
+          "prediction_changes": [],
+          "seconds": 1.3977323340000005
+        },
+        {
+          "historical_label": "PT Sans Narrow",
+          "sha256": "4102edda03059163771869d258df54ac8563c408fa6e9ef75b2ddc85eabea6f4",
+          "pairs": 32,
+          "progress_events": 0,
+          "stats": {
+            "candidates": 1024,
+            "geometry_rejected": 345,
+            "placement_pruned": 395,
+            "energy_evaluated": 284,
+            "energy_pruned": 187,
+            "balance_evaluated": 97
+          },
+          "prediction_changes": [],
+          "seconds": 1.3498005420000005
+        },
+        {
+          "historical_label": "PT Sans Narrow Bold",
+          "sha256": "e69d83bcf5bd647892b4e2b22f5098dabd55c989413513197722fc156fb9f00e",
+          "pairs": 32,
+          "progress_events": 0,
+          "stats": {
+            "candidates": 1024,
+            "geometry_rejected": 406,
+            "placement_pruned": 366,
+            "energy_evaluated": 252,
+            "energy_pruned": 177,
+            "balance_evaluated": 75
+          },
+          "prediction_changes": [],
+          "seconds": 1.2237315420000003
+        },
+        {
+          "historical_label": "PT Sans Italic",
+          "sha256": "5a90fe2d0cd798700935240580bdcc12c0ffc9102c0c7163b3418e13bc21debd",
+          "pairs": 32,
+          "progress_events": 0,
+          "stats": {
+            "candidates": 1024,
+            "geometry_rejected": 302,
+            "placement_pruned": 385,
+            "energy_evaluated": 337,
+            "energy_pruned": 212,
+            "balance_evaluated": 125
+          },
+          "prediction_changes": [],
+          "seconds": 1.6025290409999995
+        },
+        {
+          "historical_label": "PT Sans Bold",
+          "sha256": "3128bd5ecf01816e59a23d54c57a7a6b14615b07db53ff277c77376010265b05",
+          "pairs": 32,
+          "progress_events": 0,
+          "stats": {
+            "candidates": 1024,
+            "geometry_rejected": 339,
+            "placement_pruned": 326,
+            "energy_evaluated": 359,
+            "energy_pruned": 248,
+            "balance_evaluated": 111
+          },
+          "prediction_changes": [],
+          "seconds": 1.6819587499999997
+        },
+        {
+          "historical_label": "PT Sans Bold Italic",
+          "sha256": "81ac221cdd02bccfa679c74adb122478e9d092e65a722e31ca11469961483785",
+          "pairs": 32,
+          "progress_events": 0,
+          "stats": {
+            "candidates": 1024,
+            "geometry_rejected": 351,
+            "placement_pruned": 351,
+            "energy_evaluated": 322,
+            "energy_pruned": 223,
+            "balance_evaluated": 99
+          },
+          "prediction_changes": [],
+          "seconds": 1.628547750000001
+        },
+        {
+          "historical_label": "PT Serif Caption",
+          "sha256": "d17d47f44e840eee017f839b27dff3c94c7afe7743eff308d4bd11f7018b69af",
+          "pairs": 32,
+          "progress_events": 0,
+          "stats": {
+            "candidates": 1024,
+            "geometry_rejected": 353,
+            "placement_pruned": 330,
+            "energy_evaluated": 341,
+            "energy_pruned": 213,
+            "balance_evaluated": 128
+          },
+          "prediction_changes": [],
+          "seconds": 1.7819655829999999
+        },
+        {
+          "historical_label": "PT Serif Caption Italic",
+          "sha256": "afe69233498676c418383b9defda8aace407eca0e86f4499d9ba4e9f494f9da5",
+          "pairs": 32,
+          "progress_events": 0,
+          "stats": {
+            "candidates": 1024,
+            "geometry_rejected": 377,
+            "placement_pruned": 296,
+            "energy_evaluated": 351,
+            "energy_pruned": 233,
+            "balance_evaluated": 118
+          },
+          "prediction_changes": [],
+          "seconds": 1.7586320840000003
+        },
+        {
+          "historical_label": "Amiri (Latin subset)",
+          "sha256": "ab391c4147d054c48976e98322ad0eefe1427aa0e0502a12a4c75d80a70cfcd7",
+          "pairs": 16,
+          "progress_events": 0,
+          "stats": {
+            "candidates": 512,
+            "geometry_rejected": 123,
+            "placement_pruned": 208,
+            "energy_evaluated": 181,
+            "energy_pruned": 99,
+            "balance_evaluated": 82
+          },
+          "prediction_changes": [],
+          "seconds": 0.9143016670000002
+        },
+        {
+          "historical_label": "Andika",
+          "sha256": "202b96b1f174a4a43baefe885b40dacacb81786755efd08ed4b7704e79c45515",
+          "pairs": 32,
+          "progress_events": 0,
+          "stats": {
+            "candidates": 1024,
+            "geometry_rejected": 244,
+            "placement_pruned": 360,
+            "energy_evaluated": 420,
+            "energy_pruned": 242,
+            "balance_evaluated": 178
+          },
+          "prediction_changes": [],
+          "seconds": 1.8667257500000005
+        },
+        {
+          "historical_label": "Bitter",
+          "sha256": "e744d43da237516165d404fe7bd708b043ced2aec6610add7f9618985bac4989",
+          "pairs": 32,
+          "progress_events": 0,
+          "stats": {
+            "candidates": 1024,
+            "geometry_rejected": 351,
+            "placement_pruned": 439,
+            "energy_evaluated": 234,
+            "energy_pruned": 133,
+            "balance_evaluated": 101
+          },
+          "prediction_changes": [],
+          "seconds": 1.383153708
+        },
+        {
+          "historical_label": "Cascadia Code",
+          "sha256": "9124742e56ad73f842f5eae14dc3f387fc49bc04853c245cfb23fc343467d1ef",
+          "pairs": 34,
+          "progress_events": 0,
+          "stats": {
+            "candidates": 1088,
+            "geometry_rejected": 278,
+            "placement_pruned": 360,
+            "energy_evaluated": 450,
+            "energy_pruned": 278,
+            "balance_evaluated": 172
+          },
+          "prediction_changes": [],
+          "seconds": 1.7647800409999999
+        },
+        {
+          "historical_label": "Charis SIL",
+          "sha256": "346337374aa347d64ee015b26d441f1970d8631914e2f3941b00e1c4761e28c5",
+          "pairs": 32,
+          "progress_events": 0,
+          "stats": {
+            "candidates": 1024,
+            "geometry_rejected": 349,
+            "placement_pruned": 273,
+            "energy_evaluated": 402,
+            "energy_pruned": 269,
+            "balance_evaluated": 133
+          },
+          "prediction_changes": [],
+          "seconds": 1.5963580840000002
+        },
+        {
+          "historical_label": "Computer Modern Unicode",
+          "sha256": "5089693f81ed5b83435be7167bf2f93c2608ce92fb3a7e13f6be238a733c38f2",
+          "pairs": 34,
+          "progress_events": 0,
+          "stats": {
+            "candidates": 1088,
+            "geometry_rejected": 321,
+            "placement_pruned": 328,
+            "energy_evaluated": 439,
+            "energy_pruned": 264,
+            "balance_evaluated": 175
+          },
+          "prediction_changes": [],
+          "seconds": 1.8880859159999996
+        },
+        {
+          "historical_label": "Cooper Hewitt",
+          "sha256": "f4c2f4ed259a3a6ed8b88350b43a1a65b4619a31e68fc2b4569b2faeb735a34f",
+          "pairs": 16,
+          "progress_events": 0,
+          "stats": {
+            "candidates": 512,
+            "geometry_rejected": 99,
+            "placement_pruned": 195,
+            "energy_evaluated": 218,
+            "energy_pruned": 135,
+            "balance_evaluated": 83
+          },
+          "prediction_changes": [],
+          "seconds": 0.89453475
+        },
+        {
+          "historical_label": "Fira Mono",
+          "sha256": "2e00b0cf3106a3d792f35711b7722740b76c02ee7300ea8c60f940584b7a8ac9",
+          "pairs": 34,
+          "progress_events": 0,
+          "stats": {
+            "candidates": 1088,
+            "geometry_rejected": 236,
+            "placement_pruned": 375,
+            "energy_evaluated": 477,
+            "energy_pruned": 240,
+            "balance_evaluated": 237
+          },
+          "prediction_changes": [],
+          "seconds": 2.0268542499999995
+        },
+        {
+          "historical_label": "Fira Sans",
+          "sha256": "c29556a2719bf613ef3d5e070e40d903a8965d9c081beca1375dc1e6e0f93c23",
+          "pairs": 34,
+          "progress_events": 0,
+          "stats": {
+            "candidates": 1088,
+            "geometry_rejected": 277,
+            "placement_pruned": 563,
+            "energy_evaluated": 248,
+            "energy_pruned": 131,
+            "balance_evaluated": 117
+          },
+          "prediction_changes": [],
+          "seconds": 1.4390120419999999
+        },
+        {
+          "historical_label": "GFS Neohellenic",
+          "sha256": "14d54dd7f36fdd7140d3f6357c99a8ead988a808b298471e02ba2c0992aa110d",
+          "pairs": 18,
+          "progress_events": 0,
+          "stats": {
+            "candidates": 576,
+            "geometry_rejected": 127,
+            "placement_pruned": 173,
+            "energy_evaluated": 276,
+            "energy_pruned": 157,
+            "balance_evaluated": 119
+          },
+          "prediction_changes": [],
+          "seconds": 1.0694262499999994
+        },
+        {
+          "historical_label": "Gentium Plus",
+          "sha256": "845e06bb4673a908a5f3b3b4ac9f38841750a07faa9aa45bfcb5796893346f0b",
+          "pairs": 34,
+          "progress_events": 0,
+          "stats": {
+            "candidates": 1088,
+            "geometry_rejected": 405,
+            "placement_pruned": 309,
+            "energy_evaluated": 374,
+            "energy_pruned": 245,
+            "balance_evaluated": 129
+          },
+          "prediction_changes": [],
+          "seconds": 1.609345874999999
+        },
+        {
+          "historical_label": "Inconsolata",
+          "sha256": "4b9dd4858c4eb31e010e2acc7fe58bd348db14d7d81145ebfd40592f26d81d99",
+          "pairs": 16,
+          "progress_events": 0,
+          "stats": {
+            "candidates": 512,
+            "geometry_rejected": 94,
+            "placement_pruned": 155,
+            "energy_evaluated": 263,
+            "energy_pruned": 148,
+            "balance_evaluated": 115
+          },
+          "prediction_changes": [],
+          "seconds": 1.0005549169999988
+        },
+        {
+          "historical_label": "Inria Sans",
+          "sha256": "e213607deb9cf56875540839a1d97944b2bf9ba49f0a510ef368f1d87848d327",
+          "pairs": 16,
+          "progress_events": 0,
+          "stats": {
+            "candidates": 512,
+            "geometry_rejected": 93,
+            "placement_pruned": 303,
+            "energy_evaluated": 116,
+            "energy_pruned": 60,
+            "balance_evaluated": 56
+          },
+          "prediction_changes": [],
+          "seconds": 0.7129786659999997
+        },
+        {
+          "historical_label": "Inria Serif",
+          "sha256": "576ba277e3ea1bb7de43724d14c989de92e35eeae204210b0c2a9e7b10dc23fc",
+          "pairs": 16,
+          "progress_events": 0,
+          "stats": {
+            "candidates": 512,
+            "geometry_rejected": 113,
+            "placement_pruned": 257,
+            "energy_evaluated": 142,
+            "energy_pruned": 71,
+            "balance_evaluated": 71
+          },
+          "prediction_changes": [],
+          "seconds": 0.7914502080000005
+        },
+        {
+          "historical_label": "JetBrains Mono",
+          "sha256": "abb638819202906305beb7b2d9ac603e4c36b724b731c39dfbc9f222db57e5f4",
+          "pairs": 34,
+          "progress_events": 0,
+          "stats": {
+            "candidates": 1088,
+            "geometry_rejected": 214,
+            "placement_pruned": 389,
+            "energy_evaluated": 485,
+            "energy_pruned": 257,
+            "balance_evaluated": 228
+          },
+          "prediction_changes": [],
+          "seconds": 2.0710373329999996
+        },
+        {
+          "historical_label": "Lato",
+          "sha256": "d636e4683231f931eda222d588e944d082bfd3bdba02f928bee461c0f185b251",
+          "pairs": 34,
+          "progress_events": 0,
+          "stats": {
+            "candidates": 1088,
+            "geometry_rejected": 291,
+            "placement_pruned": 362,
+            "energy_evaluated": 435,
+            "energy_pruned": 266,
+            "balance_evaluated": 169
+          },
+          "prediction_changes": [],
+          "seconds": 1.900374082999999
+        },
+        {
+          "historical_label": "Libertinus Sans",
+          "sha256": "2d261d21add710a08b2ffbd89072d7fd2f29a19582e872da4b8f8f6d622cd78b",
+          "pairs": 34,
+          "progress_events": 0,
+          "stats": {
+            "candidates": 1088,
+            "geometry_rejected": 269,
+            "placement_pruned": 457,
+            "energy_evaluated": 362,
+            "energy_pruned": 204,
+            "balance_evaluated": 158
+          },
+          "prediction_changes": [],
+          "seconds": 1.6829898750000005
+        },
+        {
+          "historical_label": "Libertinus Serif",
+          "sha256": "81ea17858245163742c9f5ddf19e9c54667ee5e026708556fb1bf5dce7f92fae",
+          "pairs": 34,
+          "progress_events": 0,
+          "stats": {
+            "candidates": 1088,
+            "geometry_rejected": 393,
+            "placement_pruned": 259,
+            "energy_evaluated": 436,
+            "energy_pruned": 282,
+            "balance_evaluated": 154
+          },
+          "prediction_changes": [],
+          "seconds": 1.734331749999999
+        },
+        {
+          "historical_label": "Merriweather",
+          "sha256": "ada9334a3fa3e359bbaed991b085fd997f627a1991a721cbf743e85903fc3ce2",
+          "pairs": 33,
+          "progress_events": 0,
+          "stats": {
+            "candidates": 1056,
+            "geometry_rejected": 404,
+            "placement_pruned": 361,
+            "energy_evaluated": 291,
+            "energy_pruned": 194,
+            "balance_evaluated": 97
+          },
+          "prediction_changes": [],
+          "seconds": 1.5527294999999999
+        },
+        {
+          "historical_label": "Noto Sans",
+          "sha256": "d89e743e9e5573cd997d352f73a7f1a95fa12a2003c9378a4e06e3718238268d",
+          "pairs": 34,
+          "progress_events": 0,
+          "stats": {
+            "candidates": 1088,
+            "geometry_rejected": 288,
+            "placement_pruned": 473,
+            "energy_evaluated": 327,
+            "energy_pruned": 184,
+            "balance_evaluated": 143
+          },
+          "prediction_changes": [],
+          "seconds": 1.7404732500000009
+        },
+        {
+          "historical_label": "Padauk (Latin subset)",
+          "sha256": "c89cf56e572abda9652d9e54203bd729b0c59541c4b569046b9b61acd0b532f3",
+          "pairs": 16,
+          "progress_events": 0,
+          "stats": {
+            "candidates": 512,
+            "geometry_rejected": 108,
+            "placement_pruned": 185,
+            "energy_evaluated": 219,
+            "energy_pruned": 134,
+            "balance_evaluated": 85
+          },
+          "prediction_changes": [],
+          "seconds": 0.9126915830000009
+        },
+        {
+          "historical_label": "STIX Two Text",
+          "sha256": "4f8315e7daf87b918cb6531052712af93a91acce867238fa7619c7e10d844eba",
+          "pairs": 34,
+          "progress_events": 0,
+          "stats": {
+            "candidates": 1088,
+            "geometry_rejected": 410,
+            "placement_pruned": 397,
+            "energy_evaluated": 281,
+            "energy_pruned": 171,
+            "balance_evaluated": 110
+          },
+          "prediction_changes": [],
+          "seconds": 1.5289928330000002
+        },
+        {
+          "historical_label": "Source Sans Pro Bold",
+          "sha256": "daccddbe3dd60fe10f6e8a785eda187925da6b611141024dffa43626998dfc7c",
+          "pairs": 34,
+          "progress_events": 0,
+          "stats": {
+            "candidates": 1088,
+            "geometry_rejected": 366,
+            "placement_pruned": 426,
+            "energy_evaluated": 296,
+            "energy_pruned": 200,
+            "balance_evaluated": 96
+          },
+          "prediction_changes": [],
+          "seconds": 1.4287054159999997
+        },
+        {
+          "historical_label": "Source Sans Pro Italic",
+          "sha256": "d38e0d70cd4f4aa072457c5ae647b987f10c3cea34bff581ee358a7c2a526053",
+          "pairs": 34,
+          "progress_events": 0,
+          "stats": {
+            "candidates": 1088,
+            "geometry_rejected": 332,
+            "placement_pruned": 465,
+            "energy_evaluated": 291,
+            "energy_pruned": 164,
+            "balance_evaluated": 127
+          },
+          "prediction_changes": [],
+          "seconds": 1.582275458999998
+        },
+        {
+          "historical_label": "Source Sans Pro",
+          "sha256": "7134d229b15cdd0827376d8a24f6f531f616eb1b3fecd16e1cf8a86d0bf6bc51",
+          "pairs": 34,
+          "progress_events": 0,
+          "stats": {
+            "candidates": 1088,
+            "geometry_rejected": 309,
+            "placement_pruned": 465,
+            "energy_evaluated": 314,
+            "energy_pruned": 179,
+            "balance_evaluated": 135
+          },
+          "prediction_changes": [],
+          "seconds": 1.5160737500000003
+        },
+        {
+          "historical_label": "Source Serif Pro",
+          "sha256": "199c8adc83479480d9aa5d942afe8f52085af4e6c2093819b190807702fbcfe2",
+          "pairs": 34,
+          "progress_events": 0,
+          "stats": {
+            "candidates": 1088,
+            "geometry_rejected": 362,
+            "placement_pruned": 457,
+            "energy_evaluated": 269,
+            "energy_pruned": 158,
+            "balance_evaluated": 111
+          },
+          "prediction_changes": [],
+          "seconds": 1.4824455419999971
+        }
+      ]
+    }
+  },
+  "speedup": 2.2603061455458935
+}

@@ -10,8 +10,8 @@ from GlyphsApp import Glyphs
 from AppKit import NSPoint
 from PyObjCTools import AppHelper
 import vanilla
-from glyphs_scripts.OptiKern_preview import ResearchWindow,ROOT,CONTROLLER_KEY
-from optikern.scope import PREFIX,select_names,ScopedOutput,kerning_copy
+from glyphs_scripts.OptiKern_preview import ResearchWindow,ROOT,CONTROLLER_KEY,prepare_job
+from optikern.scope import PREFIX,select_names,ScopedOutput,kerning_copy,preview_report
 from optikern.font_policy import fixed_pitch_reason
 from optikern.settings import RASTER_SIZE as SIZE
 from optikern.proofing import SAMPLES
@@ -109,11 +109,18 @@ def prepare_scope(controller):
     return data,font,master_id
 
 
+def prepare_text(controller):
+    controller.snapshot=fingerprint(controller.source,controller.target.id)
+    result=yield from prepare_job(controller.source,controller.target,controller.strength,False,
+        controller.w.proof.get(),allowed_names=lambda f,m:inventory_policy(inventory(f,m))[0])
+    return result
+
+
 class ScopeWindow(ResearchWindow):
     worker_module='experiments.scope_worker'
     worker_timeout=86400
     worker_process_group=True
-    interface_version=8
+    interface_version=9
 
     def __init__(self,source):
         self.source=source;self.target=source.selectedFontMaster;self.job=None;self.closed=False
@@ -121,10 +128,12 @@ class ScopeWindow(ResearchWindow):
         self.strength=35;self.snapshot=None;self.preview_snapshot=None;self.applied=False
         self.multi_master=len(source.masters)>1
         self.offset=32 if self.multi_master else 0
-        self.idle_height=218+self.offset
+        self.idle_height=294+self.offset
         self.w=vanilla.FloatingWindow((380,self.idle_height),'OptiKern')
         self.w.font=vanilla.TextBox((12,10,-12,20),str(source.familyName))
-        self.w.scopeLabel=vanilla.TextBox((12,32,-12,16),'Whole font · kerning from zero',sizeStyle='small')
+        self.w.mode=vanilla.PopUpButton((12,30,-12,25),['Test text','Whole font'],callback=self.mode_changed)
+        self.w.mode.set(0)
+        self.w.proof=vanilla.TextEditor((12,62,-12,64),'AVATAR WAVE To Ta Va.\nСъешь ещё этих мягких булок, да выпей чаю.',callback=self.text_changed)
         self.w.masterLabel=vanilla.TextBox((12,60,58,18),'Master',sizeStyle='small')
         self.w.target=vanilla.PopUpButton((76,54,-12,25),[str(m.name) for m in source.masters],callback=self.switch)
         self.w.target.set(next(i for i,m in enumerate(source.masters) if m.id==self.target.id))
@@ -142,7 +151,7 @@ class ScopeWindow(ResearchWindow):
         self.w.compare=vanilla.SegmentedButton((12,140+y,-12,21),
             [dict(title='No kerning',width=178),dict(title='Model',width=178)],sizeStyle='regular',callback=self.compare)
         self.w.compare.set(1);self.w.compare.enable(False)
-        self.w.status=vanilla.TextBox((12,176+y,-12,34),'Ready to calculate the whole font.',sizeStyle='small')
+        self.w.status=vanilla.TextBox((12,176+y,-12,34),'Enter text and Calculate.',sizeStyle='small')
         self.w.progress=vanilla.ProgressBar((12,220+y,-52,12),minValue=0,maxValue=100)
         self.w.progressValue=vanilla.TextBox((-45,216+y,34,18),'0%',sizeStyle='small')
         self.w.activity=vanilla.ProgressBar((12,241+y,16,16),isIndeterminate=True,progressStyle='spinning')
@@ -151,7 +160,40 @@ class ScopeWindow(ResearchWindow):
         self.w.results=vanilla.TextEditor((0,0,1,1),'',readOnly=True)
         self.w.results.show(False)
         for name in ('progress','progressValue','activity','detail','elapsed'):getattr(self.w,name).show(False)
-        self.w.bind('close',self.close);self.w.open()
+        self.w.bind('close',self.close);self.layout();self.w.open()
+
+    def text_mode(self):return self.w.mode.get()==0
+
+    def layout(self):
+        extra=76 if self.text_mode() else 0
+        self.offset=(32 if self.multi_master else 0)+extra
+        self.idle_height=218+self.offset
+        self.w.proof.show(self.text_mode())
+        self.w.masterLabel.setPosSize((12,60+extra,58,18))
+        self.w.target.setPosSize((76,54+extra,-12,25))
+        y=self.offset
+        width=-12 if self.text_mode() else 170
+        for name in ('calculate','cancel'):getattr(self.w,name).setPosSize((12,62+y,width,28))
+        self.w.apply.setPosSize((-182,62+y,170,28));self.w.apply.show(not self.text_mode())
+        for name,pos in {'strengthLabel':(12,108+y,66,20),'slider':(78,102+y,-70,25),
+                         'amount':(-62,104+y,38,22),'percent':(-21,108+y,12,18),
+                         'compare':(12,140+y,-12,21),'status':(12,176+y,-12,34),
+                         'progress':(12,220+y,-52,12),'progressValue':(-45,216+y,34,18),
+                         'activity':(12,241+y,16,16),'detail':(34,240+y,-84,30),
+                         'elapsed':(-78,240+y,66,18)}.items():getattr(self.w,name).setPosSize(pos)
+        self.w.setPosSize((*self.w.getPosSize()[:3],self.idle_height))
+
+    def mode_changed(self,sender=None):
+        self.stop_job();self.layout();self.reset_results('Enter text and Calculate.' if self.text_mode() else 'Calculate the whole font.')
+
+    def text_changed(self,sender=None):
+        self.stop_job();self.reset_results('Text changed. Press Calculate.')
+
+    def show_progress(self,job,event=None):
+        super().show_progress(job,event)
+        if self.closed or self.job is not job:return
+        value=float(self.w.progress._nsObject.doubleValue())
+        if 0<value<10:self.w.progressValue.set('%.1f%%'%value)
 
     def valid_target(self):
         return self.source_open() and any(m.id==self.target.id for m in self.source.masters)
@@ -160,7 +202,7 @@ class ScopeWindow(ResearchWindow):
         super().set_status(message)
         if not self.closed:self.w.status._nsObject.setToolTip_(message)
 
-    def reset_results(self,message='Calculate kerning for the whole font.'):
+    def reset_results(self,message='Ready. Press Calculate.'):
         self.cached_data=None;self.cached_report=None;self.output=None;self.applied=False
         self.w.apply.enable(False);self.w.compare.enable(False)
         self.compact()
@@ -172,8 +214,10 @@ class ScopeWindow(ResearchWindow):
 
     def calculate(self,sender=None):
         if not self.valid_target():self.set_status('Source master is closed. Reopen OptiKern.');return
-        self.stop_job();self.reset_results('Preparing scope…')
-        job={'process':None,'steps':prepare_scope(self),'started':time.monotonic()}
+        self.stop_job();self.reset_results('Preparing text…' if self.text_mode() else 'Preparing font…')
+        self.worker_module='experiments.glyphs_worker' if self.text_mode() else 'experiments.scope_worker'
+        self.worker_timeout=300 if self.text_mode() else 86400
+        job={'process':None,'steps':prepare_text(self) if self.text_mode() else prepare_scope(self),'started':time.monotonic()}
         self.job=job;self.busy();AppHelper.callLater(.02,self.prepare_step,job)
 
     def compact(self):
@@ -203,6 +247,8 @@ class ScopeWindow(ResearchWindow):
         self.strength=value;self.w.slider.set(value);self.w.amount.set('%g'%value)
         self.stop_job()
         if self.cached_data is None:self.compact();self.set_status('Strength set. Press Calculate.');return
+        self.worker_module='experiments.glyphs_worker' if self.text_mode() else 'experiments.scope_worker'
+        self.worker_timeout=300 if self.text_mode() else 86400
         data={**self.cached_data,'strength':value,'rescale_report':self.cached_report}
         job={'process':None,'steps':None,'started':time.monotonic(),'rescale':True}
         self.job=job;self.busy()
@@ -218,7 +264,7 @@ class ScopeWindow(ResearchWindow):
         if self.cached_report is None:self.reset_results('Calculation cancelled.');return
         self.strength=self.cached_report['strength']
         self.w.slider.set(self.strength);self.w.amount.set('%g'%self.strength)
-        self.w.compare.enable(True);self.w.apply.enable(not self.applied)
+        self.w.compare.enable(True);self.w.apply.enable(not self.applied and not self.text_mode())
         self.set_status('Cancelled. Previous result retained.')
 
     def poll(self,job):
@@ -239,17 +285,17 @@ class ScopeWindow(ResearchWindow):
             if not job.get('rescale'):self.test_tab=None
             self.cached_data={k:v for k,v in job['data'].items() if k!='rescale_report'}
             self.cached_report=report;self.applied=False
-            self.output=ScopedOutput(self.output_font,job['master_id'],report)
+            display=preview_report(report)
+            self.output=ScopedOutput(self.output_font,job['master_id'],display)
             self.w.progress.set(100);self.w.progressValue.set('100%')
-            self.w.compare.enable(True);self.w.compare.set(1);self.w.apply.enable(True)
+            self.w.compare.enable(True);self.w.compare.set(1);self.w.apply.enable(not self.text_mode())
             rejected=sum(bool(r.get('force_zero') or r.get('error') or r.get('boundary') or not r.get('scaled_raster_check')) for r in report['pairs'])
-            self.w.results.set('%d glyphs · %d × %d classes\n%d class pairs · %d held at zero for review\nClasses: %s · representative estimates; full-outline clearance guard'%(
-                len(report['classes']['glyphs']),len(report['classes']['right']),len(report['classes']['left']),
-                len(report['pairs']),rejected,PREFIX))
+            self.w.results.set('%d calculated pairs · %d held for review'%(len(report['pairs']),rejected))
             folder=Path.home()/'Library'/'Application Support'/'OptiKern'/'reports';folder.mkdir(parents=True,exist_ok=True)
             (folder/('scope-'+uuid.uuid4().hex+'.json')).write_text(json.dumps(report,ensure_ascii=False,allow_nan=False))
             self.compare()
-            self.set_status('%d glyphs · %d × %d classes · %d held for review'% (len(report['classes']['glyphs']),len(report['classes']['right']),len(report['classes']['left']),rejected))
+            if self.text_mode():self.set_status('%d unique pairs · preview only'%len(report['pairs']))
+            else:self.set_status('%d glyphs · %d used classes · %d held for review'% (len(report['classes']['glyphs']),len(self.output.used_classes),rejected))
             self.compact()
         except Exception as exc:self.compact();self.set_status(str(exc)[:180]);self.w.results.set(str(exc))
         finally:self.stop_job()
@@ -257,7 +303,7 @@ class ScopeWindow(ResearchWindow):
     def compare(self,sender=None):
         if self.cached_report is None:return
         if self.output:self.output.restore()
-        report=self.cached_report
+        report=preview_report(self.cached_report)
         if self.w.compare.get()==0:
             report={**report,'pairs':[]}
         self.output=ScopedOutput(self.output_font,self.target.id,report);self.output.apply()
@@ -266,7 +312,7 @@ class ScopeWindow(ResearchWindow):
         if self.test_tab is None or not any(t==self.test_tab for t in self.output_font.tabs):
             selected=set(report['classes']['glyphs'])
             chars={row['char'] for row in inventory(self.output_font) if row['name'] in selected and row['char']}
-            text=''.join(c for c in SAMPLES[0][1] if c in chars or c.isspace()).strip()
+            text=self.cached_report.get('proof_text') or ''.join(c for c in SAMPLES[0][1] if c in chars or c.isspace()).strip()
             if not text:text=''.join('/'+n for n in report['classes']['glyphs'])
             self.test_tab=self.output_font.newTab(text)
         self.test_tab.masterIndex=next(i for i,m in enumerate(self.output_font.masters) if m.id==self.target.id)
@@ -275,6 +321,8 @@ class ScopeWindow(ResearchWindow):
 
     def apply_source(self,sender=None):
         if self.cached_report is None or self.job:return
+        if self.text_mode() or 'classes' not in self.cached_report:
+            self.set_status('Test text is preview only. Use Whole font before Apply.');return
         if not self.valid_target():self.set_status('Source master is no longer available.');return
         if fingerprint(self.source,self.target.id)!=self.snapshot:
             self.set_status('Source changed. Calculate again before Apply.');return
@@ -297,7 +345,7 @@ def main():
     if source is None:raise RuntimeError('Open a source font first')
     old=getattr(builtins,CONTROLLER_KEY,None)
     if old is not None and not old.closed:
-        if source in (old.source,getattr(old,'output_font',None)) and getattr(old,'interface_version',0)==8:
+        if source in (old.source,getattr(old,'output_font',None)) and getattr(old,'interface_version',0)==9:
             old.w.getNSWindow().makeKeyAndOrderFront_(None);return
         old.w.close()
     controller=ScopeWindow(source);setattr(builtins,CONTROLLER_KEY,controller)

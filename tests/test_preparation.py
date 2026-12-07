@@ -67,6 +67,11 @@ def load_definitions(source):
 
 
 class PreparationTests(unittest.TestCase):
+    def test_text_trial_filters_ineligible_pairs_before_rasterization(self):
+        source=Font();namespace,_=load_definitions(source)
+        steps=namespace['prepare_job'](source,source.masters[0],35,False,'AV VA',allowed_names=lambda f,m:['A'])
+        with self.assertRaisesRegex(RuntimeError,'No usable pair outlines'):list(steps)
+
     def test_proof_text_overrides_selection_and_deduplicates_pairs(self):
         source=Font();namespace,_=load_definitions(source)
         text='AVAVA AV'

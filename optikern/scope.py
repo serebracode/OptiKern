@@ -89,6 +89,15 @@ def kerning_copy(font):
     return {str(m):{str(a):{str(b):float(v) for b,v in bs.items()} for a,bs in rows.items()} for m,rows in font.kerning.items()}
 
 
+def preview_report(report):
+    """Use glyph exceptions for a text trial, without creating any classes."""
+    if 'classes' in report:return report
+    names=sorted({n for row in report['pairs'] for n in row['names']})
+    return {**report,'whole_font':True,'test_only':True,
+            'classes':{'glyphs':names,'left':{},'right':{}},
+            'pairs':[{**row,'class_keys':row['names'],'exception':True} for row in report['pairs']]}
+
+
 class ScopedOutput:
     """Split/clone inherited groups, replace scope×scope, preserve other cells."""
     def __init__(self,font,master_id,report):
@@ -98,6 +107,22 @@ class ScopedOutput:
         self.groups={g.name:(g.leftKerningGroup,g.rightKerningGroup) for g in font.glyphs}
         self.assignments={}
         self.aliases={}
+        whole=report.get('whole_font',False)
+        rtl=getattr(font,'kerningRTL',None) or {}
+        if whole and any(bs for rows in rtl.values() for bs in rows.values()):
+            raise ValueError('This LTR class writer does not replace fonts with existing RTL kerning')
+        active=set()
+        for row in report['pairs']:
+            if row.get('exception') or row.get('force_zero') or row.get('error') or row.get('boundary') or not row.get('scaled_raster_check'):continue
+            if float(row['value']):active.update(row['class_keys'])
+        if whole:
+            other_keys=set()
+            for master,rows in self.before.items():
+                if master==master_id:continue
+                for a,bs in rows.items():other_keys.add(a);other_keys.update(bs)
+            for name,(left,right) in self.groups.items():
+                self.assignments[name]=[left if left and '@MMK_R_'+left in other_keys else None,
+                                        right if right and '@MMK_L_'+right in other_keys else None]
         existing={'left':{},'right':{}}
         for g in font.glyphs:
             for side,index in (('left',0),('right',1)):
@@ -105,6 +130,7 @@ class ScopedOutput:
                 if group:existing[side].setdefault(group,set()).add(g.name)
         for side,index,tag in (('left',0,'@MMK_R_'),('right',1,'@MMK_L_')):
             for group,data in self.plan[side].items():
+                if whole and tag+group not in active:continue
                 members=set(data['members'])
                 if group in existing[side] and existing[side][group]-members:
                     raise ValueError('Class name conflicts with glyphs outside this scope')
@@ -142,6 +168,27 @@ class ScopedOutput:
             if not math.isfinite(value):raise ValueError('Invalid class value')
             if value or row.get('exception'):rows.setdefault(a,{})[b]=value
             self.applied+=1
+        if whole:
+            final={name:self.assignments.get(name,list(groups)) for name,groups in self.groups.items()}
+            live={'@MMK_R_'+v[0] for v in final.values() if v[0]}|{'@MMK_L_'+v[1] for v in final.values() if v[1]}
+            for master,table in self.after.items():
+                for a in list(table):
+                    if a.startswith('@MMK_') and a not in live:del table[a];continue
+                    table[a]={b:v for b,v in table[a].items() if not b.startswith('@MMK_') or b in live}
+                    if not table[a]:del table[a]
+            # Zero exceptions are necessary only when they cancel an inherited value.
+            by_id={str(g.id):g.name for g in font.glyphs}
+            current=self.after[master_id]
+            for a in list(current):
+                for b,value in list(current[a].items()):
+                    if value or a not in by_id or b not in by_id:continue
+                    ga,gb=final[by_id[a]],final[by_id[b]]
+                    ka='@MMK_L_'+ga[1] if ga[1] else None
+                    kb='@MMK_R_'+gb[0] if gb[0] else None
+                    inherited=(current.get(a,{}).get(kb,0) or current.get(ka,{}).get(b,0) or current.get(ka,{}).get(kb,0))
+                    if not inherited:del current[a][b]
+                if not current[a]:del current[a]
+        self.used_classes={key for table in self.after.values() for a,bs in table.items() for key in (a,*bs) if key.startswith('@MMK_')}
 
     def apply(self):
         disable=getattr(self.font,'disableUpdateInterface',None)
