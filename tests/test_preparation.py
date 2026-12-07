@@ -56,6 +56,19 @@ def load_definitions(source):
 
 
 class PreparationTests(unittest.TestCase):
+    def test_preview_enables_native_kerning_without_a_kern_feature(self):
+        source=Font();namespace,_=load_definitions(source)
+        controller=namespace['ResearchWindow'].__new__(namespace['ResearchWindow'])
+        enabled=[];redrawn=[]
+        view=NS(setDoKerning_=enabled.append)
+        tab=NS(graphicView=lambda:view,redraw=lambda:redrawn.append(True))
+        source.tabs=[tab]
+        controller.output=NS(master_id='master')
+        controller.output_font=source;controller.test_tab=tab
+        self.assertIs(controller.show_test_font(),source)
+        self.assertEqual(enabled,[True]);self.assertEqual(tab.masterIndex,0)
+        self.assertEqual(redrawn,[True])
+
     def test_yields_during_rasterization_and_uses_frozen_geometry(self):
         source=Font();namespace,_=load_definitions(source)
         steps=namespace['prepare_job'](source,source.masters[0],35,False)

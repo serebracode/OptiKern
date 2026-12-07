@@ -152,7 +152,7 @@ CONTROLLER_KEY='_optikern_research_window_v2'
 
 class ResearchWindow:
     def __init__(self, source):
-        self.interface_version=3
+        self.interface_version=4
         self.source=source
         self.targets=[]
         self.target=None
@@ -460,7 +460,8 @@ class ResearchWindow:
             text='\n'.join('/'+left+'/'+right for left,right,_ in self.output.rows)
             self.test_tab=font.newTab(text)
         self.test_tab.masterIndex=next(i for i,m in enumerate(font.masters) if m.id==self.output.master_id)
-        if "kern" not in self.test_tab.features: self.test_tab.features.append("kern")
+        # Native kerning is an Edit view setting, not a font feature entry.
+        self.test_tab.graphicView().setDoKerning_(True)
         self.test_tab.redraw()
         return font
 
@@ -515,7 +516,7 @@ def main():
     if source is None:raise RuntimeError('Open a font first')
     old=getattr(builtins,CONTROLLER_KEY,None)
     if old is not None and not old.closed:
-        if old.source==source and getattr(old,'interface_version',0)==3:
+        if old.source==source and getattr(old,'interface_version',0)==4:
             old.w.getNSWindow().makeKeyAndOrderFront_(None)
             return
         old.w.close()
