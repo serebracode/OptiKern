@@ -6,5 +6,5 @@ DEFAULT_STRENGTH = 35
 MOVEMENT_WEIGHT = 2.0
 
 # Bounded correction for sustained facing-envelope corridors; see white-space-rhythm.md.
-WHITE_SPACE_WEIGHT = 2.0
-MODEL_REVISION = "directional-field-rhythm-v2"
+WHITE_SPACE_WEIGHT = 0.0
+MODEL_REVISION = "directional-field-baseline-v3"

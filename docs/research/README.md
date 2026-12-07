@@ -1,0 +1,119 @@
+# Research register — OptiKern
+
+Updated 2026-12-07. Research is recorded here before a candidate becomes the
+production default. A positive result, failed experiment, untested hypothesis
+and implementation decision are different evidence classes. Full copyrighted
+papers are not vendored: record primary links and our own analysis instead.
+
+## Sources and their actual scope
+
+| ID | Primary source | Read / established here | Consequence for OptiKern |
+|---|---|---|---|
+| R01 | [Arnheim, Art and Visual Perception, UC Press](https://www.ucpress.edu/books/art-and-visual-perception-second-edition/epub-pdf) | Publisher record; the complete book has not been critically reread in this audit | Conceptual motivation; no claim that our numerical energy or coefficients are Arnheim's formula |
+| R02 | [Hersch, Betrisey, Bur, Gurtler, 1995, Perceptually Tuned Generation of Grayscale Fonts](https://lspwww.epfl.ch/publications/typography/ptgogf_95.pdf) | Character-spacing section, printed pp. 85–88; PDF pp. 8–11, especially transformations on PDF p. 9 | Investigate transformed visible space; test an explicit interpretation rather than just citing the paper |
+| R03 | [Nakatsuru, Uchida, 2024, Learning to Kern, v2](https://arxiv.org/html/2402.14313v2) | Sections 1–3, 5–6, published arXiv text | Compare whole-shape and side features; separate font-wide consistency from independent pair estimation |
+| R04 | [Willis, Quantifying the assessment of letter spacing, ATypI 2020](https://atypi.org/presentation/quantifying-the-assessment-of-letter-spacing/) | Presentation abstract, not a fully inspected experimental dataset | Design native assessment specimens; does not supply a tested kerning formula |
+
+R02 transforms visible exterior space, limits cavity contributions, and uses
+reference intervals. Our 45-degree envelope and depth operators are research
+interpretations, not a complete reproduction of that rasterization system.
+
+R03 learns existing font spacing; its set-wise results and whole-image feature
+comparison motivate shared font context. They do not prove that copying author
+spacing is perceptually optimal, or that a hand-built pair loss is set-wise.
+
+Existing implementation-policy research is indexed in
+[kerning eligibility](../kerning-eligibility.md): Glyphs groups/diacritics,
+component inheritance, Kern On fixed-width policies, OpenType kern/dist/vkrn,
+and FontForge lookups. These are engineering sources, not perception studies.
+The [panel notes](../compact-glyphs-panel.md) separately document native UI.
+
+## Mathematical audit
+
+The full-contour field model remains in `optikern/directional_field.py` and its
+numerically equivalent optimized kernel in `optikern/scope_model.py`.
+For scale s let m_s(x,y) be interaction density. Its current scalar is
+
+`E = mean_s(sum(m_s) / sum(sqrt(m_s)))`.
+
+This is self-normalized interaction intensity. It is not white-space area,
+outline distance, visual energy established by physics, or a validated human
+response. Equal E does not imply equal spacing rhythm. Vertical statistics
+reduce each interaction to three bands; the objective does not compare the
+full spatial map. Its local balance penalty is an engineering choice.
+
+The shared HH/nn target leaves only one kind of reference per case. Research
+on different straight/curved border combinations makes a single universal
+reference a substantive untested assumption. Existing metrics also encode
+style intent; changing the loss cannot identify that intent automatically.
+
+The user-observed AVA/ATA mismatch is therefore a counterexample to sufficiency
+of the scalar objective. It does not by itself establish the cause, a correct
+AV value, or a universal correction for diagonal glyphs. No tested descriptor
+uses glyph names to switch AV on or AT off.
+
+## Experiment decisions
+
+| ID | Candidate | Evidence | Decision |
+|---|---|---|---|
+| E01 | Conditional harmonic-width correction, 75% coverage, IQR gate, local shift bound | [Original report](../white-space-rhythm.md), 46 fonts / 1399 observations | Disabled by default: thresholds are not derived from cited research; high-Strength author error regresses |
+| E02 | Visible side space: 45-degree envelope plus global-extremum depth cap | [Raw](perceived-space-global46.json), [family evaluation](perceived-space-global46-evaluation.json) | Rejected: deteriorates pooled comparisons; global cap also conflates diagonal openness with concavities |
+| E03 | Visible side space: preserve diagonal slope, cap concavities against a concave majorant | [Raw](perceived-space-hull46.json), [family evaluation](perceived-space-hull46-evaluation.json) | Rejected: better interpretation than E02, but all 20 held-out family folds choose zero additional weight |
+
+Each geometric candidate was measured on the entire hash-pinned 46-font corpus,
+using 1399 supported observations. The main proportional non-control comparison
+has 1075 observations. Monospaced fonts and Latin-only subsets remain diagnostic
+and do not override eligibility rules. No test corpus binaries or user outlines
+were added here. The private Charot diagnostic is not training truth.
+
+For weight .25 (the smallest nonzero tested weight), pooled author MAE per
+1000 em is:
+
+| Candidate | 35% | 89% | 100% |
+|---|---:|---:|---:|
+| Original fields, no corridor correction | 17.94 | 20.23 | 22.14 |
+| E01, previously installed weight 2 | 17.46 | 21.52 | 24.14 |
+| E02 | 20.34 | 21.68 | 22.81 |
+| E03 | 18.21 | 22.48 | 25.21 |
+
+All tested nonzero E02/E03 weights worsen pooled MAE at all three strengths.
+The family-balanced held-out procedure selects the weight on other families
+using mean error across 35/89/100. E02's selected held-out error is 21.82 versus
+20.58 baseline; E03 chooses weight zero in every fold, retaining 20.58.
+Per-font results include regressions. None of these comparisons independently
+measures perceived rhythm. Movement weight 2 was already tuned on this corpus:
+these are conditional ablations, not independent validation of the whole model.
+
+## Reproduction
+
+```sh
+OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -m experiments.perceived_space_benchmark --font-dir /path/to/corpus46 --geometry global --output global.json --workers 4
+OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -m experiments.perceived_space_benchmark --font-dir /path/to/corpus46 --geometry hull --output hull.json --workers 4
+.venv/bin/python -m experiments.evaluate_perceived_space global.json --output global-evaluation.json
+.venv/bin/python -m experiments.evaluate_perceived_space hull.json --output hull-evaluation.json
+```
+
+The candidate score is the original field objective plus
+`lambda * min(coverage, reference_coverage) * ((S(dx)-Sref)/max(abs(Sref),1/h))^2`.
+Here S is transformed mean gap divided by band height h; horizontal translation
+adds dx/h exactly. Depth is .15h; the tested weights are 0, .25, 1, 4, 16.
+These are declared hypotheses, not coefficients given by the publications.
+Every candidate uses the full registered search grid and original collision
+checks. Exhaustive scoring is used; these reports do not claim a new staged
+search implementation or a full-font class-matrix validation.
+
+## Outstanding work, not claimed as completed
+
+1. Explicit multi-reference calibration: HH/HO/OH/OO and nn/no/on/oo, with
+   user-confirmed zero intervals and separate mixed-case treatment. Do not
+   silently assume every pair is correct at zero in every font.
+2. A font-wide consistency objective, anchored by those references, retaining
+   full-shape evidence. Shared anchors alone are not set-wise optimization.
+3. Native blinded comparison in words, triplets and paragraphs, across sizes,
+   styles and scripts, with recorded user decisions and independent test fonts.
+4. Joint evaluation of Strength and regularization: the historical choice of
+   movement weight at 35% does not validate its use at 89–100%.
+
+The current work improves evidence, reproducibility and default behavior by
+removing an unsupported conditional correction. It does not resolve AVA/ATA
+or establish a universally best perceptual kerning model.

@@ -1,5 +1,9 @@
 # Bounded white-space rhythm correction
 
+Historical experiment E01: disabled by default after mathematical audit.
+See [research register](research/README.md). Explicit weight 2 still reproduces
+the experiment; the current production default is weight zero.
+
 Revision `directional-field-rhythm-v2` retains the full directional contour
 fields. It adds a local correction for a sustained, approximately uniform
 white corridor. It does not recognize glyph names, read existing kerning,

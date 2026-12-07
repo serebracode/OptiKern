@@ -132,7 +132,7 @@ def solve_scope(data,progress=None,workers=None):
     for side in ('left','right'):
         for group in plan[side].values():group.pop('envelope',None)
     return {'classes':plan,'pairs':rows,'member_results':cache,'whole_font':True,'upm':data['upm'],'size':data['size'],'strength':data['strength'],
-            'target':data['target'],'skipped':data.get('skipped',[]),'model':'class-representative-rhythm-v2','kernel_revision':MODEL_REVISION,'white_space_weight':WHITE_SPACE_WEIGHT,
+            'target':data['target'],'skipped':data.get('skipped',[]),'model':'class-representative-v3','kernel_revision':MODEL_REVISION,'white_space_weight':WHITE_SPACE_WEIGHT,
             'limits':['Class values are representative estimates, not proven full-field equivalences.',
                       'Full outlines guard all members; unsafe inherited values trigger individual fits or explicit zero exceptions.',
                       'LTR unshaped glyphs only; visual quality requires review.']}

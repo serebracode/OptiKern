@@ -46,10 +46,10 @@ switch is currently showing the zero baseline.
 [Compact panel](docs/compact-glyphs-panel.md) ·
 [Diacritics and eligibility policy](docs/kerning-eligibility.md)
 
-The current test build adds a bounded white-space rhythm correction for sustained
-corridors, shared by both modes. It improves the frozen author comparison at
-35% but regresses at 89-100%; native review remains necessary.
-[Formula, research and full results](docs/white-space-rhythm.md).
+The default kernel now disables the conditional corridor correction (weight 0).
+It remains reproducible as a research ablation. Two further visible-space
+variants were tested on all 46 samples and rejected for deployment.
+[Research register, mathematics and decisions](docs/research/README.md).
 
 ## Calculation and limits
 
