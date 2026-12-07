@@ -6,13 +6,14 @@ appearance rather than painting a custom light or dark interface. Glyphs can
 keep its editing canvas light while the application chrome follows system dark
 appearance, so the panel does not infer a theme from the canvas color.
 
-A one-master font has a 380 × 218 point idle panel. The master selector is shown
-only for multi-master files, adding one 32-point row. There is no scope selector,
-fragment field, proof-text editor, refresh button or permanently empty results
-pane. The actions are Calculate and Apply, Strength, and No kerning/Model.
-Cancel temporarily replaces Calculate. Calculation expands the panel by 62
-points for progress, phase and elapsed time, then collapses it after completion.
-The report stays on disk for debugging; the panel shows a short outcome.
+Whole font uses a 380 x 218 point idle panel. Test text is the default mode,
+adding a 76-point text-entry area and calculating only unique adjacent pairs
+from that sample. Apply is hidden and blocked in Test text; the preview uses
+direct glyph pairs without classes. Whole font retains Calculate and Apply.
+The master selector appears only for multi-master files, adding 32 points.
+Cancel replaces Calculate while busy. Progress appears only during calculation,
+adding 62 points, then collapses. Small percentages display a decimal place.
+There is no permanently empty results pane. Reports remain on disk.
 
 The floating level keeps controls available while the user types in native Edit
 View. It is not a permanent palette or an always-on-top window across other

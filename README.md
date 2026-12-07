@@ -18,11 +18,14 @@ the checkout. Run the installer again to update it.
 
 1. Open a source font and launch OptiKern. A multi-master font shows a master
    selector; a single-master font omits that row.
-2. Click **Calculate**. The entire eligible exported glyph inventory is scanned,
+2. For a quick trial, use **Test text**, enter a paragraph and click **Calculate**.
+   Only unique adjacent pairs in that text are calculated; Apply is unavailable.
+   Change the panel text and recalculate to test other pairs.
+   Choose **Whole font** for a complete result. Its eligible exported inventory is scanned,
    including letters, proportional figures, punctuation, symbols, unencoded
-   alternates and ligatures. There are no fragment or script selectors.
+   alternates and ligatures.
 3. The tool builds independently prefixed left/right classes (`OK_` temporarily)
-   and computes their combinations from zero. A separate test font opens when
+   and computes their combinations from zero. Only used classes are assigned. A separate test font opens when
    the result is ready. Type arbitrary text from that inventory in native Edit
    View; calculation is not limited to a previously entered sample.
 4. Change **Strength** and compare **No kerning / Model**. The floating panel
@@ -83,3 +86,8 @@ OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -m unittest discover -
 [Setup](setup.md) · [Model](docs/directional-field-equilibrium.md) ·
 [Class design](docs/kerning-workflow-and-classes.md) ·
 [Native validation](docs/native-glyphs-validation.md)
+
+The finite-support field intersection and deferred orientation products reduced
+the same four-process 46-font run from 43.69 to 19.33 seconds (2.26x), with zero
+changes in 1,399 recorded optima. This timing is not a full Charot calculation:
+[paired benchmark](docs/benchmarks/scope-roi-benchmark.json).
