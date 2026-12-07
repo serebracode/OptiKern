@@ -1,0 +1,32 @@
+{
+  "case": "Charot manual AVA/ATA diagnostic",
+  "observed_date": "2026-12-07",
+  "source": "Read-only inspection of the open Charot OptiKern Test document; original Charot has no records for these four pairs. No font mutation or save.",
+  "units": "Font units, UPM 1000 in the previously observed calculation",
+  "manual_pairs": {
+    "AV": -100,
+    "VA": -80,
+    "AT": -110,
+    "TA": -120
+  },
+  "historical_model_89_percent": {
+    "AV": -77.88,
+    "VA": -66.75,
+    "AT": -133.5,
+    "TA": -155.75
+  },
+  "historical_model_provenance": "Previously inspected live baseline report at Strength 89; not a new inference run. Its controller is no longer present at this inspection. Values predate integer-output quantization.",
+  "manual_minus_historical": {
+    "AV": -22.12,
+    "VA": -13.25,
+    "AT": 23.5,
+    "TA": 35.75
+  },
+  "interpretation": "User closes AV/VA and opens AT/TA relative to the historical model. A common positive scalar on the same negative raw corrections cannot produce all four preferences.",
+  "limits": [
+    "One user preference in one style; not a universal rule or an independent held-out score.",
+    "No glyph-name rules should be inferred.",
+    "Current metrics read equal between preview and original for A,V,T; complete outline equivalence was not audited.",
+    "No private file paths, outlines or glyph identifiers stored."
+  ]
+}

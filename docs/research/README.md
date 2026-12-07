@@ -125,3 +125,19 @@ with exact halves away from zero. Collision/clearance validation uses that
 rounded value. Raster metrics and raw optima are unchanged. The tables above
 compare unquantized blended predictions, as did their recorded baselines;
 they are not a fresh benchmark of applied integer values.
+
+## D01 — user-adjusted Charot diagnostic, 2026-12-07
+
+[Recorded values and provenance](charot-manual-ava-ata.json). Read-only live
+inspection found AV=-100, VA=-80, AT=-110, TA=-120 in the test document.
+The original document has no records for those four pairs. Compared with the
+previously inspected baseline report at 89%, the user closes AV/VA by about
+22/13 units and opens AT/TA by about 24/36 units. These are opposite correction
+directions: a common positive Strength multiplier cannot recover the example.
+This replaces the incomplete diagnosis that only AV/VA needed tightening.
+
+This observation is a single-style expert preference, not a training truth for
+all fonts. It is an explicit diagnostic to test new hypotheses. No private
+outlines or source paths are stored, and the historical model values are not
+mislabelled as a fresh inference run. Raw and integer-output values are kept
+distinct in the record. The test document was neither changed nor saved.
