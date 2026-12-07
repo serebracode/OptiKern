@@ -4,7 +4,7 @@ A testable optical-kerning tool for Glyphs 3. The experimental model treats cont
 
 ## Install
 
-Clone this repository to a permanent local folder. Run `scripts/install-glyphs.command` (Terminal or double-click). It creates a local Python environment, installs research dependencies and adds the OptiKern launcher to Glyphs 3's Scripts menu. Install **Vanilla** through Glyphs Plugin Manager. Reload the Scripts menu or restart Glyphs. Python 3 and network access are required for installation. Keep the repository in that folder after installing.
+Run `scripts/install-glyphs.command` (Terminal or double-click). It copies the tool into `~/Library/Application Support/OptiKern/app`, creates its Python environment, installs research dependencies and adds the OptiKern launcher to Glyphs 3's Script menu. Install **Vanilla** through Glyphs Plugin Manager. Hold Option and choose **Script → Reload Scripts**. Python 3 and network access are required for installation. The installed tool runs independently of the source checkout. Run the installer again to update it.
 
 ## Test in Glyphs
 
@@ -19,7 +19,7 @@ Only successful, raster-safe results away from search limits can be previewed. T
 
 This release is a **pair-testing instrument**, not a production whole-font autokerner. It supports static-instance geometry and source masters, numeric/JSON diagnostics, cancellation and native before/after preview on copies. The main engine currently targets unshaped LTR pair tests; joining scripts and complex shaping require separate policies. Group planning is implemented separately and is not yet connected to automatic font-wide kerning or class writes. No guessed group results are exported as verified values.
 
-The frozen 46-sample regression improves average author-kerning error with a measured movement penalty (default 2.0); see [full report](docs/benchmarks/corpus46-report.md). Some families still worsen, and perceptual quality remains experimental. Fixed-pitch fonts preserve advances and are excluded from optical changes. Local Python tests do not replace testing inside Glyphs: native window callbacks, interpolation, copied documents and visual kerning refresh still need on-device validation. This revision was not launched inside Glyphs.
+The frozen 46-sample regression improves average author-kerning error with a measured movement penalty (default 2.0); see [full report](docs/benchmarks/corpus46-report.md). Some families still worsen, and perceptual quality remains experimental. Fixed-pitch fonts preserve advances and are excluded from optical changes. Native Glyphs 3.5 validation covers eight PT Sans/PT Serif styles, with master and static-instance paths, progress, model preview and exact restore: [native checks](docs/native-glyphs-validation.md). This does not establish perceptual quality or multi-master interpolation compatibility for every source font. [Russian testing instructions](docs/testing-ru.md).
 
 The pair solver uses [exact staged search](docs/staged-search.md): geometry, interaction lower bounds, then local balance only for candidates that can still win. It preserves the original discrete search grid and saves no solver stages.
 

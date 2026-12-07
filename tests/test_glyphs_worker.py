@@ -12,6 +12,12 @@ def item(names,gap=11):
 
 
 class WorkerTests(unittest.TestCase):
+    def test_preparation_diagnostics_reach_the_report(self):
+        skipped=[{'names':['missing','V'],'reason':'Glyph missing from this font'}]
+        report=solve({'size':80,'upm':1000,'references':{'cap':item(['H','H'],8)},
+                      'pairs':[item(['A','V'])],'skipped':skipped})
+        self.assertEqual(report['skipped'],skipped)
+
     def test_staged_report_and_zero_strength_preserve_baseline(self):
         pair=item(['left','right']);pair['baseline']=-25
         report=solve({'size':80,'upm':1000,'strength':0,

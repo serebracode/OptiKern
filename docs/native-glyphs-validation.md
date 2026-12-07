@@ -19,7 +19,24 @@ now enables native Edit view kerning with
 `tab.graphicView().setDoKerning_(True)`. Its enabled state was read back in
 Glyphs; model and restore were repeated successfully without the feature warning.
 
-This checks the master workflow on one native font. It does not establish
-visual quality across the corpus or validate instance interpolation. The
-existing 46-font numerical results remain separate evidence; the solver did
-not change in this fix.
+## Eight-style native check
+
+The same day, PT Sans and PT Serif Regular, Bold, Italic and Bold Italic were
+each tested through both the master and static-instance paths: 16 runs.
+All completed at 100%, with 10–12 eligible default pairs per run. In every
+run, Model changed only the test copy, native kerning was enabled, Original
+restored the copy's full kerning representation, and source kerning remained
+unchanged. No font files were saved; all documents opened specifically by the
+batch were closed. Preexisting documents' kerning also remained unchanged.
+See [native results](benchmarks/native-glyphs-eight-styles.json).
+
+The installer now places an independent copy and worker environment in
+`~/Library/Application Support/OptiKern/app`. The installed launcher was run
+inside Glyphs, completed the 12-pair PT Sans calculation and passed model/restore
+again. Missing preparation pairs are now retained in JSON and the visible
+report rather than appearing only in the Macro Panel.
+
+The eight compiled fonts each import as a single master. Their static-instance
+tests exercise the interpolation API but do not validate blending distinct
+source masters. These checks do not establish perceptual quality. The existing
+46-font numerical results remain separate evidence; the solver did not change.

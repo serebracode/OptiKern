@@ -56,6 +56,16 @@ def load_definitions(source):
 
 
 class PreparationTests(unittest.TestCase):
+    def test_missing_pairs_are_retained_as_reportable_diagnostics(self):
+        source=Font();namespace,_=load_definitions(source)
+        namespace['CUSTOM_PAIRS']=[('A','V'),('missing','V')]
+        steps=namespace['prepare_job'](source,source.masters[0],35,False)
+        while True:
+            try:next(steps)
+            except StopIteration as done:data,_,_=done.value;break
+        self.assertEqual(len(data['pairs']),1)
+        self.assertEqual(data['skipped'],[{'names':['missing','V'],'reason':'Glyph missing from this font'}])
+
     def test_preview_enables_native_kerning_without_a_kern_feature(self):
         source=Font();namespace,_=load_definitions(source)
         controller=namespace['ResearchWindow'].__new__(namespace['ResearchWindow'])

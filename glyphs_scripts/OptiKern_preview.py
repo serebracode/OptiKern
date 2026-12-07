@@ -118,17 +118,18 @@ def prepare_job(source,target,strength,is_instance):
         return (yield from item(*gs,'cap',unit))
 
     cap=yield from ref(CAP_REFERENCE,('Н','Н'),0)
-    if cap is None:raise RuntimeError('Choose CAP_REFERENCE glyph names present in this font')
+    if cap is None:raise RuntimeError('This test needs H or Cyrillic Н as a capital spacing reference.')
     lower=yield from ref(LOWER_REFERENCE,('н','н'),1)
     if lower is None:
         lower=cap
         print('No lower reference; using cap reference explicitly')
         yield {'stage':'prepare','completed':2,'total':total}
-    pairs=[]
+    pairs=[];skipped=[]
     for index,(ka,kb) in enumerate(candidates,2):
         ga,gb=lookup(ka),lookup(kb)
         if ga is None or gb is None:
             print('Skipped missing:',ka,kb)
+            skipped.append({'names':[ka,kb],'reason':'Glyph missing from this font'})
             yield {'stage':'prepare','completed':index+1,'total':total}
             continue
         def lower_case(g):
@@ -138,10 +139,11 @@ def prepare_job(source,target,strength,is_instance):
         try:pairs.append((yield from item(ga,gb,reference,index)))
         except Exception as exc:
             print('Skipped',ga.name,gb.name,exc)
+            skipped.append({'names':[ga.name,gb.name],'reason':str(exc)})
             yield {'stage':'prepare','completed':index+1,'total':total}
     if not pairs:raise RuntimeError('No usable pair outlines')
     data={'size':SIZE,'movement_weight':MOVEMENT_WEIGHT,'strength':strength,'upm':upm,
-          'master':master.name,'target':target_info,'references':{'cap':cap,'lower':lower},'pairs':pairs}
+          'master':master.name,'target':target_info,'references':{'cap':cap,'lower':lower},'pairs':pairs,'skipped':skipped}
     return data,font,master.id
 
 
@@ -152,7 +154,7 @@ CONTROLLER_KEY='_optikern_research_window_v2'
 
 class ResearchWindow:
     def __init__(self, source):
-        self.interface_version=4
+        self.interface_version=5
         self.source=source
         self.targets=[]
         self.target=None
@@ -164,7 +166,7 @@ class ResearchWindow:
         self.w=vanilla.Window((510,450),'OptiKern — Arnheim Test',
                               minSize=(470,410))
         self.w.font=vanilla.TextBox((14,12,-14,18),str(source.familyName))
-        self.w.targetLabel=vanilla.TextBox((14,43,82,20),'Instance')
+        self.w.targetLabel=vanilla.TextBox((14,43,82,20),'Target')
         self.w.target=vanilla.PopUpButton((96,40,-96,25),[],callback=self.switch)
         self.w.refresh=vanilla.Button((-84,40,-14,25),'Refresh',callback=self.refresh)
         self.w.axis=vanilla.TextBox((96,71,-14,20),'')
@@ -438,6 +440,8 @@ class ResearchWindow:
                     check='OK' if row['scaled_raster_check'] else 'REVIEW'
                     if row.get('boundary'):check+=' · search limit'
                     lines.append('%s    %+.2f    %+.2f    %s'%(name,row['value'],row['raw_value'],check))
+            for row in report.get('skipped',[]):
+                lines.append(' / '.join(row['names'])+'    SKIPPED: '+row['reason'])
             lines.extend(['','Absolute values from unkerned advances.','JSON: '+str(out)])
             self.w.results.set('\n'.join(lines))
             self.w.progress.set(100)
@@ -516,7 +520,7 @@ def main():
     if source is None:raise RuntimeError('Open a font first')
     old=getattr(builtins,CONTROLLER_KEY,None)
     if old is not None and not old.closed:
-        if old.source==source and getattr(old,'interface_version',0)==4:
+        if old.source==source and getattr(old,'interface_version',0)==5:
             old.w.getNSWindow().makeKeyAndOrderFront_(None)
             return
         old.w.close()

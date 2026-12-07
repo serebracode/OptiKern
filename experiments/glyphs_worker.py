@@ -55,7 +55,7 @@ def solve(data, progress=None):
         results.append(row)
         emit({'stage':'pair_complete','fraction':1})
     if progress:progress({'stage':'finishing','completed':total,'total':total})
-    return {'model':{'revision':'directional-field-regularized-v1','search':'exact-staged-bounds-v1','movement_weight':cfg.movement_weight,'sigmas':cfg.sigmas,'directions':cfg.directions},'upm':data['upm'],'master':data.get('master'),'target':data.get('target'),'strength':strength,'pairs':results}
+    return {'model':{'revision':'directional-field-regularized-v1','search':'exact-staged-bounds-v1','movement_weight':cfg.movement_weight,'sigmas':cfg.sigmas,'directions':cfg.directions},'upm':data['upm'],'master':data.get('master'),'target':data.get('target'),'strength':strength,'pairs':results,'skipped':data.get('skipped',[])}
 
 
 if __name__=='__main__':
