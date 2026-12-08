@@ -1,0 +1,330 @@
+{
+  "arms": [
+    "zero HH/nn references",
+    "authored HH/nn references only"
+  ],
+  "kernel": "full",
+  "size": 320,
+  "pairs": 6,
+  "seconds": 12.269135292000001,
+  "masters": [
+    {
+      "family": "Founder",
+      "master": "Thin",
+      "source_sha256": "6da4218e2d9f74e6a8c5c950b36f918d5d18bd85c21a2985318c50c1827e9334",
+      "reference_values": {
+        "HH": 10.0,
+        "nn": 0.0
+      },
+      "rows": [
+        {
+          "pair": "OH",
+          "author": 0.0,
+          "origin": "implicit-zero",
+          "reference": "HH",
+          "prediction": {
+            "zero": {
+              "raw": 0.0,
+              "boundary": false,
+              "energy_ratio": 0.9488043122708076,
+              "strengths": {
+                "35": 0,
+                "89": 0,
+                "100": 0
+              }
+            },
+            "authored": {
+              "raw": 0.0,
+              "boundary": false,
+              "energy_ratio": 0.9765201551511299,
+              "strengths": {
+                "35": 0,
+                "89": 0,
+                "100": 0
+              }
+            }
+          }
+        },
+        {
+          "pair": "no",
+          "author": 0.0,
+          "origin": "implicit-zero",
+          "reference": "nn",
+          "prediction": {
+            "zero": {
+              "raw": 0.0,
+              "boundary": false,
+              "energy_ratio": 0.8878041419254872,
+              "strengths": {
+                "35": 0,
+                "89": 0,
+                "100": 0
+              }
+            },
+            "authored": {
+              "raw": 0.0,
+              "boundary": false,
+              "energy_ratio": 0.8878041419254872,
+              "strengths": {
+                "35": 0,
+                "89": 0,
+                "100": 0
+              }
+            }
+          }
+        }
+      ],
+      "metrics": {
+        "zero": {
+          "35": {
+            "pairs": 2,
+            "mae_font_units": 0.0,
+            "boundary_count": 0
+          },
+          "89": {
+            "pairs": 2,
+            "mae_font_units": 0.0,
+            "boundary_count": 0
+          },
+          "100": {
+            "pairs": 2,
+            "mae_font_units": 0.0,
+            "boundary_count": 0
+          }
+        },
+        "authored": {
+          "35": {
+            "pairs": 2,
+            "mae_font_units": 0.0,
+            "boundary_count": 0
+          },
+          "89": {
+            "pairs": 2,
+            "mae_font_units": 0.0,
+            "boundary_count": 0
+          },
+          "100": {
+            "pairs": 2,
+            "mae_font_units": 0.0,
+            "boundary_count": 0
+          }
+        }
+      }
+    },
+    {
+      "family": "Startup",
+      "master": "Thin",
+      "source_sha256": "73fc3882511b355c30bdcad6b883895751464d713f135ef47dffdc3df35e64d2",
+      "reference_values": {
+        "HH": 0.0,
+        "nn": 0.0
+      },
+      "rows": [
+        {
+          "pair": "OH",
+          "author": 0.0,
+          "origin": "implicit-zero",
+          "reference": "HH",
+          "prediction": {
+            "zero": {
+              "raw": -6.25,
+              "boundary": false,
+              "energy_ratio": 0.9789341685589905,
+              "strengths": {
+                "35": -2,
+                "89": -6,
+                "100": -6
+              }
+            },
+            "authored": {
+              "raw": -6.25,
+              "boundary": false,
+              "energy_ratio": 0.9789341685589905,
+              "strengths": {
+                "35": -2,
+                "89": -6,
+                "100": -6
+              }
+            }
+          }
+        },
+        {
+          "pair": "no",
+          "author": 0.0,
+          "origin": "implicit-zero",
+          "reference": "nn",
+          "prediction": {
+            "zero": {
+              "raw": 0.0,
+              "boundary": false,
+              "energy_ratio": 0.9682087082710588,
+              "strengths": {
+                "35": 0,
+                "89": 0,
+                "100": 0
+              }
+            },
+            "authored": {
+              "raw": 0.0,
+              "boundary": false,
+              "energy_ratio": 0.9682087082710588,
+              "strengths": {
+                "35": 0,
+                "89": 0,
+                "100": 0
+              }
+            }
+          }
+        }
+      ],
+      "metrics": {
+        "zero": {
+          "35": {
+            "pairs": 2,
+            "mae_font_units": 1.0,
+            "boundary_count": 0
+          },
+          "89": {
+            "pairs": 2,
+            "mae_font_units": 3.0,
+            "boundary_count": 0
+          },
+          "100": {
+            "pairs": 2,
+            "mae_font_units": 3.0,
+            "boundary_count": 0
+          }
+        },
+        "authored": {
+          "35": {
+            "pairs": 2,
+            "mae_font_units": 1.0,
+            "boundary_count": 0
+          },
+          "89": {
+            "pairs": 2,
+            "mae_font_units": 3.0,
+            "boundary_count": 0
+          },
+          "100": {
+            "pairs": 2,
+            "mae_font_units": 3.0,
+            "boundary_count": 0
+          }
+        }
+      }
+    },
+    {
+      "family": "Taler",
+      "master": "Thin",
+      "source_sha256": "74895b89358dc7fa4b47c4530289e6f5e1cd3fc56e5793cd13e985e92abb4c1b",
+      "reference_values": {
+        "HH": 10.0,
+        "nn": 0.0
+      },
+      "rows": [
+        {
+          "pair": "OH",
+          "author": -5.0,
+          "origin": "class-class",
+          "reference": "HH",
+          "prediction": {
+            "zero": {
+              "raw": 15.625,
+              "boundary": false,
+              "energy_ratio": 1.0000782084039956,
+              "strengths": {
+                "35": 5,
+                "89": 14,
+                "100": 16
+              }
+            },
+            "authored": {
+              "raw": 25.0,
+              "boundary": false,
+              "energy_ratio": 1.0016481131021961,
+              "strengths": {
+                "35": 9,
+                "89": 22,
+                "100": 25
+              }
+            }
+          }
+        },
+        {
+          "pair": "no",
+          "author": -5.0,
+          "origin": "class-class",
+          "reference": "nn",
+          "prediction": {
+            "zero": {
+              "raw": 0.0,
+              "boundary": false,
+              "energy_ratio": 1.0048382786029235,
+              "strengths": {
+                "35": 0,
+                "89": 0,
+                "100": 0
+              }
+            },
+            "authored": {
+              "raw": 0.0,
+              "boundary": false,
+              "energy_ratio": 1.0048382786029235,
+              "strengths": {
+                "35": 0,
+                "89": 0,
+                "100": 0
+              }
+            }
+          }
+        }
+      ],
+      "metrics": {
+        "zero": {
+          "35": {
+            "pairs": 2,
+            "mae_font_units": 7.5,
+            "boundary_count": 0
+          },
+          "89": {
+            "pairs": 2,
+            "mae_font_units": 12.0,
+            "boundary_count": 0
+          },
+          "100": {
+            "pairs": 2,
+            "mae_font_units": 13.0,
+            "boundary_count": 0
+          }
+        },
+        "authored": {
+          "35": {
+            "pairs": 2,
+            "mae_font_units": 9.5,
+            "boundary_count": 0
+          },
+          "89": {
+            "pairs": 2,
+            "mae_font_units": 16.0,
+            "boundary_count": 0
+          },
+          "100": {
+            "pairs": 2,
+            "mae_font_units": 17.5,
+            "boundary_count": 0
+          }
+        }
+      }
+    }
+  ],
+  "limits": [
+    "Private, temporary decomposed unhinted CFF exports; raster backend differs from native Glyphs.",
+    "Explicit component transforms evaluated, native automatic alignment not executed.",
+    "Only master outlines, no interpolated instances.",
+    "Authored arm is reference-conditioned, not blind inference from zero. HH/nn excluded from scoring.",
+    "Reference shifts rounded to the selected raster grid; small authored corrections may quantize to zero.",
+    "No parameter tuning, no author pair targets in inference, no source modification.",
+    "These user-supplied families are development diagnostics, not the frozen 46-font regression corpus."
+  ]
+}

@@ -1,0 +1,3427 @@
+{
+  "family": "Founder",
+  "source_sha256": "6da4218e2d9f74e6a8c5c950b36f918d5d18bd85c21a2985318c50c1827e9334",
+  "source_format": 3,
+  "upm": 1000.0,
+  "glyph_count": 556,
+  "masters": [
+    {
+      "id": "D643A3C4-F1EA-4B46-AF64-0B6D144EB0D9",
+      "name": "Thin",
+      "axes": [
+        "10"
+      ],
+      "weight": null,
+      "metrics": [
+        {
+          "over": "6",
+          "pos": "724"
+        },
+        {
+          "over": "6",
+          "pos": "700"
+        },
+        {
+          "over": "6",
+          "pos": "498"
+        },
+        {
+          "over": "-6"
+        },
+        {
+          "over": "-6",
+          "pos": "-200"
+        },
+        {}
+      ],
+      "records": 1132,
+      "explicit_zero_records": 2,
+      "class_class_records": 631,
+      "glyph_measurements": {
+        "A": {
+          "left_group": "A",
+          "right_group": "A",
+          "width": 647.0,
+          "bounds": [
+            35.0,
+            0.0,
+            612.0,
+            700.0
+          ],
+          "lsb": 35.0,
+          "rsb": 35.0
+        },
+        "A-cy": {
+          "left_group": null,
+          "right_group": null,
+          "width": 647.0,
+          "bounds": [
+            35.0,
+            0.0,
+            612.0,
+            700.0
+          ],
+          "lsb": 35.0,
+          "rsb": 35.0
+        },
+        "C": {
+          "left_group": "O",
+          "right_group": "C",
+          "width": 693.0,
+          "bounds": [
+            70.0,
+            -6.0,
+            628.0,
+            706.0
+          ],
+          "lsb": 70.0,
+          "rsb": 65.0
+        },
+        "El-cy": {
+          "left_group": "De-cy",
+          "right_group": "En-cy",
+          "width": 693.0,
+          "bounds": [
+            35.0,
+            -3.0,
+            593.0,
+            700.0
+          ],
+          "lsb": 35.0,
+          "rsb": 100.0
+        },
+        "Ge-cy": {
+          "left_group": "En-cy",
+          "right_group": "Ge-cy",
+          "width": 564.0,
+          "bounds": [
+            100.0,
+            0.0,
+            519.0,
+            700.0
+          ],
+          "lsb": 100.0,
+          "rsb": 45.0
+        },
+        "H": {
+          "left_group": "H",
+          "right_group": "H",
+          "width": 689.0,
+          "bounds": [
+            100.0,
+            0.0,
+            589.0,
+            700.0
+          ],
+          "lsb": 100.0,
+          "rsb": 100.0
+        },
+        "L": {
+          "left_group": "H",
+          "right_group": "L",
+          "width": 564.0,
+          "bounds": [
+            100.0,
+            0.0,
+            519.0,
+            700.0
+          ],
+          "lsb": 100.0,
+          "rsb": 45.0
+        },
+        "O": {
+          "left_group": "O",
+          "right_group": "O",
+          "width": 733.0,
+          "bounds": [
+            70.0,
+            -6.005771052727778,
+            663.0,
+            706.0
+          ],
+          "lsb": 70.0,
+          "rsb": 70.0
+        },
+        "T": {
+          "left_group": "T",
+          "right_group": "T",
+          "width": 626.0,
+          "bounds": [
+            40.0,
+            0.0,
+            586.0,
+            700.0
+          ],
+          "lsb": 40.0,
+          "rsb": 40.0
+        },
+        "Te-cy": {
+          "left_group": null,
+          "right_group": null,
+          "width": 626.0,
+          "bounds": [
+            40.0,
+            0.0,
+            586.0,
+            700.0
+          ],
+          "lsb": 40.0,
+          "rsb": 40.0
+        },
+        "U-cy": {
+          "left_group": "U-cy",
+          "right_group": "U-cy",
+          "width": 596.0,
+          "bounds": [
+            40.0,
+            -5.116089728880194,
+            561.0,
+            700.0
+          ],
+          "lsb": 40.0,
+          "rsb": 35.0
+        },
+        "V": {
+          "left_group": "V",
+          "right_group": "V",
+          "width": 637.0,
+          "bounds": [
+            35.0,
+            0.0,
+            602.0,
+            700.0
+          ],
+          "lsb": 35.0,
+          "rsb": 35.0
+        },
+        "W": {
+          "left_group": "V",
+          "right_group": "V",
+          "width": 942.0,
+          "bounds": [
+            35.0,
+            0.0,
+            907.0,
+            700.0
+          ],
+          "lsb": 35.0,
+          "rsb": 35.0
+        },
+        "Y": {
+          "left_group": "Y",
+          "right_group": "Y",
+          "width": 617.0,
+          "bounds": [
+            35.0,
+            0.0,
+            582.0,
+            700.0
+          ],
+          "lsb": 35.0,
+          "rsb": 35.0
+        },
+        "a": {
+          "left_group": "a",
+          "right_group": "n",
+          "width": 519.0,
+          "bounds": [
+            70.0,
+            -6.0,
+            429.0,
+            504.0
+          ],
+          "lsb": 70.0,
+          "rsb": 90.0
+        },
+        "comma": {
+          "left_group": "period",
+          "right_group": "period",
+          "width": 194.0,
+          "bounds": [
+            80.0,
+            -111.0,
+            114.0,
+            67.0
+          ],
+          "lsb": 80.0,
+          "rsb": 80.0
+        },
+        "e": {
+          "left_group": "o",
+          "right_group": "c",
+          "width": 527.0,
+          "bounds": [
+            65.0,
+            -6.0,
+            462.0,
+            504.0
+          ],
+          "lsb": 65.0,
+          "rsb": 65.0
+        },
+        "i": {
+          "left_group": "h",
+          "right_group": "d",
+          "width": 204.0,
+          "bounds": [
+            95.0,
+            0.0,
+            109.0,
+            675.0
+          ],
+          "lsb": 95.0,
+          "rsb": 95.0
+        },
+        "n": {
+          "left_group": "n",
+          "right_group": "n",
+          "width": 552.0,
+          "bounds": [
+            95.0,
+            0.0,
+            462.0,
+            504.0
+          ],
+          "lsb": 95.0,
+          "rsb": 90.0
+        },
+        "o": {
+          "left_group": "o",
+          "right_group": "o",
+          "width": 546.0,
+          "bounds": [
+            65.0,
+            -6.0,
+            481.0,
+            504.0
+          ],
+          "lsb": 65.0,
+          "rsb": 65.0
+        },
+        "period": {
+          "left_group": "period",
+          "right_group": "period",
+          "width": 194.0,
+          "bounds": [
+            80.0,
+            0.0,
+            114.0,
+            67.0
+          ],
+          "lsb": 80.0,
+          "rsb": 80.0
+        },
+        "r": {
+          "left_group": "n",
+          "right_group": "r",
+          "width": 372.0,
+          "bounds": [
+            95.0,
+            0.0,
+            342.0,
+            504.0
+          ],
+          "lsb": 95.0,
+          "rsb": 30.0
+        },
+        "y": {
+          "left_group": "y",
+          "right_group": "y",
+          "width": 488.0,
+          "bounds": [
+            40.0,
+            -206.0,
+            448.0,
+            498.0
+          ],
+          "lsb": 40.0,
+          "rsb": 40.0
+        }
+      },
+      "pairs": [
+        {
+          "value": 10.0,
+          "origin": "class-class",
+          "records": [
+            {
+              "left": "@MMK_L_H",
+              "right": "@MMK_R_H",
+              "kind": "class-class",
+              "value": 10.0
+            }
+          ],
+          "conflict": false,
+          "pair": "HH",
+          "names": [
+            "H",
+            "H"
+          ],
+          "bounding_box_gap_before": 200.0,
+          "bounding_box_gap_after": 210.0
+        },
+        {
+          "value": 0.0,
+          "origin": "implicit-zero",
+          "records": [],
+          "conflict": false,
+          "pair": "HO",
+          "names": [
+            "H",
+            "O"
+          ],
+          "bounding_box_gap_before": 170.0,
+          "bounding_box_gap_after": 170.0
+        },
+        {
+          "value": 0.0,
+          "origin": "implicit-zero",
+          "records": [],
+          "conflict": false,
+          "pair": "OH",
+          "names": [
+            "O",
+            "H"
+          ],
+          "bounding_box_gap_before": 170.0,
+          "bounding_box_gap_after": 170.0
+        },
+        {
+          "value": 0.0,
+          "origin": "implicit-zero",
+          "records": [],
+          "conflict": false,
+          "pair": "OO",
+          "names": [
+            "O",
+            "O"
+          ],
+          "bounding_box_gap_before": 140.0,
+          "bounding_box_gap_after": 140.0
+        },
+        {
+          "value": 0.0,
+          "origin": "implicit-zero",
+          "records": [],
+          "conflict": false,
+          "pair": "nn",
+          "names": [
+            "n",
+            "n"
+          ],
+          "bounding_box_gap_before": 185.0,
+          "bounding_box_gap_after": 185.0
+        },
+        {
+          "value": 0.0,
+          "origin": "implicit-zero",
+          "records": [],
+          "conflict": false,
+          "pair": "no",
+          "names": [
+            "n",
+            "o"
+          ],
+          "bounding_box_gap_before": 155.0,
+          "bounding_box_gap_after": 155.0
+        },
+        {
+          "value": 0.0,
+          "origin": "implicit-zero",
+          "records": [],
+          "conflict": false,
+          "pair": "on",
+          "names": [
+            "o",
+            "n"
+          ],
+          "bounding_box_gap_before": 160.0,
+          "bounding_box_gap_after": 160.0
+        },
+        {
+          "value": 0.0,
+          "origin": "implicit-zero",
+          "records": [],
+          "conflict": false,
+          "pair": "oo",
+          "names": [
+            "o",
+            "o"
+          ],
+          "bounding_box_gap_before": 130.0,
+          "bounding_box_gap_after": 130.0
+        },
+        {
+          "value": -80.0,
+          "origin": "class-class",
+          "records": [
+            {
+              "left": "@MMK_L_A",
+              "right": "@MMK_R_V",
+              "kind": "class-class",
+              "value": -80.0
+            }
+          ],
+          "conflict": false,
+          "pair": "AV",
+          "names": [
+            "A",
+            "V"
+          ],
+          "bounding_box_gap_before": 70.0,
+          "bounding_box_gap_after": -10.0
+        },
+        {
+          "value": -80.0,
+          "origin": "class-class",
+          "records": [
+            {
+              "left": "@MMK_L_V",
+              "right": "@MMK_R_A",
+              "kind": "class-class",
+              "value": -80.0
+            }
+          ],
+          "conflict": false,
+          "pair": "VA",
+          "names": [
+            "V",
+            "A"
+          ],
+          "bounding_box_gap_before": 70.0,
+          "bounding_box_gap_after": -10.0
+        },
+        {
+          "value": -100.0,
+          "origin": "class-class",
+          "records": [
+            {
+              "left": "@MMK_L_A",
+              "right": "@MMK_R_T",
+              "kind": "class-class",
+              "value": -100.0
+            }
+          ],
+          "conflict": false,
+          "pair": "AT",
+          "names": [
+            "A",
+            "T"
+          ],
+          "bounding_box_gap_before": 75.0,
+          "bounding_box_gap_after": -25.0
+        },
+        {
+          "value": -100.0,
+          "origin": "class-class",
+          "records": [
+            {
+              "left": "@MMK_L_T",
+              "right": "@MMK_R_A",
+              "kind": "class-class",
+              "value": -100.0
+            }
+          ],
+          "conflict": false,
+          "pair": "TA",
+          "names": [
+            "T",
+            "A"
+          ],
+          "bounding_box_gap_before": 75.0,
+          "bounding_box_gap_after": -25.0
+        },
+        {
+          "value": -80.0,
+          "origin": "class-class",
+          "records": [
+            {
+              "left": "@MMK_L_A",
+              "right": "@MMK_R_V",
+              "kind": "class-class",
+              "value": -80.0
+            }
+          ],
+          "conflict": false,
+          "pair": "AW",
+          "names": [
+            "A",
+            "W"
+          ],
+          "bounding_box_gap_before": 70.0,
+          "bounding_box_gap_after": -10.0
+        },
+        {
+          "value": -80.0,
+          "origin": "class-class",
+          "records": [
+            {
+              "left": "@MMK_L_V",
+              "right": "@MMK_R_A",
+              "kind": "class-class",
+              "value": -80.0
+            }
+          ],
+          "conflict": false,
+          "pair": "WA",
+          "names": [
+            "W",
+            "A"
+          ],
+          "bounding_box_gap_before": 70.0,
+          "bounding_box_gap_after": -10.0
+        },
+        {
+          "value": -80.0,
+          "origin": "class-class",
+          "records": [
+            {
+              "left": "@MMK_L_A",
+              "right": "@MMK_R_Y",
+              "kind": "class-class",
+              "value": -80.0
+            }
+          ],
+          "conflict": false,
+          "pair": "AY",
+          "names": [
+            "A",
+            "Y"
+          ],
+          "bounding_box_gap_before": 70.0,
+          "bounding_box_gap_after": -10.0
+        },
+        {
+          "value": -80.0,
+          "origin": "class-class",
+          "records": [
+            {
+              "left": "@MMK_L_Y",
+              "right": "@MMK_R_A",
+              "kind": "class-class",
+              "value": -80.0
+            }
+          ],
+          "conflict": false,
+          "pair": "YA",
+          "names": [
+            "Y",
+            "A"
+          ],
+          "bounding_box_gap_before": 70.0,
+          "bounding_box_gap_after": -10.0
+        },
+        {
+          "value": -115.0,
+          "origin": "class-class",
+          "records": [
+            {
+              "left": "@MMK_L_T",
+              "right": "@MMK_R_o",
+              "kind": "class-class",
+              "value": -115.0
+            }
+          ],
+          "conflict": false,
+          "pair": "To",
+          "names": [
+            "T",
+            "o"
+          ],
+          "bounding_box_gap_before": 105.0,
+          "bounding_box_gap_after": -10.0
+        },
+        {
+          "value": -120.0,
+          "origin": "class-class",
+          "records": [
+            {
+              "left": "@MMK_L_T",
+              "right": "@MMK_R_a",
+              "kind": "class-class",
+              "value": -120.0
+            }
+          ],
+          "conflict": false,
+          "pair": "Ta",
+          "names": [
+            "T",
+            "a"
+          ],
+          "bounding_box_gap_before": 110.0,
+          "bounding_box_gap_after": -10.0
+        },
+        {
+          "value": -115.0,
+          "origin": "class-class",
+          "records": [
+            {
+              "left": "@MMK_L_T",
+              "right": "@MMK_R_o",
+              "kind": "class-class",
+              "value": -115.0
+            }
+          ],
+          "conflict": false,
+          "pair": "Te",
+          "names": [
+            "T",
+            "e"
+          ],
+          "bounding_box_gap_before": 105.0,
+          "bounding_box_gap_after": -10.0
+        },
+        {
+          "value": -95.0,
+          "origin": "class-class",
+          "records": [
+            {
+              "left": "@MMK_L_T",
+              "right": "@MMK_R_y",
+              "kind": "class-class",
+              "value": -95.0
+            }
+          ],
+          "conflict": false,
+          "pair": "Ty",
+          "names": [
+            "T",
+            "y"
+          ],
+          "bounding_box_gap_before": 80.0,
+          "bounding_box_gap_after": -15.0
+        },
+        {
+          "value": -175.0,
+          "origin": "class-class",
+          "records": [
+            {
+              "left": "@MMK_L_L",
+              "right": "@MMK_R_T",
+              "kind": "class-class",
+              "value": -175.0
+            }
+          ],
+          "conflict": false,
+          "pair": "LT",
+          "names": [
+            "L",
+            "T"
+          ],
+          "bounding_box_gap_before": 85.0,
+          "bounding_box_gap_after": -90.0
+        },
+        {
+          "value": 0.0,
+          "origin": "implicit-zero",
+          "records": [],
+          "conflict": false,
+          "pair": "LA",
+          "names": [
+            "L",
+            "A"
+          ],
+          "bounding_box_gap_before": 80.0,
+          "bounding_box_gap_after": 80.0
+        },
+        {
+          "value": 0.0,
+          "origin": "implicit-zero",
+          "records": [],
+          "conflict": false,
+          "pair": "CO",
+          "names": [
+            "C",
+            "O"
+          ],
+          "bounding_box_gap_before": 135.0,
+          "bounding_box_gap_after": 135.0
+        },
+        {
+          "value": 0.0,
+          "origin": "implicit-zero",
+          "records": [],
+          "conflict": false,
+          "pair": "OC",
+          "names": [
+            "O",
+            "C"
+          ],
+          "bounding_box_gap_before": 140.0,
+          "bounding_box_gap_after": 140.0
+        },
+        {
+          "value": 0.0,
+          "origin": "implicit-zero",
+          "records": [],
+          "conflict": false,
+          "pair": "rn",
+          "names": [
+            "r",
+            "n"
+          ],
+          "bounding_box_gap_before": 125.0,
+          "bounding_box_gap_after": 125.0
+        },
+        {
+          "value": 0.0,
+          "origin": "implicit-zero",
+          "records": [],
+          "conflict": false,
+          "pair": "ri",
+          "names": [
+            "r",
+            "i"
+          ],
+          "bounding_box_gap_before": 125.0,
+          "bounding_box_gap_after": 125.0
+        },
+        {
+          "value": -15.0,
+          "origin": "class-class",
+          "records": [
+            {
+              "left": "@MMK_L_r",
+              "right": "@MMK_R_o",
+              "kind": "class-class",
+              "value": -15.0
+            }
+          ],
+          "conflict": false,
+          "pair": "ro",
+          "names": [
+            "r",
+            "o"
+          ],
+          "bounding_box_gap_before": 95.0,
+          "bounding_box_gap_after": 80.0
+        },
+        {
+          "value": -125.0,
+          "origin": "class-glyph",
+          "records": [
+            {
+              "left": "@MMK_L_Ge-cy",
+              "right": "A-cy",
+              "kind": "class-glyph",
+              "value": -125.0
+            }
+          ],
+          "conflict": false,
+          "pair": "ГА",
+          "names": [
+            "Ge-cy",
+            "A-cy"
+          ],
+          "bounding_box_gap_before": 80.0,
+          "bounding_box_gap_after": -45.0
+        },
+        {
+          "value": 0.0,
+          "origin": "implicit-zero",
+          "records": [],
+          "conflict": false,
+          "pair": "АГ",
+          "names": [
+            "A-cy",
+            "Ge-cy"
+          ],
+          "bounding_box_gap_before": 135.0,
+          "bounding_box_gap_after": 135.0
+        },
+        {
+          "value": -100.0,
+          "origin": "glyph-glyph",
+          "records": [
+            {
+              "left": "Te-cy",
+              "right": "A-cy",
+              "kind": "glyph-glyph",
+              "value": -100.0
+            }
+          ],
+          "conflict": false,
+          "pair": "ТА",
+          "names": [
+            "Te-cy",
+            "A-cy"
+          ],
+          "bounding_box_gap_before": 75.0,
+          "bounding_box_gap_after": -25.0
+        },
+        {
+          "value": -100.0,
+          "origin": "glyph-glyph",
+          "records": [
+            {
+              "left": "A-cy",
+              "right": "Te-cy",
+              "kind": "glyph-glyph",
+              "value": -100.0
+            }
+          ],
+          "conflict": false,
+          "pair": "АТ",
+          "names": [
+            "A-cy",
+            "Te-cy"
+          ],
+          "bounding_box_gap_before": 75.0,
+          "bounding_box_gap_after": -25.0
+        },
+        {
+          "value": 0.0,
+          "origin": "implicit-zero",
+          "records": [],
+          "conflict": false,
+          "pair": "УА",
+          "names": [
+            "U-cy",
+            "A-cy"
+          ],
+          "bounding_box_gap_before": 70.0,
+          "bounding_box_gap_after": 70.0
+        },
+        {
+          "value": -40.0,
+          "origin": "glyph-class",
+          "records": [
+            {
+              "left": "A-cy",
+              "right": "@MMK_R_U-cy",
+              "kind": "glyph-class",
+              "value": -40.0
+            }
+          ],
+          "conflict": false,
+          "pair": "АУ",
+          "names": [
+            "A-cy",
+            "U-cy"
+          ],
+          "bounding_box_gap_before": 75.0,
+          "bounding_box_gap_after": 35.0
+        },
+        {
+          "value": -15.0,
+          "origin": "class-glyph",
+          "records": [
+            {
+              "left": "@MMK_L_En-cy",
+              "right": "Te-cy",
+              "kind": "class-glyph",
+              "value": -15.0
+            }
+          ],
+          "conflict": false,
+          "pair": "ЛТ",
+          "names": [
+            "El-cy",
+            "Te-cy"
+          ],
+          "bounding_box_gap_before": 140.0,
+          "bounding_box_gap_after": 125.0
+        },
+        {
+          "value": 0.0,
+          "origin": "implicit-zero",
+          "records": [],
+          "conflict": false,
+          "pair": "ТЛ",
+          "names": [
+            "Te-cy",
+            "El-cy"
+          ],
+          "bounding_box_gap_before": 75.0,
+          "bounding_box_gap_after": 75.0
+        },
+        {
+          "value": 0.0,
+          "origin": "implicit-zero",
+          "records": [],
+          "conflict": false,
+          "pair": "H.",
+          "names": [
+            "H",
+            "period"
+          ],
+          "bounding_box_gap_before": 180.0,
+          "bounding_box_gap_after": 180.0
+        },
+        {
+          "value": -10.0,
+          "origin": "class-class",
+          "records": [
+            {
+              "left": "@MMK_L_period",
+              "right": "@MMK_R_H",
+              "kind": "class-class",
+              "value": -10.0
+            }
+          ],
+          "conflict": false,
+          "pair": ".H",
+          "names": [
+            "period",
+            "H"
+          ],
+          "bounding_box_gap_before": 180.0,
+          "bounding_box_gap_after": 170.0
+        },
+        {
+          "value": -50.0,
+          "origin": "class-class",
+          "records": [
+            {
+              "left": "@MMK_L_O",
+              "right": "@MMK_R_period",
+              "kind": "class-class",
+              "value": -50.0
+            }
+          ],
+          "conflict": false,
+          "pair": "O.",
+          "names": [
+            "O",
+            "period"
+          ],
+          "bounding_box_gap_before": 150.0,
+          "bounding_box_gap_after": 100.0
+        },
+        {
+          "value": -60.0,
+          "origin": "class-class",
+          "records": [
+            {
+              "left": "@MMK_L_period",
+              "right": "@MMK_R_O",
+              "kind": "class-class",
+              "value": -60.0
+            }
+          ],
+          "conflict": false,
+          "pair": ".O",
+          "names": [
+            "period",
+            "O"
+          ],
+          "bounding_box_gap_before": 150.0,
+          "bounding_box_gap_after": 90.0
+        },
+        {
+          "value": 0.0,
+          "origin": "implicit-zero",
+          "records": [],
+          "conflict": false,
+          "pair": "H,",
+          "names": [
+            "H",
+            "comma"
+          ],
+          "bounding_box_gap_before": 180.0,
+          "bounding_box_gap_after": 180.0
+        },
+        {
+          "value": -10.0,
+          "origin": "class-class",
+          "records": [
+            {
+              "left": "@MMK_L_period",
+              "right": "@MMK_R_H",
+              "kind": "class-class",
+              "value": -10.0
+            }
+          ],
+          "conflict": false,
+          "pair": ",H",
+          "names": [
+            "comma",
+            "H"
+          ],
+          "bounding_box_gap_before": 180.0,
+          "bounding_box_gap_after": 170.0
+        },
+        {
+          "value": -50.0,
+          "origin": "class-class",
+          "records": [
+            {
+              "left": "@MMK_L_O",
+              "right": "@MMK_R_period",
+              "kind": "class-class",
+              "value": -50.0
+            }
+          ],
+          "conflict": false,
+          "pair": "O,",
+          "names": [
+            "O",
+            "comma"
+          ],
+          "bounding_box_gap_before": 150.0,
+          "bounding_box_gap_after": 100.0
+        },
+        {
+          "value": -60.0,
+          "origin": "class-class",
+          "records": [
+            {
+              "left": "@MMK_L_period",
+              "right": "@MMK_R_O",
+              "kind": "class-class",
+              "value": -60.0
+            }
+          ],
+          "conflict": false,
+          "pair": ",O",
+          "names": [
+            "comma",
+            "O"
+          ],
+          "bounding_box_gap_before": 150.0,
+          "bounding_box_gap_after": 90.0
+        }
+      ]
+    },
+    {
+      "id": "m01",
+      "name": "Regular",
+      "axes": [
+        "91"
+      ],
+      "weight": null,
+      "metrics": [
+        {
+          "over": "9",
+          "pos": "724"
+        },
+        {
+          "over": "9",
+          "pos": "700"
+        },
+        {
+          "over": "9",
+          "pos": "504"
+        },
+        {
+          "over": "-9"
+        },
+        {
+          "over": "-9",
+          "pos": "-200"
+        },
+        {}
+      ],
+      "records": 1230,
+      "explicit_zero_records": 1,
+      "class_class_records": 700,
+      "glyph_measurements": {
+        "A": {
+          "left_group": "A",
+          "right_group": "A",
+          "width": 699.0,
+          "bounds": [
+            25.0,
+            0.0,
+            674.0,
+            700.0
+          ],
+          "lsb": 25.0,
+          "rsb": 25.0
+        },
+        "A-cy": {
+          "left_group": null,
+          "right_group": null,
+          "width": 699.0,
+          "bounds": [
+            25.0,
+            0.0,
+            674.0,
+            700.0
+          ],
+          "lsb": 25.0,
+          "rsb": 25.0
+        },
+        "C": {
+          "left_group": "O",
+          "right_group": "C",
+          "width": 709.0,
+          "bounds": [
+            60.0,
+            -9.0,
+            659.0,
+            709.0
+          ],
+          "lsb": 60.0,
+          "rsb": 50.0
+        },
+        "El-cy": {
+          "left_group": "De-cy",
+          "right_group": "En-cy",
+          "width": 697.0,
+          "bounds": [
+            35.0,
+            -5.625923255065072,
+            612.0,
+            700.0
+          ],
+          "lsb": 35.0,
+          "rsb": 85.0
+        },
+        "Ge-cy": {
+          "left_group": "En-cy",
+          "right_group": "Ge-cy",
+          "width": 543.0,
+          "bounds": [
+            85.0,
+            0.0,
+            513.0,
+            700.0
+          ],
+          "lsb": 85.0,
+          "rsb": 30.0
+        },
+        "H": {
+          "left_group": "H",
+          "right_group": "H",
+          "width": 712.0,
+          "bounds": [
+            85.0,
+            0.0,
+            627.0,
+            700.0
+          ],
+          "lsb": 85.0,
+          "rsb": 85.0
+        },
+        "L": {
+          "left_group": "H",
+          "right_group": "L",
+          "width": 553.0,
+          "bounds": [
+            85.0,
+            0.0,
+            523.0,
+            700.0
+          ],
+          "lsb": 85.0,
+          "rsb": 30.0
+        },
+        "O": {
+          "left_group": "O",
+          "right_group": "O",
+          "width": 760.0,
+          "bounds": [
+            60.0,
+            -9.0,
+            700.0,
+            709.0
+          ],
+          "lsb": 60.0,
+          "rsb": 60.0
+        },
+        "T": {
+          "left_group": "T",
+          "right_group": "T",
+          "width": 585.0,
+          "bounds": [
+            20.0,
+            0.0,
+            565.0,
+            700.0
+          ],
+          "lsb": 20.0,
+          "rsb": 20.0
+        },
+        "Te-cy": {
+          "left_group": null,
+          "right_group": null,
+          "width": 585.0,
+          "bounds": [
+            20.0,
+            0.0,
+            565.0,
+            700.0
+          ],
+          "lsb": 20.0,
+          "rsb": 20.0
+        },
+        "U-cy": {
+          "left_group": "U-cy",
+          "right_group": "U-cy",
+          "width": 617.0,
+          "bounds": [
+            20.0,
+            -8.620028658175846,
+            592.0,
+            701.0
+          ],
+          "lsb": 20.0,
+          "rsb": 25.0
+        },
+        "V": {
+          "left_group": "V",
+          "right_group": "V",
+          "width": 661.0,
+          "bounds": [
+            25.0,
+            0.0,
+            636.0,
+            700.0
+          ],
+          "lsb": 25.0,
+          "rsb": 25.0
+        },
+        "W": {
+          "left_group": "V",
+          "right_group": "V",
+          "width": 1013.0,
+          "bounds": [
+            25.0,
+            0.0,
+            988.0,
+            700.0
+          ],
+          "lsb": 25.0,
+          "rsb": 25.0
+        },
+        "Y": {
+          "left_group": "Y",
+          "right_group": "Y",
+          "width": 653.0,
+          "bounds": [
+            25.0,
+            0.0,
+            628.0,
+            700.0
+          ],
+          "lsb": 25.0,
+          "rsb": 25.0
+        },
+        "a": {
+          "left_group": "a",
+          "right_group": "n",
+          "width": 530.0,
+          "bounds": [
+            55.0,
+            -9.0,
+            465.00843977652653,
+            513.1267529329834
+          ],
+          "lsb": 55.0,
+          "rsb": 64.99156022347347
+        },
+        "comma": {
+          "left_group": "period",
+          "right_group": "period",
+          "width": 242.0,
+          "bounds": [
+            70.0,
+            -127.0,
+            172.0,
+            110.0
+          ],
+          "lsb": 70.0,
+          "rsb": 70.0
+        },
+        "e": {
+          "left_group": "o",
+          "right_group": "c",
+          "width": 547.0,
+          "bounds": [
+            50.0,
+            -9.0,
+            497.07776135238305,
+            513.0
+          ],
+          "lsb": 50.0,
+          "rsb": 49.92223864761695
+        },
+        "i": {
+          "left_group": "h",
+          "right_group": "d",
+          "width": 249.0,
+          "bounds": [
+            75.0,
+            0.0,
+            174.0,
+            700.0
+          ],
+          "lsb": 75.0,
+          "rsb": 75.0
+        },
+        "n": {
+          "left_group": "n",
+          "right_group": "n",
+          "width": 554.0,
+          "bounds": [
+            75.0,
+            0.0,
+            489.0,
+            513.0
+          ],
+          "lsb": 75.0,
+          "rsb": 65.0
+        },
+        "o": {
+          "left_group": "o",
+          "right_group": "o",
+          "width": 560.0,
+          "bounds": [
+            50.0,
+            -9.0,
+            510.0,
+            513.0
+          ],
+          "lsb": 50.0,
+          "rsb": 50.0
+        },
+        "period": {
+          "left_group": "period",
+          "right_group": "period",
+          "width": 242.0,
+          "bounds": [
+            70.0,
+            0.0,
+            172.0,
+            110.0
+          ],
+          "lsb": 70.0,
+          "rsb": 70.0
+        },
+        "r": {
+          "left_group": "n",
+          "right_group": "r",
+          "width": 403.0,
+          "bounds": [
+            75.0,
+            0.0,
+            388.0,
+            513.0
+          ],
+          "lsb": 75.0,
+          "rsb": 15.0
+        },
+        "y": {
+          "left_group": "y",
+          "right_group": "y",
+          "width": 495.0,
+          "bounds": [
+            20.0,
+            -207.0,
+            480.0,
+            504.0
+          ],
+          "lsb": 20.0,
+          "rsb": 15.0
+        }
+      },
+      "pairs": [
+        {
+          "value": 10.0,
+          "origin": "class-class",
+          "records": [
+            {
+              "left": "@MMK_L_H",
+              "right": "@MMK_R_H",
+              "kind": "class-class",
+              "value": 10.0
+            }
+          ],
+          "conflict": false,
+          "pair": "HH",
+          "names": [
+            "H",
+            "H"
+          ],
+          "bounding_box_gap_before": 170.0,
+          "bounding_box_gap_after": 180.0
+        },
+        {
+          "value": -5.0,
+          "origin": "class-class",
+          "records": [
+            {
+              "left": "@MMK_L_H",
+              "right": "@MMK_R_O",
+              "kind": "class-class",
+              "value": -5.0
+            }
+          ],
+          "conflict": false,
+          "pair": "HO",
+          "names": [
+            "H",
+            "O"
+          ],
+          "bounding_box_gap_before": 145.0,
+          "bounding_box_gap_after": 140.0
+        },
+        {
+          "value": -5.0,
+          "origin": "class-class",
+          "records": [
+            {
+              "left": "@MMK_L_O",
+              "right": "@MMK_R_H",
+              "kind": "class-class",
+              "value": -5.0
+            }
+          ],
+          "conflict": false,
+          "pair": "OH",
+          "names": [
+            "O",
+            "H"
+          ],
+          "bounding_box_gap_before": 145.0,
+          "bounding_box_gap_after": 140.0
+        },
+        {
+          "value": -5.0,
+          "origin": "class-class",
+          "records": [
+            {
+              "left": "@MMK_L_O",
+              "right": "@MMK_R_O",
+              "kind": "class-class",
+              "value": -5.0
+            }
+          ],
+          "conflict": false,
+          "pair": "OO",
+          "names": [
+            "O",
+            "O"
+          ],
+          "bounding_box_gap_before": 120.0,
+          "bounding_box_gap_after": 115.0
+        },
+        {
+          "value": 0.0,
+          "origin": "implicit-zero",
+          "records": [],
+          "conflict": false,
+          "pair": "nn",
+          "names": [
+            "n",
+            "n"
+          ],
+          "bounding_box_gap_before": 140.0,
+          "bounding_box_gap_after": 140.0
+        },
+        {
+          "value": 0.0,
+          "origin": "implicit-zero",
+          "records": [],
+          "conflict": false,
+          "pair": "no",
+          "names": [
+            "n",
+            "o"
+          ],
+          "bounding_box_gap_before": 115.0,
+          "bounding_box_gap_after": 115.0
+        },
+        {
+          "value": 0.0,
+          "origin": "implicit-zero",
+          "records": [],
+          "conflict": false,
+          "pair": "on",
+          "names": [
+            "o",
+            "n"
+          ],
+          "bounding_box_gap_before": 125.0,
+          "bounding_box_gap_after": 125.0
+        },
+        {
+          "value": 0.0,
+          "origin": "implicit-zero",
+          "records": [],
+          "conflict": false,
+          "pair": "oo",
+          "names": [
+            "o",
+            "o"
+          ],
+          "bounding_box_gap_before": 100.0,
+          "bounding_box_gap_after": 100.0
+        },
+        {
+          "value": -85.0,
+          "origin": "class-class",
+          "records": [
+            {
+              "left": "@MMK_L_A",
+              "right": "@MMK_R_V",
+              "kind": "class-class",
+              "value": -85.0
+            }
+          ],
+          "conflict": false,
+          "pair": "AV",
+          "names": [
+            "A",
+            "V"
+          ],
+          "bounding_box_gap_before": 50.0,
+          "bounding_box_gap_after": -35.0
+        },
+        {
+          "value": -85.0,
+          "origin": "class-class",
+          "records": [
+            {
+              "left": "@MMK_L_V",
+              "right": "@MMK_R_A",
+              "kind": "class-class",
+              "value": -85.0
+            }
+          ],
+          "conflict": false,
+          "pair": "VA",
+          "names": [
+            "V",
+            "A"
+          ],
+          "bounding_box_gap_before": 50.0,
+          "bounding_box_gap_after": -35.0
+        },
+        {
+          "value": -90.0,
+          "origin": "class-class",
+          "records": [
+            {
+              "left": "@MMK_L_A",
+              "right": "@MMK_R_T",
+              "kind": "class-class",
+              "value": -90.0
+            }
+          ],
+          "conflict": false,
+          "pair": "AT",
+          "names": [
+            "A",
+            "T"
+          ],
+          "bounding_box_gap_before": 45.0,
+          "bounding_box_gap_after": -45.0
+        },
+        {
+          "value": -75.0,
+          "origin": "class-class",
+          "records": [
+            {
+              "left": "@MMK_L_T",
+              "right": "@MMK_R_A",
+              "kind": "class-class",
+              "value": -75.0
+            }
+          ],
+          "conflict": false,
+          "pair": "TA",
+          "names": [
+            "T",
+            "A"
+          ],
+          "bounding_box_gap_before": 45.0,
+          "bounding_box_gap_after": -30.0
+        },
+        {
+          "value": -85.0,
+          "origin": "class-class",
+          "records": [
+            {
+              "left": "@MMK_L_A",
+              "right": "@MMK_R_V",
+              "kind": "class-class",
+              "value": -85.0
+            }
+          ],
+          "conflict": false,
+          "pair": "AW",
+          "names": [
+            "A",
+            "W"
+          ],
+          "bounding_box_gap_before": 50.0,
+          "bounding_box_gap_after": -35.0
+        },
+        {
+          "value": -85.0,
+          "origin": "class-class",
+          "records": [
+            {
+              "left": "@MMK_L_V",
+              "right": "@MMK_R_A",
+              "kind": "class-class",
+              "value": -85.0
+            }
+          ],
+          "conflict": false,
+          "pair": "WA",
+          "names": [
+            "W",
+            "A"
+          ],
+          "bounding_box_gap_before": 50.0,
+          "bounding_box_gap_after": -35.0
+        },
+        {
+          "value": -115.0,
+          "origin": "class-class",
+          "records": [
+            {
+              "left": "@MMK_L_A",
+              "right": "@MMK_R_Y",
+              "kind": "class-class",
+              "value": -115.0
+            }
+          ],
+          "conflict": false,
+          "pair": "AY",
+          "names": [
+            "A",
+            "Y"
+          ],
+          "bounding_box_gap_before": 50.0,
+          "bounding_box_gap_after": -65.0
+        },
+        {
+          "value": -110.0,
+          "origin": "class-class",
+          "records": [
+            {
+              "left": "@MMK_L_Y",
+              "right": "@MMK_R_A",
+              "kind": "class-class",
+              "value": -110.0
+            }
+          ],
+          "conflict": false,
+          "pair": "YA",
+          "names": [
+            "Y",
+            "A"
+          ],
+          "bounding_box_gap_before": 50.0,
+          "bounding_box_gap_after": -60.0
+        },
+        {
+          "value": -85.0,
+          "origin": "class-class",
+          "records": [
+            {
+              "left": "@MMK_L_T",
+              "right": "@MMK_R_o",
+              "kind": "class-class",
+              "value": -85.0
+            }
+          ],
+          "conflict": false,
+          "pair": "To",
+          "names": [
+            "T",
+            "o"
+          ],
+          "bounding_box_gap_before": 70.0,
+          "bounding_box_gap_after": -15.0
+        },
+        {
+          "value": -90.0,
+          "origin": "class-class",
+          "records": [
+            {
+              "left": "@MMK_L_T",
+              "right": "@MMK_R_a",
+              "kind": "class-class",
+              "value": -90.0
+            }
+          ],
+          "conflict": false,
+          "pair": "Ta",
+          "names": [
+            "T",
+            "a"
+          ],
+          "bounding_box_gap_before": 75.0,
+          "bounding_box_gap_after": -15.0
+        },
+        {
+          "value": -85.0,
+          "origin": "class-class",
+          "records": [
+            {
+              "left": "@MMK_L_T",
+              "right": "@MMK_R_o",
+              "kind": "class-class",
+              "value": -85.0
+            }
+          ],
+          "conflict": false,
+          "pair": "Te",
+          "names": [
+            "T",
+            "e"
+          ],
+          "bounding_box_gap_before": 70.0,
+          "bounding_box_gap_after": -15.0
+        },
+        {
+          "value": -85.0,
+          "origin": "class-class",
+          "records": [
+            {
+              "left": "@MMK_L_T",
+              "right": "@MMK_R_y",
+              "kind": "class-class",
+              "value": -85.0
+            }
+          ],
+          "conflict": false,
+          "pair": "Ty",
+          "names": [
+            "T",
+            "y"
+          ],
+          "bounding_box_gap_before": 40.0,
+          "bounding_box_gap_after": -45.0
+        },
+        {
+          "value": -105.0,
+          "origin": "class-class",
+          "records": [
+            {
+              "left": "@MMK_L_L",
+              "right": "@MMK_R_T",
+              "kind": "class-class",
+              "value": -105.0
+            }
+          ],
+          "conflict": false,
+          "pair": "LT",
+          "names": [
+            "L",
+            "T"
+          ],
+          "bounding_box_gap_before": 50.0,
+          "bounding_box_gap_after": -55.0
+        },
+        {
+          "value": 0.0,
+          "origin": "implicit-zero",
+          "records": [],
+          "conflict": false,
+          "pair": "LA",
+          "names": [
+            "L",
+            "A"
+          ],
+          "bounding_box_gap_before": 55.0,
+          "bounding_box_gap_after": 55.0
+        },
+        {
+          "value": -10.0,
+          "origin": "class-class",
+          "records": [
+            {
+              "left": "@MMK_L_C",
+              "right": "@MMK_R_O",
+              "kind": "class-class",
+              "value": -10.0
+            }
+          ],
+          "conflict": false,
+          "pair": "CO",
+          "names": [
+            "C",
+            "O"
+          ],
+          "bounding_box_gap_before": 110.0,
+          "bounding_box_gap_after": 100.0
+        },
+        {
+          "value": -5.0,
+          "origin": "class-class",
+          "records": [
+            {
+              "left": "@MMK_L_O",
+              "right": "@MMK_R_O",
+              "kind": "class-class",
+              "value": -5.0
+            }
+          ],
+          "conflict": false,
+          "pair": "OC",
+          "names": [
+            "O",
+            "C"
+          ],
+          "bounding_box_gap_before": 120.0,
+          "bounding_box_gap_after": 115.0
+        },
+        {
+          "value": 0.0,
+          "origin": "implicit-zero",
+          "records": [],
+          "conflict": false,
+          "pair": "rn",
+          "names": [
+            "r",
+            "n"
+          ],
+          "bounding_box_gap_before": 90.0,
+          "bounding_box_gap_after": 90.0
+        },
+        {
+          "value": -5.0,
+          "origin": "class-class",
+          "records": [
+            {
+              "left": "@MMK_L_r",
+              "right": "@MMK_R_h",
+              "kind": "class-class",
+              "value": -5.0
+            }
+          ],
+          "conflict": false,
+          "pair": "ri",
+          "names": [
+            "r",
+            "i"
+          ],
+          "bounding_box_gap_before": 90.0,
+          "bounding_box_gap_after": 85.0
+        },
+        {
+          "value": -25.0,
+          "origin": "class-class",
+          "records": [
+            {
+              "left": "@MMK_L_r",
+              "right": "@MMK_R_o",
+              "kind": "class-class",
+              "value": -25.0
+            }
+          ],
+          "conflict": false,
+          "pair": "ro",
+          "names": [
+            "r",
+            "o"
+          ],
+          "bounding_box_gap_before": 65.0,
+          "bounding_box_gap_after": 40.0
+        },
+        {
+          "value": -105.0,
+          "origin": "class-glyph",
+          "records": [
+            {
+              "left": "@MMK_L_Ge-cy",
+              "right": "A-cy",
+              "kind": "class-glyph",
+              "value": -105.0
+            }
+          ],
+          "conflict": false,
+          "pair": "ГА",
+          "names": [
+            "Ge-cy",
+            "A-cy"
+          ],
+          "bounding_box_gap_before": 55.0,
+          "bounding_box_gap_after": -50.0
+        },
+        {
+          "value": -5.0,
+          "origin": "glyph-class",
+          "records": [
+            {
+              "left": "A-cy",
+              "right": "@MMK_R_En-cy",
+              "kind": "glyph-class",
+              "value": -5.0
+            }
+          ],
+          "conflict": false,
+          "pair": "АГ",
+          "names": [
+            "A-cy",
+            "Ge-cy"
+          ],
+          "bounding_box_gap_before": 110.0,
+          "bounding_box_gap_after": 105.0
+        },
+        {
+          "value": -85.0,
+          "origin": "glyph-glyph",
+          "records": [
+            {
+              "left": "Te-cy",
+              "right": "A-cy",
+              "kind": "glyph-glyph",
+              "value": -85.0
+            }
+          ],
+          "conflict": false,
+          "pair": "ТА",
+          "names": [
+            "Te-cy",
+            "A-cy"
+          ],
+          "bounding_box_gap_before": 45.0,
+          "bounding_box_gap_after": -40.0
+        },
+        {
+          "value": -90.0,
+          "origin": "glyph-glyph",
+          "records": [
+            {
+              "left": "A-cy",
+              "right": "Te-cy",
+              "kind": "glyph-glyph",
+              "value": -90.0
+            }
+          ],
+          "conflict": false,
+          "pair": "АТ",
+          "names": [
+            "A-cy",
+            "Te-cy"
+          ],
+          "bounding_box_gap_before": 45.0,
+          "bounding_box_gap_after": -45.0
+        },
+        {
+          "value": 0.0,
+          "origin": "implicit-zero",
+          "records": [],
+          "conflict": false,
+          "pair": "УА",
+          "names": [
+            "U-cy",
+            "A-cy"
+          ],
+          "bounding_box_gap_before": 50.0,
+          "bounding_box_gap_after": 50.0
+        },
+        {
+          "value": -20.0,
+          "origin": "glyph-class",
+          "records": [
+            {
+              "left": "A-cy",
+              "right": "@MMK_R_U-cy",
+              "kind": "glyph-class",
+              "value": -20.0
+            }
+          ],
+          "conflict": false,
+          "pair": "АУ",
+          "names": [
+            "A-cy",
+            "U-cy"
+          ],
+          "bounding_box_gap_before": 45.0,
+          "bounding_box_gap_after": 25.0
+        },
+        {
+          "value": -5.0,
+          "origin": "class-glyph",
+          "records": [
+            {
+              "left": "@MMK_L_En-cy",
+              "right": "Te-cy",
+              "kind": "class-glyph",
+              "value": -5.0
+            }
+          ],
+          "conflict": false,
+          "pair": "ЛТ",
+          "names": [
+            "El-cy",
+            "Te-cy"
+          ],
+          "bounding_box_gap_before": 105.0,
+          "bounding_box_gap_after": 100.0
+        },
+        {
+          "value": 0.0,
+          "origin": "implicit-zero",
+          "records": [],
+          "conflict": false,
+          "pair": "ТЛ",
+          "names": [
+            "Te-cy",
+            "El-cy"
+          ],
+          "bounding_box_gap_before": 55.0,
+          "bounding_box_gap_after": 55.0
+        },
+        {
+          "value": 0.0,
+          "origin": "implicit-zero",
+          "records": [],
+          "conflict": false,
+          "pair": "H.",
+          "names": [
+            "H",
+            "period"
+          ],
+          "bounding_box_gap_before": 155.0,
+          "bounding_box_gap_after": 155.0
+        },
+        {
+          "value": -20.0,
+          "origin": "class-class",
+          "records": [
+            {
+              "left": "@MMK_L_period",
+              "right": "@MMK_R_H",
+              "kind": "class-class",
+              "value": -20.0
+            }
+          ],
+          "conflict": false,
+          "pair": ".H",
+          "names": [
+            "period",
+            "H"
+          ],
+          "bounding_box_gap_before": 155.0,
+          "bounding_box_gap_after": 135.0
+        },
+        {
+          "value": -50.0,
+          "origin": "class-class",
+          "records": [
+            {
+              "left": "@MMK_L_O",
+              "right": "@MMK_R_period",
+              "kind": "class-class",
+              "value": -50.0
+            }
+          ],
+          "conflict": false,
+          "pair": "O.",
+          "names": [
+            "O",
+            "period"
+          ],
+          "bounding_box_gap_before": 130.0,
+          "bounding_box_gap_after": 80.0
+        },
+        {
+          "value": -60.0,
+          "origin": "class-class",
+          "records": [
+            {
+              "left": "@MMK_L_period",
+              "right": "@MMK_R_O",
+              "kind": "class-class",
+              "value": -60.0
+            }
+          ],
+          "conflict": false,
+          "pair": ".O",
+          "names": [
+            "period",
+            "O"
+          ],
+          "bounding_box_gap_before": 130.0,
+          "bounding_box_gap_after": 70.0
+        },
+        {
+          "value": 0.0,
+          "origin": "implicit-zero",
+          "records": [],
+          "conflict": false,
+          "pair": "H,",
+          "names": [
+            "H",
+            "comma"
+          ],
+          "bounding_box_gap_before": 155.0,
+          "bounding_box_gap_after": 155.0
+        },
+        {
+          "value": -20.0,
+          "origin": "class-class",
+          "records": [
+            {
+              "left": "@MMK_L_period",
+              "right": "@MMK_R_H",
+              "kind": "class-class",
+              "value": -20.0
+            }
+          ],
+          "conflict": false,
+          "pair": ",H",
+          "names": [
+            "comma",
+            "H"
+          ],
+          "bounding_box_gap_before": 155.0,
+          "bounding_box_gap_after": 135.0
+        },
+        {
+          "value": -50.0,
+          "origin": "class-class",
+          "records": [
+            {
+              "left": "@MMK_L_O",
+              "right": "@MMK_R_period",
+              "kind": "class-class",
+              "value": -50.0
+            }
+          ],
+          "conflict": false,
+          "pair": "O,",
+          "names": [
+            "O",
+            "comma"
+          ],
+          "bounding_box_gap_before": 130.0,
+          "bounding_box_gap_after": 80.0
+        },
+        {
+          "value": -60.0,
+          "origin": "class-class",
+          "records": [
+            {
+              "left": "@MMK_L_period",
+              "right": "@MMK_R_O",
+              "kind": "class-class",
+              "value": -60.0
+            }
+          ],
+          "conflict": false,
+          "pair": ",O",
+          "names": [
+            "comma",
+            "O"
+          ],
+          "bounding_box_gap_before": 130.0,
+          "bounding_box_gap_after": 70.0
+        }
+      ]
+    },
+    {
+      "id": "AB7F8D56-2E37-4491-A802-4999A3DCC3D8",
+      "name": "Heavy",
+      "axes": [
+        "249"
+      ],
+      "weight": null,
+      "metrics": [
+        {
+          "over": "12",
+          "pos": "724"
+        },
+        {
+          "over": "12",
+          "pos": "704"
+        },
+        {
+          "over": "12",
+          "pos": "510"
+        },
+        {
+          "over": "-12"
+        },
+        {
+          "over": "-12",
+          "pos": "-200"
+        },
+        {}
+      ],
+      "records": 1234,
+      "explicit_zero_records": 1,
+      "class_class_records": 691,
+      "glyph_measurements": {
+        "A": {
+          "left_group": "A",
+          "right_group": "A",
+          "width": 769.0,
+          "bounds": [
+            0.0,
+            0.0,
+            769.0,
+            704.0
+          ],
+          "lsb": 0.0,
+          "rsb": 0.0
+        },
+        "A-cy": {
+          "left_group": null,
+          "right_group": null,
+          "width": 769.0,
+          "bounds": [
+            0.0,
+            0.0,
+            769.0,
+            704.0
+          ],
+          "lsb": 0.0,
+          "rsb": 0.0
+        },
+        "C": {
+          "left_group": "O",
+          "right_group": "C",
+          "width": 710.0,
+          "bounds": [
+            5.0,
+            -12.0,
+            695.0,
+            716.0
+          ],
+          "lsb": 5.0,
+          "rsb": 15.0
+        },
+        "El-cy": {
+          "left_group": "De-cy",
+          "right_group": "En-cy",
+          "width": 727.0,
+          "bounds": [
+            5.0,
+            -7.957502308839274,
+            692.0,
+            704.0
+          ],
+          "lsb": 5.0,
+          "rsb": 35.0
+        },
+        "Ge-cy": {
+          "left_group": "En-cy",
+          "right_group": "Ge-cy",
+          "width": 548.0,
+          "bounds": [
+            35.0,
+            0.0,
+            538.0,
+            704.0
+          ],
+          "lsb": 35.0,
+          "rsb": 10.0
+        },
+        "H": {
+          "left_group": "H",
+          "right_group": "H",
+          "width": 729.0,
+          "bounds": [
+            35.0,
+            0.0,
+            694.0,
+            704.0
+          ],
+          "lsb": 35.0,
+          "rsb": 35.0
+        },
+        "L": {
+          "left_group": "H",
+          "right_group": "L",
+          "width": 568.0,
+          "bounds": [
+            35.0,
+            0.0,
+            558.0,
+            704.0
+          ],
+          "lsb": 35.0,
+          "rsb": 10.0
+        },
+        "O": {
+          "left_group": "O",
+          "right_group": "O",
+          "width": 741.0,
+          "bounds": [
+            5.0,
+            -12.0,
+            736.0,
+            716.0
+          ],
+          "lsb": 5.0,
+          "rsb": 5.0
+        },
+        "T": {
+          "left_group": "T",
+          "right_group": "T",
+          "width": 640.0,
+          "bounds": [
+            10.0,
+            0.0,
+            630.0,
+            704.0
+          ],
+          "lsb": 10.0,
+          "rsb": 10.0
+        },
+        "Te-cy": {
+          "left_group": null,
+          "right_group": null,
+          "width": 640.0,
+          "bounds": [
+            10.0,
+            0.0,
+            630.0,
+            704.0
+          ],
+          "lsb": 10.0,
+          "rsb": 10.0
+        },
+        "U-cy": {
+          "left_group": "U-cy",
+          "right_group": "U-cy",
+          "width": 725.0,
+          "bounds": [
+            0.0,
+            -14.121959940155008,
+            725.0,
+            704.0
+          ],
+          "lsb": 0.0,
+          "rsb": 0.0
+        },
+        "V": {
+          "left_group": "V",
+          "right_group": "V",
+          "width": 739.0,
+          "bounds": [
+            0.0,
+            0.0,
+            739.0,
+            704.0
+          ],
+          "lsb": 0.0,
+          "rsb": 0.0
+        },
+        "W": {
+          "left_group": "V",
+          "right_group": "V",
+          "width": 1092.0,
+          "bounds": [
+            0.0,
+            0.0,
+            1092.0,
+            704.0
+          ],
+          "lsb": 0.0,
+          "rsb": 0.0
+        },
+        "Y": {
+          "left_group": "Y",
+          "right_group": "Y",
+          "width": 739.0,
+          "bounds": [
+            0.0,
+            0.0,
+            739.0,
+            704.0
+          ],
+          "lsb": 0.0,
+          "rsb": 0.0
+        },
+        "a": {
+          "left_group": "a",
+          "right_group": "n",
+          "width": 601.0,
+          "bounds": [
+            10.0,
+            -12.0,
+            571.0,
+            522.0
+          ],
+          "lsb": 10.0,
+          "rsb": 30.0
+        },
+        "comma": {
+          "left_group": "period",
+          "right_group": "period",
+          "width": 289.0,
+          "bounds": [
+            35.0,
+            -197.0,
+            254.0,
+            210.0
+          ],
+          "lsb": 35.0,
+          "rsb": 35.0
+        },
+        "e": {
+          "left_group": "o",
+          "right_group": "c",
+          "width": 601.0,
+          "bounds": [
+            10.0,
+            -12.0,
+            590.5256495584432,
+            522.0
+          ],
+          "lsb": 10.0,
+          "rsb": 10.474350441556794
+        },
+        "i": {
+          "left_group": "h",
+          "right_group": "d",
+          "width": 319.0,
+          "bounds": [
+            30.0,
+            0.0,
+            289.0,
+            724.0
+          ],
+          "lsb": 30.0,
+          "rsb": 30.0
+        },
+        "n": {
+          "left_group": "n",
+          "right_group": "n",
+          "width": 611.0,
+          "bounds": [
+            30.0,
+            0.0,
+            581.0,
+            521.0
+          ],
+          "lsb": 30.0,
+          "rsb": 30.0
+        },
+        "o": {
+          "left_group": "o",
+          "right_group": "o",
+          "width": 609.0,
+          "bounds": [
+            10.0,
+            -12.0,
+            599.0,
+            522.0
+          ],
+          "lsb": 10.0,
+          "rsb": 10.0
+        },
+        "period": {
+          "left_group": "period",
+          "right_group": "period",
+          "width": 289.0,
+          "bounds": [
+            35.0,
+            0.0,
+            254.0,
+            210.0
+          ],
+          "lsb": 35.0,
+          "rsb": 35.0
+        },
+        "r": {
+          "left_group": "n",
+          "right_group": "r",
+          "width": 474.0,
+          "bounds": [
+            30.0,
+            0.0,
+            469.0,
+            522.0
+          ],
+          "lsb": 30.0,
+          "rsb": 5.0
+        },
+        "y": {
+          "left_group": "y",
+          "right_group": "y",
+          "width": 624.0,
+          "bounds": [
+            5.0,
+            -212.0,
+            624.0,
+            510.0
+          ],
+          "lsb": 5.0,
+          "rsb": 0.0
+        }
+      },
+      "pairs": [
+        {
+          "value": 5.0,
+          "origin": "class-class",
+          "records": [
+            {
+              "left": "@MMK_L_H",
+              "right": "@MMK_R_H",
+              "kind": "class-class",
+              "value": 5.0
+            }
+          ],
+          "conflict": false,
+          "pair": "HH",
+          "names": [
+            "H",
+            "H"
+          ],
+          "bounding_box_gap_before": 70.0,
+          "bounding_box_gap_after": 75.0
+        },
+        {
+          "value": 10.0,
+          "origin": "class-class",
+          "records": [
+            {
+              "left": "@MMK_L_H",
+              "right": "@MMK_R_O",
+              "kind": "class-class",
+              "value": 10.0
+            }
+          ],
+          "conflict": false,
+          "pair": "HO",
+          "names": [
+            "H",
+            "O"
+          ],
+          "bounding_box_gap_before": 40.0,
+          "bounding_box_gap_after": 50.0
+        },
+        {
+          "value": 10.0,
+          "origin": "class-class",
+          "records": [
+            {
+              "left": "@MMK_L_O",
+              "right": "@MMK_R_H",
+              "kind": "class-class",
+              "value": 10.0
+            }
+          ],
+          "conflict": false,
+          "pair": "OH",
+          "names": [
+            "O",
+            "H"
+          ],
+          "bounding_box_gap_before": 40.0,
+          "bounding_box_gap_after": 50.0
+        },
+        {
+          "value": 20.0,
+          "origin": "class-class",
+          "records": [
+            {
+              "left": "@MMK_L_O",
+              "right": "@MMK_R_O",
+              "kind": "class-class",
+              "value": 20.0
+            }
+          ],
+          "conflict": false,
+          "pair": "OO",
+          "names": [
+            "O",
+            "O"
+          ],
+          "bounding_box_gap_before": 10.0,
+          "bounding_box_gap_after": 30.0
+        },
+        {
+          "value": 0.0,
+          "origin": "implicit-zero",
+          "records": [],
+          "conflict": false,
+          "pair": "nn",
+          "names": [
+            "n",
+            "n"
+          ],
+          "bounding_box_gap_before": 60.0,
+          "bounding_box_gap_after": 60.0
+        },
+        {
+          "value": -5.0,
+          "origin": "class-class",
+          "records": [
+            {
+              "left": "@MMK_L_n",
+              "right": "@MMK_R_o",
+              "kind": "class-class",
+              "value": -5.0
+            }
+          ],
+          "conflict": false,
+          "pair": "no",
+          "names": [
+            "n",
+            "o"
+          ],
+          "bounding_box_gap_before": 40.0,
+          "bounding_box_gap_after": 35.0
+        },
+        {
+          "value": 0.0,
+          "origin": "implicit-zero",
+          "records": [],
+          "conflict": false,
+          "pair": "on",
+          "names": [
+            "o",
+            "n"
+          ],
+          "bounding_box_gap_before": 40.0,
+          "bounding_box_gap_after": 40.0
+        },
+        {
+          "value": 0.0,
+          "origin": "implicit-zero",
+          "records": [],
+          "conflict": false,
+          "pair": "oo",
+          "names": [
+            "o",
+            "o"
+          ],
+          "bounding_box_gap_before": 20.0,
+          "bounding_box_gap_after": 20.0
+        },
+        {
+          "value": -100.0,
+          "origin": "class-class",
+          "records": [
+            {
+              "left": "@MMK_L_A",
+              "right": "@MMK_R_V",
+              "kind": "class-class",
+              "value": -100.0
+            }
+          ],
+          "conflict": false,
+          "pair": "AV",
+          "names": [
+            "A",
+            "V"
+          ],
+          "bounding_box_gap_before": 0.0,
+          "bounding_box_gap_after": -100.0
+        },
+        {
+          "value": -100.0,
+          "origin": "class-class",
+          "records": [
+            {
+              "left": "@MMK_L_V",
+              "right": "@MMK_R_A",
+              "kind": "class-class",
+              "value": -100.0
+            }
+          ],
+          "conflict": false,
+          "pair": "VA",
+          "names": [
+            "V",
+            "A"
+          ],
+          "bounding_box_gap_before": 0.0,
+          "bounding_box_gap_after": -100.0
+        },
+        {
+          "value": -80.0,
+          "origin": "class-class",
+          "records": [
+            {
+              "left": "@MMK_L_A",
+              "right": "@MMK_R_T",
+              "kind": "class-class",
+              "value": -80.0
+            }
+          ],
+          "conflict": false,
+          "pair": "AT",
+          "names": [
+            "A",
+            "T"
+          ],
+          "bounding_box_gap_before": 10.0,
+          "bounding_box_gap_after": -70.0
+        },
+        {
+          "value": -80.0,
+          "origin": "class-class",
+          "records": [
+            {
+              "left": "@MMK_L_T",
+              "right": "@MMK_R_A",
+              "kind": "class-class",
+              "value": -80.0
+            }
+          ],
+          "conflict": false,
+          "pair": "TA",
+          "names": [
+            "T",
+            "A"
+          ],
+          "bounding_box_gap_before": 10.0,
+          "bounding_box_gap_after": -70.0
+        },
+        {
+          "value": -100.0,
+          "origin": "class-class",
+          "records": [
+            {
+              "left": "@MMK_L_A",
+              "right": "@MMK_R_V",
+              "kind": "class-class",
+              "value": -100.0
+            }
+          ],
+          "conflict": false,
+          "pair": "AW",
+          "names": [
+            "A",
+            "W"
+          ],
+          "bounding_box_gap_before": 0.0,
+          "bounding_box_gap_after": -100.0
+        },
+        {
+          "value": -100.0,
+          "origin": "class-class",
+          "records": [
+            {
+              "left": "@MMK_L_V",
+              "right": "@MMK_R_A",
+              "kind": "class-class",
+              "value": -100.0
+            }
+          ],
+          "conflict": false,
+          "pair": "WA",
+          "names": [
+            "W",
+            "A"
+          ],
+          "bounding_box_gap_before": 0.0,
+          "bounding_box_gap_after": -100.0
+        },
+        {
+          "value": -110.0,
+          "origin": "class-class",
+          "records": [
+            {
+              "left": "@MMK_L_A",
+              "right": "@MMK_R_Y",
+              "kind": "class-class",
+              "value": -110.0
+            }
+          ],
+          "conflict": false,
+          "pair": "AY",
+          "names": [
+            "A",
+            "Y"
+          ],
+          "bounding_box_gap_before": 0.0,
+          "bounding_box_gap_after": -110.0
+        },
+        {
+          "value": -120.0,
+          "origin": "class-class",
+          "records": [
+            {
+              "left": "@MMK_L_Y",
+              "right": "@MMK_R_A",
+              "kind": "class-class",
+              "value": -120.0
+            }
+          ],
+          "conflict": false,
+          "pair": "YA",
+          "names": [
+            "Y",
+            "A"
+          ],
+          "bounding_box_gap_before": 0.0,
+          "bounding_box_gap_after": -120.0
+        },
+        {
+          "value": -75.0,
+          "origin": "class-class",
+          "records": [
+            {
+              "left": "@MMK_L_T",
+              "right": "@MMK_R_o",
+              "kind": "class-class",
+              "value": -75.0
+            }
+          ],
+          "conflict": false,
+          "pair": "To",
+          "names": [
+            "T",
+            "o"
+          ],
+          "bounding_box_gap_before": 20.0,
+          "bounding_box_gap_after": -55.0
+        },
+        {
+          "value": -80.0,
+          "origin": "class-class",
+          "records": [
+            {
+              "left": "@MMK_L_T",
+              "right": "@MMK_R_a",
+              "kind": "class-class",
+              "value": -80.0
+            }
+          ],
+          "conflict": false,
+          "pair": "Ta",
+          "names": [
+            "T",
+            "a"
+          ],
+          "bounding_box_gap_before": 20.0,
+          "bounding_box_gap_after": -60.0
+        },
+        {
+          "value": -75.0,
+          "origin": "class-class",
+          "records": [
+            {
+              "left": "@MMK_L_T",
+              "right": "@MMK_R_o",
+              "kind": "class-class",
+              "value": -75.0
+            }
+          ],
+          "conflict": false,
+          "pair": "Te",
+          "names": [
+            "T",
+            "e"
+          ],
+          "bounding_box_gap_before": 20.0,
+          "bounding_box_gap_after": -55.0
+        },
+        {
+          "value": -90.0,
+          "origin": "class-class",
+          "records": [
+            {
+              "left": "@MMK_L_T",
+              "right": "@MMK_R_y",
+              "kind": "class-class",
+              "value": -90.0
+            }
+          ],
+          "conflict": false,
+          "pair": "Ty",
+          "names": [
+            "T",
+            "y"
+          ],
+          "bounding_box_gap_before": 15.0,
+          "bounding_box_gap_after": -75.0
+        },
+        {
+          "value": -105.0,
+          "origin": "class-class",
+          "records": [
+            {
+              "left": "@MMK_L_L",
+              "right": "@MMK_R_T",
+              "kind": "class-class",
+              "value": -105.0
+            }
+          ],
+          "conflict": false,
+          "pair": "LT",
+          "names": [
+            "L",
+            "T"
+          ],
+          "bounding_box_gap_before": 20.0,
+          "bounding_box_gap_after": -85.0
+        },
+        {
+          "value": 0.0,
+          "origin": "implicit-zero",
+          "records": [],
+          "conflict": false,
+          "pair": "LA",
+          "names": [
+            "L",
+            "A"
+          ],
+          "bounding_box_gap_before": 10.0,
+          "bounding_box_gap_after": 10.0
+        },
+        {
+          "value": 0.0,
+          "origin": "implicit-zero",
+          "records": [],
+          "conflict": false,
+          "pair": "CO",
+          "names": [
+            "C",
+            "O"
+          ],
+          "bounding_box_gap_before": 20.0,
+          "bounding_box_gap_after": 20.0
+        },
+        {
+          "value": 20.0,
+          "origin": "class-class",
+          "records": [
+            {
+              "left": "@MMK_L_O",
+              "right": "@MMK_R_O",
+              "kind": "class-class",
+              "value": 20.0
+            }
+          ],
+          "conflict": false,
+          "pair": "OC",
+          "names": [
+            "O",
+            "C"
+          ],
+          "bounding_box_gap_before": 10.0,
+          "bounding_box_gap_after": 30.0
+        },
+        {
+          "value": -5.0,
+          "origin": "class-class",
+          "records": [
+            {
+              "left": "@MMK_L_r",
+              "right": "@MMK_R_n",
+              "kind": "class-class",
+              "value": -5.0
+            }
+          ],
+          "conflict": false,
+          "pair": "rn",
+          "names": [
+            "r",
+            "n"
+          ],
+          "bounding_box_gap_before": 35.0,
+          "bounding_box_gap_after": 30.0
+        },
+        {
+          "value": -10.0,
+          "origin": "class-class",
+          "records": [
+            {
+              "left": "@MMK_L_r",
+              "right": "@MMK_R_h",
+              "kind": "class-class",
+              "value": -10.0
+            }
+          ],
+          "conflict": false,
+          "pair": "ri",
+          "names": [
+            "r",
+            "i"
+          ],
+          "bounding_box_gap_before": 35.0,
+          "bounding_box_gap_after": 25.0
+        },
+        {
+          "value": -25.0,
+          "origin": "class-class",
+          "records": [
+            {
+              "left": "@MMK_L_r",
+              "right": "@MMK_R_o",
+              "kind": "class-class",
+              "value": -25.0
+            }
+          ],
+          "conflict": false,
+          "pair": "ro",
+          "names": [
+            "r",
+            "o"
+          ],
+          "bounding_box_gap_before": 15.0,
+          "bounding_box_gap_after": -10.0
+        },
+        {
+          "value": -105.0,
+          "origin": "class-glyph",
+          "records": [
+            {
+              "left": "@MMK_L_Ge-cy",
+              "right": "A-cy",
+              "kind": "class-glyph",
+              "value": -105.0
+            }
+          ],
+          "conflict": false,
+          "pair": "ГА",
+          "names": [
+            "Ge-cy",
+            "A-cy"
+          ],
+          "bounding_box_gap_before": 10.0,
+          "bounding_box_gap_after": -95.0
+        },
+        {
+          "value": -5.0,
+          "origin": "glyph-class",
+          "records": [
+            {
+              "left": "A-cy",
+              "right": "@MMK_R_En-cy",
+              "kind": "glyph-class",
+              "value": -5.0
+            }
+          ],
+          "conflict": false,
+          "pair": "АГ",
+          "names": [
+            "A-cy",
+            "Ge-cy"
+          ],
+          "bounding_box_gap_before": 35.0,
+          "bounding_box_gap_after": 30.0
+        },
+        {
+          "value": -80.0,
+          "origin": "glyph-glyph",
+          "records": [
+            {
+              "left": "Te-cy",
+              "right": "A-cy",
+              "kind": "glyph-glyph",
+              "value": -80.0
+            }
+          ],
+          "conflict": false,
+          "pair": "ТА",
+          "names": [
+            "Te-cy",
+            "A-cy"
+          ],
+          "bounding_box_gap_before": 10.0,
+          "bounding_box_gap_after": -70.0
+        },
+        {
+          "value": -80.0,
+          "origin": "glyph-glyph",
+          "records": [
+            {
+              "left": "A-cy",
+              "right": "Te-cy",
+              "kind": "glyph-glyph",
+              "value": -80.0
+            }
+          ],
+          "conflict": false,
+          "pair": "АТ",
+          "names": [
+            "A-cy",
+            "Te-cy"
+          ],
+          "bounding_box_gap_before": 10.0,
+          "bounding_box_gap_after": -70.0
+        },
+        {
+          "value": 0.0,
+          "origin": "implicit-zero",
+          "records": [],
+          "conflict": false,
+          "pair": "УА",
+          "names": [
+            "U-cy",
+            "A-cy"
+          ],
+          "bounding_box_gap_before": 0.0,
+          "bounding_box_gap_after": 0.0
+        },
+        {
+          "value": -45.0,
+          "origin": "glyph-class",
+          "records": [
+            {
+              "left": "A-cy",
+              "right": "@MMK_R_U-cy",
+              "kind": "glyph-class",
+              "value": -45.0
+            }
+          ],
+          "conflict": false,
+          "pair": "АУ",
+          "names": [
+            "A-cy",
+            "U-cy"
+          ],
+          "bounding_box_gap_before": 0.0,
+          "bounding_box_gap_after": -45.0
+        },
+        {
+          "value": 0.0,
+          "origin": "implicit-zero",
+          "records": [],
+          "conflict": false,
+          "pair": "ЛТ",
+          "names": [
+            "El-cy",
+            "Te-cy"
+          ],
+          "bounding_box_gap_before": 45.0,
+          "bounding_box_gap_after": 45.0
+        },
+        {
+          "value": 0.0,
+          "origin": "implicit-zero",
+          "records": [],
+          "conflict": false,
+          "pair": "ТЛ",
+          "names": [
+            "Te-cy",
+            "El-cy"
+          ],
+          "bounding_box_gap_before": 15.0,
+          "bounding_box_gap_after": 15.0
+        },
+        {
+          "value": 0.0,
+          "origin": "implicit-zero",
+          "records": [],
+          "conflict": false,
+          "pair": "H.",
+          "names": [
+            "H",
+            "period"
+          ],
+          "bounding_box_gap_before": 70.0,
+          "bounding_box_gap_after": 70.0
+        },
+        {
+          "value": -10.0,
+          "origin": "class-class",
+          "records": [
+            {
+              "left": "@MMK_L_period",
+              "right": "@MMK_R_H",
+              "kind": "class-class",
+              "value": -10.0
+            }
+          ],
+          "conflict": false,
+          "pair": ".H",
+          "names": [
+            "period",
+            "H"
+          ],
+          "bounding_box_gap_before": 70.0,
+          "bounding_box_gap_after": 60.0
+        },
+        {
+          "value": -30.0,
+          "origin": "class-class",
+          "records": [
+            {
+              "left": "@MMK_L_O",
+              "right": "@MMK_R_period",
+              "kind": "class-class",
+              "value": -30.0
+            }
+          ],
+          "conflict": false,
+          "pair": "O.",
+          "names": [
+            "O",
+            "period"
+          ],
+          "bounding_box_gap_before": 40.0,
+          "bounding_box_gap_after": 10.0
+        },
+        {
+          "value": -30.0,
+          "origin": "class-class",
+          "records": [
+            {
+              "left": "@MMK_L_period",
+              "right": "@MMK_R_O",
+              "kind": "class-class",
+              "value": -30.0
+            }
+          ],
+          "conflict": false,
+          "pair": ".O",
+          "names": [
+            "period",
+            "O"
+          ],
+          "bounding_box_gap_before": 40.0,
+          "bounding_box_gap_after": 10.0
+        },
+        {
+          "value": 0.0,
+          "origin": "implicit-zero",
+          "records": [],
+          "conflict": false,
+          "pair": "H,",
+          "names": [
+            "H",
+            "comma"
+          ],
+          "bounding_box_gap_before": 70.0,
+          "bounding_box_gap_after": 70.0
+        },
+        {
+          "value": -10.0,
+          "origin": "class-class",
+          "records": [
+            {
+              "left": "@MMK_L_period",
+              "right": "@MMK_R_H",
+              "kind": "class-class",
+              "value": -10.0
+            }
+          ],
+          "conflict": false,
+          "pair": ",H",
+          "names": [
+            "comma",
+            "H"
+          ],
+          "bounding_box_gap_before": 70.0,
+          "bounding_box_gap_after": 60.0
+        },
+        {
+          "value": -30.0,
+          "origin": "class-class",
+          "records": [
+            {
+              "left": "@MMK_L_O",
+              "right": "@MMK_R_period",
+              "kind": "class-class",
+              "value": -30.0
+            }
+          ],
+          "conflict": false,
+          "pair": "O,",
+          "names": [
+            "O",
+            "comma"
+          ],
+          "bounding_box_gap_before": 40.0,
+          "bounding_box_gap_after": 10.0
+        },
+        {
+          "value": -30.0,
+          "origin": "class-class",
+          "records": [
+            {
+              "left": "@MMK_L_period",
+              "right": "@MMK_R_O",
+              "kind": "class-class",
+              "value": -30.0
+            }
+          ],
+          "conflict": false,
+          "pair": ",O",
+          "names": [
+            "comma",
+            "O"
+          ],
+          "bounding_box_gap_before": 40.0,
+          "bounding_box_gap_after": 10.0
+        }
+      ]
+    }
+  ],
+  "instances": [
+    {
+      "name": "Hairline",
+      "axes": [
+        "10"
+      ],
+      "weight": null,
+      "active": true
+    },
+    {
+      "name": "Thin",
+      "axes": [
+        "25"
+      ],
+      "weight": null,
+      "active": true
+    },
+    {
+      "name": "Light",
+      "axes": [
+        "40"
+      ],
+      "weight": null,
+      "active": true
+    },
+    {
+      "name": "Text",
+      "axes": [
+        "55"
+      ],
+      "weight": null,
+      "active": true
+    },
+    {
+      "name": "Regular",
+      "axes": [
+        "75"
+      ],
+      "weight": null,
+      "active": true
+    },
+    {
+      "name": "Medium",
+      "axes": [
+        "100"
+      ],
+      "weight": null,
+      "active": true
+    },
+    {
+      "name": "Bold",
+      "axes": [
+        "135"
+      ],
+      "weight": null,
+      "active": true
+    },
+    {
+      "name": "Heavy",
+      "axes": [
+        "175"
+      ],
+      "weight": null,
+      "active": true
+    },
+    {
+      "name": "Black",
+      "axes": [
+        "225"
+      ],
+      "weight": null,
+      "active": true
+    },
+    {
+      "name": "Super",
+      "axes": [
+        "249"
+      ],
+      "weight": null,
+      "active": true
+    }
+  ],
+  "limits": [
+    "Master layers only; instance interpolation is not evaluated.",
+    "Absence of a record is not an expert confirmation of correct zero spacing.",
+    "Bounds include cubic extrema and explicit component transforms; native auto-alignment and custom shaping not evaluated.",
+    "No inference run or independent perceptual quality measurement.",
+    "Bounding-box gaps are not minimum contour distance; negative values can be safe for diagonals."
+  ]
+}

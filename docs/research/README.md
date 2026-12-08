@@ -148,3 +148,10 @@ distinct in the record. The test document was neither changed nor saved.
 This distinguishes accepted zero intervals, parameter fitting and subsequent
 within-font validation before the additional preference values are collected.
 The requested meaning of the 50% slider midpoint is pending clarification.
+
+## D03 / E04–E06 — authored source families, 2026-12-08
+
+[Founder, Startup and Taler: audit and controlled experiments](authored-source-study.md).
+Nine master layers, source-group resolution, metrics and source hashes;
+reference conditioning, numerical precision, and visible-field ablations.
+Both positive and negative results are retained; no new model is deployed.

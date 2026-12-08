@@ -5,6 +5,10 @@ from optikern.directional_field import PairModel,_field,Metrics
 
 
 class ScopePairModel(PairModel):
+    def interaction_white(self,white,x0,y0,dx):
+        """Interaction-domain hook; the default preserves the complete field."""
+        return white
+
     def _support_box(self,mask):
         yy,xx=np.where(mask)
         halo=math.ceil(4*max(self.cfg.sigmas)*(self.cfg.normal_spread if self.cfg.directional else 1.0))+6
@@ -26,6 +30,7 @@ class ScopePairModel(PairModel):
         x0=max(ax0,bx0+dx,0);x1=min(ax1,bx1+dx,self.left.shape[1])
         if y1<=y0 or x1<=x0:return (0.,0.,np.zeros(3),clearance,None,[])
         white=~(self.left[y0:y1,x0:x1]|right[y0:y1,x0:x1])
+        white=self.interaction_white(white,x0,y0,dx)
         energy=0.;raw=0.;vertical=np.zeros(3)
         zones=np.digitize(np.arange(y0,y1),self.splits);parts=[]
         for sigma,a0,b0,wa0,wb0 in zip(self.cfg.sigmas,self.a,self.b,self._weighted_a,self._weighted_b):

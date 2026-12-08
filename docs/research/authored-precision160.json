@@ -1,0 +1,2963 @@
+{
+  "arms": [
+    "zero HH/nn references",
+    "authored HH/nn references only"
+  ],
+  "size": 160,
+  "pairs": 90,
+  "seconds": 20.82736075,
+  "masters": [
+    {
+      "family": "Founder",
+      "master": "Thin",
+      "source_sha256": "6da4218e2d9f74e6a8c5c950b36f918d5d18bd85c21a2985318c50c1827e9334",
+      "reference_values": {
+        "HH": 10.0,
+        "nn": 0.0
+      },
+      "rows": [
+        {
+          "pair": "HO",
+          "author": 0.0,
+          "origin": "implicit-zero",
+          "reference": "HH",
+          "prediction": {
+            "zero": {
+              "raw": 0.0,
+              "boundary": false,
+              "energy_ratio": 0.8628890435072188,
+              "strengths": {
+                "35": 0,
+                "89": 0,
+                "100": 0
+              }
+            },
+            "authored": {
+              "raw": 0.0,
+              "boundary": false,
+              "energy_ratio": 0.8963094259908293,
+              "strengths": {
+                "35": 0,
+                "89": 0,
+                "100": 0
+              }
+            }
+          }
+        },
+        {
+          "pair": "OH",
+          "author": 0.0,
+          "origin": "implicit-zero",
+          "reference": "HH",
+          "prediction": {
+            "zero": {
+              "raw": 0.0,
+              "boundary": false,
+              "energy_ratio": 0.8758632131804408,
+              "strengths": {
+                "35": 0,
+                "89": 0,
+                "100": 0
+              }
+            },
+            "authored": {
+              "raw": 0.0,
+              "boundary": false,
+              "energy_ratio": 0.9097860956275737,
+              "strengths": {
+                "35": 0,
+                "89": 0,
+                "100": 0
+              }
+            }
+          }
+        },
+        {
+          "pair": "OO",
+          "author": 0.0,
+          "origin": "implicit-zero",
+          "reference": "HH",
+          "prediction": {
+            "zero": {
+              "raw": 0.0,
+              "boundary": false,
+              "energy_ratio": 0.7627177699098129,
+              "strengths": {
+                "35": 0,
+                "89": 0,
+                "100": 0
+              }
+            },
+            "authored": {
+              "raw": 0.0,
+              "boundary": false,
+              "energy_ratio": 0.792258438886008,
+              "strengths": {
+                "35": 0,
+                "89": 0,
+                "100": 0
+              }
+            }
+          }
+        },
+        {
+          "pair": "no",
+          "author": 0.0,
+          "origin": "implicit-zero",
+          "reference": "nn",
+          "prediction": {
+            "zero": {
+              "raw": 0.0,
+              "boundary": false,
+              "energy_ratio": 0.8490321209732494,
+              "strengths": {
+                "35": 0,
+                "89": 0,
+                "100": 0
+              }
+            },
+            "authored": {
+              "raw": 0.0,
+              "boundary": false,
+              "energy_ratio": 0.8490321209732494,
+              "strengths": {
+                "35": 0,
+                "89": 0,
+                "100": 0
+              }
+            }
+          }
+        },
+        {
+          "pair": "on",
+          "author": 0.0,
+          "origin": "implicit-zero",
+          "reference": "nn",
+          "prediction": {
+            "zero": {
+              "raw": 0.0,
+              "boundary": false,
+              "energy_ratio": 0.9178071047686829,
+              "strengths": {
+                "35": 0,
+                "89": 0,
+                "100": 0
+              }
+            },
+            "authored": {
+              "raw": 0.0,
+              "boundary": false,
+              "energy_ratio": 0.9178071047686829,
+              "strengths": {
+                "35": 0,
+                "89": 0,
+                "100": 0
+              }
+            }
+          }
+        },
+        {
+          "pair": "oo",
+          "author": 0.0,
+          "origin": "implicit-zero",
+          "reference": "nn",
+          "prediction": {
+            "zero": {
+              "raw": 0.0,
+              "boundary": false,
+              "energy_ratio": 0.770743790891265,
+              "strengths": {
+                "35": 0,
+                "89": 0,
+                "100": 0
+              }
+            },
+            "authored": {
+              "raw": 0.0,
+              "boundary": false,
+              "energy_ratio": 0.770743790891265,
+              "strengths": {
+                "35": 0,
+                "89": 0,
+                "100": 0
+              }
+            }
+          }
+        },
+        {
+          "pair": "AV",
+          "author": -80.0,
+          "origin": "class-class",
+          "reference": "HH",
+          "prediction": {
+            "zero": {
+              "raw": -137.5,
+              "boundary": false,
+              "energy_ratio": 0.973175061150209,
+              "strengths": {
+                "35": -48,
+                "89": -122,
+                "100": -138
+              }
+            },
+            "authored": {
+              "raw": -131.25,
+              "boundary": false,
+              "energy_ratio": 0.9923880537391289,
+              "strengths": {
+                "35": -46,
+                "89": -117,
+                "100": -131
+              }
+            }
+          }
+        },
+        {
+          "pair": "VA",
+          "author": -80.0,
+          "origin": "class-class",
+          "reference": "HH",
+          "prediction": {
+            "zero": {
+              "raw": -131.25,
+              "boundary": false,
+              "energy_ratio": 0.9920167991578415,
+              "strengths": {
+                "35": -46,
+                "89": -117,
+                "100": -131
+              }
+            },
+            "authored": {
+              "raw": -118.75,
+              "boundary": false,
+              "energy_ratio": 0.9922885675728392,
+              "strengths": {
+                "35": -42,
+                "89": -106,
+                "100": -119
+              }
+            }
+          }
+        },
+        {
+          "pair": "AT",
+          "author": -100.0,
+          "origin": "class-class",
+          "reference": "HH",
+          "prediction": {
+            "zero": {
+              "raw": -218.75,
+              "boundary": false,
+              "energy_ratio": 0.9197963168898682,
+              "strengths": {
+                "35": -77,
+                "89": -195,
+                "100": -219
+              }
+            },
+            "authored": {
+              "raw": -218.75,
+              "boundary": false,
+              "energy_ratio": 0.9554207635655761,
+              "strengths": {
+                "35": -77,
+                "89": -195,
+                "100": -219
+              }
+            }
+          }
+        },
+        {
+          "pair": "TA",
+          "author": -100.0,
+          "origin": "class-class",
+          "reference": "HH",
+          "prediction": {
+            "zero": {
+              "raw": -218.75,
+              "boundary": false,
+              "energy_ratio": 0.9512708424734996,
+              "strengths": {
+                "35": -77,
+                "89": -195,
+                "100": -219
+              }
+            },
+            "authored": {
+              "raw": -218.75,
+              "boundary": false,
+              "energy_ratio": 0.9881143226870767,
+              "strengths": {
+                "35": -77,
+                "89": -195,
+                "100": -219
+              }
+            }
+          }
+        }
+      ],
+      "metrics": {
+        "zero": {
+          "35": {
+            "pairs": 10,
+            "mae_font_units": 11.2,
+            "boundary_count": 0
+          },
+          "89": {
+            "pairs": 10,
+            "mae_font_units": 26.9,
+            "boundary_count": 0
+          },
+          "100": {
+            "pairs": 10,
+            "mae_font_units": 34.7,
+            "boundary_count": 0
+          }
+        },
+        "authored": {
+          "35": {
+            "pairs": 10,
+            "mae_font_units": 11.8,
+            "boundary_count": 0
+          },
+          "89": {
+            "pairs": 10,
+            "mae_font_units": 25.3,
+            "boundary_count": 0
+          },
+          "100": {
+            "pairs": 10,
+            "mae_font_units": 32.8,
+            "boundary_count": 0
+          }
+        }
+      }
+    },
+    {
+      "family": "Founder",
+      "master": "Regular",
+      "source_sha256": "6da4218e2d9f74e6a8c5c950b36f918d5d18bd85c21a2985318c50c1827e9334",
+      "reference_values": {
+        "HH": 10.0,
+        "nn": 0.0
+      },
+      "rows": [
+        {
+          "pair": "HO",
+          "author": -5.0,
+          "origin": "class-class",
+          "reference": "HH",
+          "prediction": {
+            "zero": {
+              "raw": 0.0,
+              "boundary": false,
+              "energy_ratio": 0.9192185740590274,
+              "strengths": {
+                "35": 0,
+                "89": 0,
+                "100": 0
+              }
+            },
+            "authored": {
+              "raw": 0.0,
+              "boundary": false,
+              "energy_ratio": 0.9508255595869549,
+              "strengths": {
+                "35": 0,
+                "89": 0,
+                "100": 0
+              }
+            }
+          }
+        },
+        {
+          "pair": "OH",
+          "author": -5.0,
+          "origin": "class-class",
+          "reference": "HH",
+          "prediction": {
+            "zero": {
+              "raw": 0.0,
+              "boundary": false,
+              "energy_ratio": 0.9134143744074019,
+              "strengths": {
+                "35": 0,
+                "89": 0,
+                "100": 0
+              }
+            },
+            "authored": {
+              "raw": 0.0,
+              "boundary": false,
+              "energy_ratio": 0.9448217847096244,
+              "strengths": {
+                "35": 0,
+                "89": 0,
+                "100": 0
+              }
+            }
+          }
+        },
+        {
+          "pair": "OO",
+          "author": -5.0,
+          "origin": "class-class",
+          "reference": "HH",
+          "prediction": {
+            "zero": {
+              "raw": 0.0,
+              "boundary": false,
+              "energy_ratio": 0.8447354310619001,
+              "strengths": {
+                "35": 0,
+                "89": 0,
+                "100": 0
+              }
+            },
+            "authored": {
+              "raw": 0.0,
+              "boundary": false,
+              "energy_ratio": 0.8737813416842268,
+              "strengths": {
+                "35": 0,
+                "89": 0,
+                "100": 0
+              }
+            }
+          }
+        },
+        {
+          "pair": "no",
+          "author": 0.0,
+          "origin": "implicit-zero",
+          "reference": "nn",
+          "prediction": {
+            "zero": {
+              "raw": 0.0,
+              "boundary": false,
+              "energy_ratio": 0.9256201633705377,
+              "strengths": {
+                "35": 0,
+                "89": 0,
+                "100": 0
+              }
+            },
+            "authored": {
+              "raw": 0.0,
+              "boundary": false,
+              "energy_ratio": 0.9256201633705377,
+              "strengths": {
+                "35": 0,
+                "89": 0,
+                "100": 0
+              }
+            }
+          }
+        },
+        {
+          "pair": "on",
+          "author": 0.0,
+          "origin": "implicit-zero",
+          "reference": "nn",
+          "prediction": {
+            "zero": {
+              "raw": 0.0,
+              "boundary": false,
+              "energy_ratio": 0.9422681291545697,
+              "strengths": {
+                "35": 0,
+                "89": 0,
+                "100": 0
+              }
+            },
+            "authored": {
+              "raw": 0.0,
+              "boundary": false,
+              "energy_ratio": 0.9422681291545697,
+              "strengths": {
+                "35": 0,
+                "89": 0,
+                "100": 0
+              }
+            }
+          }
+        },
+        {
+          "pair": "oo",
+          "author": 0.0,
+          "origin": "implicit-zero",
+          "reference": "nn",
+          "prediction": {
+            "zero": {
+              "raw": 0.0,
+              "boundary": false,
+              "energy_ratio": 0.8584073369533116,
+              "strengths": {
+                "35": 0,
+                "89": 0,
+                "100": 0
+              }
+            },
+            "authored": {
+              "raw": 0.0,
+              "boundary": false,
+              "energy_ratio": 0.8584073369533116,
+              "strengths": {
+                "35": 0,
+                "89": 0,
+                "100": 0
+              }
+            }
+          }
+        },
+        {
+          "pair": "AV",
+          "author": -85.0,
+          "origin": "class-class",
+          "reference": "HH",
+          "prediction": {
+            "zero": {
+              "raw": -81.25,
+              "boundary": false,
+              "energy_ratio": 0.9872013207972133,
+              "strengths": {
+                "35": -28,
+                "89": -72,
+                "100": -81
+              }
+            },
+            "authored": {
+              "raw": -68.75,
+              "boundary": false,
+              "energy_ratio": 0.9813554447313626,
+              "strengths": {
+                "35": -24,
+                "89": -61,
+                "100": -69
+              }
+            }
+          }
+        },
+        {
+          "pair": "VA",
+          "author": -85.0,
+          "origin": "class-class",
+          "reference": "HH",
+          "prediction": {
+            "zero": {
+              "raw": -81.25,
+              "boundary": false,
+              "energy_ratio": 0.9866025440920503,
+              "strengths": {
+                "35": -28,
+                "89": -72,
+                "100": -81
+              }
+            },
+            "authored": {
+              "raw": -75.0,
+              "boundary": false,
+              "energy_ratio": 1.0004683129461696,
+              "strengths": {
+                "35": -26,
+                "89": -67,
+                "100": -75
+              }
+            }
+          }
+        },
+        {
+          "pair": "AT",
+          "author": -90.0,
+          "origin": "class-class",
+          "reference": "HH",
+          "prediction": {
+            "zero": {
+              "raw": -131.25,
+              "boundary": false,
+              "energy_ratio": 0.9151291789571686,
+              "strengths": {
+                "35": -46,
+                "89": -117,
+                "100": -131
+              }
+            },
+            "authored": {
+              "raw": -131.25,
+              "boundary": false,
+              "energy_ratio": 0.9465955521699733,
+              "strengths": {
+                "35": -46,
+                "89": -117,
+                "100": -131
+              }
+            }
+          }
+        },
+        {
+          "pair": "TA",
+          "author": -75.0,
+          "origin": "class-class",
+          "reference": "HH",
+          "prediction": {
+            "zero": {
+              "raw": -137.5,
+              "boundary": false,
+              "energy_ratio": 0.9310428175200365,
+              "strengths": {
+                "35": -48,
+                "89": -122,
+                "100": -138
+              }
+            },
+            "authored": {
+              "raw": -137.5,
+              "boundary": false,
+              "energy_ratio": 0.9630563752196952,
+              "strengths": {
+                "35": -48,
+                "89": -122,
+                "100": -138
+              }
+            }
+          }
+        }
+      ],
+      "metrics": {
+        "zero": {
+          "35": {
+            "pairs": 10,
+            "mae_font_units": 20.0,
+            "boundary_count": 0
+          },
+          "89": {
+            "pairs": 10,
+            "mae_font_units": 11.5,
+            "boundary_count": 0
+          },
+          "100": {
+            "pairs": 10,
+            "mae_font_units": 12.7,
+            "boundary_count": 0
+          }
+        },
+        "authored": {
+          "35": {
+            "pairs": 10,
+            "mae_font_units": 20.6,
+            "boundary_count": 0
+          },
+          "89": {
+            "pairs": 10,
+            "mae_font_units": 13.1,
+            "boundary_count": 0
+          },
+          "100": {
+            "pairs": 10,
+            "mae_font_units": 14.5,
+            "boundary_count": 0
+          }
+        }
+      }
+    },
+    {
+      "family": "Founder",
+      "master": "Heavy",
+      "source_sha256": "6da4218e2d9f74e6a8c5c950b36f918d5d18bd85c21a2985318c50c1827e9334",
+      "reference_values": {
+        "HH": 5.0,
+        "nn": 0.0
+      },
+      "rows": [
+        {
+          "pair": "HO",
+          "author": 10.0,
+          "origin": "class-class",
+          "reference": "HH",
+          "prediction": {
+            "zero": {
+              "raw": 12.5,
+              "boundary": false,
+              "energy_ratio": 0.9110442834017058,
+              "strengths": {
+                "35": 4,
+                "89": 11,
+                "100": 13
+              }
+            },
+            "authored": {
+              "raw": 12.5,
+              "boundary": false,
+              "energy_ratio": 0.8996704239001079,
+              "strengths": {
+                "35": 4,
+                "89": 11,
+                "100": 13
+              }
+            }
+          }
+        },
+        {
+          "pair": "OH",
+          "author": 10.0,
+          "origin": "class-class",
+          "reference": "HH",
+          "prediction": {
+            "zero": {
+              "raw": 12.5,
+              "boundary": false,
+              "energy_ratio": 0.9131616196361086,
+              "strengths": {
+                "35": 4,
+                "89": 11,
+                "100": 13
+              }
+            },
+            "authored": {
+              "raw": 12.5,
+              "boundary": false,
+              "energy_ratio": 0.9017613264196117,
+              "strengths": {
+                "35": 4,
+                "89": 11,
+                "100": 13
+              }
+            }
+          }
+        },
+        {
+          "pair": "OO",
+          "author": 20.0,
+          "origin": "class-class",
+          "reference": "HH",
+          "prediction": {
+            "zero": {
+              "raw": 43.75,
+              "boundary": false,
+              "energy_ratio": 0.7983821374596692,
+              "strengths": {
+                "35": 15,
+                "89": 39,
+                "100": 44
+              }
+            },
+            "authored": {
+              "raw": 43.75,
+              "boundary": false,
+              "energy_ratio": 0.7884147995097007,
+              "strengths": {
+                "35": 15,
+                "89": 39,
+                "100": 44
+              }
+            }
+          }
+        },
+        {
+          "pair": "no",
+          "author": -5.0,
+          "origin": "class-class",
+          "reference": "nn",
+          "prediction": {
+            "zero": {
+              "raw": 18.75,
+              "boundary": false,
+              "energy_ratio": 0.934297264464717,
+              "strengths": {
+                "35": 7,
+                "89": 17,
+                "100": 19
+              }
+            },
+            "authored": {
+              "raw": 18.75,
+              "boundary": false,
+              "energy_ratio": 0.934297264464717,
+              "strengths": {
+                "35": 7,
+                "89": 17,
+                "100": 19
+              }
+            }
+          }
+        },
+        {
+          "pair": "on",
+          "author": 0.0,
+          "origin": "implicit-zero",
+          "reference": "nn",
+          "prediction": {
+            "zero": {
+              "raw": 18.75,
+              "boundary": false,
+              "energy_ratio": 0.952716961885344,
+              "strengths": {
+                "35": 7,
+                "89": 17,
+                "100": 19
+              }
+            },
+            "authored": {
+              "raw": 18.75,
+              "boundary": false,
+              "energy_ratio": 0.952716961885344,
+              "strengths": {
+                "35": 7,
+                "89": 17,
+                "100": 19
+              }
+            }
+          }
+        },
+        {
+          "pair": "oo",
+          "author": 0.0,
+          "origin": "implicit-zero",
+          "reference": "nn",
+          "prediction": {
+            "zero": {
+              "raw": 37.5,
+              "boundary": false,
+              "energy_ratio": 0.8277920257380377,
+              "strengths": {
+                "35": 13,
+                "89": 33,
+                "100": 38
+              }
+            },
+            "authored": {
+              "raw": 37.5,
+              "boundary": false,
+              "energy_ratio": 0.8277920257380377,
+              "strengths": {
+                "35": 13,
+                "89": 33,
+                "100": 38
+              }
+            }
+          }
+        },
+        {
+          "pair": "AV",
+          "author": -100.0,
+          "origin": "class-class",
+          "reference": "HH",
+          "prediction": {
+            "zero": {
+              "raw": -12.5,
+              "boundary": false,
+              "energy_ratio": 0.9109539055232739,
+              "strengths": {
+                "35": -4,
+                "89": -11,
+                "100": -13
+              }
+            },
+            "authored": {
+              "raw": -12.5,
+              "boundary": false,
+              "energy_ratio": 0.899581174337072,
+              "strengths": {
+                "35": -4,
+                "89": -11,
+                "100": -13
+              }
+            }
+          }
+        },
+        {
+          "pair": "VA",
+          "author": -100.0,
+          "origin": "class-class",
+          "reference": "HH",
+          "prediction": {
+            "zero": {
+              "raw": -12.5,
+              "boundary": false,
+              "energy_ratio": 0.9169434495349892,
+              "strengths": {
+                "35": -4,
+                "89": -11,
+                "100": -13
+              }
+            },
+            "authored": {
+              "raw": -12.5,
+              "boundary": false,
+              "energy_ratio": 0.9054959423655456,
+              "strengths": {
+                "35": -4,
+                "89": -11,
+                "100": -13
+              }
+            }
+          }
+        },
+        {
+          "pair": "AT",
+          "author": -80.0,
+          "origin": "class-class",
+          "reference": "HH",
+          "prediction": {
+            "zero": {
+              "raw": -25.0,
+              "boundary": false,
+              "energy_ratio": 0.8515583535913064,
+              "strengths": {
+                "35": -9,
+                "89": -22,
+                "100": -25
+              }
+            },
+            "authored": {
+              "raw": -25.0,
+              "boundary": false,
+              "energy_ratio": 0.8409271414234463,
+              "strengths": {
+                "35": -9,
+                "89": -22,
+                "100": -25
+              }
+            }
+          }
+        },
+        {
+          "pair": "TA",
+          "author": -80.0,
+          "origin": "class-class",
+          "reference": "HH",
+          "prediction": {
+            "zero": {
+              "raw": -18.75,
+              "boundary": false,
+              "energy_ratio": 0.8432233804301017,
+              "strengths": {
+                "35": -7,
+                "89": -17,
+                "100": -19
+              }
+            },
+            "authored": {
+              "raw": -18.75,
+              "boundary": false,
+              "energy_ratio": 0.8326962255681403,
+              "strengths": {
+                "35": -7,
+                "89": -17,
+                "100": -19
+              }
+            }
+          }
+        }
+      ],
+      "metrics": {
+        "zero": {
+          "35": {
+            "pairs": 10,
+            "mae_font_units": 38.5,
+            "boundary_count": 0
+          },
+          "89": {
+            "pairs": 10,
+            "mae_font_units": 39.2,
+            "boundary_count": 0
+          },
+          "100": {
+            "pairs": 10,
+            "mae_font_units": 40.1,
+            "boundary_count": 0
+          }
+        },
+        "authored": {
+          "35": {
+            "pairs": 10,
+            "mae_font_units": 38.5,
+            "boundary_count": 0
+          },
+          "89": {
+            "pairs": 10,
+            "mae_font_units": 39.2,
+            "boundary_count": 0
+          },
+          "100": {
+            "pairs": 10,
+            "mae_font_units": 40.1,
+            "boundary_count": 0
+          }
+        }
+      }
+    },
+    {
+      "family": "Startup",
+      "master": "Thin",
+      "source_sha256": "73fc3882511b355c30bdcad6b883895751464d713f135ef47dffdc3df35e64d2",
+      "reference_values": {
+        "HH": 0.0,
+        "nn": 0.0
+      },
+      "rows": [
+        {
+          "pair": "HO",
+          "author": 0.0,
+          "origin": "implicit-zero",
+          "reference": "HH",
+          "prediction": {
+            "zero": {
+              "raw": 0.0,
+              "boundary": false,
+              "energy_ratio": 0.9340677447220206,
+              "strengths": {
+                "35": 0,
+                "89": 0,
+                "100": 0
+              }
+            },
+            "authored": {
+              "raw": 0.0,
+              "boundary": false,
+              "energy_ratio": 0.9340677447220206,
+              "strengths": {
+                "35": 0,
+                "89": 0,
+                "100": 0
+              }
+            }
+          }
+        },
+        {
+          "pair": "OH",
+          "author": 0.0,
+          "origin": "implicit-zero",
+          "reference": "HH",
+          "prediction": {
+            "zero": {
+              "raw": 0.0,
+              "boundary": false,
+              "energy_ratio": 0.9328924853598324,
+              "strengths": {
+                "35": 0,
+                "89": 0,
+                "100": 0
+              }
+            },
+            "authored": {
+              "raw": 0.0,
+              "boundary": false,
+              "energy_ratio": 0.9328924853598324,
+              "strengths": {
+                "35": 0,
+                "89": 0,
+                "100": 0
+              }
+            }
+          }
+        },
+        {
+          "pair": "OO",
+          "author": 0.0,
+          "origin": "implicit-zero",
+          "reference": "HH",
+          "prediction": {
+            "zero": {
+              "raw": 0.0,
+              "boundary": false,
+              "energy_ratio": 0.8798868754715344,
+              "strengths": {
+                "35": 0,
+                "89": 0,
+                "100": 0
+              }
+            },
+            "authored": {
+              "raw": 0.0,
+              "boundary": false,
+              "energy_ratio": 0.8798868754715344,
+              "strengths": {
+                "35": 0,
+                "89": 0,
+                "100": 0
+              }
+            }
+          }
+        },
+        {
+          "pair": "no",
+          "author": 0.0,
+          "origin": "implicit-zero",
+          "reference": "nn",
+          "prediction": {
+            "zero": {
+              "raw": 0.0,
+              "boundary": false,
+              "energy_ratio": 0.9504909801890163,
+              "strengths": {
+                "35": 0,
+                "89": 0,
+                "100": 0
+              }
+            },
+            "authored": {
+              "raw": 0.0,
+              "boundary": false,
+              "energy_ratio": 0.9504909801890163,
+              "strengths": {
+                "35": 0,
+                "89": 0,
+                "100": 0
+              }
+            }
+          }
+        },
+        {
+          "pair": "on",
+          "author": -5.0,
+          "origin": "class-class",
+          "reference": "nn",
+          "prediction": {
+            "zero": {
+              "raw": 0.0,
+              "boundary": false,
+              "energy_ratio": 0.959252300795856,
+              "strengths": {
+                "35": 0,
+                "89": 0,
+                "100": 0
+              }
+            },
+            "authored": {
+              "raw": 0.0,
+              "boundary": false,
+              "energy_ratio": 0.959252300795856,
+              "strengths": {
+                "35": 0,
+                "89": 0,
+                "100": 0
+              }
+            }
+          }
+        },
+        {
+          "pair": "oo",
+          "author": 0.0,
+          "origin": "implicit-zero",
+          "reference": "nn",
+          "prediction": {
+            "zero": {
+              "raw": 0.0,
+              "boundary": false,
+              "energy_ratio": 0.9046919287619065,
+              "strengths": {
+                "35": 0,
+                "89": 0,
+                "100": 0
+              }
+            },
+            "authored": {
+              "raw": 0.0,
+              "boundary": false,
+              "energy_ratio": 0.9046919287619065,
+              "strengths": {
+                "35": 0,
+                "89": 0,
+                "100": 0
+              }
+            }
+          }
+        },
+        {
+          "pair": "AV",
+          "author": -120.0,
+          "origin": "class-glyph",
+          "reference": "HH",
+          "prediction": {
+            "zero": {
+              "raw": -150.0,
+              "boundary": false,
+              "energy_ratio": 0.997872973128366,
+              "strengths": {
+                "35": -53,
+                "89": -134,
+                "100": -150
+              }
+            },
+            "authored": {
+              "raw": -150.0,
+              "boundary": false,
+              "energy_ratio": 0.997872973128366,
+              "strengths": {
+                "35": -53,
+                "89": -134,
+                "100": -150
+              }
+            }
+          }
+        },
+        {
+          "pair": "VA",
+          "author": -120.0,
+          "origin": "glyph-class",
+          "reference": "HH",
+          "prediction": {
+            "zero": {
+              "raw": -143.75,
+              "boundary": false,
+              "energy_ratio": 0.9850470395132169,
+              "strengths": {
+                "35": -50,
+                "89": -128,
+                "100": -144
+              }
+            },
+            "authored": {
+              "raw": -143.75,
+              "boundary": false,
+              "energy_ratio": 0.9850470395132169,
+              "strengths": {
+                "35": -50,
+                "89": -128,
+                "100": -144
+              }
+            }
+          }
+        },
+        {
+          "pair": "AT",
+          "author": -110.0,
+          "origin": "class-class",
+          "reference": "HH",
+          "prediction": {
+            "zero": {
+              "raw": -237.5,
+              "boundary": true,
+              "energy_ratio": 0.8566730570049776,
+              "strengths": {
+                "35": -83,
+                "89": -211,
+                "100": -238
+              }
+            },
+            "authored": {
+              "raw": -237.5,
+              "boundary": true,
+              "energy_ratio": 0.8566730570049776,
+              "strengths": {
+                "35": -83,
+                "89": -211,
+                "100": -238
+              }
+            }
+          }
+        },
+        {
+          "pair": "TA",
+          "author": -95.0,
+          "origin": "class-class",
+          "reference": "HH",
+          "prediction": {
+            "zero": {
+              "raw": -237.5,
+              "boundary": true,
+              "energy_ratio": 0.8655216702456526,
+              "strengths": {
+                "35": -83,
+                "89": -211,
+                "100": -238
+              }
+            },
+            "authored": {
+              "raw": -237.5,
+              "boundary": true,
+              "energy_ratio": 0.8655216702456526,
+              "strengths": {
+                "35": -83,
+                "89": -211,
+                "100": -238
+              }
+            }
+          }
+        }
+      ],
+      "metrics": {
+        "zero": {
+          "35": {
+            "pairs": 10,
+            "mae_font_units": 18.1,
+            "boundary_count": 2
+          },
+          "89": {
+            "pairs": 10,
+            "mae_font_units": 24.4,
+            "boundary_count": 2
+          },
+          "100": {
+            "pairs": 10,
+            "mae_font_units": 33.0,
+            "boundary_count": 2
+          }
+        },
+        "authored": {
+          "35": {
+            "pairs": 10,
+            "mae_font_units": 18.1,
+            "boundary_count": 2
+          },
+          "89": {
+            "pairs": 10,
+            "mae_font_units": 24.4,
+            "boundary_count": 2
+          },
+          "100": {
+            "pairs": 10,
+            "mae_font_units": 33.0,
+            "boundary_count": 2
+          }
+        }
+      }
+    },
+    {
+      "family": "Startup",
+      "master": "Medium",
+      "source_sha256": "73fc3882511b355c30bdcad6b883895751464d713f135ef47dffdc3df35e64d2",
+      "reference_values": {
+        "HH": 0.0,
+        "nn": -5.0
+      },
+      "rows": [
+        {
+          "pair": "HO",
+          "author": 0.0,
+          "origin": "implicit-zero",
+          "reference": "HH",
+          "prediction": {
+            "zero": {
+              "raw": 0.0,
+              "boundary": false,
+              "energy_ratio": 0.9568330168144594,
+              "strengths": {
+                "35": 0,
+                "89": 0,
+                "100": 0
+              }
+            },
+            "authored": {
+              "raw": 0.0,
+              "boundary": false,
+              "energy_ratio": 0.9568330168144594,
+              "strengths": {
+                "35": 0,
+                "89": 0,
+                "100": 0
+              }
+            }
+          }
+        },
+        {
+          "pair": "OH",
+          "author": 0.0,
+          "origin": "implicit-zero",
+          "reference": "HH",
+          "prediction": {
+            "zero": {
+              "raw": 0.0,
+              "boundary": false,
+              "energy_ratio": 0.9591857784292673,
+              "strengths": {
+                "35": 0,
+                "89": 0,
+                "100": 0
+              }
+            },
+            "authored": {
+              "raw": 0.0,
+              "boundary": false,
+              "energy_ratio": 0.9591857784292673,
+              "strengths": {
+                "35": 0,
+                "89": 0,
+                "100": 0
+              }
+            }
+          }
+        },
+        {
+          "pair": "OO",
+          "author": 0.0,
+          "origin": "implicit-zero",
+          "reference": "HH",
+          "prediction": {
+            "zero": {
+              "raw": 0.0,
+              "boundary": false,
+              "energy_ratio": 0.9138099049081801,
+              "strengths": {
+                "35": 0,
+                "89": 0,
+                "100": 0
+              }
+            },
+            "authored": {
+              "raw": 0.0,
+              "boundary": false,
+              "energy_ratio": 0.9138099049081801,
+              "strengths": {
+                "35": 0,
+                "89": 0,
+                "100": 0
+              }
+            }
+          }
+        },
+        {
+          "pair": "no",
+          "author": 0.0,
+          "origin": "implicit-zero",
+          "reference": "nn",
+          "prediction": {
+            "zero": {
+              "raw": 0.0,
+              "boundary": false,
+              "energy_ratio": 0.9649891681481952,
+              "strengths": {
+                "35": 0,
+                "89": 0,
+                "100": 0
+              }
+            },
+            "authored": {
+              "raw": 0.0,
+              "boundary": false,
+              "energy_ratio": 0.9495987688137996,
+              "strengths": {
+                "35": 0,
+                "89": 0,
+                "100": 0
+              }
+            }
+          }
+        },
+        {
+          "pair": "on",
+          "author": 0.0,
+          "origin": "implicit-zero",
+          "reference": "nn",
+          "prediction": {
+            "zero": {
+              "raw": 0.0,
+              "boundary": false,
+              "energy_ratio": 0.992706935164354,
+              "strengths": {
+                "35": 0,
+                "89": 0,
+                "100": 0
+              }
+            },
+            "authored": {
+              "raw": 0.0,
+              "boundary": false,
+              "energy_ratio": 0.9768744712792702,
+              "strengths": {
+                "35": 0,
+                "89": 0,
+                "100": 0
+              }
+            }
+          }
+        },
+        {
+          "pair": "oo",
+          "author": 5.0,
+          "origin": "class-class",
+          "reference": "nn",
+          "prediction": {
+            "zero": {
+              "raw": 0.0,
+              "boundary": false,
+              "energy_ratio": 0.9267555167069008,
+              "strengths": {
+                "35": 0,
+                "89": 0,
+                "100": 0
+              }
+            },
+            "authored": {
+              "raw": 0.0,
+              "boundary": false,
+              "energy_ratio": 0.9119748974437393,
+              "strengths": {
+                "35": 0,
+                "89": 0,
+                "100": 0
+              }
+            }
+          }
+        },
+        {
+          "pair": "AV",
+          "author": -100.0,
+          "origin": "class-glyph",
+          "reference": "HH",
+          "prediction": {
+            "zero": {
+              "raw": -112.5,
+              "boundary": false,
+              "energy_ratio": 0.9958356558494752,
+              "strengths": {
+                "35": -39,
+                "89": -100,
+                "100": -113
+              }
+            },
+            "authored": {
+              "raw": -112.5,
+              "boundary": false,
+              "energy_ratio": 0.9958356558494752,
+              "strengths": {
+                "35": -39,
+                "89": -100,
+                "100": -113
+              }
+            }
+          }
+        },
+        {
+          "pair": "VA",
+          "author": -100.0,
+          "origin": "glyph-class",
+          "reference": "HH",
+          "prediction": {
+            "zero": {
+              "raw": -112.5,
+              "boundary": false,
+              "energy_ratio": 0.9923268627073527,
+              "strengths": {
+                "35": -39,
+                "89": -100,
+                "100": -113
+              }
+            },
+            "authored": {
+              "raw": -112.5,
+              "boundary": false,
+              "energy_ratio": 0.9923268627073527,
+              "strengths": {
+                "35": -39,
+                "89": -100,
+                "100": -113
+              }
+            }
+          }
+        },
+        {
+          "pair": "AT",
+          "author": -95.0,
+          "origin": "class-class",
+          "reference": "HH",
+          "prediction": {
+            "zero": {
+              "raw": -175.0,
+              "boundary": false,
+              "energy_ratio": 0.9677554239370343,
+              "strengths": {
+                "35": -61,
+                "89": -156,
+                "100": -175
+              }
+            },
+            "authored": {
+              "raw": -175.0,
+              "boundary": false,
+              "energy_ratio": 0.9677554239370343,
+              "strengths": {
+                "35": -61,
+                "89": -156,
+                "100": -175
+              }
+            }
+          }
+        },
+        {
+          "pair": "TA",
+          "author": -90.0,
+          "origin": "class-class",
+          "reference": "HH",
+          "prediction": {
+            "zero": {
+              "raw": -175.0,
+              "boundary": false,
+              "energy_ratio": 0.970025230481553,
+              "strengths": {
+                "35": -61,
+                "89": -156,
+                "100": -175
+              }
+            },
+            "authored": {
+              "raw": -175.0,
+              "boundary": false,
+              "energy_ratio": 0.970025230481553,
+              "strengths": {
+                "35": -61,
+                "89": -156,
+                "100": -175
+              }
+            }
+          }
+        }
+      ],
+      "metrics": {
+        "zero": {
+          "35": {
+            "pairs": 10,
+            "mae_font_units": 19.0,
+            "boundary_count": 0
+          },
+          "89": {
+            "pairs": 10,
+            "mae_font_units": 13.2,
+            "boundary_count": 0
+          },
+          "100": {
+            "pairs": 10,
+            "mae_font_units": 19.6,
+            "boundary_count": 0
+          }
+        },
+        "authored": {
+          "35": {
+            "pairs": 10,
+            "mae_font_units": 19.0,
+            "boundary_count": 0
+          },
+          "89": {
+            "pairs": 10,
+            "mae_font_units": 13.2,
+            "boundary_count": 0
+          },
+          "100": {
+            "pairs": 10,
+            "mae_font_units": 19.6,
+            "boundary_count": 0
+          }
+        }
+      }
+    },
+    {
+      "family": "Startup",
+      "master": "Black",
+      "source_sha256": "73fc3882511b355c30bdcad6b883895751464d713f135ef47dffdc3df35e64d2",
+      "reference_values": {
+        "HH": 0.0,
+        "nn": -5.0
+      },
+      "rows": [
+        {
+          "pair": "HO",
+          "author": -5.0,
+          "origin": "class-class",
+          "reference": "HH",
+          "prediction": {
+            "zero": {
+              "raw": 0.0,
+              "boundary": false,
+              "energy_ratio": 0.9170212676095628,
+              "strengths": {
+                "35": 0,
+                "89": 0,
+                "100": 0
+              }
+            },
+            "authored": {
+              "raw": 0.0,
+              "boundary": false,
+              "energy_ratio": 0.9170212676095628,
+              "strengths": {
+                "35": 0,
+                "89": 0,
+                "100": 0
+              }
+            }
+          }
+        },
+        {
+          "pair": "OH",
+          "author": 0.0,
+          "origin": "implicit-zero",
+          "reference": "HH",
+          "prediction": {
+            "zero": {
+              "raw": 0.0,
+              "boundary": false,
+              "energy_ratio": 0.9278623850414878,
+              "strengths": {
+                "35": 0,
+                "89": 0,
+                "100": 0
+              }
+            },
+            "authored": {
+              "raw": 0.0,
+              "boundary": false,
+              "energy_ratio": 0.9278623850414878,
+              "strengths": {
+                "35": 0,
+                "89": 0,
+                "100": 0
+              }
+            }
+          }
+        },
+        {
+          "pair": "OO",
+          "author": 0.0,
+          "origin": "implicit-zero",
+          "reference": "HH",
+          "prediction": {
+            "zero": {
+              "raw": 0.0,
+              "boundary": false,
+              "energy_ratio": 0.8307706435653068,
+              "strengths": {
+                "35": 0,
+                "89": 0,
+                "100": 0
+              }
+            },
+            "authored": {
+              "raw": 0.0,
+              "boundary": false,
+              "energy_ratio": 0.8307706435653068,
+              "strengths": {
+                "35": 0,
+                "89": 0,
+                "100": 0
+              }
+            }
+          }
+        },
+        {
+          "pair": "no",
+          "author": -7.0,
+          "origin": "class-class",
+          "reference": "nn",
+          "prediction": {
+            "zero": {
+              "raw": 0.0,
+              "boundary": false,
+              "energy_ratio": 0.9065645848622681,
+              "strengths": {
+                "35": 0,
+                "89": 0,
+                "100": 0
+              }
+            },
+            "authored": {
+              "raw": 0.0,
+              "boundary": false,
+              "energy_ratio": 0.9047862828285814,
+              "strengths": {
+                "35": 0,
+                "89": 0,
+                "100": 0
+              }
+            }
+          }
+        },
+        {
+          "pair": "on",
+          "author": -5.0,
+          "origin": "class-class",
+          "reference": "nn",
+          "prediction": {
+            "zero": {
+              "raw": 0.0,
+              "boundary": false,
+              "energy_ratio": 0.9371296751547918,
+              "strengths": {
+                "35": 0,
+                "89": 0,
+                "100": 0
+              }
+            },
+            "authored": {
+              "raw": 0.0,
+              "boundary": false,
+              "energy_ratio": 0.9352914171476041,
+              "strengths": {
+                "35": 0,
+                "89": 0,
+                "100": 0
+              }
+            }
+          }
+        },
+        {
+          "pair": "oo",
+          "author": 0.0,
+          "origin": "implicit-zero",
+          "reference": "nn",
+          "prediction": {
+            "zero": {
+              "raw": 0.0,
+              "boundary": false,
+              "energy_ratio": 0.8208914277311334,
+              "strengths": {
+                "35": 0,
+                "89": 0,
+                "100": 0
+              }
+            },
+            "authored": {
+              "raw": 0.0,
+              "boundary": false,
+              "energy_ratio": 0.8192811807396386,
+              "strengths": {
+                "35": 0,
+                "89": 0,
+                "100": 0
+              }
+            }
+          }
+        },
+        {
+          "pair": "AV",
+          "author": -90.0,
+          "origin": "class-glyph",
+          "reference": "HH",
+          "prediction": {
+            "zero": {
+              "raw": -62.5,
+              "boundary": false,
+              "energy_ratio": 0.9342155589388712,
+              "strengths": {
+                "35": -22,
+                "89": -56,
+                "100": -63
+              }
+            },
+            "authored": {
+              "raw": -62.5,
+              "boundary": false,
+              "energy_ratio": 0.9342155589388712,
+              "strengths": {
+                "35": -22,
+                "89": -56,
+                "100": -63
+              }
+            }
+          }
+        },
+        {
+          "pair": "VA",
+          "author": -90.0,
+          "origin": "glyph-class",
+          "reference": "HH",
+          "prediction": {
+            "zero": {
+              "raw": -68.75,
+              "boundary": false,
+              "energy_ratio": 0.9422718222552191,
+              "strengths": {
+                "35": -24,
+                "89": -61,
+                "100": -69
+              }
+            },
+            "authored": {
+              "raw": -68.75,
+              "boundary": false,
+              "energy_ratio": 0.9422718222552191,
+              "strengths": {
+                "35": -24,
+                "89": -61,
+                "100": -69
+              }
+            }
+          }
+        },
+        {
+          "pair": "AT",
+          "author": -90.0,
+          "origin": "class-class",
+          "reference": "HH",
+          "prediction": {
+            "zero": {
+              "raw": -87.5,
+              "boundary": false,
+              "energy_ratio": 0.8513344758687301,
+              "strengths": {
+                "35": -31,
+                "89": -78,
+                "100": -88
+              }
+            },
+            "authored": {
+              "raw": -87.5,
+              "boundary": false,
+              "energy_ratio": 0.8513344758687301,
+              "strengths": {
+                "35": -31,
+                "89": -78,
+                "100": -88
+              }
+            }
+          }
+        },
+        {
+          "pair": "TA",
+          "author": -80.0,
+          "origin": "class-class",
+          "reference": "HH",
+          "prediction": {
+            "zero": {
+              "raw": -87.5,
+              "boundary": false,
+              "energy_ratio": 0.8457750587087712,
+              "strengths": {
+                "35": -31,
+                "89": -78,
+                "100": -88
+              }
+            },
+            "authored": {
+              "raw": -87.5,
+              "boundary": false,
+              "energy_ratio": 0.8457750587087712,
+              "strengths": {
+                "35": -31,
+                "89": -78,
+                "100": -88
+              }
+            }
+          }
+        }
+      ],
+      "metrics": {
+        "zero": {
+          "35": {
+            "pairs": 10,
+            "mae_font_units": 25.9,
+            "boundary_count": 0
+          },
+          "89": {
+            "pairs": 10,
+            "mae_font_units": 9.4,
+            "boundary_count": 0
+          },
+          "100": {
+            "pairs": 10,
+            "mae_font_units": 7.5,
+            "boundary_count": 0
+          }
+        },
+        "authored": {
+          "35": {
+            "pairs": 10,
+            "mae_font_units": 25.9,
+            "boundary_count": 0
+          },
+          "89": {
+            "pairs": 10,
+            "mae_font_units": 9.4,
+            "boundary_count": 0
+          },
+          "100": {
+            "pairs": 10,
+            "mae_font_units": 7.5,
+            "boundary_count": 0
+          }
+        }
+      }
+    },
+    {
+      "family": "Taler",
+      "master": "Thin",
+      "source_sha256": "74895b89358dc7fa4b47c4530289e6f5e1cd3fc56e5793cd13e985e92abb4c1b",
+      "reference_values": {
+        "HH": 10.0,
+        "nn": 0.0
+      },
+      "rows": [
+        {
+          "pair": "HO",
+          "author": -5.0,
+          "origin": "class-class",
+          "reference": "HH",
+          "prediction": {
+            "zero": {
+              "raw": 18.75,
+              "boundary": false,
+              "energy_ratio": 1.0103131159734648,
+              "strengths": {
+                "35": 7,
+                "89": 17,
+                "100": 19
+              }
+            },
+            "authored": {
+              "raw": 31.25,
+              "boundary": false,
+              "energy_ratio": 1.0118928635547455,
+              "strengths": {
+                "35": 11,
+                "89": 28,
+                "100": 31
+              }
+            }
+          }
+        },
+        {
+          "pair": "OH",
+          "author": -5.0,
+          "origin": "class-class",
+          "reference": "HH",
+          "prediction": {
+            "zero": {
+              "raw": 12.5,
+              "boundary": false,
+              "energy_ratio": 1.0032422914086665,
+              "strengths": {
+                "35": 4,
+                "89": 11,
+                "100": 13
+              }
+            },
+            "authored": {
+              "raw": 25.0,
+              "boundary": false,
+              "energy_ratio": 1.0045969558142367,
+              "strengths": {
+                "35": 9,
+                "89": 22,
+                "100": 25
+              }
+            }
+          }
+        },
+        {
+          "pair": "OO",
+          "author": 15.0,
+          "origin": "class-class",
+          "reference": "HH",
+          "prediction": {
+            "zero": {
+              "raw": 0.0,
+              "boundary": false,
+              "energy_ratio": 1.1289027522858104,
+              "strengths": {
+                "35": 0,
+                "89": 0,
+                "100": 0
+              }
+            },
+            "authored": {
+              "raw": 56.25,
+              "boundary": false,
+              "energy_ratio": 1.0076021111792077,
+              "strengths": {
+                "35": 20,
+                "89": 50,
+                "100": 56
+              }
+            }
+          }
+        },
+        {
+          "pair": "no",
+          "author": -5.0,
+          "origin": "class-class",
+          "reference": "nn",
+          "prediction": {
+            "zero": {
+              "raw": 6.25,
+              "boundary": false,
+              "energy_ratio": 1.0055579744893934,
+              "strengths": {
+                "35": 2,
+                "89": 6,
+                "100": 6
+              }
+            },
+            "authored": {
+              "raw": 6.25,
+              "boundary": false,
+              "energy_ratio": 1.0055579744893934,
+              "strengths": {
+                "35": 2,
+                "89": 6,
+                "100": 6
+              }
+            }
+          }
+        },
+        {
+          "pair": "on",
+          "author": -10.0,
+          "origin": "class-class",
+          "reference": "nn",
+          "prediction": {
+            "zero": {
+              "raw": 12.5,
+              "boundary": false,
+              "energy_ratio": 1.008339257798668,
+              "strengths": {
+                "35": 4,
+                "89": 11,
+                "100": 13
+              }
+            },
+            "authored": {
+              "raw": 12.5,
+              "boundary": false,
+              "energy_ratio": 1.008339257798668,
+              "strengths": {
+                "35": 4,
+                "89": 11,
+                "100": 13
+              }
+            }
+          }
+        },
+        {
+          "pair": "oo",
+          "author": 5.0,
+          "origin": "class-class",
+          "reference": "nn",
+          "prediction": {
+            "zero": {
+              "raw": 0.0,
+              "boundary": false,
+              "energy_ratio": 1.0139683929729313,
+              "strengths": {
+                "35": 0,
+                "89": 0,
+                "100": 0
+              }
+            },
+            "authored": {
+              "raw": 0.0,
+              "boundary": false,
+              "energy_ratio": 1.0139683929729313,
+              "strengths": {
+                "35": 0,
+                "89": 0,
+                "100": 0
+              }
+            }
+          }
+        },
+        {
+          "pair": "AV",
+          "author": -120.0,
+          "origin": "class-class",
+          "reference": "HH",
+          "prediction": {
+            "zero": {
+              "raw": -125.0,
+              "boundary": false,
+              "energy_ratio": 0.9951218279019971,
+              "strengths": {
+                "35": -44,
+                "89": -111,
+                "100": -125
+              }
+            },
+            "authored": {
+              "raw": -112.5,
+              "boundary": false,
+              "energy_ratio": 0.9940064298493502,
+              "strengths": {
+                "35": -39,
+                "89": -100,
+                "100": -113
+              }
+            }
+          }
+        },
+        {
+          "pair": "VA",
+          "author": -120.0,
+          "origin": "class-class",
+          "reference": "HH",
+          "prediction": {
+            "zero": {
+              "raw": -137.5,
+              "boundary": false,
+              "energy_ratio": 0.9856037169414016,
+              "strengths": {
+                "35": -48,
+                "89": -122,
+                "100": -138
+              }
+            },
+            "authored": {
+              "raw": -125.0,
+              "boundary": false,
+              "energy_ratio": 0.9840746676057585,
+              "strengths": {
+                "35": -44,
+                "89": -111,
+                "100": -125
+              }
+            }
+          }
+        },
+        {
+          "pair": "AT",
+          "author": -85.0,
+          "origin": "class-class",
+          "reference": "HH",
+          "prediction": {
+            "zero": {
+              "raw": -156.25,
+              "boundary": false,
+              "energy_ratio": 0.9891657341352442,
+              "strengths": {
+                "35": -55,
+                "89": -139,
+                "100": -156
+              }
+            },
+            "authored": {
+              "raw": -143.75,
+              "boundary": false,
+              "energy_ratio": 0.9917914960771921,
+              "strengths": {
+                "35": -50,
+                "89": -128,
+                "100": -144
+              }
+            }
+          }
+        },
+        {
+          "pair": "TA",
+          "author": -80.0,
+          "origin": "class-class",
+          "reference": "HH",
+          "prediction": {
+            "zero": {
+              "raw": -143.75,
+              "boundary": false,
+              "energy_ratio": 0.9825360061344947,
+              "strengths": {
+                "35": -50,
+                "89": -128,
+                "100": -144
+              }
+            },
+            "authored": {
+              "raw": -131.25,
+              "boundary": false,
+              "energy_ratio": 0.9837033120959097,
+              "strengths": {
+                "35": -46,
+                "89": -117,
+                "100": -131
+              }
+            }
+          }
+        }
+      ],
+      "metrics": {
+        "zero": {
+          "35": {
+            "pairs": 10,
+            "mae_font_units": 27.0,
+            "boundary_count": 0
+          },
+          "89": {
+            "pairs": 10,
+            "mae_font_units": 20.3,
+            "boundary_count": 0
+          },
+          "100": {
+            "pairs": 10,
+            "mae_font_units": 25.4,
+            "boundary_count": 0
+          }
+        },
+        "authored": {
+          "35": {
+            "pairs": 10,
+            "mae_font_units": 28.7,
+            "boundary_count": 0
+          },
+          "89": {
+            "pairs": 10,
+            "mae_font_units": 24.1,
+            "boundary_count": 0
+          },
+          "100": {
+            "pairs": 10,
+            "mae_font_units": 26.8,
+            "boundary_count": 0
+          }
+        }
+      }
+    },
+    {
+      "family": "Taler",
+      "master": "Medium",
+      "source_sha256": "74895b89358dc7fa4b47c4530289e6f5e1cd3fc56e5793cd13e985e92abb4c1b",
+      "reference_values": {
+        "HH": 8.0,
+        "nn": 0.0
+      },
+      "rows": [
+        {
+          "pair": "HO",
+          "author": -7.0,
+          "origin": "class-class",
+          "reference": "HH",
+          "prediction": {
+            "zero": {
+              "raw": 12.5,
+              "boundary": false,
+              "energy_ratio": 0.9992502297374087,
+              "strengths": {
+                "35": 4,
+                "89": 11,
+                "100": 13
+              }
+            },
+            "authored": {
+              "raw": 18.75,
+              "boundary": false,
+              "energy_ratio": 0.998757922471424,
+              "strengths": {
+                "35": 7,
+                "89": 17,
+                "100": 19
+              }
+            }
+          }
+        },
+        {
+          "pair": "OH",
+          "author": -7.0,
+          "origin": "class-class",
+          "reference": "HH",
+          "prediction": {
+            "zero": {
+              "raw": 6.25,
+              "boundary": false,
+              "energy_ratio": 1.0117385477848782,
+              "strengths": {
+                "35": 2,
+                "89": 6,
+                "100": 6
+              }
+            },
+            "authored": {
+              "raw": 12.5,
+              "boundary": false,
+              "energy_ratio": 1.011541318723177,
+              "strengths": {
+                "35": 4,
+                "89": 11,
+                "100": 13
+              }
+            }
+          }
+        },
+        {
+          "pair": "OO",
+          "author": 15.0,
+          "origin": "class-class",
+          "reference": "HH",
+          "prediction": {
+            "zero": {
+              "raw": 0.0,
+              "boundary": false,
+              "energy_ratio": 1.048158925132199,
+              "strengths": {
+                "35": 0,
+                "89": 0,
+                "100": 0
+              }
+            },
+            "authored": {
+              "raw": 0.0,
+              "boundary": false,
+              "energy_ratio": 1.0707201589291362,
+              "strengths": {
+                "35": 0,
+                "89": 0,
+                "100": 0
+              }
+            }
+          }
+        },
+        {
+          "pair": "no",
+          "author": 0.0,
+          "origin": "implicit-zero",
+          "reference": "nn",
+          "prediction": {
+            "zero": {
+              "raw": 0.0,
+              "boundary": false,
+              "energy_ratio": 1.011261309839182,
+              "strengths": {
+                "35": 0,
+                "89": 0,
+                "100": 0
+              }
+            },
+            "authored": {
+              "raw": 0.0,
+              "boundary": false,
+              "energy_ratio": 1.011261309839182,
+              "strengths": {
+                "35": 0,
+                "89": 0,
+                "100": 0
+              }
+            }
+          }
+        },
+        {
+          "pair": "on",
+          "author": 0.0,
+          "origin": "implicit-zero",
+          "reference": "nn",
+          "prediction": {
+            "zero": {
+              "raw": 6.25,
+              "boundary": false,
+              "energy_ratio": 1.0188092300418563,
+              "strengths": {
+                "35": 2,
+                "89": 6,
+                "100": 6
+              }
+            },
+            "authored": {
+              "raw": 6.25,
+              "boundary": false,
+              "energy_ratio": 1.0188092300418563,
+              "strengths": {
+                "35": 2,
+                "89": 6,
+                "100": 6
+              }
+            }
+          }
+        },
+        {
+          "pair": "oo",
+          "author": 10.0,
+          "origin": "class-class",
+          "reference": "nn",
+          "prediction": {
+            "zero": {
+              "raw": 0.0,
+              "boundary": false,
+              "energy_ratio": 0.9543375479954419,
+              "strengths": {
+                "35": 0,
+                "89": 0,
+                "100": 0
+              }
+            },
+            "authored": {
+              "raw": 0.0,
+              "boundary": false,
+              "energy_ratio": 0.9543375479954419,
+              "strengths": {
+                "35": 0,
+                "89": 0,
+                "100": 0
+              }
+            }
+          }
+        },
+        {
+          "pair": "AV",
+          "author": -140.0,
+          "origin": "class-class",
+          "reference": "HH",
+          "prediction": {
+            "zero": {
+              "raw": -131.25,
+              "boundary": false,
+              "energy_ratio": 0.9870996575205527,
+              "strengths": {
+                "35": -46,
+                "89": -117,
+                "100": -131
+              }
+            },
+            "authored": {
+              "raw": -125.0,
+              "boundary": false,
+              "energy_ratio": 0.9849186078212047,
+              "strengths": {
+                "35": -44,
+                "89": -111,
+                "100": -125
+              }
+            }
+          }
+        },
+        {
+          "pair": "VA",
+          "author": -140.0,
+          "origin": "class-class",
+          "reference": "HH",
+          "prediction": {
+            "zero": {
+              "raw": -125.0,
+              "boundary": false,
+              "energy_ratio": 0.999635923079855,
+              "strengths": {
+                "35": -44,
+                "89": -111,
+                "100": -125
+              }
+            },
+            "authored": {
+              "raw": -118.75,
+              "boundary": false,
+              "energy_ratio": 0.9966000950630268,
+              "strengths": {
+                "35": -42,
+                "89": -106,
+                "100": -119
+              }
+            }
+          }
+        },
+        {
+          "pair": "AT",
+          "author": -85.0,
+          "origin": "class-class",
+          "reference": "HH",
+          "prediction": {
+            "zero": {
+              "raw": -150.0,
+              "boundary": false,
+              "energy_ratio": 0.9890178450545293,
+              "strengths": {
+                "35": -53,
+                "89": -134,
+                "100": -150
+              }
+            },
+            "authored": {
+              "raw": -143.75,
+              "boundary": false,
+              "energy_ratio": 0.9905057698866448,
+              "strengths": {
+                "35": -50,
+                "89": -128,
+                "100": -144
+              }
+            }
+          }
+        },
+        {
+          "pair": "TA",
+          "author": -70.0,
+          "origin": "class-class",
+          "reference": "HH",
+          "prediction": {
+            "zero": {
+              "raw": -131.25,
+              "boundary": false,
+              "energy_ratio": 0.9937015020446734,
+              "strengths": {
+                "35": -46,
+                "89": -117,
+                "100": -131
+              }
+            },
+            "authored": {
+              "raw": -125.0,
+              "boundary": false,
+              "energy_ratio": 0.993175081904845,
+              "strengths": {
+                "35": -44,
+                "89": -111,
+                "100": -125
+              }
+            }
+          }
+        }
+      ],
+      "metrics": {
+        "zero": {
+          "35": {
+            "pairs": 10,
+            "mae_font_units": 29.3,
+            "boundary_count": 0
+          },
+          "89": {
+            "pairs": 10,
+            "mae_font_units": 21.0,
+            "boundary_count": 0
+          },
+          "100": {
+            "pairs": 10,
+            "mae_font_units": 21.4,
+            "boundary_count": 0
+          }
+        },
+        "authored": {
+          "35": {
+            "pairs": 10,
+            "mae_font_units": 30.7,
+            "boundary_count": 0
+          },
+          "89": {
+            "pairs": 10,
+            "mae_font_units": 22.0,
+            "boundary_count": 0
+          },
+          "100": {
+            "pairs": 10,
+            "mae_font_units": 22.7,
+            "boundary_count": 0
+          }
+        }
+      }
+    },
+    {
+      "family": "Taler",
+      "master": "Bold",
+      "source_sha256": "74895b89358dc7fa4b47c4530289e6f5e1cd3fc56e5793cd13e985e92abb4c1b",
+      "reference_values": {
+        "HH": 20.0,
+        "nn": 0.0
+      },
+      "rows": [
+        {
+          "pair": "HO",
+          "author": -10.0,
+          "origin": "class-class",
+          "reference": "HH",
+          "prediction": {
+            "zero": {
+              "raw": 0.0,
+              "boundary": false,
+              "energy_ratio": 1.026671491440536,
+              "strengths": {
+                "35": 0,
+                "89": 0,
+                "100": 0
+              }
+            },
+            "authored": {
+              "raw": 25.0,
+              "boundary": false,
+              "energy_ratio": 1.0027468632506737,
+              "strengths": {
+                "35": 9,
+                "89": 22,
+                "100": 25
+              }
+            }
+          }
+        },
+        {
+          "pair": "OH",
+          "author": -10.0,
+          "origin": "class-class",
+          "reference": "HH",
+          "prediction": {
+            "zero": {
+              "raw": 0.0,
+              "boundary": false,
+              "energy_ratio": 1.0254910409060891,
+              "strengths": {
+                "35": 0,
+                "89": 0,
+                "100": 0
+              }
+            },
+            "authored": {
+              "raw": 25.0,
+              "boundary": false,
+              "energy_ratio": 1.0015428120285792,
+              "strengths": {
+                "35": 9,
+                "89": 22,
+                "100": 25
+              }
+            }
+          }
+        },
+        {
+          "pair": "OO",
+          "author": 20.0,
+          "origin": "class-class",
+          "reference": "HH",
+          "prediction": {
+            "zero": {
+              "raw": 0.0,
+              "boundary": false,
+              "energy_ratio": 0.953655811796772,
+              "strengths": {
+                "35": 0,
+                "89": 0,
+                "100": 0
+              }
+            },
+            "authored": {
+              "raw": 0.0,
+              "boundary": false,
+              "energy_ratio": 1.0020644568081625,
+              "strengths": {
+                "35": 0,
+                "89": 0,
+                "100": 0
+              }
+            }
+          }
+        },
+        {
+          "pair": "no",
+          "author": 0.0,
+          "origin": "implicit-zero",
+          "reference": "nn",
+          "prediction": {
+            "zero": {
+              "raw": 0.0,
+              "boundary": false,
+              "energy_ratio": 0.998293840824083,
+              "strengths": {
+                "35": 0,
+                "89": 0,
+                "100": 0
+              }
+            },
+            "authored": {
+              "raw": 0.0,
+              "boundary": false,
+              "energy_ratio": 0.998293840824083,
+              "strengths": {
+                "35": 0,
+                "89": 0,
+                "100": 0
+              }
+            }
+          }
+        },
+        {
+          "pair": "on",
+          "author": 0.0,
+          "origin": "implicit-zero",
+          "reference": "nn",
+          "prediction": {
+            "zero": {
+              "raw": 0.0,
+              "boundary": false,
+              "energy_ratio": 1.0268303071237912,
+              "strengths": {
+                "35": 0,
+                "89": 0,
+                "100": 0
+              }
+            },
+            "authored": {
+              "raw": 0.0,
+              "boundary": false,
+              "energy_ratio": 1.0268303071237912,
+              "strengths": {
+                "35": 0,
+                "89": 0,
+                "100": 0
+              }
+            }
+          }
+        },
+        {
+          "pair": "oo",
+          "author": 17.0,
+          "origin": "class-class",
+          "reference": "nn",
+          "prediction": {
+            "zero": {
+              "raw": 0.0,
+              "boundary": false,
+              "energy_ratio": 0.890153431736163,
+              "strengths": {
+                "35": 0,
+                "89": 0,
+                "100": 0
+              }
+            },
+            "authored": {
+              "raw": 0.0,
+              "boundary": false,
+              "energy_ratio": 0.890153431736163,
+              "strengths": {
+                "35": 0,
+                "89": 0,
+                "100": 0
+              }
+            }
+          }
+        },
+        {
+          "pair": "AV",
+          "author": -150.0,
+          "origin": "class-class",
+          "reference": "HH",
+          "prediction": {
+            "zero": {
+              "raw": -137.5,
+              "boundary": false,
+              "energy_ratio": 0.9947442521831829,
+              "strengths": {
+                "35": -48,
+                "89": -122,
+                "100": -138
+              }
+            },
+            "authored": {
+              "raw": -125.0,
+              "boundary": false,
+              "energy_ratio": 1.0019103223766397,
+              "strengths": {
+                "35": -44,
+                "89": -111,
+                "100": -125
+              }
+            }
+          }
+        },
+        {
+          "pair": "VA",
+          "author": -145.0,
+          "origin": "class-class",
+          "reference": "HH",
+          "prediction": {
+            "zero": {
+              "raw": -131.25,
+              "boundary": false,
+              "energy_ratio": 0.9965207999655671,
+              "strengths": {
+                "35": -46,
+                "89": -117,
+                "100": -131
+              }
+            },
+            "authored": {
+              "raw": -118.75,
+              "boundary": false,
+              "energy_ratio": 1.001584067980869,
+              "strengths": {
+                "35": -42,
+                "89": -106,
+                "100": -119
+              }
+            }
+          }
+        },
+        {
+          "pair": "AT",
+          "author": -100.0,
+          "origin": "class-class",
+          "reference": "HH",
+          "prediction": {
+            "zero": {
+              "raw": -112.5,
+              "boundary": false,
+              "energy_ratio": 0.9045543326399337,
+              "strengths": {
+                "35": -39,
+                "89": -100,
+                "100": -113
+              }
+            },
+            "authored": {
+              "raw": -112.5,
+              "boundary": false,
+              "energy_ratio": 0.9504705311683952,
+              "strengths": {
+                "35": -39,
+                "89": -100,
+                "100": -113
+              }
+            }
+          }
+        },
+        {
+          "pair": "TA",
+          "author": -75.0,
+          "origin": "class-class",
+          "reference": "HH",
+          "prediction": {
+            "zero": {
+              "raw": -118.75,
+              "boundary": false,
+              "energy_ratio": 0.978232051348619,
+              "strengths": {
+                "35": -42,
+                "89": -106,
+                "100": -119
+              }
+            },
+            "authored": {
+              "raw": -106.25,
+              "boundary": false,
+              "energy_ratio": 0.9896808248554472,
+              "strengths": {
+                "35": -37,
+                "89": -95,
+                "100": -106
+              }
+            }
+          }
+        }
+      ],
+      "metrics": {
+        "zero": {
+          "35": {
+            "pairs": 10,
+            "mae_font_units": 35.2,
+            "boundary_count": 0
+          },
+          "89": {
+            "pairs": 10,
+            "mae_font_units": 14.4,
+            "boundary_count": 0
+          },
+          "100": {
+            "pairs": 10,
+            "mae_font_units": 14.0,
+            "boundary_count": 0
+          }
+        },
+        "authored": {
+          "35": {
+            "pairs": 10,
+            "mae_font_units": 38.3,
+            "boundary_count": 0
+          },
+          "89": {
+            "pairs": 10,
+            "mae_font_units": 19.9,
+            "boundary_count": 0
+          },
+          "100": {
+            "pairs": 10,
+            "mae_font_units": 20.2,
+            "boundary_count": 0
+          }
+        }
+      }
+    }
+  ],
+  "limits": [
+    "Private, temporary decomposed unhinted CFF exports; raster backend differs from native Glyphs.",
+    "Explicit component transforms evaluated, native automatic alignment not executed.",
+    "Only master outlines, no interpolated instances.",
+    "Authored arm is reference-conditioned, not blind inference from zero. HH/nn excluded from scoring.",
+    "Reference shifts rounded to the selected raster grid; small authored corrections may quantize to zero.",
+    "No parameter tuning, no author pair targets in inference, no source modification.",
+    "These user-supplied families are development diagnostics, not the frozen 46-font regression corpus."
+  ]
+}
