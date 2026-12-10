@@ -57,6 +57,11 @@ rowwise facing gap and optical interaction on four native font captures. It
 is a diagnostic of information discarded by the scalar, not a validated new
 objective or a change to the production kernel.
 
+[D04 Strength and contact audit](strength-author-audit.md) compares stored
+predictions to author kerning on the frozen 46, independent eight and nine
+authored masters, then checks near-contact extent on the native 46 captures.
+It finds no validated single Strength setting or nearest-point correction.
+
 ## Experiment decisions
 
 | ID | Candidate | Evidence | Decision |

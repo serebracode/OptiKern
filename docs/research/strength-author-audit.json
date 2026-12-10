@@ -1,0 +1,1430 @@
+{
+  "provenance": {
+    "native46_author_overlap": 184,
+    "native46_author_max_difference": 0.0049999999999954525
+  },
+  "strength_semantics": "linear blend from zero; final font-unit integer rounding",
+  "limits": [
+    "Author kerning is an empirical reference, not perceptual truth.",
+    "Zero author values may mean missing records, not an approved zero.",
+    "Cohorts overlap in font families; descriptive minima are not independent tuning.",
+    "Native 46 covers eight selected pairs, not the full inventory."
+  ],
+  "cohorts": {
+    "frozen46_full_binary": {
+      "rows": 1075,
+      "nonzero_rows": 411,
+      "zero_rows": 664,
+      "fonts": 38,
+      "families": 20,
+      "strengths": {
+        "0": {
+          "all_mae": 20.609181395348838,
+          "nonzero_mae": 53.904793187347934,
+          "zero_mae": 0.0,
+          "family_balanced_mae": 18.245064370464537,
+          "nonzero_within_10": 50,
+          "nonzero_within_20": 84
+        },
+        "35": {
+          "all_mae": 17.925667587209304,
+          "nonzero_mae": 37.56933090024331,
+          "zero_mae": 5.766713337725903,
+          "family_balanced_mae": 16.084872707853304,
+          "nonzero_within_10": 52,
+          "nonzero_within_20": 118
+        },
+        "50": {
+          "all_mae": 17.27343270348837,
+          "nonzero_mae": 31.807222095498783,
+          "zero_mae": 8.277367281626505,
+          "family_balanced_mae": 15.790852813062795,
+          "nonzero_within_10": 87,
+          "nonzero_within_20": 161
+        },
+        "60": {
+          "all_mae": 17.414501308139535,
+          "nonzero_mae": 29.422205368004867,
+          "zero_mae": 9.982021837349398,
+          "family_balanced_mae": 16.454538186030113,
+          "nonzero_within_10": 92,
+          "nonzero_within_20": 168
+        },
+        "70": {
+          "all_mae": 17.9947738372093,
+          "nonzero_mae": 28.320063108272507,
+          "zero_mae": 11.60366858057229,
+          "family_balanced_mae": 17.79646946342497,
+          "nonzero_within_10": 98,
+          "nonzero_within_20": 168
+        },
+        "80": {
+          "all_mae": 19.003704360465115,
+          "nonzero_mae": 28.399477645985403,
+          "zero_mae": 13.187947100903614,
+          "family_balanced_mae": 19.548079667719424,
+          "nonzero_within_10": 100,
+          "nonzero_within_20": 172
+        },
+        "89": {
+          "all_mae": 20.219583575581396,
+          "nonzero_mae": 29.214961602798052,
+          "zero_mae": 14.651661332831326,
+          "family_balanced_mae": 21.46431551136514,
+          "nonzero_within_10": 89,
+          "nonzero_within_20": 166
+        },
+        "100": {
+          "all_mae": 22.21301860465116,
+          "nonzero_mae": 31.305777828467154,
+          "zero_mae": 16.584819747740966,
+          "family_balanced_mae": 24.240292273326183,
+          "nonzero_within_10": 87,
+          "nonzero_within_20": 159
+        }
+      },
+      "descriptive_best_0_to_100": 51,
+      "descriptive_best_nonzero_0_to_100": 74,
+      "families_89": {
+        "Andika": {
+          "rows": 29,
+          "nonzero": 0,
+          "all_mae_89": 38.3721713362069,
+          "nonzero_mae_89": null
+        },
+        "Bitter": {
+          "rows": 29,
+          "nonzero": 19,
+          "all_mae_89": 20.0,
+          "nonzero_mae_89": 24.105263157894736
+        },
+        "Charis SIL": {
+          "rows": 29,
+          "nonzero": 0,
+          "all_mae_89": 28.758081896551722,
+          "nonzero_mae_89": null
+        },
+        "Computer Modern Unicode": {
+          "rows": 31,
+          "nonzero": 9,
+          "all_mae_89": 22.64516129032258,
+          "nonzero_mae_89": 43.44444444444444
+        },
+        "Cooper Hewitt": {
+          "rows": 14,
+          "nonzero": 5,
+          "all_mae_89": 18.0,
+          "nonzero_mae_89": 21.4
+        },
+        "Fira Sans": {
+          "rows": 31,
+          "nonzero": 12,
+          "all_mae_89": 12.32258064516129,
+          "nonzero_mae_89": 19.833333333333332
+        },
+        "GFS Neohellenic": {
+          "rows": 16,
+          "nonzero": 0,
+          "all_mae_89": 52.25,
+          "nonzero_mae_89": null
+        },
+        "Gentium Plus": {
+          "rows": 31,
+          "nonzero": 6,
+          "all_mae_89": 14.632872983870968,
+          "nonzero_mae_89": 23.601223958333332
+        },
+        "IBM Plex Sans": {
+          "rows": 31,
+          "nonzero": 14,
+          "all_mae_89": 16.29032258064516,
+          "nonzero_mae_89": 28.142857142857142
+        },
+        "Inria": {
+          "rows": 28,
+          "nonzero": 12,
+          "all_mae_89": 17.642857142857142,
+          "nonzero_mae_89": 23.666666666666668
+        },
+        "Inter": {
+          "rows": 31,
+          "nonzero": 9,
+          "all_mae_89": 19.95664314516129,
+          "nonzero_mae_89": 45.19354166666667
+        },
+        "Lato": {
+          "rows": 31,
+          "nonzero": 14,
+          "all_mae_89": 12.629032258064516,
+          "nonzero_mae_89": 20.0
+        },
+        "Libertinus": {
+          "rows": 62,
+          "nonzero": 15,
+          "all_mae_89": 23.693548387096776,
+          "nonzero_mae_89": 29.0
+        },
+        "Merriweather": {
+          "rows": 30,
+          "nonzero": 25,
+          "all_mae_89": 18.483333333333334,
+          "nonzero_mae_89": 20.4
+        },
+        "Noto": {
+          "rows": 62,
+          "nonzero": 18,
+          "all_mae_89": 16.822580645161292,
+          "nonzero_mae_89": 32.833333333333336
+        },
+        "PT Sans": {
+          "rows": 232,
+          "nonzero": 100,
+          "all_mae_89": 20.935344827586206,
+          "nonzero_mae_89": 36.28
+        },
+        "PT Serif": {
+          "rows": 174,
+          "nonzero": 75,
+          "all_mae_89": 21.724137931034484,
+          "nonzero_mae_89": 29.066666666666666
+        },
+        "STIX Two Text": {
+          "rows": 31,
+          "nonzero": 10,
+          "all_mae_89": 16.677419354838708,
+          "nonzero_mae_89": 37.3
+        },
+        "Source": {
+          "rows": 124,
+          "nonzero": 57,
+          "all_mae_89": 13.346774193548388,
+          "nonzero_mae_89": 21.842105263157894
+        },
+        "Spectral": {
+          "rows": 29,
+          "nonzero": 11,
+          "all_mae_89": 24.103448275862068,
+          "nonzero_mae_89": 31.363636363636363
+        }
+      },
+      "pairs_89": {
+        "%+": {
+          "rows": 38,
+          "nonzero": 0,
+          "all_mae_89": 28.69644325657895,
+          "nonzero_mae_89": null
+        },
+        "()": {
+          "rows": 38,
+          "nonzero": 4,
+          "all_mae_89": 14.352487664473685,
+          "nonzero_mae_89": 11.625
+        },
+        "18": {
+          "rows": 38,
+          "nonzero": 1,
+          "all_mae_89": 47.94541529605263,
+          "nonzero_mae_89": 20.0
+        },
+        "@&": {
+          "rows": 38,
+          "nonzero": 1,
+          "all_mae_89": 13.68421052631579,
+          "nonzero_mae_89": 9.0
+        },
+        "AV": {
+          "rows": 38,
+          "nonzero": 35,
+          "all_mae_89": 27.656200657894736,
+          "nonzero_mae_89": 23.662111607142858
+        },
+        "HO": {
+          "rows": 38,
+          "nonzero": 2,
+          "all_mae_89": 3.1184210526315788,
+          "nonzero_mae_89": 31.75
+        },
+        "LT": {
+          "rows": 38,
+          "nonzero": 33,
+          "all_mae_89": 43.181175986842106,
+          "nonzero_mae_89": 32.202708333333334
+        },
+        "OO": {
+          "rows": 38,
+          "nonzero": 3,
+          "all_mae_89": 1.8157894736842106,
+          "nonzero_mae_89": 19.333333333333332
+        },
+        "Ta": {
+          "rows": 38,
+          "nonzero": 35,
+          "all_mae_89": 37.92999177631579,
+          "nonzero_mae_89": 32.581357142857144
+        },
+        "To": {
+          "rows": 38,
+          "nonzero": 35,
+          "all_mae_89": 39.860267269736845,
+          "nonzero_mae_89": 34.69907142857143
+        },
+        "VA": {
+          "rows": 38,
+          "nonzero": 35,
+          "all_mae_89": 33.58502055921053,
+          "nonzero_mae_89": 30.419986607142857
+        },
+        "Vı": {
+          "rows": 38,
+          "nonzero": 14,
+          "all_mae_89": 18.804173519736842,
+          "nonzero_mae_89": 20.857142857142858
+        },
+        "oo": {
+          "rows": 38,
+          "nonzero": 5,
+          "all_mae_89": 2.223684210526316,
+          "nonzero_mae_89": 14.7
+        },
+        "ıı": {
+          "rows": 38,
+          "nonzero": 1,
+          "all_mae_89": 0.618421052631579,
+          "nonzero_mae_89": 1.5
+        },
+        "ΑΤ": {
+          "rows": 16,
+          "nonzero": 15,
+          "all_mae_89": 36.46427734375,
+          "nonzero_mae_89": 29.961895833333333
+        },
+        "ΛΩ": {
+          "rows": 17,
+          "nonzero": 1,
+          "all_mae_89": 2.9411764705882355,
+          "nonzero_mae_89": 6.0
+        },
+        "АГ": {
+          "rows": 34,
+          "nonzero": 3,
+          "all_mae_89": 5.153837316176471,
+          "nonzero_mae_89": 14.333333333333334
+        },
+        "АД": {
+          "rows": 34,
+          "nonzero": 21,
+          "all_mae_89": 29.983340992647058,
+          "nonzero_mae_89": 37.42857142857143
+        },
+        "ГА": {
+          "rows": 34,
+          "nonzero": 30,
+          "all_mae_89": 42.82756893382353,
+          "nonzero_mae_89": 33.33673958333333
+        },
+        "ДЛ": {
+          "rows": 34,
+          "nonzero": 14,
+          "all_mae_89": 12.319705882352942,
+          "nonzero_mae_89": 10.883571428571429
+        },
+        "ДУ": {
+          "rows": 34,
+          "nonzero": 19,
+          "all_mae_89": 16.535041360294116,
+          "nonzero_mae_89": 23.710526315789473
+        },
+        "ЖА": {
+          "rows": 34,
+          "nonzero": 16,
+          "all_mae_89": 32.011603860294116,
+          "nonzero_mae_89": 43.875
+        },
+        "ЙЁ": {
+          "rows": 34,
+          "nonzero": 1,
+          "all_mae_89": 5.294117647058823,
+          "nonzero_mae_89": 4.0
+        },
+        "ЛТ": {
+          "rows": 34,
+          "nonzero": 2,
+          "all_mae_89": 5.411764705882353,
+          "nonzero_mae_89": 14.5
+        },
+        "Ту": {
+          "rows": 34,
+          "nonzero": 26,
+          "all_mae_89": 45.92349724264706,
+          "nonzero_mae_89": 46.387337740384616
+        },
+        "УД": {
+          "rows": 34,
+          "nonzero": 28,
+          "all_mae_89": 33.385914522058826,
+          "nonzero_mae_89": 20.267857142857142
+        },
+        "ФО": {
+          "rows": 34,
+          "nonzero": 4,
+          "all_mae_89": 3.5,
+          "nonzero_mae_89": 18.75
+        },
+        "ЩА": {
+          "rows": 34,
+          "nonzero": 7,
+          "all_mae_89": 15.616498161764707,
+          "nonzero_mae_89": 23.928571428571427
+        },
+        "ЩУ": {
+          "rows": 34,
+          "nonzero": 17,
+          "all_mae_89": 14.845013786764707,
+          "nonzero_mae_89": 26.441176470588236
+        },
+        "ЯТ": {
+          "rows": 34,
+          "nonzero": 2,
+          "all_mae_89": 6.742072610294118,
+          "nonzero_mae_89": 15.0
+        },
+        "їў": {
+          "rows": 34,
+          "nonzero": 1,
+          "all_mae_89": 0.7647058823529411,
+          "nonzero_mae_89": 15.0
+        }
+      }
+    },
+    "frozen46_native_eight_pairs": {
+      "rows": 304,
+      "nonzero_rows": 150,
+      "zero_rows": 154,
+      "fonts": 38,
+      "families": 20,
+      "strengths": {
+        "0": {
+          "all_mae": 33.13610197368421,
+          "nonzero_mae": 67.15583333333333,
+          "zero_mae": 0.0,
+          "family_balanced_mae": 29.84192708333333,
+          "nonzero_within_10": 4,
+          "nonzero_within_20": 12
+        },
+        "35": {
+          "all_mae": 23.379612972861842,
+          "nonzero_mae": 44.01356770833333,
+          "zero_mae": 3.2816051136363638,
+          "family_balanced_mae": 21.179597981770833,
+          "nonzero_within_10": 6,
+          "nonzero_within_20": 21
+        },
+        "50": {
+          "all_mae": 19.372237356085527,
+          "nonzero_mae": 34.36744791666667,
+          "zero_mae": 4.766512784090909,
+          "family_balanced_mae": 17.804386393229166,
+          "nonzero_within_10": 15,
+          "nonzero_within_20": 48
+        },
+        "60": {
+          "all_mae": 17.27928402549342,
+          "nonzero_mae": 29.228151041666667,
+          "zero_mae": 5.640777191558442,
+          "family_balanced_mae": 16.278556315104165,
+          "nonzero_within_10": 35,
+          "nonzero_within_20": 61
+        },
+        "70": {
+          "all_mae": 16.006900185032894,
+          "nonzero_mae": 25.668776041666668,
+          "zero_mae": 6.595982142857143,
+          "family_balanced_mae": 16.098006184895834,
+          "nonzero_within_10": 40,
+          "nonzero_within_20": 72
+        },
+        "80": {
+          "all_mae": 15.767629523026315,
+          "nonzero_mae": 24.24984375,
+          "zero_mae": 7.505732548701299,
+          "family_balanced_mae": 17.101204427083335,
+          "nonzero_within_10": 42,
+          "nonzero_within_20": 77
+        },
+        "89": {
+          "all_mae": 16.245875308388158,
+          "nonzero_mae": 24.337005208333334,
+          "zero_mae": 8.364904626623376,
+          "family_balanced_mae": 18.845027669270834,
+          "nonzero_within_10": 39,
+          "nonzero_within_20": 75
+        },
+        "100": {
+          "all_mae": 17.75438168174342,
+          "nonzero_mae": 26.348151041666668,
+          "zero_mae": 9.38382711038961,
+          "family_balanced_mae": 21.746346028645835,
+          "nonzero_within_10": 36,
+          "nonzero_within_20": 69
+        }
+      },
+      "descriptive_best_0_to_100": 81,
+      "descriptive_best_nonzero_0_to_100": 85,
+      "families_89": {
+        "Andika": {
+          "rows": 8,
+          "nonzero": 0,
+          "all_mae_89": 47.36328125,
+          "nonzero_mae_89": null
+        },
+        "Bitter": {
+          "rows": 8,
+          "nonzero": 4,
+          "all_mae_89": 12.25,
+          "nonzero_mae_89": 19.0
+        },
+        "Charis SIL": {
+          "rows": 8,
+          "nonzero": 0,
+          "all_mae_89": 40.1611328125,
+          "nonzero_mae_89": null
+        },
+        "Computer Modern Unicode": {
+          "rows": 8,
+          "nonzero": 5,
+          "all_mae_89": 23.375,
+          "nonzero_mae_89": 32.2
+        },
+        "Cooper Hewitt": {
+          "rows": 8,
+          "nonzero": 4,
+          "all_mae_89": 14.5,
+          "nonzero_mae_89": 29.0
+        },
+        "Fira Sans": {
+          "rows": 8,
+          "nonzero": 4,
+          "all_mae_89": 6.75,
+          "nonzero_mae_89": 13.5
+        },
+        "GFS Neohellenic": {
+          "rows": 8,
+          "nonzero": 0,
+          "all_mae_89": 47.375,
+          "nonzero_mae_89": null
+        },
+        "Gentium Plus": {
+          "rows": 8,
+          "nonzero": 4,
+          "all_mae_89": 8.4228515625,
+          "nonzero_mae_89": 16.845703125
+        },
+        "IBM Plex Sans": {
+          "rows": 8,
+          "nonzero": 4,
+          "all_mae_89": 12.5,
+          "nonzero_mae_89": 25.0
+        },
+        "Inria": {
+          "rows": 16,
+          "nonzero": 8,
+          "all_mae_89": 9.125,
+          "nonzero_mae_89": 16.75
+        },
+        "Inter": {
+          "rows": 8,
+          "nonzero": 4,
+          "all_mae_89": 12.14599609375,
+          "nonzero_mae_89": 24.2919921875
+        },
+        "Lato": {
+          "rows": 8,
+          "nonzero": 4,
+          "all_mae_89": 7.8125,
+          "nonzero_mae_89": 15.625
+        },
+        "Libertinus": {
+          "rows": 16,
+          "nonzero": 10,
+          "all_mae_89": 16.5625,
+          "nonzero_mae_89": 26.1
+        },
+        "Merriweather": {
+          "rows": 8,
+          "nonzero": 8,
+          "all_mae_89": 22.9375,
+          "nonzero_mae_89": 22.9375
+        },
+        "Noto": {
+          "rows": 16,
+          "nonzero": 8,
+          "all_mae_89": 11.25,
+          "nonzero_mae_89": 17.875
+        },
+        "PT Sans": {
+          "rows": 64,
+          "nonzero": 32,
+          "all_mae_89": 14.140625,
+          "nonzero_mae_89": 26.84375
+        },
+        "PT Serif": {
+          "rows": 48,
+          "nonzero": 24,
+          "all_mae_89": 10.291666666666666,
+          "nonzero_mae_89": 20.541666666666668
+        },
+        "STIX Two Text": {
+          "rows": 8,
+          "nonzero": 4,
+          "all_mae_89": 16.625,
+          "nonzero_mae_89": 24.0
+        },
+        "Source": {
+          "rows": 32,
+          "nonzero": 18,
+          "all_mae_89": 17.6875,
+          "nonzero_mae_89": 31.27777777777778
+        },
+        "Spectral": {
+          "rows": 8,
+          "nonzero": 5,
+          "all_mae_89": 25.625,
+          "nonzero_mae_89": 36.8
+        }
+      },
+      "pairs_89": {
+        "AT": {
+          "rows": 38,
+          "nonzero": 35,
+          "all_mae_89": 29.036595394736842,
+          "nonzero_mae_89": 21.963058035714287
+        },
+        "AV": {
+          "rows": 38,
+          "nonzero": 35,
+          "all_mae_89": 27.958778782894736,
+          "nonzero_mae_89": 23.990625
+        },
+        "HO": {
+          "rows": 38,
+          "nonzero": 2,
+          "all_mae_89": 3.9210526315789473,
+          "nonzero_mae_89": 34.5
+        },
+        "OH": {
+          "rows": 38,
+          "nonzero": 2,
+          "all_mae_89": 3.6447368421052633,
+          "nonzero_mae_89": 34.25
+        },
+        "TA": {
+          "rows": 38,
+          "nonzero": 35,
+          "all_mae_89": 29.635793585526315,
+          "nonzero_mae_89": 23.28470982142857
+        },
+        "VA": {
+          "rows": 38,
+          "nonzero": 35,
+          "all_mae_89": 32.204255756578945,
+          "nonzero_mae_89": 28.94877232142857
+        },
+        "no": {
+          "rows": 38,
+          "nonzero": 1,
+          "all_mae_89": 0.7105263157894737,
+          "nonzero_mae_89": 3.0
+        },
+        "oo": {
+          "rows": 38,
+          "nonzero": 5,
+          "all_mae_89": 2.8552631578947367,
+          "nonzero_mae_89": 14.7
+        }
+      }
+    },
+    "independent8_binary": {
+      "rows": 244,
+      "nonzero_rows": 74,
+      "zero_rows": 170,
+      "fonts": 8,
+      "families": 4,
+      "strengths": {
+        "0": {
+          "all_mae": 17.381147540983605,
+          "nonzero_mae": 57.310810810810814,
+          "zero_mae": 0.0,
+          "family_balanced_mae": 17.43359375,
+          "nonzero_within_10": 4,
+          "nonzero_within_20": 12
+        },
+        "35": {
+          "all_mae": 14.40983606557377,
+          "nonzero_mae": 40.067567567567565,
+          "zero_mae": 3.2411764705882353,
+          "family_balanced_mae": 14.41875,
+          "nonzero_within_10": 5,
+          "nonzero_within_20": 13
+        },
+        "50": {
+          "all_mae": 13.225409836065573,
+          "nonzero_mae": 32.86486486486486,
+          "zero_mae": 4.676470588235294,
+          "family_balanced_mae": 13.213802083333333,
+          "nonzero_within_10": 9,
+          "nonzero_within_20": 27
+        },
+        "60": {
+          "all_mae": 12.71311475409836,
+          "nonzero_mae": 29.0,
+          "zero_mae": 5.623529411764705,
+          "family_balanced_mae": 12.690625,
+          "nonzero_within_10": 14,
+          "nonzero_within_20": 29
+        },
+        "70": {
+          "all_mae": 12.532786885245901,
+          "nonzero_mae": 26.2972972972973,
+          "zero_mae": 6.541176470588235,
+          "family_balanced_mae": 12.503125,
+          "nonzero_within_10": 20,
+          "nonzero_within_20": 32
+        },
+        "80": {
+          "all_mae": 12.774590163934427,
+          "nonzero_mae": 25.094594594594593,
+          "zero_mae": 7.411764705882353,
+          "family_balanced_mae": 12.742447916666666,
+          "nonzero_within_10": 20,
+          "nonzero_within_20": 33
+        },
+        "89": {
+          "all_mae": 13.295081967213115,
+          "nonzero_mae": 24.986486486486488,
+          "zero_mae": 8.205882352941176,
+          "family_balanced_mae": 13.26328125,
+          "nonzero_within_10": 18,
+          "nonzero_within_20": 36
+        },
+        "100": {
+          "all_mae": 14.426229508196721,
+          "nonzero_mae": 26.135135135135137,
+          "zero_mae": 9.329411764705883,
+          "family_balanced_mae": 14.39921875,
+          "nonzero_within_10": 17,
+          "nonzero_within_20": 36
+        }
+      },
+      "descriptive_best_0_to_100": 73,
+      "descriptive_best_nonzero_0_to_100": 87,
+      "families_89": {
+        "Alegreya": {
+          "rows": 64,
+          "nonzero": 26,
+          "all_mae_89": 15.203125,
+          "nonzero_mae_89": 29.807692307692307
+        },
+        "Exo2": {
+          "rows": 60,
+          "nonzero": 21,
+          "all_mae_89": 7.666666666666667,
+          "nonzero_mae_89": 15.619047619047619
+        },
+        "OldStandard": {
+          "rows": 60,
+          "nonzero": 15,
+          "all_mae_89": 19.816666666666666,
+          "nonzero_mae_89": 32.666666666666664
+        },
+        "Rubik": {
+          "rows": 60,
+          "nonzero": 12,
+          "all_mae_89": 10.366666666666667,
+          "nonzero_mae_89": 21.333333333333332
+        }
+      },
+      "pairs_89": {
+        "%+": {
+          "rows": 8,
+          "nonzero": 0,
+          "all_mae_89": 9.75,
+          "nonzero_mae_89": null
+        },
+        "()": {
+          "rows": 8,
+          "nonzero": 0,
+          "all_mae_89": 11.0,
+          "nonzero_mae_89": null
+        },
+        "18": {
+          "rows": 8,
+          "nonzero": 0,
+          "all_mae_89": 15.25,
+          "nonzero_mae_89": null
+        },
+        "@&": {
+          "rows": 8,
+          "nonzero": 0,
+          "all_mae_89": 5.5,
+          "nonzero_mae_89": null
+        },
+        "AV": {
+          "rows": 8,
+          "nonzero": 8,
+          "all_mae_89": 23.375,
+          "nonzero_mae_89": 23.375
+        },
+        "HO": {
+          "rows": 8,
+          "nonzero": 0,
+          "all_mae_89": 6.875,
+          "nonzero_mae_89": null
+        },
+        "LT": {
+          "rows": 8,
+          "nonzero": 6,
+          "all_mae_89": 47.125,
+          "nonzero_mae_89": 16.5
+        },
+        "OO": {
+          "rows": 8,
+          "nonzero": 0,
+          "all_mae_89": 0.0,
+          "nonzero_mae_89": null
+        },
+        "Ta": {
+          "rows": 8,
+          "nonzero": 8,
+          "all_mae_89": 23.875,
+          "nonzero_mae_89": 23.875
+        },
+        "To": {
+          "rows": 8,
+          "nonzero": 8,
+          "all_mae_89": 35.75,
+          "nonzero_mae_89": 35.75
+        },
+        "VA": {
+          "rows": 8,
+          "nonzero": 8,
+          "all_mae_89": 22.875,
+          "nonzero_mae_89": 22.875
+        },
+        "Vı": {
+          "rows": 8,
+          "nonzero": 6,
+          "all_mae_89": 16.25,
+          "nonzero_mae_89": 21.666666666666668
+        },
+        "oo": {
+          "rows": 8,
+          "nonzero": 0,
+          "all_mae_89": 0.0,
+          "nonzero_mae_89": null
+        },
+        "ıı": {
+          "rows": 8,
+          "nonzero": 0,
+          "all_mae_89": 0.0,
+          "nonzero_mae_89": null
+        },
+        "ΑΤ": {
+          "rows": 2,
+          "nonzero": 2,
+          "all_mae_89": 12.5,
+          "nonzero_mae_89": 12.5
+        },
+        "ΛΩ": {
+          "rows": 2,
+          "nonzero": 0,
+          "all_mae_89": 5.5,
+          "nonzero_mae_89": null
+        },
+        "АГ": {
+          "rows": 8,
+          "nonzero": 0,
+          "all_mae_89": 5.5,
+          "nonzero_mae_89": null
+        },
+        "АД": {
+          "rows": 8,
+          "nonzero": 2,
+          "all_mae_89": 13.0,
+          "nonzero_mae_89": 19.0
+        },
+        "ГА": {
+          "rows": 8,
+          "nonzero": 6,
+          "all_mae_89": 52.375,
+          "nonzero_mae_89": 40.166666666666664
+        },
+        "ДЛ": {
+          "rows": 8,
+          "nonzero": 0,
+          "all_mae_89": 2.75,
+          "nonzero_mae_89": null
+        },
+        "ДУ": {
+          "rows": 8,
+          "nonzero": 1,
+          "all_mae_89": 7.625,
+          "nonzero_mae_89": 6.0
+        },
+        "ЖА": {
+          "rows": 8,
+          "nonzero": 3,
+          "all_mae_89": 17.75,
+          "nonzero_mae_89": 36.333333333333336
+        },
+        "ЙЁ": {
+          "rows": 8,
+          "nonzero": 0,
+          "all_mae_89": 0.0,
+          "nonzero_mae_89": null
+        },
+        "ЛТ": {
+          "rows": 8,
+          "nonzero": 2,
+          "all_mae_89": 3.875,
+          "nonzero_mae_89": 15.5
+        },
+        "НН": {
+          "rows": 8,
+          "nonzero": 0,
+          "all_mae_89": 0.0,
+          "nonzero_mae_89": null
+        },
+        "Ту": {
+          "rows": 8,
+          "nonzero": 4,
+          "all_mae_89": 30.375,
+          "nonzero_mae_89": 35.75
+        },
+        "УД": {
+          "rows": 8,
+          "nonzero": 6,
+          "all_mae_89": 25.75,
+          "nonzero_mae_89": 23.333333333333332
+        },
+        "ФО": {
+          "rows": 8,
+          "nonzero": 1,
+          "all_mae_89": 0.625,
+          "nonzero_mae_89": 5.0
+        },
+        "ЩА": {
+          "rows": 8,
+          "nonzero": 0,
+          "all_mae_89": 9.625,
+          "nonzero_mae_89": null
+        },
+        "ЩУ": {
+          "rows": 8,
+          "nonzero": 1,
+          "all_mae_89": 8.875,
+          "nonzero_mae_89": 4.0
+        },
+        "ЯТ": {
+          "rows": 8,
+          "nonzero": 2,
+          "all_mae_89": 3.875,
+          "nonzero_mae_89": 15.5
+        },
+        "їў": {
+          "rows": 8,
+          "nonzero": 0,
+          "all_mae_89": 1.375,
+          "nonzero_mae_89": null
+        }
+      }
+    },
+    "authored9_binary": {
+      "rows": 369,
+      "nonzero_rows": 281,
+      "zero_rows": 88,
+      "fonts": 9,
+      "families": 3,
+      "strengths": {
+        "0": {
+          "all_mae": 48.02710027100271,
+          "nonzero_mae": 63.06761565836299,
+          "zero_mae": 0.0,
+          "family_balanced_mae": 48.02710027100271,
+          "nonzero_within_10": 55,
+          "nonzero_within_20": 85
+        },
+        "35": {
+          "all_mae": 30.197831978319783,
+          "nonzero_mae": 38.20996441281139,
+          "zero_mae": 4.613636363636363,
+          "family_balanced_mae": 30.197831978319783,
+          "nonzero_within_10": 62,
+          "nonzero_within_20": 99
+        },
+        "50": {
+          "all_mae": 24.476964769647697,
+          "nonzero_mae": 30.06761565836299,
+          "zero_mae": 6.625,
+          "family_balanced_mae": 24.476964769647697,
+          "nonzero_within_10": 78,
+          "nonzero_within_20": 132
+        },
+        "60": {
+          "all_mae": 22.986449864498645,
+          "nonzero_mae": 27.672597864768683,
+          "zero_mae": 8.022727272727273,
+          "family_balanced_mae": 22.986449864498645,
+          "nonzero_within_10": 89,
+          "nonzero_within_20": 143
+        },
+        "70": {
+          "all_mae": 23.67479674796748,
+          "nonzero_mae": 28.181494661921707,
+          "zero_mae": 9.284090909090908,
+          "family_balanced_mae": 23.67479674796748,
+          "nonzero_within_10": 75,
+          "nonzero_within_20": 133
+        },
+        "80": {
+          "all_mae": 25.658536585365855,
+          "nonzero_mae": 30.384341637010674,
+          "zero_mae": 10.568181818181818,
+          "family_balanced_mae": 25.658536585365855,
+          "nonzero_within_10": 73,
+          "nonzero_within_20": 135
+        },
+        "89": {
+          "all_mae": 28.276422764227643,
+          "nonzero_mae": 33.45907473309609,
+          "zero_mae": 11.727272727272727,
+          "family_balanced_mae": 28.27642276422764,
+          "nonzero_within_10": 66,
+          "nonzero_within_20": 117
+        },
+        "100": {
+          "all_mae": 32.111111111111114,
+          "nonzero_mae": 38.0,
+          "zero_mae": 13.306818181818182,
+          "family_balanced_mae": 32.111111111111114,
+          "nonzero_within_10": 70,
+          "nonzero_within_20": 119
+        }
+      },
+      "descriptive_best_0_to_100": 62,
+      "descriptive_best_nonzero_0_to_100": 62,
+      "families_89": {
+        "Founder": {
+          "rows": 123,
+          "nonzero": 89,
+          "all_mae_89": 32.292682926829265,
+          "nonzero_mae_89": 36.8876404494382
+        },
+        "Startup": {
+          "rows": 123,
+          "nonzero": 89,
+          "all_mae_89": 25.341463414634145,
+          "nonzero_mae_89": 32.157303370786515
+        },
+        "Taler": {
+          "rows": 123,
+          "nonzero": 103,
+          "all_mae_89": 27.195121951219512,
+          "nonzero_mae_89": 31.62135922330097
+        }
+      },
+      "pairs_89": {
+        ",H": {
+          "rows": 9,
+          "nonzero": 5,
+          "all_mae_89": 13.11111111111111,
+          "nonzero_mae_89": 19.2
+        },
+        ",O": {
+          "rows": 9,
+          "nonzero": 9,
+          "all_mae_89": 24.0,
+          "nonzero_mae_89": 24.0
+        },
+        ".H": {
+          "rows": 9,
+          "nonzero": 5,
+          "all_mae_89": 18.0,
+          "nonzero_mae_89": 21.4
+        },
+        ".O": {
+          "rows": 9,
+          "nonzero": 9,
+          "all_mae_89": 24.444444444444443,
+          "nonzero_mae_89": 24.444444444444443
+        },
+        "AT": {
+          "rows": 9,
+          "nonzero": 9,
+          "all_mae_89": 47.55555555555556,
+          "nonzero_mae_89": 47.55555555555556
+        },
+        "AV": {
+          "rows": 9,
+          "nonzero": 9,
+          "all_mae_89": 29.88888888888889,
+          "nonzero_mae_89": 29.88888888888889
+        },
+        "AW": {
+          "rows": 9,
+          "nonzero": 9,
+          "all_mae_89": 34.111111111111114,
+          "nonzero_mae_89": 34.111111111111114
+        },
+        "AY": {
+          "rows": 9,
+          "nonzero": 9,
+          "all_mae_89": 32.111111111111114,
+          "nonzero_mae_89": 32.111111111111114
+        },
+        "CO": {
+          "rows": 9,
+          "nonzero": 3,
+          "all_mae_89": 8.222222222222221,
+          "nonzero_mae_89": 10.0
+        },
+        "H,": {
+          "rows": 9,
+          "nonzero": 1,
+          "all_mae_89": 7.666666666666667,
+          "nonzero_mae_89": 36.0
+        },
+        "H.": {
+          "rows": 9,
+          "nonzero": 1,
+          "all_mae_89": 8.88888888888889,
+          "nonzero_mae_89": 47.0
+        },
+        "HO": {
+          "rows": 9,
+          "nonzero": 6,
+          "all_mae_89": 9.777777777777779,
+          "nonzero_mae_89": 14.666666666666666
+        },
+        "LA": {
+          "rows": 9,
+          "nonzero": 3,
+          "all_mae_89": 12.666666666666666,
+          "nonzero_mae_89": 19.333333333333332
+        },
+        "LT": {
+          "rows": 9,
+          "nonzero": 9,
+          "all_mae_89": 57.0,
+          "nonzero_mae_89": 57.0
+        },
+        "O,": {
+          "rows": 9,
+          "nonzero": 8,
+          "all_mae_89": 23.11111111111111,
+          "nonzero_mae_89": 24.625
+        },
+        "O.": {
+          "rows": 9,
+          "nonzero": 8,
+          "all_mae_89": 23.11111111111111,
+          "nonzero_mae_89": 24.625
+        },
+        "OC": {
+          "rows": 9,
+          "nonzero": 5,
+          "all_mae_89": 8.88888888888889,
+          "nonzero_mae_89": 16.0
+        },
+        "OH": {
+          "rows": 9,
+          "nonzero": 5,
+          "all_mae_89": 11.777777777777779,
+          "nonzero_mae_89": 12.2
+        },
+        "OO": {
+          "rows": 9,
+          "nonzero": 5,
+          "all_mae_89": 8.88888888888889,
+          "nonzero_mae_89": 16.0
+        },
+        "TA": {
+          "rows": 9,
+          "nonzero": 9,
+          "all_mae_89": 59.0,
+          "nonzero_mae_89": 59.0
+        },
+        "Ta": {
+          "rows": 9,
+          "nonzero": 9,
+          "all_mae_89": 44.0,
+          "nonzero_mae_89": 44.0
+        },
+        "Te": {
+          "rows": 9,
+          "nonzero": 9,
+          "all_mae_89": 39.333333333333336,
+          "nonzero_mae_89": 39.333333333333336
+        },
+        "To": {
+          "rows": 9,
+          "nonzero": 9,
+          "all_mae_89": 38.666666666666664,
+          "nonzero_mae_89": 38.666666666666664
+        },
+        "Ty": {
+          "rows": 9,
+          "nonzero": 9,
+          "all_mae_89": 56.22222222222222,
+          "nonzero_mae_89": 56.22222222222222
+        },
+        "VA": {
+          "rows": 9,
+          "nonzero": 9,
+          "all_mae_89": 29.88888888888889,
+          "nonzero_mae_89": 29.88888888888889
+        },
+        "WA": {
+          "rows": 9,
+          "nonzero": 9,
+          "all_mae_89": 33.22222222222222,
+          "nonzero_mae_89": 33.22222222222222
+        },
+        "YA": {
+          "rows": 9,
+          "nonzero": 9,
+          "all_mae_89": 47.888888888888886,
+          "nonzero_mae_89": 47.888888888888886
+        },
+        "no": {
+          "rows": 9,
+          "nonzero": 3,
+          "all_mae_89": 13.0,
+          "nonzero_mae_89": 13.0
+        },
+        "on": {
+          "rows": 9,
+          "nonzero": 3,
+          "all_mae_89": 4.666666666666667,
+          "nonzero_mae_89": 6.666666666666667
+        },
+        "oo": {
+          "rows": 9,
+          "nonzero": 4,
+          "all_mae_89": 7.777777777777778,
+          "nonzero_mae_89": 9.25
+        },
+        "ri": {
+          "rows": 9,
+          "nonzero": 7,
+          "all_mae_89": 16.11111111111111,
+          "nonzero_mae_89": 12.714285714285714
+        },
+        "rn": {
+          "rows": 9,
+          "nonzero": 7,
+          "all_mae_89": 28.22222222222222,
+          "nonzero_mae_89": 23.571428571428573
+        },
+        "ro": {
+          "rows": 9,
+          "nonzero": 9,
+          "all_mae_89": 32.22222222222222,
+          "nonzero_mae_89": 32.22222222222222
+        },
+        "АГ": {
+          "rows": 9,
+          "nonzero": 5,
+          "all_mae_89": 3.111111111111111,
+          "nonzero_mae_89": 3.4
+        },
+        "АТ": {
+          "rows": 9,
+          "nonzero": 9,
+          "all_mae_89": 48.111111111111114,
+          "nonzero_mae_89": 48.111111111111114
+        },
+        "АУ": {
+          "rows": 9,
+          "nonzero": 9,
+          "all_mae_89": 33.888888888888886,
+          "nonzero_mae_89": 33.888888888888886
+        },
+        "ГА": {
+          "rows": 9,
+          "nonzero": 9,
+          "all_mae_89": 60.111111111111114,
+          "nonzero_mae_89": 60.111111111111114
+        },
+        "ЛТ": {
+          "rows": 9,
+          "nonzero": 5,
+          "all_mae_89": 12.11111111111111,
+          "nonzero_mae_89": 15.2
+        },
+        "ТА": {
+          "rows": 9,
+          "nonzero": 9,
+          "all_mae_89": 57.888888888888886,
+          "nonzero_mae_89": 57.888888888888886
+        },
+        "ТЛ": {
+          "rows": 9,
+          "nonzero": 6,
+          "all_mae_89": 46.44444444444444,
+          "nonzero_mae_89": 40.0
+        },
+        "УА": {
+          "rows": 9,
+          "nonzero": 6,
+          "all_mae_89": 44.22222222222222,
+          "nonzero_mae_89": 29.333333333333332
+        }
+      }
+    },
+    "authored9_native_subset": {
+      "rows": 63,
+      "nonzero_rows": 49,
+      "zero_rows": 14,
+      "fonts": 9,
+      "families": 3,
+      "strengths": {
+        "0": {
+          "all_mae": 53.98412698412698,
+          "nonzero_mae": 69.40816326530613,
+          "zero_mae": 0.0,
+          "family_balanced_mae": 54.90277777777778,
+          "nonzero_within_10": 15,
+          "nonzero_within_20": 16
+        },
+        "35": {
+          "all_mae": 33.301587301587304,
+          "nonzero_mae": 42.42857142857143,
+          "zero_mae": 1.3571428571428572,
+          "family_balanced_mae": 33.66388888888889,
+          "nonzero_within_10": 8,
+          "nonzero_within_20": 17
+        },
+        "50": {
+          "all_mae": 25.174603174603174,
+          "nonzero_mae": 31.816326530612244,
+          "zero_mae": 1.9285714285714286,
+          "family_balanced_mae": 25.344444444444445,
+          "nonzero_within_10": 16,
+          "nonzero_within_20": 27
+        },
+        "60": {
+          "all_mae": 23.317460317460316,
+          "nonzero_mae": 29.3265306122449,
+          "zero_mae": 2.2857142857142856,
+          "family_balanced_mae": 23.394444444444446,
+          "nonzero_within_10": 13,
+          "nonzero_within_20": 26
+        },
+        "70": {
+          "all_mae": 23.666666666666668,
+          "nonzero_mae": 29.653061224489797,
+          "zero_mae": 2.7142857142857144,
+          "family_balanced_mae": 23.5,
+          "nonzero_within_10": 9,
+          "nonzero_within_20": 20
+        },
+        "80": {
+          "all_mae": 24.206349206349206,
+          "nonzero_mae": 30.244897959183675,
+          "zero_mae": 3.0714285714285716,
+          "family_balanced_mae": 23.755555555555556,
+          "nonzero_within_10": 11,
+          "nonzero_within_20": 20
+        },
+        "89": {
+          "all_mae": 24.984126984126984,
+          "nonzero_mae": 31.122448979591837,
+          "zero_mae": 3.5,
+          "family_balanced_mae": 24.26111111111111,
+          "nonzero_within_10": 12,
+          "nonzero_within_20": 22
+        },
+        "100": {
+          "all_mae": 27.984126984126984,
+          "nonzero_mae": 34.87755102040816,
+          "zero_mae": 3.857142857142857,
+          "family_balanced_mae": 27.444444444444446,
+          "nonzero_within_10": 12,
+          "nonzero_within_20": 26
+        }
+      },
+      "descriptive_best_0_to_100": 60,
+      "descriptive_best_nonzero_0_to_100": 60,
+      "families_89": {
+        "Founder": {
+          "rows": 24,
+          "nonzero": 17,
+          "all_mae_89": 27.75,
+          "nonzero_mae_89": 36.529411764705884
+        },
+        "Startup": {
+          "rows": 15,
+          "nonzero": 10,
+          "all_mae_89": 19.2,
+          "nonzero_mae_89": 28.8
+        },
+        "Taler": {
+          "rows": 24,
+          "nonzero": 22,
+          "all_mae_89": 25.833333333333332,
+          "nonzero_mae_89": 28.0
+        }
+      },
+      "pairs_89": {
+        "AT": {
+          "rows": 9,
+          "nonzero": 9,
+          "all_mae_89": 51.333333333333336,
+          "nonzero_mae_89": 51.333333333333336
+        },
+        "AV": {
+          "rows": 9,
+          "nonzero": 9,
+          "all_mae_89": 26.11111111111111,
+          "nonzero_mae_89": 26.11111111111111
+        },
+        "HO": {
+          "rows": 9,
+          "nonzero": 6,
+          "all_mae_89": 9.444444444444445,
+          "nonzero_mae_89": 14.166666666666666
+        },
+        "OH": {
+          "rows": 9,
+          "nonzero": 5,
+          "all_mae_89": 8.777777777777779,
+          "nonzero_mae_89": 15.8
+        },
+        "TA": {
+          "rows": 6,
+          "nonzero": 6,
+          "all_mae_89": 56.166666666666664,
+          "nonzero_mae_89": 56.166666666666664
+        },
+        "VA": {
+          "rows": 9,
+          "nonzero": 9,
+          "all_mae_89": 28.555555555555557,
+          "nonzero_mae_89": 28.555555555555557
+        },
+        "no": {
+          "rows": 6,
+          "nonzero": 2,
+          "all_mae_89": 7.0,
+          "nonzero_mae_89": 19.0
+        },
+        "oo": {
+          "rows": 6,
+          "nonzero": 3,
+          "all_mae_89": 12.833333333333334,
+          "nonzero_mae_89": 10.666666666666666
+        }
+      }
+    }
+  }
+}

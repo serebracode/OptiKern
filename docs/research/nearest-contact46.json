@@ -1,0 +1,91 @@
+{
+  "source": "hash-checked 46 font binaries and private native Glyphs 8x coverage captures",
+  "author_overlap_parity": {
+    "native46_author_overlap": 184,
+    "native46_author_max_difference": 0.0049999999999954525
+  },
+  "strength": 89,
+  "contact_tolerance_px": 2,
+  "method": "Mean of both contour-boundary pixel counts within 2 px of minimum Euclidean clearance, divided by reference height",
+  "limitations": [
+    "Raster contact is a diagnostic; its 2 px tolerance was chosen before this comparison but is not a perceptual law.",
+    "Boundary counts are not visibility filtered and can include non-facing contour fragments.",
+    "Spearman association within a pair does not establish a causal or independent predictor.",
+    "Placement rounded to the closest 80 px raster shift after strength; this is not exact outline geometry.",
+    "No new kerning model or threshold was fitted."
+  ],
+  "pairs": {
+    "AT": {
+      "observations": 35,
+      "median_contact_extent": 0.19642857142857142,
+      "median_clearance_px": 10.0,
+      "mean_signed_error": -7.648772321428571,
+      "mae": 21.963058035714287,
+      "spearman_extent_error": -0.06795371736481112,
+      "spearman_minimum_error": -0.12373521577659093
+    },
+    "AV": {
+      "observations": 35,
+      "median_contact_extent": 0.9642857142857143,
+      "median_clearance_px": 14.811388300841896,
+      "mean_signed_error": 17.066517857142856,
+      "mae": 23.990625,
+      "spearman_extent_error": 0.08782038324904123,
+      "spearman_minimum_error": 0.0990239858759994
+    },
+    "HO": {
+      "observations": 2,
+      "median_contact_extent": 0.5669642857142857,
+      "median_clearance_px": 12.213363424962001,
+      "mean_signed_error": 34.5,
+      "mae": 34.5,
+      "spearman_extent_error": null,
+      "spearman_minimum_error": null
+    },
+    "OH": {
+      "observations": 2,
+      "median_contact_extent": 0.6830357142857142,
+      "median_clearance_px": 12.615773105863909,
+      "mean_signed_error": 34.25,
+      "mae": 34.25,
+      "spearman_extent_error": null,
+      "spearman_minimum_error": null
+    },
+    "TA": {
+      "observations": 35,
+      "median_contact_extent": 0.1875,
+      "median_clearance_px": 9.770329614269007,
+      "mean_signed_error": -7.4561383928571425,
+      "mae": 23.28470982142857,
+      "spearman_extent_error": -0.05904291053160052,
+      "spearman_minimum_error": -0.09430571792821216
+    },
+    "VA": {
+      "observations": 35,
+      "median_contact_extent": 0.9553571428571429,
+      "median_clearance_px": 14.524174696260024,
+      "mean_signed_error": 24.29564732142857,
+      "mae": 28.94877232142857,
+      "spearman_extent_error": -0.1353721541936705,
+      "spearman_minimum_error": -0.19957929171018396
+    },
+    "no": {
+      "observations": 1,
+      "median_contact_extent": 0.3392857142857143,
+      "median_clearance_px": 7.062257748298549,
+      "mean_signed_error": 3.0,
+      "mae": 3.0,
+      "spearman_extent_error": null,
+      "spearman_minimum_error": null
+    },
+    "oo": {
+      "observations": 5,
+      "median_contact_extent": 0.29464285714285715,
+      "median_clearance_px": 5.0,
+      "mean_signed_error": -14.7,
+      "mae": 14.7,
+      "spearman_extent_error": -0.30779350562554625,
+      "spearman_minimum_error": 0.9473684210526317
+    }
+  }
+}
