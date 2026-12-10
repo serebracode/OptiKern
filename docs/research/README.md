@@ -176,10 +176,9 @@ separate space, field and font-rhythm terms, then left/right class signatures
 from pair interactions. Its equations and example matrix are hypotheses, not
 measured outputs. The cited external projects require independent review.
 
-The first bounded code change selects each existing group's representative by
-its physical facing-side profile near the group median. This removes the
-previous name-length choice without increasing the class-pair count. It does
-not implement interaction-signature clustering or establish perceptual error
+The trial choice of a representative near the facing-side median was reverted
+from the working solver pending measured quality evidence. It did not
+implement interaction-signature clustering or establish perceptual error
 bounds. A geometric-only inventory of all 46 frozen open-source fonts at 80px,
 depth 8 and one-pixel tolerance yielded millions of representative cells in
 many large fonts (Amiri: 25.9 million). Therefore splitting every inherited
