@@ -80,3 +80,35 @@ Reproduce the descriptive diagnostic (private capture remains outside Git):
   --pairs HH,AV,AT --shift 0 \
   --svg /private/tmp/optikern-charot-vertical-interaction.svg
 ```
+
+## D04: nearest points and local contact extent
+
+The nearest two contour points alone define a minimum Euclidean clearance
+`d_min`. The current model already computes this for safety and a small
+close-contact penalty. The minimum does **not** describe how much contour
+stays near that distance. A parallel vertical pair can have a long constant
+gap; a vertical and diagonal pair can attain the same minimum at only one
+short location and open elsewhere. An arbitrary `F=c` isocontour could define
+an "edge" of a soft field, but changing `c` changes the answer. Contour
+distance and the continuous field are less arbitrary measurements.
+
+A synthetic same-minimum check in
+`experiments/nearest_contact_diagnostic.py` uses one 61-row vertical stroke
+and three right strokes with slopes 0, .25 and .5 horizontal pixels per row.
+All three have 10 px nearest contour clearance. With a 2 px tolerance above
+the smallest row gap, 61, 11 and 6 rows respectively are near the minimum.
+The **existing** field model yields energies 1.211, 0.996 and 0.816. Thus the
+field already distinguishes parallel from sloped contact at equal minimum
+distance. This is a geometry sanity check, not a human preference judgment.
+
+A possible incremental descriptor would be the length of contour whose
+opposing partner lies within `d_min + epsilon`, jointly with opposing normal
+angle, and assessed at multiple epsilon values. It must be evaluated
+*conditional on* existing field energy and profile: if it adds no independent
+predictive signal on held-out families, it should not enter the objective.
+The existing research-only `shape_complexity.gap_samples` already retrieves
+nearest owner points and their opposition; that code does not currently set
+production kern values. [ElectricBubble](https://skosch.github.io/electricbubble/)
+and [YinYangFit](https://skosch.github.io/YinYangFit/) also motivate using a
+distance-and-orientation landscape rather than a single minimum, but neither
+source establishes the above proposed descriptor as perceptually optimal.
