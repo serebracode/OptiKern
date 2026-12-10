@@ -1,0 +1,6185 @@
+{
+  "experiment": "E15 four-reference geometry choice",
+  "font_count": 8,
+  "manifest_sha256": "11b70ca8d1ac85fa755eb492d33f72c5d4f5a205e13070fe700ac7ecf70918a5",
+  "wall_seconds": 10.640915167000001,
+  "fonts": [
+    {
+      "family": "OldStandard",
+      "weight": 400,
+      "file": "OldStandard-Regular.ttf",
+      "sha256": "42717a1280b523a506ca2b0285cca380e77fe214b1f6e3d75a8b925005f19eac",
+      "rows": [
+        {
+          "pair": "AV",
+          "author": -164.0,
+          "chosen_reference": "HH",
+          "predictions": {
+            "baseline": {
+              "raw": -162.5,
+              "boundary": false,
+              "strengths": {
+                "35": -57.0,
+                "89": -145.0,
+                "100": -163.0
+              }
+            },
+            "multi": {
+              "raw": -162.5,
+              "boundary": false,
+              "strengths": {
+                "35": -57.0,
+                "89": -145.0,
+                "100": -163.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "VA",
+          "author": -144.0,
+          "chosen_reference": "HH",
+          "predictions": {
+            "baseline": {
+              "raw": -150.0,
+              "boundary": false,
+              "strengths": {
+                "35": -53.0,
+                "89": -134.0,
+                "100": -150.0
+              }
+            },
+            "multi": {
+              "raw": -150.0,
+              "boundary": false,
+              "strengths": {
+                "35": -53.0,
+                "89": -134.0,
+                "100": -150.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "To",
+          "author": -68.0,
+          "chosen_reference": "HO",
+          "predictions": {
+            "baseline": {
+              "raw": -12.5,
+              "boundary": false,
+              "strengths": {
+                "35": -4.0,
+                "89": -11.0,
+                "100": -13.0
+              }
+            },
+            "multi": {
+              "raw": -12.5,
+              "boundary": false,
+              "strengths": {
+                "35": -4.0,
+                "89": -11.0,
+                "100": -13.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "Ta",
+          "author": -52.0,
+          "chosen_reference": "HH",
+          "predictions": {
+            "baseline": {
+              "raw": -25.0,
+              "boundary": false,
+              "strengths": {
+                "35": -9.0,
+                "89": -22.0,
+                "100": -25.0
+              }
+            },
+            "multi": {
+              "raw": -25.0,
+              "boundary": false,
+              "strengths": {
+                "35": -9.0,
+                "89": -22.0,
+                "100": -25.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "LT",
+          "author": 0.0,
+          "chosen_reference": "HH",
+          "predictions": {
+            "baseline": {
+              "raw": -187.5,
+              "boundary": false,
+              "strengths": {
+                "35": -66.0,
+                "89": -167.0,
+                "100": -188.0
+              }
+            },
+            "multi": {
+              "raw": -187.5,
+              "boundary": false,
+              "strengths": {
+                "35": -66.0,
+                "89": -167.0,
+                "100": -188.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "HO",
+          "author": 0.0,
+          "chosen_reference": "HO",
+          "predictions": {
+            "baseline": {
+              "raw": 25.0,
+              "boundary": false,
+              "strengths": {
+                "35": 9.0,
+                "89": 22.0,
+                "100": 25.0
+              }
+            },
+            "multi": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "OO",
+          "author": 0.0,
+          "chosen_reference": "OO",
+          "predictions": {
+            "baseline": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            },
+            "multi": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "oo",
+          "author": 0.0,
+          "chosen_reference": "oo",
+          "predictions": {
+            "baseline": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            },
+            "multi": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "ıı",
+          "author": 0.0,
+          "chosen_reference": "nn",
+          "predictions": {
+            "baseline": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            },
+            "multi": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "Vı",
+          "author": -44.0,
+          "chosen_reference": "HH",
+          "predictions": {
+            "baseline": {
+              "raw": -62.5,
+              "boundary": false,
+              "strengths": {
+                "35": -22.0,
+                "89": -56.0,
+                "100": -63.0
+              }
+            },
+            "multi": {
+              "raw": -62.5,
+              "boundary": false,
+              "strengths": {
+                "35": -22.0,
+                "89": -56.0,
+                "100": -63.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "НН",
+          "author": 0.0,
+          "chosen_reference": "HH",
+          "predictions": {
+            "baseline": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            },
+            "multi": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "ГА",
+          "author": -84.0,
+          "chosen_reference": "HH",
+          "predictions": {
+            "baseline": {
+              "raw": -175.0,
+              "boundary": false,
+              "strengths": {
+                "35": -61.0,
+                "89": -156.0,
+                "100": -175.0
+              }
+            },
+            "multi": {
+              "raw": -175.0,
+              "boundary": false,
+              "strengths": {
+                "35": -61.0,
+                "89": -156.0,
+                "100": -175.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "АГ",
+          "author": 0.0,
+          "chosen_reference": "HH",
+          "predictions": {
+            "baseline": {
+              "raw": -25.0,
+              "boundary": false,
+              "strengths": {
+                "35": -9.0,
+                "89": -22.0,
+                "100": -25.0
+              }
+            },
+            "multi": {
+              "raw": -25.0,
+              "boundary": false,
+              "strengths": {
+                "35": -9.0,
+                "89": -22.0,
+                "100": -25.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "ЖА",
+          "author": -28.0,
+          "chosen_reference": "HH",
+          "predictions": {
+            "baseline": {
+              "raw": -25.0,
+              "boundary": false,
+              "strengths": {
+                "35": -9.0,
+                "89": -22.0,
+                "100": -25.0
+              }
+            },
+            "multi": {
+              "raw": -25.0,
+              "boundary": false,
+              "strengths": {
+                "35": -9.0,
+                "89": -22.0,
+                "100": -25.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "ФО",
+          "author": 0.0,
+          "chosen_reference": "OO",
+          "predictions": {
+            "baseline": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            },
+            "multi": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "ДЛ",
+          "author": 0.0,
+          "chosen_reference": "HH",
+          "predictions": {
+            "baseline": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            },
+            "multi": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "ЩА",
+          "author": 0.0,
+          "chosen_reference": "HH",
+          "predictions": {
+            "baseline": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            },
+            "multi": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "УД",
+          "author": -56.0,
+          "chosen_reference": "HH",
+          "predictions": {
+            "baseline": {
+              "raw": -112.5,
+              "boundary": false,
+              "strengths": {
+                "35": -39.0,
+                "89": -100.0,
+                "100": -113.0
+              }
+            },
+            "multi": {
+              "raw": -112.5,
+              "boundary": false,
+              "strengths": {
+                "35": -39.0,
+                "89": -100.0,
+                "100": -113.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "ЛТ",
+          "author": 0.0,
+          "chosen_reference": "OH",
+          "predictions": {
+            "baseline": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            },
+            "multi": {
+              "raw": -12.5,
+              "boundary": false,
+              "strengths": {
+                "35": -4.0,
+                "89": -11.0,
+                "100": -13.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "Ту",
+          "author": 0.0,
+          "chosen_reference": "HH",
+          "predictions": {
+            "baseline": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            },
+            "multi": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "АД",
+          "author": 0.0,
+          "chosen_reference": "HH",
+          "predictions": {
+            "baseline": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            },
+            "multi": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "ДУ",
+          "author": 0.0,
+          "chosen_reference": "HH",
+          "predictions": {
+            "baseline": {
+              "raw": -25.0,
+              "boundary": false,
+              "strengths": {
+                "35": -9.0,
+                "89": -22.0,
+                "100": -25.0
+              }
+            },
+            "multi": {
+              "raw": -25.0,
+              "boundary": false,
+              "strengths": {
+                "35": -9.0,
+                "89": -22.0,
+                "100": -25.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "ЩУ",
+          "author": 0.0,
+          "chosen_reference": "HH",
+          "predictions": {
+            "baseline": {
+              "raw": -25.0,
+              "boundary": false,
+              "strengths": {
+                "35": -9.0,
+                "89": -22.0,
+                "100": -25.0
+              }
+            },
+            "multi": {
+              "raw": -25.0,
+              "boundary": false,
+              "strengths": {
+                "35": -9.0,
+                "89": -22.0,
+                "100": -25.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "ЙЁ",
+          "author": 0.0,
+          "chosen_reference": "HH",
+          "predictions": {
+            "baseline": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            },
+            "multi": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "їў",
+          "author": 0.0,
+          "chosen_reference": "nn",
+          "predictions": {
+            "baseline": {
+              "raw": -12.5,
+              "boundary": false,
+              "strengths": {
+                "35": -4.0,
+                "89": -11.0,
+                "100": -13.0
+              }
+            },
+            "multi": {
+              "raw": -12.5,
+              "boundary": false,
+              "strengths": {
+                "35": -4.0,
+                "89": -11.0,
+                "100": -13.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "ЯТ",
+          "author": 0.0,
+          "chosen_reference": "OH",
+          "predictions": {
+            "baseline": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            },
+            "multi": {
+              "raw": -12.5,
+              "boundary": false,
+              "strengths": {
+                "35": -4.0,
+                "89": -11.0,
+                "100": -13.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "18",
+          "author": 0.0,
+          "chosen_reference": "HO",
+          "predictions": {
+            "baseline": {
+              "raw": -50.0,
+              "boundary": false,
+              "strengths": {
+                "35": -18.0,
+                "89": -45.0,
+                "100": -50.0
+              }
+            },
+            "multi": {
+              "raw": -75.0,
+              "boundary": false,
+              "strengths": {
+                "35": -26.0,
+                "89": -67.0,
+                "100": -75.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "%+",
+          "author": 0.0,
+          "chosen_reference": "HH",
+          "predictions": {
+            "baseline": {
+              "raw": -50.0,
+              "boundary": false,
+              "strengths": {
+                "35": -18.0,
+                "89": -45.0,
+                "100": -50.0
+              }
+            },
+            "multi": {
+              "raw": -50.0,
+              "boundary": false,
+              "strengths": {
+                "35": -18.0,
+                "89": -45.0,
+                "100": -50.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "()",
+          "author": 0.0,
+          "chosen_reference": "HH",
+          "predictions": {
+            "baseline": {
+              "raw": -25.0,
+              "boundary": false,
+              "strengths": {
+                "35": -9.0,
+                "89": -22.0,
+                "100": -25.0
+              }
+            },
+            "multi": {
+              "raw": -25.0,
+              "boundary": false,
+              "strengths": {
+                "35": -9.0,
+                "89": -22.0,
+                "100": -25.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "@&",
+          "author": 0.0,
+          "chosen_reference": "OO",
+          "predictions": {
+            "baseline": {
+              "raw": 25.0,
+              "boundary": false,
+              "strengths": {
+                "35": 9.0,
+                "89": 22.0,
+                "100": 25.0
+              }
+            },
+            "multi": {
+              "raw": -12.5,
+              "boundary": false,
+              "strengths": {
+                "35": -4.0,
+                "89": -11.0,
+                "100": -13.0
+              }
+            }
+          }
+        }
+      ],
+      "seconds": 4.790396791
+    },
+    {
+      "family": "OldStandard",
+      "weight": 700,
+      "file": "OldStandard-Bold.ttf",
+      "sha256": "7d831e9d799ad23ee98e889381a9db2a283b2dac7f228dd5c06071decb9c54db",
+      "rows": [
+        {
+          "pair": "AV",
+          "author": -144.0,
+          "chosen_reference": "HH",
+          "predictions": {
+            "baseline": {
+              "raw": -150.0,
+              "boundary": false,
+              "strengths": {
+                "35": -53.0,
+                "89": -134.0,
+                "100": -150.0
+              }
+            },
+            "multi": {
+              "raw": -150.0,
+              "boundary": false,
+              "strengths": {
+                "35": -53.0,
+                "89": -134.0,
+                "100": -150.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "VA",
+          "author": -160.0,
+          "chosen_reference": "HH",
+          "predictions": {
+            "baseline": {
+              "raw": -150.0,
+              "boundary": false,
+              "strengths": {
+                "35": -53.0,
+                "89": -134.0,
+                "100": -150.0
+              }
+            },
+            "multi": {
+              "raw": -150.0,
+              "boundary": false,
+              "strengths": {
+                "35": -53.0,
+                "89": -134.0,
+                "100": -150.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "To",
+          "author": -64.0,
+          "chosen_reference": "HO",
+          "predictions": {
+            "baseline": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            },
+            "multi": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "Ta",
+          "author": -52.0,
+          "chosen_reference": "HH",
+          "predictions": {
+            "baseline": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            },
+            "multi": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "LT",
+          "author": 0.0,
+          "chosen_reference": "HH",
+          "predictions": {
+            "baseline": {
+              "raw": -125.0,
+              "boundary": false,
+              "strengths": {
+                "35": -44.0,
+                "89": -111.0,
+                "100": -125.0
+              }
+            },
+            "multi": {
+              "raw": -125.0,
+              "boundary": false,
+              "strengths": {
+                "35": -44.0,
+                "89": -111.0,
+                "100": -125.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "HO",
+          "author": 0.0,
+          "chosen_reference": "HO",
+          "predictions": {
+            "baseline": {
+              "raw": 12.5,
+              "boundary": false,
+              "strengths": {
+                "35": 4.0,
+                "89": 11.0,
+                "100": 13.0
+              }
+            },
+            "multi": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "OO",
+          "author": 0.0,
+          "chosen_reference": "OO",
+          "predictions": {
+            "baseline": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            },
+            "multi": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "oo",
+          "author": 0.0,
+          "chosen_reference": "oo",
+          "predictions": {
+            "baseline": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            },
+            "multi": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "ıı",
+          "author": 0.0,
+          "chosen_reference": "nn",
+          "predictions": {
+            "baseline": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            },
+            "multi": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "Vı",
+          "author": -64.0,
+          "chosen_reference": "HH",
+          "predictions": {
+            "baseline": {
+              "raw": -62.5,
+              "boundary": false,
+              "strengths": {
+                "35": -22.0,
+                "89": -56.0,
+                "100": -63.0
+              }
+            },
+            "multi": {
+              "raw": -62.5,
+              "boundary": false,
+              "strengths": {
+                "35": -22.0,
+                "89": -56.0,
+                "100": -63.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "НН",
+          "author": 0.0,
+          "chosen_reference": "HH",
+          "predictions": {
+            "baseline": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            },
+            "multi": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "ГА",
+          "author": -80.0,
+          "chosen_reference": "HH",
+          "predictions": {
+            "baseline": {
+              "raw": -137.5,
+              "boundary": false,
+              "strengths": {
+                "35": -48.0,
+                "89": -122.0,
+                "100": -138.0
+              }
+            },
+            "multi": {
+              "raw": -137.5,
+              "boundary": false,
+              "strengths": {
+                "35": -48.0,
+                "89": -122.0,
+                "100": -138.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "АГ",
+          "author": 0.0,
+          "chosen_reference": "HH",
+          "predictions": {
+            "baseline": {
+              "raw": -12.5,
+              "boundary": false,
+              "strengths": {
+                "35": -4.0,
+                "89": -11.0,
+                "100": -13.0
+              }
+            },
+            "multi": {
+              "raw": -12.5,
+              "boundary": false,
+              "strengths": {
+                "35": -4.0,
+                "89": -11.0,
+                "100": -13.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "ЖА",
+          "author": 0.0,
+          "chosen_reference": "HH",
+          "predictions": {
+            "baseline": {
+              "raw": -12.5,
+              "boundary": false,
+              "strengths": {
+                "35": -4.0,
+                "89": -11.0,
+                "100": -13.0
+              }
+            },
+            "multi": {
+              "raw": -12.5,
+              "boundary": false,
+              "strengths": {
+                "35": -4.0,
+                "89": -11.0,
+                "100": -13.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "ФО",
+          "author": 0.0,
+          "chosen_reference": "OO",
+          "predictions": {
+            "baseline": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            },
+            "multi": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "ДЛ",
+          "author": 0.0,
+          "chosen_reference": "HH",
+          "predictions": {
+            "baseline": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            },
+            "multi": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "ЩА",
+          "author": 0.0,
+          "chosen_reference": "HH",
+          "predictions": {
+            "baseline": {
+              "raw": -12.5,
+              "boundary": false,
+              "strengths": {
+                "35": -4.0,
+                "89": -11.0,
+                "100": -13.0
+              }
+            },
+            "multi": {
+              "raw": -12.5,
+              "boundary": false,
+              "strengths": {
+                "35": -4.0,
+                "89": -11.0,
+                "100": -13.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "УД",
+          "author": -62.0,
+          "chosen_reference": "HH",
+          "predictions": {
+            "baseline": {
+              "raw": -112.5,
+              "boundary": false,
+              "strengths": {
+                "35": -39.0,
+                "89": -100.0,
+                "100": -113.0
+              }
+            },
+            "multi": {
+              "raw": -112.5,
+              "boundary": false,
+              "strengths": {
+                "35": -39.0,
+                "89": -100.0,
+                "100": -113.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "ЛТ",
+          "author": 0.0,
+          "chosen_reference": "OH",
+          "predictions": {
+            "baseline": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            },
+            "multi": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "Ту",
+          "author": 0.0,
+          "chosen_reference": "HH",
+          "predictions": {
+            "baseline": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            },
+            "multi": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "АД",
+          "author": 0.0,
+          "chosen_reference": "HH",
+          "predictions": {
+            "baseline": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            },
+            "multi": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "ДУ",
+          "author": 0.0,
+          "chosen_reference": "HH",
+          "predictions": {
+            "baseline": {
+              "raw": -37.5,
+              "boundary": false,
+              "strengths": {
+                "35": -13.0,
+                "89": -33.0,
+                "100": -38.0
+              }
+            },
+            "multi": {
+              "raw": -37.5,
+              "boundary": false,
+              "strengths": {
+                "35": -13.0,
+                "89": -33.0,
+                "100": -38.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "ЩУ",
+          "author": 0.0,
+          "chosen_reference": "HH",
+          "predictions": {
+            "baseline": {
+              "raw": -50.0,
+              "boundary": false,
+              "strengths": {
+                "35": -18.0,
+                "89": -45.0,
+                "100": -50.0
+              }
+            },
+            "multi": {
+              "raw": -50.0,
+              "boundary": false,
+              "strengths": {
+                "35": -18.0,
+                "89": -45.0,
+                "100": -50.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "ЙЁ",
+          "author": 0.0,
+          "chosen_reference": "HH",
+          "predictions": {
+            "baseline": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            },
+            "multi": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "їў",
+          "author": 0.0,
+          "chosen_reference": "nn",
+          "predictions": {
+            "baseline": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            },
+            "multi": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "ЯТ",
+          "author": 0.0,
+          "chosen_reference": "OH",
+          "predictions": {
+            "baseline": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            },
+            "multi": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "18",
+          "author": 0.0,
+          "chosen_reference": "HO",
+          "predictions": {
+            "baseline": {
+              "raw": -37.5,
+              "boundary": false,
+              "strengths": {
+                "35": -13.0,
+                "89": -33.0,
+                "100": -38.0
+              }
+            },
+            "multi": {
+              "raw": -50.0,
+              "boundary": false,
+              "strengths": {
+                "35": -18.0,
+                "89": -45.0,
+                "100": -50.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "%+",
+          "author": 0.0,
+          "chosen_reference": "HH",
+          "predictions": {
+            "baseline": {
+              "raw": -12.5,
+              "boundary": false,
+              "strengths": {
+                "35": -4.0,
+                "89": -11.0,
+                "100": -13.0
+              }
+            },
+            "multi": {
+              "raw": -12.5,
+              "boundary": false,
+              "strengths": {
+                "35": -4.0,
+                "89": -11.0,
+                "100": -13.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "()",
+          "author": 0.0,
+          "chosen_reference": "HH",
+          "predictions": {
+            "baseline": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            },
+            "multi": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "@&",
+          "author": 0.0,
+          "chosen_reference": "OO",
+          "predictions": {
+            "baseline": {
+              "raw": 25.0,
+              "boundary": false,
+              "strengths": {
+                "35": 9.0,
+                "89": 22.0,
+                "100": 25.0
+              }
+            },
+            "multi": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            }
+          }
+        }
+      ],
+      "seconds": 4.262956083
+    },
+    {
+      "family": "Rubik",
+      "weight": 400,
+      "file": "Rubik-400.ttf",
+      "sha256": "76c9a9e4510244c0b8e9faa6f9973e3c4a29e37ce01e7a0888c79471854c0bd5",
+      "rows": [
+        {
+          "pair": "AV",
+          "author": -49.0,
+          "chosen_reference": "OO",
+          "predictions": {
+            "baseline": {
+              "raw": -75.0,
+              "boundary": false,
+              "strengths": {
+                "35": -26.0,
+                "89": -67.0,
+                "100": -75.0
+              }
+            },
+            "multi": {
+              "raw": -50.0,
+              "boundary": false,
+              "strengths": {
+                "35": -18.0,
+                "89": -45.0,
+                "100": -50.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "VA",
+          "author": -49.0,
+          "chosen_reference": "OO",
+          "predictions": {
+            "baseline": {
+              "raw": -62.5,
+              "boundary": false,
+              "strengths": {
+                "35": -22.0,
+                "89": -56.0,
+                "100": -63.0
+              }
+            },
+            "multi": {
+              "raw": -37.5,
+              "boundary": false,
+              "strengths": {
+                "35": -13.0,
+                "89": -33.0,
+                "100": -38.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "To",
+          "author": -96.0,
+          "chosen_reference": "OO",
+          "predictions": {
+            "baseline": {
+              "raw": -112.5,
+              "boundary": false,
+              "strengths": {
+                "35": -39.0,
+                "89": -100.0,
+                "100": -113.0
+              }
+            },
+            "multi": {
+              "raw": -100.0,
+              "boundary": false,
+              "strengths": {
+                "35": -35.0,
+                "89": -89.0,
+                "100": -100.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "Ta",
+          "author": -92.0,
+          "chosen_reference": "OO",
+          "predictions": {
+            "baseline": {
+              "raw": -112.5,
+              "boundary": false,
+              "strengths": {
+                "35": -39.0,
+                "89": -100.0,
+                "100": -113.0
+              }
+            },
+            "multi": {
+              "raw": -112.5,
+              "boundary": false,
+              "strengths": {
+                "35": -39.0,
+                "89": -100.0,
+                "100": -113.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "LT",
+          "author": -119.0,
+          "chosen_reference": "OO",
+          "predictions": {
+            "baseline": {
+              "raw": -125.0,
+              "boundary": false,
+              "strengths": {
+                "35": -44.0,
+                "89": -111.0,
+                "100": -125.0
+              }
+            },
+            "multi": {
+              "raw": -125.0,
+              "boundary": false,
+              "strengths": {
+                "35": -44.0,
+                "89": -111.0,
+                "100": -125.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "HO",
+          "author": 0.0,
+          "chosen_reference": "HO",
+          "predictions": {
+            "baseline": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            },
+            "multi": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "OO",
+          "author": 0.0,
+          "chosen_reference": "OO",
+          "predictions": {
+            "baseline": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            },
+            "multi": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "oo",
+          "author": 0.0,
+          "chosen_reference": "oo",
+          "predictions": {
+            "baseline": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            },
+            "multi": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "ıı",
+          "author": 0.0,
+          "chosen_reference": "nn",
+          "predictions": {
+            "baseline": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            },
+            "multi": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "Vı",
+          "author": -39.0,
+          "chosen_reference": "OH",
+          "predictions": {
+            "baseline": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            },
+            "multi": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "НН",
+          "author": 0.0,
+          "chosen_reference": "HH",
+          "predictions": {
+            "baseline": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            },
+            "multi": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "ГА",
+          "author": 0.0,
+          "chosen_reference": "OO",
+          "predictions": {
+            "baseline": {
+              "raw": -125.0,
+              "boundary": false,
+              "strengths": {
+                "35": -44.0,
+                "89": -111.0,
+                "100": -125.0
+              }
+            },
+            "multi": {
+              "raw": -125.0,
+              "boundary": false,
+              "strengths": {
+                "35": -44.0,
+                "89": -111.0,
+                "100": -125.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "АГ",
+          "author": 0.0,
+          "chosen_reference": "OH",
+          "predictions": {
+            "baseline": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            },
+            "multi": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "ЖА",
+          "author": 0.0,
+          "chosen_reference": "HO",
+          "predictions": {
+            "baseline": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            },
+            "multi": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "ФО",
+          "author": 0.0,
+          "chosen_reference": "OO",
+          "predictions": {
+            "baseline": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            },
+            "multi": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "ДЛ",
+          "author": 0.0,
+          "chosen_reference": "HO",
+          "predictions": {
+            "baseline": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            },
+            "multi": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "ЩА",
+          "author": 0.0,
+          "chosen_reference": "HO",
+          "predictions": {
+            "baseline": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            },
+            "multi": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "УД",
+          "author": 0.0,
+          "chosen_reference": "OH",
+          "predictions": {
+            "baseline": {
+              "raw": -37.5,
+              "boundary": false,
+              "strengths": {
+                "35": -13.0,
+                "89": -33.0,
+                "100": -38.0
+              }
+            },
+            "multi": {
+              "raw": -37.5,
+              "boundary": false,
+              "strengths": {
+                "35": -13.0,
+                "89": -33.0,
+                "100": -38.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "ЛТ",
+          "author": 0.0,
+          "chosen_reference": "HO",
+          "predictions": {
+            "baseline": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            },
+            "multi": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "Ту",
+          "author": 0.0,
+          "chosen_reference": "OH",
+          "predictions": {
+            "baseline": {
+              "raw": -112.5,
+              "boundary": false,
+              "strengths": {
+                "35": -39.0,
+                "89": -100.0,
+                "100": -113.0
+              }
+            },
+            "multi": {
+              "raw": -112.5,
+              "boundary": false,
+              "strengths": {
+                "35": -39.0,
+                "89": -100.0,
+                "100": -113.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "АД",
+          "author": 0.0,
+          "chosen_reference": "OH",
+          "predictions": {
+            "baseline": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            },
+            "multi": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "ДУ",
+          "author": 0.0,
+          "chosen_reference": "HH",
+          "predictions": {
+            "baseline": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            },
+            "multi": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "ЩУ",
+          "author": 0.0,
+          "chosen_reference": "HH",
+          "predictions": {
+            "baseline": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            },
+            "multi": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "ЙЁ",
+          "author": 0.0,
+          "chosen_reference": "HH",
+          "predictions": {
+            "baseline": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            },
+            "multi": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "їў",
+          "author": 0.0,
+          "chosen_reference": "oo",
+          "predictions": {
+            "baseline": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            },
+            "multi": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "ЯТ",
+          "author": 0.0,
+          "chosen_reference": "HO",
+          "predictions": {
+            "baseline": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            },
+            "multi": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "18",
+          "author": 0.0,
+          "chosen_reference": "HO",
+          "predictions": {
+            "baseline": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            },
+            "multi": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "%+",
+          "author": 0.0,
+          "chosen_reference": "HO",
+          "predictions": {
+            "baseline": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            },
+            "multi": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "()",
+          "author": 0.0,
+          "chosen_reference": "HH",
+          "predictions": {
+            "baseline": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            },
+            "multi": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "@&",
+          "author": 0.0,
+          "chosen_reference": "OO",
+          "predictions": {
+            "baseline": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            },
+            "multi": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            }
+          }
+        }
+      ],
+      "seconds": 4.175484125
+    },
+    {
+      "family": "Rubik",
+      "weight": 700,
+      "file": "Rubik-700.ttf",
+      "sha256": "e28ff6753c560eb2612fad204c31c3641816c714afd51ced820635728e833676",
+      "rows": [
+        {
+          "pair": "AV",
+          "author": -55.0,
+          "chosen_reference": "OO",
+          "predictions": {
+            "baseline": {
+              "raw": -37.5,
+              "boundary": false,
+              "strengths": {
+                "35": -13.0,
+                "89": -33.0,
+                "100": -38.0
+              }
+            },
+            "multi": {
+              "raw": -25.0,
+              "boundary": false,
+              "strengths": {
+                "35": -9.0,
+                "89": -22.0,
+                "100": -25.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "VA",
+          "author": -55.0,
+          "chosen_reference": "OO",
+          "predictions": {
+            "baseline": {
+              "raw": -37.5,
+              "boundary": false,
+              "strengths": {
+                "35": -13.0,
+                "89": -33.0,
+                "100": -38.0
+              }
+            },
+            "multi": {
+              "raw": -25.0,
+              "boundary": false,
+              "strengths": {
+                "35": -9.0,
+                "89": -22.0,
+                "100": -25.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "To",
+          "author": -88.0,
+          "chosen_reference": "OO",
+          "predictions": {
+            "baseline": {
+              "raw": -50.0,
+              "boundary": false,
+              "strengths": {
+                "35": -18.0,
+                "89": -45.0,
+                "100": -50.0
+              }
+            },
+            "multi": {
+              "raw": -50.0,
+              "boundary": false,
+              "strengths": {
+                "35": -18.0,
+                "89": -45.0,
+                "100": -50.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "Ta",
+          "author": -88.0,
+          "chosen_reference": "OO",
+          "predictions": {
+            "baseline": {
+              "raw": -62.5,
+              "boundary": false,
+              "strengths": {
+                "35": -22.0,
+                "89": -56.0,
+                "100": -63.0
+              }
+            },
+            "multi": {
+              "raw": -62.5,
+              "boundary": false,
+              "strengths": {
+                "35": -22.0,
+                "89": -56.0,
+                "100": -63.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "LT",
+          "author": -107.0,
+          "chosen_reference": "OO",
+          "predictions": {
+            "baseline": {
+              "raw": -100.0,
+              "boundary": false,
+              "strengths": {
+                "35": -35.0,
+                "89": -89.0,
+                "100": -100.0
+              }
+            },
+            "multi": {
+              "raw": -100.0,
+              "boundary": false,
+              "strengths": {
+                "35": -35.0,
+                "89": -89.0,
+                "100": -100.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "HO",
+          "author": 0.0,
+          "chosen_reference": "HO",
+          "predictions": {
+            "baseline": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            },
+            "multi": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "OO",
+          "author": 0.0,
+          "chosen_reference": "OO",
+          "predictions": {
+            "baseline": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            },
+            "multi": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "oo",
+          "author": 0.0,
+          "chosen_reference": "oo",
+          "predictions": {
+            "baseline": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            },
+            "multi": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "ıı",
+          "author": 0.0,
+          "chosen_reference": "nn",
+          "predictions": {
+            "baseline": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            },
+            "multi": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "Vı",
+          "author": -35.0,
+          "chosen_reference": "OH",
+          "predictions": {
+            "baseline": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            },
+            "multi": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "НН",
+          "author": 0.0,
+          "chosen_reference": "HH",
+          "predictions": {
+            "baseline": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            },
+            "multi": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "ГА",
+          "author": 0.0,
+          "chosen_reference": "OO",
+          "predictions": {
+            "baseline": {
+              "raw": -75.0,
+              "boundary": false,
+              "strengths": {
+                "35": -26.0,
+                "89": -67.0,
+                "100": -75.0
+              }
+            },
+            "multi": {
+              "raw": -75.0,
+              "boundary": false,
+              "strengths": {
+                "35": -26.0,
+                "89": -67.0,
+                "100": -75.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "АГ",
+          "author": 0.0,
+          "chosen_reference": "OH",
+          "predictions": {
+            "baseline": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            },
+            "multi": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "ЖА",
+          "author": 0.0,
+          "chosen_reference": "HO",
+          "predictions": {
+            "baseline": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            },
+            "multi": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "ФО",
+          "author": 0.0,
+          "chosen_reference": "OO",
+          "predictions": {
+            "baseline": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            },
+            "multi": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "ДЛ",
+          "author": 0.0,
+          "chosen_reference": "HH",
+          "predictions": {
+            "baseline": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            },
+            "multi": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "ЩА",
+          "author": 0.0,
+          "chosen_reference": "HO",
+          "predictions": {
+            "baseline": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            },
+            "multi": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "УД",
+          "author": 0.0,
+          "chosen_reference": "OH",
+          "predictions": {
+            "baseline": {
+              "raw": -37.5,
+              "boundary": false,
+              "strengths": {
+                "35": -13.0,
+                "89": -33.0,
+                "100": -38.0
+              }
+            },
+            "multi": {
+              "raw": -37.5,
+              "boundary": false,
+              "strengths": {
+                "35": -13.0,
+                "89": -33.0,
+                "100": -38.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "ЛТ",
+          "author": 0.0,
+          "chosen_reference": "HO",
+          "predictions": {
+            "baseline": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            },
+            "multi": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "Ту",
+          "author": 0.0,
+          "chosen_reference": "OH",
+          "predictions": {
+            "baseline": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            },
+            "multi": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "АД",
+          "author": 0.0,
+          "chosen_reference": "OH",
+          "predictions": {
+            "baseline": {
+              "raw": 25.0,
+              "boundary": false,
+              "strengths": {
+                "35": 9.0,
+                "89": 22.0,
+                "100": 25.0
+              }
+            },
+            "multi": {
+              "raw": 25.0,
+              "boundary": false,
+              "strengths": {
+                "35": 9.0,
+                "89": 22.0,
+                "100": 25.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "ДУ",
+          "author": 0.0,
+          "chosen_reference": "HH",
+          "predictions": {
+            "baseline": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            },
+            "multi": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "ЩУ",
+          "author": 0.0,
+          "chosen_reference": "HH",
+          "predictions": {
+            "baseline": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            },
+            "multi": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "ЙЁ",
+          "author": 0.0,
+          "chosen_reference": "HH",
+          "predictions": {
+            "baseline": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            },
+            "multi": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "їў",
+          "author": 0.0,
+          "chosen_reference": "nn",
+          "predictions": {
+            "baseline": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            },
+            "multi": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "ЯТ",
+          "author": 0.0,
+          "chosen_reference": "HO",
+          "predictions": {
+            "baseline": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            },
+            "multi": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "18",
+          "author": 0.0,
+          "chosen_reference": "HO",
+          "predictions": {
+            "baseline": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            },
+            "multi": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "%+",
+          "author": 0.0,
+          "chosen_reference": "HO",
+          "predictions": {
+            "baseline": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            },
+            "multi": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "()",
+          "author": 0.0,
+          "chosen_reference": "HH",
+          "predictions": {
+            "baseline": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            },
+            "multi": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "@&",
+          "author": 0.0,
+          "chosen_reference": "OO",
+          "predictions": {
+            "baseline": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            },
+            "multi": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            }
+          }
+        }
+      ],
+      "seconds": 3.501328791999999
+    },
+    {
+      "family": "Alegreya",
+      "weight": 400,
+      "file": "Alegreya-400.ttf",
+      "sha256": "bf7c454359f7a81eeeb67919182d6c780089c4da766a395e4887214880becd48",
+      "rows": [
+        {
+          "pair": "AV",
+          "author": -42.0,
+          "chosen_reference": "OH",
+          "predictions": {
+            "baseline": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            },
+            "multi": {
+              "raw": -37.5,
+              "boundary": false,
+              "strengths": {
+                "35": -13.0,
+                "89": -33.0,
+                "100": -38.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "VA",
+          "author": -42.0,
+          "chosen_reference": "OO",
+          "predictions": {
+            "baseline": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            },
+            "multi": {
+              "raw": -12.5,
+              "boundary": false,
+              "strengths": {
+                "35": -4.0,
+                "89": -11.0,
+                "100": -13.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "To",
+          "author": -60.0,
+          "chosen_reference": "HO",
+          "predictions": {
+            "baseline": {
+              "raw": -37.5,
+              "boundary": false,
+              "strengths": {
+                "35": -13.0,
+                "89": -33.0,
+                "100": -38.0
+              }
+            },
+            "multi": {
+              "raw": -62.5,
+              "boundary": false,
+              "strengths": {
+                "35": -22.0,
+                "89": -56.0,
+                "100": -63.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "Ta",
+          "author": -50.0,
+          "chosen_reference": "HH",
+          "predictions": {
+            "baseline": {
+              "raw": -62.5,
+              "boundary": false,
+              "strengths": {
+                "35": -22.0,
+                "89": -56.0,
+                "100": -63.0
+              }
+            },
+            "multi": {
+              "raw": -62.5,
+              "boundary": false,
+              "strengths": {
+                "35": -22.0,
+                "89": -56.0,
+                "100": -63.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "LT",
+          "author": -40.0,
+          "chosen_reference": "OH",
+          "predictions": {
+            "baseline": {
+              "raw": -62.5,
+              "boundary": false,
+              "strengths": {
+                "35": -22.0,
+                "89": -56.0,
+                "100": -63.0
+              }
+            },
+            "multi": {
+              "raw": -62.5,
+              "boundary": false,
+              "strengths": {
+                "35": -22.0,
+                "89": -56.0,
+                "100": -63.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "HO",
+          "author": 0.0,
+          "chosen_reference": "HO",
+          "predictions": {
+            "baseline": {
+              "raw": 25.0,
+              "boundary": false,
+              "strengths": {
+                "35": 9.0,
+                "89": 22.0,
+                "100": 25.0
+              }
+            },
+            "multi": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "OO",
+          "author": 0.0,
+          "chosen_reference": "OO",
+          "predictions": {
+            "baseline": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            },
+            "multi": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "oo",
+          "author": 0.0,
+          "chosen_reference": "oo",
+          "predictions": {
+            "baseline": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            },
+            "multi": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "ıı",
+          "author": 0.0,
+          "chosen_reference": "no",
+          "predictions": {
+            "baseline": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            },
+            "multi": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "Vı",
+          "author": 0.0,
+          "chosen_reference": "OH",
+          "predictions": {
+            "baseline": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            },
+            "multi": {
+              "raw": -25.0,
+              "boundary": false,
+              "strengths": {
+                "35": -9.0,
+                "89": -22.0,
+                "100": -25.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "НН",
+          "author": 0.0,
+          "chosen_reference": "HH",
+          "predictions": {
+            "baseline": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            },
+            "multi": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "ГА",
+          "author": -55.0,
+          "chosen_reference": "HO",
+          "predictions": {
+            "baseline": {
+              "raw": -12.5,
+              "boundary": false,
+              "strengths": {
+                "35": -4.0,
+                "89": -11.0,
+                "100": -13.0
+              }
+            },
+            "multi": {
+              "raw": -50.0,
+              "boundary": false,
+              "strengths": {
+                "35": -18.0,
+                "89": -45.0,
+                "100": -50.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "АГ",
+          "author": 0.0,
+          "chosen_reference": "OH",
+          "predictions": {
+            "baseline": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            },
+            "multi": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "ЖА",
+          "author": -16.0,
+          "chosen_reference": "HO",
+          "predictions": {
+            "baseline": {
+              "raw": 37.5,
+              "boundary": false,
+              "strengths": {
+                "35": 13.0,
+                "89": 33.0,
+                "100": 38.0
+              }
+            },
+            "multi": {
+              "raw": 37.5,
+              "boundary": false,
+              "strengths": {
+                "35": 13.0,
+                "89": 33.0,
+                "100": 38.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "ФО",
+          "author": 0.0,
+          "chosen_reference": "OO",
+          "predictions": {
+            "baseline": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            },
+            "multi": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "ДЛ",
+          "author": 0.0,
+          "chosen_reference": "OH",
+          "predictions": {
+            "baseline": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            },
+            "multi": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "ЩА",
+          "author": 0.0,
+          "chosen_reference": "OO",
+          "predictions": {
+            "baseline": {
+              "raw": 25.0,
+              "boundary": false,
+              "strengths": {
+                "35": 9.0,
+                "89": 22.0,
+                "100": 25.0
+              }
+            },
+            "multi": {
+              "raw": 12.5,
+              "boundary": false,
+              "strengths": {
+                "35": 4.0,
+                "89": 11.0,
+                "100": 13.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "УД",
+          "author": -40.0,
+          "chosen_reference": "OH",
+          "predictions": {
+            "baseline": {
+              "raw": -25.0,
+              "boundary": false,
+              "strengths": {
+                "35": -9.0,
+                "89": -22.0,
+                "100": -25.0
+              }
+            },
+            "multi": {
+              "raw": -62.5,
+              "boundary": false,
+              "strengths": {
+                "35": -22.0,
+                "89": -56.0,
+                "100": -63.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "ЛТ",
+          "author": -20.0,
+          "chosen_reference": "HH",
+          "predictions": {
+            "baseline": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            },
+            "multi": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "Ту",
+          "author": -50.0,
+          "chosen_reference": "HH",
+          "predictions": {
+            "baseline": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            },
+            "multi": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "АД",
+          "author": 20.0,
+          "chosen_reference": "OH",
+          "predictions": {
+            "baseline": {
+              "raw": 37.5,
+              "boundary": false,
+              "strengths": {
+                "35": 13.0,
+                "89": 33.0,
+                "100": 38.0
+              }
+            },
+            "multi": {
+              "raw": 37.5,
+              "boundary": false,
+              "strengths": {
+                "35": 13.0,
+                "89": 33.0,
+                "100": 38.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "ДУ",
+          "author": 0.0,
+          "chosen_reference": "OH",
+          "predictions": {
+            "baseline": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            },
+            "multi": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "ЩУ",
+          "author": 0.0,
+          "chosen_reference": "OH",
+          "predictions": {
+            "baseline": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            },
+            "multi": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "ЙЁ",
+          "author": 0.0,
+          "chosen_reference": "HH",
+          "predictions": {
+            "baseline": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            },
+            "multi": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "їў",
+          "author": 0.0,
+          "chosen_reference": "no",
+          "predictions": {
+            "baseline": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            },
+            "multi": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "ЯТ",
+          "author": -20.0,
+          "chosen_reference": "OH",
+          "predictions": {
+            "baseline": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            },
+            "multi": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "ΛΩ",
+          "author": 0.0,
+          "chosen_reference": "OH",
+          "predictions": {
+            "baseline": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            },
+            "multi": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "ΑΤ",
+          "author": -25.0,
+          "chosen_reference": "OH",
+          "predictions": {
+            "baseline": {
+              "raw": -25.0,
+              "boundary": false,
+              "strengths": {
+                "35": -9.0,
+                "89": -22.0,
+                "100": -25.0
+              }
+            },
+            "multi": {
+              "raw": -62.5,
+              "boundary": false,
+              "strengths": {
+                "35": -22.0,
+                "89": -56.0,
+                "100": -63.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "18",
+          "author": 0.0,
+          "chosen_reference": "HH",
+          "predictions": {
+            "baseline": {
+              "raw": 37.5,
+              "boundary": false,
+              "strengths": {
+                "35": 13.0,
+                "89": 33.0,
+                "100": 38.0
+              }
+            },
+            "multi": {
+              "raw": 37.5,
+              "boundary": false,
+              "strengths": {
+                "35": 13.0,
+                "89": 33.0,
+                "100": 38.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "%+",
+          "author": 0.0,
+          "chosen_reference": "OO",
+          "predictions": {
+            "baseline": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            },
+            "multi": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "()",
+          "author": 0.0,
+          "chosen_reference": "OH",
+          "predictions": {
+            "baseline": {
+              "raw": 37.5,
+              "boundary": false,
+              "strengths": {
+                "35": 13.0,
+                "89": 33.0,
+                "100": 38.0
+              }
+            },
+            "multi": {
+              "raw": 12.5,
+              "boundary": false,
+              "strengths": {
+                "35": 4.0,
+                "89": 11.0,
+                "100": 13.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "@&",
+          "author": 0.0,
+          "chosen_reference": "OO",
+          "predictions": {
+            "baseline": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            },
+            "multi": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            }
+          }
+        }
+      ],
+      "seconds": 2.725030459
+    },
+    {
+      "family": "Alegreya",
+      "weight": 700,
+      "file": "Alegreya-700.ttf",
+      "sha256": "a193fc184fbf2c07c24511655bf5ed45e3d643a4c9fe3f1cdb6fc1eb2f474a3d",
+      "rows": [
+        {
+          "pair": "AV",
+          "author": -50.0,
+          "chosen_reference": "OH",
+          "predictions": {
+            "baseline": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            },
+            "multi": {
+              "raw": -25.0,
+              "boundary": false,
+              "strengths": {
+                "35": -9.0,
+                "89": -22.0,
+                "100": -25.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "VA",
+          "author": -50.0,
+          "chosen_reference": "OO",
+          "predictions": {
+            "baseline": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            },
+            "multi": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "To",
+          "author": -46.0,
+          "chosen_reference": "OO",
+          "predictions": {
+            "baseline": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            },
+            "multi": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "Ta",
+          "author": -36.0,
+          "chosen_reference": "OH",
+          "predictions": {
+            "baseline": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            },
+            "multi": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "LT",
+          "author": -45.0,
+          "chosen_reference": "OH",
+          "predictions": {
+            "baseline": {
+              "raw": -25.0,
+              "boundary": false,
+              "strengths": {
+                "35": -9.0,
+                "89": -22.0,
+                "100": -25.0
+              }
+            },
+            "multi": {
+              "raw": -25.0,
+              "boundary": false,
+              "strengths": {
+                "35": -9.0,
+                "89": -22.0,
+                "100": -25.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "HO",
+          "author": 0.0,
+          "chosen_reference": "HO",
+          "predictions": {
+            "baseline": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            },
+            "multi": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "OO",
+          "author": 0.0,
+          "chosen_reference": "OO",
+          "predictions": {
+            "baseline": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            },
+            "multi": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "oo",
+          "author": 0.0,
+          "chosen_reference": "oo",
+          "predictions": {
+            "baseline": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            },
+            "multi": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "ıı",
+          "author": 0.0,
+          "chosen_reference": "on",
+          "predictions": {
+            "baseline": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            },
+            "multi": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "Vı",
+          "author": 0.0,
+          "chosen_reference": "OH",
+          "predictions": {
+            "baseline": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            },
+            "multi": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "НН",
+          "author": 0.0,
+          "chosen_reference": "HH",
+          "predictions": {
+            "baseline": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            },
+            "multi": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "ГА",
+          "author": -57.0,
+          "chosen_reference": "HO",
+          "predictions": {
+            "baseline": {
+              "raw": -12.5,
+              "boundary": false,
+              "strengths": {
+                "35": -4.0,
+                "89": -11.0,
+                "100": -13.0
+              }
+            },
+            "multi": {
+              "raw": -12.5,
+              "boundary": false,
+              "strengths": {
+                "35": -4.0,
+                "89": -11.0,
+                "100": -13.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "АГ",
+          "author": 0.0,
+          "chosen_reference": "OH",
+          "predictions": {
+            "baseline": {
+              "raw": 12.5,
+              "boundary": false,
+              "strengths": {
+                "35": 4.0,
+                "89": 11.0,
+                "100": 13.0
+              }
+            },
+            "multi": {
+              "raw": 12.5,
+              "boundary": false,
+              "strengths": {
+                "35": 4.0,
+                "89": 11.0,
+                "100": 13.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "ЖА",
+          "author": -9.0,
+          "chosen_reference": "OO",
+          "predictions": {
+            "baseline": {
+              "raw": 50.0,
+              "boundary": false,
+              "strengths": {
+                "35": 18.0,
+                "89": 45.0,
+                "100": 50.0
+              }
+            },
+            "multi": {
+              "raw": 50.0,
+              "boundary": false,
+              "strengths": {
+                "35": 18.0,
+                "89": 45.0,
+                "100": 50.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "ФО",
+          "author": 0.0,
+          "chosen_reference": "OO",
+          "predictions": {
+            "baseline": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            },
+            "multi": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "ДЛ",
+          "author": 0.0,
+          "chosen_reference": "OH",
+          "predictions": {
+            "baseline": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            },
+            "multi": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "ЩА",
+          "author": 0.0,
+          "chosen_reference": "OO",
+          "predictions": {
+            "baseline": {
+              "raw": 12.5,
+              "boundary": false,
+              "strengths": {
+                "35": 4.0,
+                "89": 11.0,
+                "100": 13.0
+              }
+            },
+            "multi": {
+              "raw": 25.0,
+              "boundary": false,
+              "strengths": {
+                "35": 9.0,
+                "89": 22.0,
+                "100": 25.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "УД",
+          "author": -45.0,
+          "chosen_reference": "HH",
+          "predictions": {
+            "baseline": {
+              "raw": -50.0,
+              "boundary": false,
+              "strengths": {
+                "35": -18.0,
+                "89": -45.0,
+                "100": -50.0
+              }
+            },
+            "multi": {
+              "raw": -50.0,
+              "boundary": false,
+              "strengths": {
+                "35": -18.0,
+                "89": -45.0,
+                "100": -50.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "ЛТ",
+          "author": -11.0,
+          "chosen_reference": "HH",
+          "predictions": {
+            "baseline": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            },
+            "multi": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "Ту",
+          "author": -18.0,
+          "chosen_reference": "OH",
+          "predictions": {
+            "baseline": {
+              "raw": 37.5,
+              "boundary": false,
+              "strengths": {
+                "35": 13.0,
+                "89": 33.0,
+                "100": 38.0
+              }
+            },
+            "multi": {
+              "raw": 37.5,
+              "boundary": false,
+              "strengths": {
+                "35": 13.0,
+                "89": 33.0,
+                "100": 38.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "АД",
+          "author": 20.0,
+          "chosen_reference": "OH",
+          "predictions": {
+            "baseline": {
+              "raw": 50.0,
+              "boundary": false,
+              "strengths": {
+                "35": 18.0,
+                "89": 45.0,
+                "100": 50.0
+              }
+            },
+            "multi": {
+              "raw": 50.0,
+              "boundary": false,
+              "strengths": {
+                "35": 18.0,
+                "89": 45.0,
+                "100": 50.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "ДУ",
+          "author": 0.0,
+          "chosen_reference": "OH",
+          "predictions": {
+            "baseline": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            },
+            "multi": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "ЩУ",
+          "author": 0.0,
+          "chosen_reference": "OH",
+          "predictions": {
+            "baseline": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            },
+            "multi": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "ЙЁ",
+          "author": 0.0,
+          "chosen_reference": "HH",
+          "predictions": {
+            "baseline": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            },
+            "multi": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "їў",
+          "author": 0.0,
+          "chosen_reference": "on",
+          "predictions": {
+            "baseline": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            },
+            "multi": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "ЯТ",
+          "author": -11.0,
+          "chosen_reference": "OH",
+          "predictions": {
+            "baseline": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            },
+            "multi": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "ΛΩ",
+          "author": 0.0,
+          "chosen_reference": "OH",
+          "predictions": {
+            "baseline": {
+              "raw": 12.5,
+              "boundary": false,
+              "strengths": {
+                "35": 4.0,
+                "89": 11.0,
+                "100": 13.0
+              }
+            },
+            "multi": {
+              "raw": 12.5,
+              "boundary": false,
+              "strengths": {
+                "35": 4.0,
+                "89": 11.0,
+                "100": 13.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "ΑΤ",
+          "author": -33.0,
+          "chosen_reference": "OH",
+          "predictions": {
+            "baseline": {
+              "raw": -12.5,
+              "boundary": false,
+              "strengths": {
+                "35": -4.0,
+                "89": -11.0,
+                "100": -13.0
+              }
+            },
+            "multi": {
+              "raw": -12.5,
+              "boundary": false,
+              "strengths": {
+                "35": -4.0,
+                "89": -11.0,
+                "100": -13.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "18",
+          "author": 0.0,
+          "chosen_reference": "HO",
+          "predictions": {
+            "baseline": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            },
+            "multi": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "%+",
+          "author": 0.0,
+          "chosen_reference": "OO",
+          "predictions": {
+            "baseline": {
+              "raw": 25.0,
+              "boundary": false,
+              "strengths": {
+                "35": 9.0,
+                "89": 22.0,
+                "100": 25.0
+              }
+            },
+            "multi": {
+              "raw": 25.0,
+              "boundary": false,
+              "strengths": {
+                "35": 9.0,
+                "89": 22.0,
+                "100": 25.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "()",
+          "author": 0.0,
+          "chosen_reference": "OH",
+          "predictions": {
+            "baseline": {
+              "raw": 37.5,
+              "boundary": false,
+              "strengths": {
+                "35": 13.0,
+                "89": 33.0,
+                "100": 38.0
+              }
+            },
+            "multi": {
+              "raw": 12.5,
+              "boundary": false,
+              "strengths": {
+                "35": 4.0,
+                "89": 11.0,
+                "100": 13.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "@&",
+          "author": 0.0,
+          "chosen_reference": "OO",
+          "predictions": {
+            "baseline": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            },
+            "multi": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            }
+          }
+        }
+      ],
+      "seconds": 2.5722812500000005
+    },
+    {
+      "family": "Exo2",
+      "weight": 400,
+      "file": "Exo2-400.ttf",
+      "sha256": "edd8a25b770198162f5a1645e9f591d97561db500a846939482996bd3fdcda0d",
+      "rows": [
+        {
+          "pair": "AV",
+          "author": -34.0,
+          "chosen_reference": "OO",
+          "predictions": {
+            "baseline": {
+              "raw": -37.5,
+              "boundary": false,
+              "strengths": {
+                "35": -13.0,
+                "89": -33.0,
+                "100": -38.0
+              }
+            },
+            "multi": {
+              "raw": -25.0,
+              "boundary": false,
+              "strengths": {
+                "35": -9.0,
+                "89": -22.0,
+                "100": -25.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "VA",
+          "author": -34.0,
+          "chosen_reference": "OO",
+          "predictions": {
+            "baseline": {
+              "raw": -37.5,
+              "boundary": false,
+              "strengths": {
+                "35": -13.0,
+                "89": -33.0,
+                "100": -38.0
+              }
+            },
+            "multi": {
+              "raw": -12.5,
+              "boundary": false,
+              "strengths": {
+                "35": -4.0,
+                "89": -11.0,
+                "100": -13.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "To",
+          "author": -112.0,
+          "chosen_reference": "OO",
+          "predictions": {
+            "baseline": {
+              "raw": -112.5,
+              "boundary": false,
+              "strengths": {
+                "35": -39.0,
+                "89": -100.0,
+                "100": -113.0
+              }
+            },
+            "multi": {
+              "raw": -112.5,
+              "boundary": false,
+              "strengths": {
+                "35": -39.0,
+                "89": -100.0,
+                "100": -113.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "Ta",
+          "author": -94.0,
+          "chosen_reference": "OO",
+          "predictions": {
+            "baseline": {
+              "raw": -125.0,
+              "boundary": false,
+              "strengths": {
+                "35": -44.0,
+                "89": -111.0,
+                "100": -125.0
+              }
+            },
+            "multi": {
+              "raw": -125.0,
+              "boundary": false,
+              "strengths": {
+                "35": -44.0,
+                "89": -111.0,
+                "100": -125.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "LT",
+          "author": -103.0,
+          "chosen_reference": "OO",
+          "predictions": {
+            "baseline": {
+              "raw": -150.0,
+              "boundary": false,
+              "strengths": {
+                "35": -53.0,
+                "89": -134.0,
+                "100": -150.0
+              }
+            },
+            "multi": {
+              "raw": -150.0,
+              "boundary": false,
+              "strengths": {
+                "35": -53.0,
+                "89": -134.0,
+                "100": -150.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "HO",
+          "author": 0.0,
+          "chosen_reference": "HO",
+          "predictions": {
+            "baseline": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            },
+            "multi": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "OO",
+          "author": 0.0,
+          "chosen_reference": "OO",
+          "predictions": {
+            "baseline": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            },
+            "multi": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "oo",
+          "author": 0.0,
+          "chosen_reference": "oo",
+          "predictions": {
+            "baseline": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            },
+            "multi": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "ıı",
+          "author": 0.0,
+          "chosen_reference": "nn",
+          "predictions": {
+            "baseline": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            },
+            "multi": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "Vı",
+          "author": -25.0,
+          "chosen_reference": "OH",
+          "predictions": {
+            "baseline": {
+              "raw": -12.5,
+              "boundary": false,
+              "strengths": {
+                "35": -4.0,
+                "89": -11.0,
+                "100": -13.0
+              }
+            },
+            "multi": {
+              "raw": -12.5,
+              "boundary": false,
+              "strengths": {
+                "35": -4.0,
+                "89": -11.0,
+                "100": -13.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "НН",
+          "author": 0.0,
+          "chosen_reference": "HH",
+          "predictions": {
+            "baseline": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            },
+            "multi": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "ГА",
+          "author": -81.0,
+          "chosen_reference": "OO",
+          "predictions": {
+            "baseline": {
+              "raw": -112.5,
+              "boundary": false,
+              "strengths": {
+                "35": -39.0,
+                "89": -100.0,
+                "100": -113.0
+              }
+            },
+            "multi": {
+              "raw": -112.5,
+              "boundary": false,
+              "strengths": {
+                "35": -39.0,
+                "89": -100.0,
+                "100": -113.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "АГ",
+          "author": 0.0,
+          "chosen_reference": "OH",
+          "predictions": {
+            "baseline": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            },
+            "multi": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "ЖА",
+          "author": 0.0,
+          "chosen_reference": "HO",
+          "predictions": {
+            "baseline": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            },
+            "multi": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "ФО",
+          "author": 0.0,
+          "chosen_reference": "OO",
+          "predictions": {
+            "baseline": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            },
+            "multi": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "ДЛ",
+          "author": 0.0,
+          "chosen_reference": "HO",
+          "predictions": {
+            "baseline": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            },
+            "multi": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "ЩА",
+          "author": 0.0,
+          "chosen_reference": "HO",
+          "predictions": {
+            "baseline": {
+              "raw": 12.5,
+              "boundary": false,
+              "strengths": {
+                "35": 4.0,
+                "89": 11.0,
+                "100": 13.0
+              }
+            },
+            "multi": {
+              "raw": 12.5,
+              "boundary": false,
+              "strengths": {
+                "35": 4.0,
+                "89": 11.0,
+                "100": 13.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "УД",
+          "author": -55.0,
+          "chosen_reference": "OO",
+          "predictions": {
+            "baseline": {
+              "raw": -75.0,
+              "boundary": false,
+              "strengths": {
+                "35": -26.0,
+                "89": -67.0,
+                "100": -75.0
+              }
+            },
+            "multi": {
+              "raw": -62.5,
+              "boundary": false,
+              "strengths": {
+                "35": -22.0,
+                "89": -56.0,
+                "100": -63.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "ЛТ",
+          "author": 0.0,
+          "chosen_reference": "HO",
+          "predictions": {
+            "baseline": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            },
+            "multi": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "Ту",
+          "author": -70.0,
+          "chosen_reference": "OH",
+          "predictions": {
+            "baseline": {
+              "raw": -112.5,
+              "boundary": false,
+              "strengths": {
+                "35": -39.0,
+                "89": -100.0,
+                "100": -113.0
+              }
+            },
+            "multi": {
+              "raw": -100.0,
+              "boundary": false,
+              "strengths": {
+                "35": -35.0,
+                "89": -89.0,
+                "100": -100.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "АД",
+          "author": 0.0,
+          "chosen_reference": "OO",
+          "predictions": {
+            "baseline": {
+              "raw": 12.5,
+              "boundary": false,
+              "strengths": {
+                "35": 4.0,
+                "89": 11.0,
+                "100": 13.0
+              }
+            },
+            "multi": {
+              "raw": 12.5,
+              "boundary": false,
+              "strengths": {
+                "35": 4.0,
+                "89": 11.0,
+                "100": 13.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "ДУ",
+          "author": 0.0,
+          "chosen_reference": "HO",
+          "predictions": {
+            "baseline": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            },
+            "multi": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "ЩУ",
+          "author": 0.0,
+          "chosen_reference": "HO",
+          "predictions": {
+            "baseline": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            },
+            "multi": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "ЙЁ",
+          "author": 0.0,
+          "chosen_reference": "HO",
+          "predictions": {
+            "baseline": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            },
+            "multi": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "їў",
+          "author": 0.0,
+          "chosen_reference": "no",
+          "predictions": {
+            "baseline": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            },
+            "multi": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "ЯТ",
+          "author": 0.0,
+          "chosen_reference": "HO",
+          "predictions": {
+            "baseline": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            },
+            "multi": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "18",
+          "author": 0.0,
+          "chosen_reference": "HO",
+          "predictions": {
+            "baseline": {
+              "raw": -12.5,
+              "boundary": false,
+              "strengths": {
+                "35": -4.0,
+                "89": -11.0,
+                "100": -13.0
+              }
+            },
+            "multi": {
+              "raw": -12.5,
+              "boundary": false,
+              "strengths": {
+                "35": -4.0,
+                "89": -11.0,
+                "100": -13.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "%+",
+          "author": 0.0,
+          "chosen_reference": "OO",
+          "predictions": {
+            "baseline": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            },
+            "multi": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "()",
+          "author": 0.0,
+          "chosen_reference": "HH",
+          "predictions": {
+            "baseline": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            },
+            "multi": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "@&",
+          "author": 0.0,
+          "chosen_reference": "OO",
+          "predictions": {
+            "baseline": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            },
+            "multi": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            }
+          }
+        }
+      ],
+      "seconds": 3.1451211249999993
+    },
+    {
+      "family": "Exo2",
+      "weight": 700,
+      "file": "Exo2-700.ttf",
+      "sha256": "fbb8d196c49d74c56ece965a404b8327d7dcb2e79acb89a15e10115b93d5cf96",
+      "rows": [
+        {
+          "pair": "AV",
+          "author": -36.0,
+          "chosen_reference": "OO",
+          "predictions": {
+            "baseline": {
+              "raw": -12.5,
+              "boundary": false,
+              "strengths": {
+                "35": -4.0,
+                "89": -11.0,
+                "100": -13.0
+              }
+            },
+            "multi": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "VA",
+          "author": -36.0,
+          "chosen_reference": "OO",
+          "predictions": {
+            "baseline": {
+              "raw": -12.5,
+              "boundary": false,
+              "strengths": {
+                "35": -4.0,
+                "89": -11.0,
+                "100": -13.0
+              }
+            },
+            "multi": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "To",
+          "author": -100.0,
+          "chosen_reference": "OO",
+          "predictions": {
+            "baseline": {
+              "raw": -75.0,
+              "boundary": false,
+              "strengths": {
+                "35": -26.0,
+                "89": -67.0,
+                "100": -75.0
+              }
+            },
+            "multi": {
+              "raw": -75.0,
+              "boundary": false,
+              "strengths": {
+                "35": -26.0,
+                "89": -67.0,
+                "100": -75.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "Ta",
+          "author": -88.0,
+          "chosen_reference": "OO",
+          "predictions": {
+            "baseline": {
+              "raw": -87.5,
+              "boundary": false,
+              "strengths": {
+                "35": -31.0,
+                "89": -78.0,
+                "100": -88.0
+              }
+            },
+            "multi": {
+              "raw": -87.5,
+              "boundary": false,
+              "strengths": {
+                "35": -31.0,
+                "89": -78.0,
+                "100": -88.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "LT",
+          "author": -97.0,
+          "chosen_reference": "OO",
+          "predictions": {
+            "baseline": {
+              "raw": -112.5,
+              "boundary": false,
+              "strengths": {
+                "35": -39.0,
+                "89": -100.0,
+                "100": -113.0
+              }
+            },
+            "multi": {
+              "raw": -112.5,
+              "boundary": false,
+              "strengths": {
+                "35": -39.0,
+                "89": -100.0,
+                "100": -113.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "HO",
+          "author": 0.0,
+          "chosen_reference": "HO",
+          "predictions": {
+            "baseline": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            },
+            "multi": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "OO",
+          "author": 0.0,
+          "chosen_reference": "OO",
+          "predictions": {
+            "baseline": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            },
+            "multi": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "oo",
+          "author": 0.0,
+          "chosen_reference": "oo",
+          "predictions": {
+            "baseline": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            },
+            "multi": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "ıı",
+          "author": 0.0,
+          "chosen_reference": "no",
+          "predictions": {
+            "baseline": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            },
+            "multi": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "Vı",
+          "author": -22.0,
+          "chosen_reference": "OH",
+          "predictions": {
+            "baseline": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            },
+            "multi": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "НН",
+          "author": 0.0,
+          "chosen_reference": "HH",
+          "predictions": {
+            "baseline": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            },
+            "multi": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "ГА",
+          "author": -74.0,
+          "chosen_reference": "OO",
+          "predictions": {
+            "baseline": {
+              "raw": -62.5,
+              "boundary": false,
+              "strengths": {
+                "35": -22.0,
+                "89": -56.0,
+                "100": -63.0
+              }
+            },
+            "multi": {
+              "raw": -62.5,
+              "boundary": false,
+              "strengths": {
+                "35": -22.0,
+                "89": -56.0,
+                "100": -63.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "АГ",
+          "author": 0.0,
+          "chosen_reference": "OH",
+          "predictions": {
+            "baseline": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            },
+            "multi": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "ЖА",
+          "author": 0.0,
+          "chosen_reference": "HO",
+          "predictions": {
+            "baseline": {
+              "raw": 25.0,
+              "boundary": false,
+              "strengths": {
+                "35": 9.0,
+                "89": 22.0,
+                "100": 25.0
+              }
+            },
+            "multi": {
+              "raw": 25.0,
+              "boundary": false,
+              "strengths": {
+                "35": 9.0,
+                "89": 22.0,
+                "100": 25.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "ФО",
+          "author": 5.0,
+          "chosen_reference": "OO",
+          "predictions": {
+            "baseline": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            },
+            "multi": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "ДЛ",
+          "author": 0.0,
+          "chosen_reference": "HO",
+          "predictions": {
+            "baseline": {
+              "raw": 25.0,
+              "boundary": false,
+              "strengths": {
+                "35": 9.0,
+                "89": 22.0,
+                "100": 25.0
+              }
+            },
+            "multi": {
+              "raw": 25.0,
+              "boundary": false,
+              "strengths": {
+                "35": 9.0,
+                "89": 22.0,
+                "100": 25.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "ЩА",
+          "author": 0.0,
+          "chosen_reference": "HO",
+          "predictions": {
+            "baseline": {
+              "raw": 25.0,
+              "boundary": false,
+              "strengths": {
+                "35": 9.0,
+                "89": 22.0,
+                "100": 25.0
+              }
+            },
+            "multi": {
+              "raw": 25.0,
+              "boundary": false,
+              "strengths": {
+                "35": 9.0,
+                "89": 22.0,
+                "100": 25.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "УД",
+          "author": -61.0,
+          "chosen_reference": "OO",
+          "predictions": {
+            "baseline": {
+              "raw": -37.5,
+              "boundary": false,
+              "strengths": {
+                "35": -13.0,
+                "89": -33.0,
+                "100": -38.0
+              }
+            },
+            "multi": {
+              "raw": -37.5,
+              "boundary": false,
+              "strengths": {
+                "35": -13.0,
+                "89": -33.0,
+                "100": -38.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "ЛТ",
+          "author": 0.0,
+          "chosen_reference": "HO",
+          "predictions": {
+            "baseline": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            },
+            "multi": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "Ту",
+          "author": -55.0,
+          "chosen_reference": "OH",
+          "predictions": {
+            "baseline": {
+              "raw": -75.0,
+              "boundary": false,
+              "strengths": {
+                "35": -26.0,
+                "89": -67.0,
+                "100": -75.0
+              }
+            },
+            "multi": {
+              "raw": -75.0,
+              "boundary": false,
+              "strengths": {
+                "35": -26.0,
+                "89": -67.0,
+                "100": -75.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "АД",
+          "author": 0.0,
+          "chosen_reference": "OO",
+          "predictions": {
+            "baseline": {
+              "raw": 37.5,
+              "boundary": false,
+              "strengths": {
+                "35": 13.0,
+                "89": 33.0,
+                "100": 38.0
+              }
+            },
+            "multi": {
+              "raw": 37.5,
+              "boundary": false,
+              "strengths": {
+                "35": 13.0,
+                "89": 33.0,
+                "100": 38.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "ДУ",
+          "author": -6.0,
+          "chosen_reference": "HO",
+          "predictions": {
+            "baseline": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            },
+            "multi": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "ЩУ",
+          "author": -4.0,
+          "chosen_reference": "HO",
+          "predictions": {
+            "baseline": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            },
+            "multi": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "ЙЁ",
+          "author": 0.0,
+          "chosen_reference": "HO",
+          "predictions": {
+            "baseline": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            },
+            "multi": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "їў",
+          "author": 0.0,
+          "chosen_reference": "no",
+          "predictions": {
+            "baseline": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            },
+            "multi": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "ЯТ",
+          "author": 0.0,
+          "chosen_reference": "HO",
+          "predictions": {
+            "baseline": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            },
+            "multi": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "18",
+          "author": 0.0,
+          "chosen_reference": "HO",
+          "predictions": {
+            "baseline": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            },
+            "multi": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "%+",
+          "author": 0.0,
+          "chosen_reference": "OO",
+          "predictions": {
+            "baseline": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            },
+            "multi": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "()",
+          "author": 0.0,
+          "chosen_reference": "HH",
+          "predictions": {
+            "baseline": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            },
+            "multi": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            }
+          }
+        },
+        {
+          "pair": "@&",
+          "author": 0.0,
+          "chosen_reference": "OO",
+          "predictions": {
+            "baseline": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            },
+            "multi": {
+              "raw": 0.0,
+              "boundary": false,
+              "strengths": {
+                "35": 0.0,
+                "89": 0.0,
+                "100": 0.0
+              }
+            }
+          }
+        }
+      ],
+      "seconds": 2.7318162920000004
+    }
+  ],
+  "limits": [
+    "Previously inspected cohort: development, not blind validation.",
+    "Reference anchors are measured at zero kerning.",
+    "Compiled-font author values are a proxy."
+  ]
+}
