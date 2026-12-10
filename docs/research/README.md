@@ -168,3 +168,22 @@ The binary default is retained; coverage remains opt-in research for Test text.
 
 [Predeclared shape-conditioned target experiment](shape-calibration-plan.md).
 This is a research protocol, not an implemented model or an accuracy result.
+
+## E11 — user mathematical proposal
+
+[Original user concept](optikern-mathematical-model-proposal.md) proposes
+separate space, field and font-rhythm terms, then left/right class signatures
+from pair interactions. Its equations and example matrix are hypotheses, not
+measured outputs. The cited external projects require independent review.
+
+The first bounded code change selects each existing group's representative by
+its physical facing-side profile near the group median. This removes the
+previous name-length choice without increasing the class-pair count. It does
+not implement interaction-signature clustering or establish perceptual error
+bounds. A geometric-only inventory of all 46 frozen open-source fonts at 80px,
+depth 8 and one-pixel tolerance yielded millions of representative cells in
+many large fonts (Amiri: 25.9 million). Therefore splitting every inherited
+group by geometry is rejected as a production strategy. This inventory also
+includes out-of-scope glyphs; it diagnoses scaling, not final eligible counts.
+A sparse, capped witness protocol must measure worst pair differences across
+styles before any further splitting or individual exceptions are justified.

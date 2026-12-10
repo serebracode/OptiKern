@@ -20,7 +20,7 @@ def class_plan(glyphs,prefix=PREFIX):
     """
     import numpy as np
     from scipy.ndimage import label
-    from optikern.side_classes import Silhouette,build_side_groups
+    from optikern.side_classes import Silhouette,build_side_groups,side_descriptor
     top=max(g['top'] for g in glyphs.values());bottom=min(g['top']-len(g['mask']) for g in glyphs.values())
     silhouettes={};full={}
     for name,g in glyphs.items():
@@ -45,7 +45,19 @@ def class_plan(glyphs,prefix=PREFIX):
             candidate=({'seed':list(bucket)} if seed else build_side_groups({'master':bucket},tolerance=1,depth=8)[side])
             for members in candidate.values():
                 members=sorted(members)
-                representative=min(members,key=lambda n:(len(n),n))
+                # Choose a central observed side, not a name-length accident.
+                # Linear work in group size; no all-pairs optical matrix.
+                profiles={n:side_descriptor(silhouettes[n],side,8) for n in members}
+                position=np.stack([profiles[n][1] for n in members])
+                occupancy=np.stack([profiles[n][2] for n in members])
+                presence=np.stack([profiles[n][0] for n in members])
+                median_position=np.median(position,axis=0)
+                median_occupancy=np.mean(occupancy,axis=0)>=.5
+                median_presence=np.mean(presence,axis=0)>=.5
+                representative=min(members,key=lambda n:(
+                    np.max(np.abs(profiles[n][1]-median_position)),
+                    np.count_nonzero(profiles[n][0]!=median_presence),
+                    np.count_nonzero(profiles[n][2]!=median_occupancy),n))
                 suffix=hashlib.sha256((side+'\0'+'\0'.join(members)).encode()).hexdigest()[:10]
                 readable=re.sub('[^A-Za-z0-9_]','_',representative)[:24]
                 group=prefix+('L_' if side=='left' else 'R_')+readable+'_'+suffix

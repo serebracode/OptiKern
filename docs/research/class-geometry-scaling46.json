@@ -1,0 +1,428 @@
+{
+  "status": "geometry-only scaling diagnostic, not model quality",
+  "size": 80,
+  "depth": 8,
+  "tolerance": 1,
+  "font_count": 46,
+  "over_one_million": 22,
+  "fonts": [
+    {
+      "font": "Amiri Regular",
+      "sha256": "ab391c4147d054c48976e98322ad0eefe1427aa0e0502a12a4c75d80a70cfcd7",
+      "glyphs": 6483,
+      "left_groups": 5022,
+      "right_groups": 5152,
+      "representative_pairs": 25873344,
+      "fixed_pitch": false
+    },
+    {
+      "font": "Andika",
+      "sha256": "202b96b1f174a4a43baefe885b40dacacb81786755efd08ed4b7704e79c45515",
+      "glyphs": 3529,
+      "left_groups": 2554,
+      "right_groups": 2708,
+      "representative_pairs": 6916232,
+      "fixed_pitch": false
+    },
+    {
+      "font": "Bitter Thin",
+      "sha256": "e744d43da237516165d404fe7bd708b043ced2aec6610add7f9618985bac4989",
+      "glyphs": 1462,
+      "left_groups": 1125,
+      "right_groups": 1184,
+      "representative_pairs": 1332000,
+      "fixed_pitch": false
+    },
+    {
+      "font": "Cascadia Code Regular",
+      "sha256": "9124742e56ad73f842f5eae14dc3f387fc49bc04853c245cfb23fc343467d1ef",
+      "glyphs": 4189,
+      "left_groups": 2687,
+      "right_groups": 2852,
+      "representative_pairs": 7663324,
+      "fixed_pitch": true
+    },
+    {
+      "font": "Charis SIL",
+      "sha256": "346337374aa347d64ee015b26d441f1970d8631914e2f3941b00e1c4761e28c5",
+      "glyphs": 3383,
+      "left_groups": 2459,
+      "right_groups": 2592,
+      "representative_pairs": 6373728,
+      "fixed_pitch": false
+    },
+    {
+      "font": "CMU Serif Roman",
+      "sha256": "5089693f81ed5b83435be7167bf2f93c2608ce92fb3a7e13f6be238a733c38f2",
+      "glyphs": 2167,
+      "left_groups": 1803,
+      "right_groups": 1728,
+      "representative_pairs": 3115584,
+      "fixed_pitch": false
+    },
+    {
+      "font": "CooperHewitt-Book",
+      "sha256": "f4c2f4ed259a3a6ed8b88350b43a1a65b4619a31e68fc2b4569b2faeb735a34f",
+      "glyphs": 548,
+      "left_groups": 436,
+      "right_groups": 470,
+      "representative_pairs": 204920,
+      "fixed_pitch": false
+    },
+    {
+      "font": "Fira Mono Regular",
+      "sha256": "2e00b0cf3106a3d792f35711b7722740b76c02ee7300ea8c60f940584b7a8ac9",
+      "glyphs": 1449,
+      "left_groups": 1108,
+      "right_groups": 1048,
+      "representative_pairs": 1161184,
+      "fixed_pitch": true
+    },
+    {
+      "font": "Fira Sans Regular",
+      "sha256": "c29556a2719bf613ef3d5e070e40d903a8965d9c081beca1375dc1e6e0f93c23",
+      "glyphs": 2617,
+      "left_groups": 1845,
+      "right_groups": 1837,
+      "representative_pairs": 3389265,
+      "fixed_pitch": false
+    },
+    {
+      "font": "GFS Neohellenic Regular",
+      "sha256": "14d54dd7f36fdd7140d3f6357c99a8ead988a808b298471e02ba2c0992aa110d",
+      "glyphs": 1128,
+      "left_groups": 984,
+      "right_groups": 986,
+      "representative_pairs": 970224,
+      "fixed_pitch": false
+    },
+    {
+      "font": "Gentium Plus",
+      "sha256": "845e06bb4673a908a5f3b3b4ac9f38841750a07faa9aa45bfcb5796893346f0b",
+      "glyphs": 4039,
+      "left_groups": 3023,
+      "right_groups": 3118,
+      "representative_pairs": 9425714,
+      "fixed_pitch": false
+    },
+    {
+      "font": "IBM Plex Sans Regular",
+      "sha256": "8685116dfbcfa639621631c4af0ad62e52ddeb9979acbec0007ccef2e4801a27",
+      "glyphs": 950,
+      "left_groups": 702,
+      "right_groups": 763,
+      "representative_pairs": 535626,
+      "fixed_pitch": false
+    },
+    {
+      "font": "Inconsolata Regular",
+      "sha256": "4b9dd4858c4eb31e010e2acc7fe58bd348db14d7d81145ebfd40592f26d81d99",
+      "glyphs": 904,
+      "left_groups": 736,
+      "right_groups": 782,
+      "representative_pairs": 575552,
+      "fixed_pitch": true
+    },
+    {
+      "font": "Inria Sans Regular",
+      "sha256": "e213607deb9cf56875540839a1d97944b2bf9ba49f0a510ef368f1d87848d327",
+      "glyphs": 585,
+      "left_groups": 469,
+      "right_groups": 458,
+      "representative_pairs": 214802,
+      "fixed_pitch": false
+    },
+    {
+      "font": "Inria Serif Regular",
+      "sha256": "576ba277e3ea1bb7de43724d14c989de92e35eeae204210b0c2a9e7b10dc23fc",
+      "glyphs": 591,
+      "left_groups": 471,
+      "right_groups": 471,
+      "representative_pairs": 221841,
+      "fixed_pitch": false
+    },
+    {
+      "font": "Inter 18pt Regular",
+      "sha256": "3e5f90a0138b38de4cf4d779ad78391974ea1df776b9164842bdcbb60ce383c5",
+      "glyphs": 2722,
+      "left_groups": 1844,
+      "right_groups": 2030,
+      "representative_pairs": 3743320,
+      "fixed_pitch": false
+    },
+    {
+      "font": "JetBrains Mono Regular",
+      "sha256": "abb638819202906305beb7b2d9ac603e4c36b724b731c39dfbc9f222db57e5f4",
+      "glyphs": 1106,
+      "left_groups": 841,
+      "right_groups": 872,
+      "representative_pairs": 733352,
+      "fixed_pitch": true
+    },
+    {
+      "font": "Lato Regular",
+      "sha256": "d636e4683231f931eda222d588e944d082bfd3bdba02f928bee461c0f185b251",
+      "glyphs": 2738,
+      "left_groups": 2075,
+      "right_groups": 2059,
+      "representative_pairs": 4272425,
+      "fixed_pitch": false
+    },
+    {
+      "font": "Libertinus Sans Regular",
+      "sha256": "2d261d21add710a08b2ffbd89072d7fd2f29a19582e872da4b8f8f6d622cd78b",
+      "glyphs": 2277,
+      "left_groups": 1813,
+      "right_groups": 1860,
+      "representative_pairs": 3372180,
+      "fixed_pitch": false
+    },
+    {
+      "font": "Libertinus Serif Regular",
+      "sha256": "81ea17858245163742c9f5ddf19e9c54667ee5e026708556fb1bf5dce7f92fae",
+      "glyphs": 2564,
+      "left_groups": 2046,
+      "right_groups": 2061,
+      "representative_pairs": 4216806,
+      "fixed_pitch": false
+    },
+    {
+      "font": "Merriweather Light",
+      "sha256": "ada9334a3fa3e359bbaed991b085fd997f627a1991a721cbf743e85903fc3ce2",
+      "glyphs": 2223,
+      "left_groups": 1740,
+      "right_groups": 1803,
+      "representative_pairs": 3137220,
+      "fixed_pitch": false
+    },
+    {
+      "font": "Noto Sans Regular",
+      "sha256": "d89e743e9e5573cd997d352f73a7f1a95fa12a2003c9378a4e06e3718238268d",
+      "glyphs": 4057,
+      "left_groups": 2903,
+      "right_groups": 2879,
+      "representative_pairs": 8357737,
+      "fixed_pitch": false
+    },
+    {
+      "font": "Noto Serif Regular",
+      "sha256": "c8f669ceb2c9c60ccf55198b305e08a997ffca79a38cc7eeb551e643cbe66505",
+      "glyphs": 3371,
+      "left_groups": 2462,
+      "right_groups": 2404,
+      "representative_pairs": 5918648,
+      "fixed_pitch": false
+    },
+    {
+      "font": "PT Mono Bold",
+      "sha256": "1f2ea409bd048410c3f611b942046d1a074fc3f9001e04378abe25b7f151134e",
+      "glyphs": 805,
+      "left_groups": 645,
+      "right_groups": 647,
+      "representative_pairs": 417315,
+      "fixed_pitch": true
+    },
+    {
+      "font": "PT Mono",
+      "sha256": "ef0108f56bb43bdad012b0c8bc7f9e5d4b606485f9d531e108eecd07c6b8edf0",
+      "glyphs": 805,
+      "left_groups": 640,
+      "right_groups": 656,
+      "representative_pairs": 419840,
+      "fixed_pitch": true
+    },
+    {
+      "font": "PT Sans Bold Italic",
+      "sha256": "81ac221cdd02bccfa679c74adb122478e9d092e65a722e31ca11469961483785",
+      "glyphs": 716,
+      "left_groups": 548,
+      "right_groups": 561,
+      "representative_pairs": 307428,
+      "fixed_pitch": false
+    },
+    {
+      "font": "PT Sans Bold",
+      "sha256": "3128bd5ecf01816e59a23d54c57a7a6b14615b07db53ff277c77376010265b05",
+      "glyphs": 715,
+      "left_groups": 532,
+      "right_groups": 544,
+      "representative_pairs": 289408,
+      "fixed_pitch": false
+    },
+    {
+      "font": "PT Sans Caption Bold",
+      "sha256": "f49309c204cc6282831b545d68fb8c58c5e9889e93dd2fc45fc5fbdde1648bd5",
+      "glyphs": 715,
+      "left_groups": 541,
+      "right_groups": 548,
+      "representative_pairs": 296468,
+      "fixed_pitch": false
+    },
+    {
+      "font": "PT Sans Caption",
+      "sha256": "91d763dd9e8284938be814b76919b0bd97510ec342434e7ec7a56f9fc58b36c4",
+      "glyphs": 715,
+      "left_groups": 531,
+      "right_groups": 548,
+      "representative_pairs": 290988,
+      "fixed_pitch": false
+    },
+    {
+      "font": "PT Sans Italic",
+      "sha256": "5a90fe2d0cd798700935240580bdcc12c0ffc9102c0c7163b3418e13bc21debd",
+      "glyphs": 716,
+      "left_groups": 536,
+      "right_groups": 557,
+      "representative_pairs": 298552,
+      "fixed_pitch": false
+    },
+    {
+      "font": "PT Sans Narrow Bold",
+      "sha256": "e69d83bcf5bd647892b4e2b22f5098dabd55c989413513197722fc156fb9f00e",
+      "glyphs": 715,
+      "left_groups": 527,
+      "right_groups": 543,
+      "representative_pairs": 286161,
+      "fixed_pitch": false
+    },
+    {
+      "font": "PT Sans Narrow",
+      "sha256": "4102edda03059163771869d258df54ac8563c408fa6e9ef75b2ddc85eabea6f4",
+      "glyphs": 715,
+      "left_groups": 521,
+      "right_groups": 533,
+      "representative_pairs": 277693,
+      "fixed_pitch": false
+    },
+    {
+      "font": "PT Sans",
+      "sha256": "9cc831490532009bae2b3ce0d39c62adfc889060beb421593bfd9d2396d0f10a",
+      "glyphs": 715,
+      "left_groups": 525,
+      "right_groups": 541,
+      "representative_pairs": 284025,
+      "fixed_pitch": false
+    },
+    {
+      "font": "PT Serif Bold Italic",
+      "sha256": "f003788ba08981eb0988b3557a6f224a53dab49c20e283e8b74d5af3c466f8be",
+      "glyphs": 714,
+      "left_groups": 550,
+      "right_groups": 570,
+      "representative_pairs": 313500,
+      "fixed_pitch": false
+    },
+    {
+      "font": "PT Serif Bold",
+      "sha256": "038ba7336bd7ea14f12ad155bed51a4345cac5153275d521dec3ba04021c526e",
+      "glyphs": 714,
+      "left_groups": 539,
+      "right_groups": 561,
+      "representative_pairs": 302379,
+      "fixed_pitch": false
+    },
+    {
+      "font": "PT Serif Caption Italic",
+      "sha256": "afe69233498676c418383b9defda8aace407eca0e86f4499d9ba4e9f494f9da5",
+      "glyphs": 715,
+      "left_groups": 540,
+      "right_groups": 560,
+      "representative_pairs": 302400,
+      "fixed_pitch": false
+    },
+    {
+      "font": "PT Serif Caption",
+      "sha256": "d17d47f44e840eee017f839b27dff3c94c7afe7743eff308d4bd11f7018b69af",
+      "glyphs": 714,
+      "left_groups": 538,
+      "right_groups": 553,
+      "representative_pairs": 297514,
+      "fixed_pitch": false
+    },
+    {
+      "font": "PT Serif Italic",
+      "sha256": "f57e95ff9dc85691a3b2e193f2028db36f6663939a46c0fc4f286d618b80b7ce",
+      "glyphs": 714,
+      "left_groups": 547,
+      "right_groups": 569,
+      "representative_pairs": 311243,
+      "fixed_pitch": false
+    },
+    {
+      "font": "PT Serif",
+      "sha256": "a4951fade06ff8f09b7673aa81ffb65a8cd409e24d3289a6dc670bc4dda2557a",
+      "glyphs": 714,
+      "left_groups": 538,
+      "right_groups": 557,
+      "representative_pairs": 299666,
+      "fixed_pitch": false
+    },
+    {
+      "font": "Padauk",
+      "sha256": "c89cf56e572abda9652d9e54203bd729b0c59541c4b569046b9b61acd0b532f3",
+      "glyphs": 617,
+      "left_groups": 448,
+      "right_groups": 468,
+      "representative_pairs": 209664,
+      "fixed_pitch": false
+    },
+    {
+      "font": "STIX Two Text",
+      "sha256": "4f8315e7daf87b918cb6531052712af93a91acce867238fa7619c7e10d844eba",
+      "glyphs": 2046,
+      "left_groups": 1332,
+      "right_groups": 1422,
+      "representative_pairs": 1894104,
+      "fixed_pitch": false
+    },
+    {
+      "font": "Source Sans Pro Bold",
+      "sha256": "daccddbe3dd60fe10f6e8a785eda187925da6b611141024dffa43626998dfc7c",
+      "glyphs": 2056,
+      "left_groups": 1575,
+      "right_groups": 1649,
+      "representative_pairs": 2597175,
+      "fixed_pitch": false
+    },
+    {
+      "font": "Source Sans Pro Italic",
+      "sha256": "d38e0d70cd4f4aa072457c5ae647b987f10c3cea34bff581ee358a7c2a526053",
+      "glyphs": 1656,
+      "left_groups": 1298,
+      "right_groups": 1357,
+      "representative_pairs": 1761386,
+      "fixed_pitch": false
+    },
+    {
+      "font": "Source Sans Pro",
+      "sha256": "7134d229b15cdd0827376d8a24f6f531f616eb1b3fecd16e1cf8a86d0bf6bc51",
+      "glyphs": 2056,
+      "left_groups": 1558,
+      "right_groups": 1685,
+      "representative_pairs": 2625230,
+      "fixed_pitch": false
+    },
+    {
+      "font": "Source Serif Pro",
+      "sha256": "199c8adc83479480d9aa5d942afe8f52085af4e6c2093819b190807702fbcfe2",
+      "glyphs": 1349,
+      "left_groups": 1043,
+      "right_groups": 1104,
+      "representative_pairs": 1151472,
+      "fixed_pitch": false
+    },
+    {
+      "font": "Spectral Regular",
+      "sha256": "b120405174f38a4d52cceed72dcde32d72678f47920490674e8ee4e434875d40",
+      "glyphs": 1396,
+      "left_groups": 1072,
+      "right_groups": 1131,
+      "representative_pairs": 1212432,
+      "fixed_pitch": false
+    }
+  ],
+  "limits": [
+    "Whole visible positive-advance inventory, not production eligibility.",
+    "No interaction-signature or perceptual evaluation."
+  ]
+}
