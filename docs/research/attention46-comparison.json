@@ -1,0 +1,3138 @@
+{
+  "font_count": 46,
+  "matched_rows": 1399,
+  "eligible_rows": 1075,
+  "family_count": 20,
+  "source_reports": {
+    "equidistant": "equidistant-attention46.json",
+    "joint": "opposing-gradient46.json",
+    "gradient": "gradient-only46.json"
+  },
+  "strengths": {
+    "35": {
+      "baseline": {
+        "pooled_mae": 17.925667587209304,
+        "family_balanced_mae": 16.084872707853304,
+        "boundary_rows": 0,
+        "scripts": {
+          "ASCII Latin": {
+            "rows": 456,
+            "mae": 24.730374177631578
+          },
+          "Cyrillic": {
+            "rows": 510,
+            "mae": 13.532409926470589
+          },
+          "other": {
+            "rows": 109,
+            "mae": 10.013880447247706
+          }
+        },
+        "families": {
+          "Andika": {
+            "rows": 29,
+            "mae": 15.13671875
+          },
+          "Bitter": {
+            "rows": 29,
+            "mae": 24.275862068965516
+          },
+          "Charis SIL": {
+            "rows": 29,
+            "mae": 11.36516702586207
+          },
+          "Computer Modern Unicode": {
+            "rows": 31,
+            "mae": 14.935483870967742
+          },
+          "Cooper Hewitt": {
+            "rows": 14,
+            "mae": 19.071428571428573
+          },
+          "Fira Sans": {
+            "rows": 31,
+            "mae": 11.161290322580646
+          },
+          "GFS Neohellenic": {
+            "rows": 16,
+            "mae": 20.5625
+          },
+          "Gentium Plus": {
+            "rows": 31,
+            "mae": 9.733644153225807
+          },
+          "IBM Plex Sans": {
+            "rows": 31,
+            "mae": 9.838709677419354
+          },
+          "Inria": {
+            "rows": 28,
+            "mae": 16.107142857142858
+          },
+          "Inter": {
+            "rows": 31,
+            "mae": 11.703064516129032
+          },
+          "Lato": {
+            "rows": 31,
+            "mae": 17.661290322580644
+          },
+          "Libertinus": {
+            "rows": 62,
+            "mae": 14.951612903225806
+          },
+          "Merriweather": {
+            "rows": 30,
+            "mae": 20.716666666666665
+          },
+          "Noto": {
+            "rows": 62,
+            "mae": 12.290322580645162
+          },
+          "PT Sans": {
+            "rows": 232,
+            "mae": 24.09051724137931
+          },
+          "PT Serif": {
+            "rows": 174,
+            "mae": 20.49425287356322
+          },
+          "STIX Two Text": {
+            "rows": 31,
+            "mae": 18.548387096774192
+          },
+          "Source": {
+            "rows": 124,
+            "mae": 16.225806451612904
+          },
+          "Spectral": {
+            "rows": 29,
+            "mae": 12.827586206896552
+          }
+        },
+        "fonts": {
+          "Andika": {
+            "rows": 29,
+            "mae": 15.13671875
+          },
+          "Bitter": {
+            "rows": 29,
+            "mae": 24.275862068965516
+          },
+          "Charis SIL": {
+            "rows": 29,
+            "mae": 11.36516702586207
+          },
+          "Computer Modern Unicode": {
+            "rows": 31,
+            "mae": 14.935483870967742
+          },
+          "Cooper Hewitt": {
+            "rows": 14,
+            "mae": 19.071428571428573
+          },
+          "Fira Sans": {
+            "rows": 31,
+            "mae": 11.161290322580646
+          },
+          "GFS Neohellenic": {
+            "rows": 16,
+            "mae": 20.5625
+          },
+          "Gentium Plus": {
+            "rows": 31,
+            "mae": 9.733644153225807
+          },
+          "IBM Plex Sans": {
+            "rows": 31,
+            "mae": 9.838709677419354
+          },
+          "Inria Sans": {
+            "rows": 14,
+            "mae": 18.142857142857142
+          },
+          "Inria Serif": {
+            "rows": 14,
+            "mae": 14.071428571428571
+          },
+          "Inter Regular": {
+            "rows": 31,
+            "mae": 11.703064516129032
+          },
+          "Lato": {
+            "rows": 31,
+            "mae": 17.661290322580644
+          },
+          "Libertinus Sans": {
+            "rows": 31,
+            "mae": 16.548387096774192
+          },
+          "Libertinus Serif": {
+            "rows": 31,
+            "mae": 13.35483870967742
+          },
+          "Merriweather": {
+            "rows": 30,
+            "mae": 20.716666666666665
+          },
+          "Noto Sans": {
+            "rows": 31,
+            "mae": 13.0
+          },
+          "Noto Serif Regular": {
+            "rows": 31,
+            "mae": 11.580645161290322
+          },
+          "PT Sans": {
+            "rows": 29,
+            "mae": 22.06896551724138
+          },
+          "PT Sans Bold": {
+            "rows": 29,
+            "mae": 27.17241379310345
+          },
+          "PT Sans Bold Italic": {
+            "rows": 29,
+            "mae": 26.517241379310345
+          },
+          "PT Sans Caption": {
+            "rows": 29,
+            "mae": 19.551724137931036
+          },
+          "PT Sans Caption Bold": {
+            "rows": 29,
+            "mae": 29.724137931034484
+          },
+          "PT Sans Italic": {
+            "rows": 29,
+            "mae": 22.275862068965516
+          },
+          "PT Sans Narrow": {
+            "rows": 29,
+            "mae": 19.413793103448278
+          },
+          "PT Sans Narrow Bold": {
+            "rows": 29,
+            "mae": 26.0
+          },
+          "PT Serif": {
+            "rows": 29,
+            "mae": 17.344827586206897
+          },
+          "PT Serif Bold": {
+            "rows": 29,
+            "mae": 21.310344827586206
+          },
+          "PT Serif Bold Italic": {
+            "rows": 29,
+            "mae": 21.275862068965516
+          },
+          "PT Serif Caption": {
+            "rows": 29,
+            "mae": 21.379310344827587
+          },
+          "PT Serif Caption Italic": {
+            "rows": 29,
+            "mae": 22.137931034482758
+          },
+          "PT Serif Italic": {
+            "rows": 29,
+            "mae": 19.517241379310345
+          },
+          "STIX Two Text": {
+            "rows": 31,
+            "mae": 18.548387096774192
+          },
+          "Source Sans Pro": {
+            "rows": 31,
+            "mae": 11.258064516129032
+          },
+          "Source Sans Pro Bold": {
+            "rows": 31,
+            "mae": 15.129032258064516
+          },
+          "Source Sans Pro Italic": {
+            "rows": 31,
+            "mae": 18.93548387096774
+          },
+          "Source Serif Pro": {
+            "rows": 31,
+            "mae": 19.580645161290324
+          },
+          "Spectral Regular": {
+            "rows": 29,
+            "mae": 12.827586206896552
+          }
+        }
+      },
+      "equidistant": {
+        "pooled_mae": 18.530714825581395,
+        "family_balanced_mae": 16.38240135865247,
+        "boundary_rows": 0,
+        "scripts": {
+          "ASCII Latin": {
+            "rows": 456,
+            "mae": 25.439923930921054
+          },
+          "Cyrillic": {
+            "rows": 510,
+            "mae": 14.127592218137256
+          },
+          "other": {
+            "rows": 109,
+            "mae": 10.227899942660551
+          }
+        },
+        "families": {
+          "Andika": {
+            "rows": 29,
+            "mae": 12.274380387931034
+          },
+          "Bitter": {
+            "rows": 29,
+            "mae": 24.517241379310345
+          },
+          "Charis SIL": {
+            "rows": 29,
+            "mae": 9.092133620689655
+          },
+          "Computer Modern Unicode": {
+            "rows": 31,
+            "mae": 15.290322580645162
+          },
+          "Cooper Hewitt": {
+            "rows": 14,
+            "mae": 20.642857142857142
+          },
+          "Fira Sans": {
+            "rows": 31,
+            "mae": 12.258064516129032
+          },
+          "GFS Neohellenic": {
+            "rows": 16,
+            "mae": 17.1875
+          },
+          "Gentium Plus": {
+            "rows": 31,
+            "mae": 10.017162298387097
+          },
+          "IBM Plex Sans": {
+            "rows": 31,
+            "mae": 12.516129032258064
+          },
+          "Inria": {
+            "rows": 28,
+            "mae": 17.214285714285715
+          },
+          "Inter": {
+            "rows": 31,
+            "mae": 12.963145161290322
+          },
+          "Lato": {
+            "rows": 31,
+            "mae": 19.903225806451612
+          },
+          "Libertinus": {
+            "rows": 62,
+            "mae": 14.790322580645162
+          },
+          "Merriweather": {
+            "rows": 30,
+            "mae": 21.183333333333334
+          },
+          "Noto": {
+            "rows": 62,
+            "mae": 13.14516129032258
+          },
+          "PT Sans": {
+            "rows": 232,
+            "mae": 25.46551724137931
+          },
+          "PT Serif": {
+            "rows": 174,
+            "mae": 20.701149425287355
+          },
+          "STIX Two Text": {
+            "rows": 31,
+            "mae": 20.096774193548388
+          },
+          "Source": {
+            "rows": 124,
+            "mae": 17.35483870967742
+          },
+          "Spectral": {
+            "rows": 29,
+            "mae": 11.03448275862069
+          }
+        },
+        "fonts": {
+          "Andika": {
+            "rows": 29,
+            "mae": 12.274380387931034
+          },
+          "Bitter": {
+            "rows": 29,
+            "mae": 24.517241379310345
+          },
+          "Charis SIL": {
+            "rows": 29,
+            "mae": 9.092133620689655
+          },
+          "Computer Modern Unicode": {
+            "rows": 31,
+            "mae": 15.290322580645162
+          },
+          "Cooper Hewitt": {
+            "rows": 14,
+            "mae": 20.642857142857142
+          },
+          "Fira Sans": {
+            "rows": 31,
+            "mae": 12.258064516129032
+          },
+          "GFS Neohellenic": {
+            "rows": 16,
+            "mae": 17.1875
+          },
+          "Gentium Plus": {
+            "rows": 31,
+            "mae": 10.017162298387097
+          },
+          "IBM Plex Sans": {
+            "rows": 31,
+            "mae": 12.516129032258064
+          },
+          "Inria Sans": {
+            "rows": 14,
+            "mae": 18.785714285714285
+          },
+          "Inria Serif": {
+            "rows": 14,
+            "mae": 15.642857142857142
+          },
+          "Inter Regular": {
+            "rows": 31,
+            "mae": 12.963145161290322
+          },
+          "Lato": {
+            "rows": 31,
+            "mae": 19.903225806451612
+          },
+          "Libertinus Sans": {
+            "rows": 31,
+            "mae": 15.64516129032258
+          },
+          "Libertinus Serif": {
+            "rows": 31,
+            "mae": 13.935483870967742
+          },
+          "Merriweather": {
+            "rows": 30,
+            "mae": 21.183333333333334
+          },
+          "Noto Sans": {
+            "rows": 31,
+            "mae": 13.870967741935484
+          },
+          "Noto Serif Regular": {
+            "rows": 31,
+            "mae": 12.419354838709678
+          },
+          "PT Sans": {
+            "rows": 29,
+            "mae": 23.655172413793103
+          },
+          "PT Sans Bold": {
+            "rows": 29,
+            "mae": 29.20689655172414
+          },
+          "PT Sans Bold Italic": {
+            "rows": 29,
+            "mae": 27.586206896551722
+          },
+          "PT Sans Caption": {
+            "rows": 29,
+            "mae": 21.24137931034483
+          },
+          "PT Sans Caption Bold": {
+            "rows": 29,
+            "mae": 30.896551724137932
+          },
+          "PT Sans Italic": {
+            "rows": 29,
+            "mae": 23.137931034482758
+          },
+          "PT Sans Narrow": {
+            "rows": 29,
+            "mae": 20.896551724137932
+          },
+          "PT Sans Narrow Bold": {
+            "rows": 29,
+            "mae": 27.103448275862068
+          },
+          "PT Serif": {
+            "rows": 29,
+            "mae": 18.137931034482758
+          },
+          "PT Serif Bold": {
+            "rows": 29,
+            "mae": 21.482758620689655
+          },
+          "PT Serif Bold Italic": {
+            "rows": 29,
+            "mae": 21.75862068965517
+          },
+          "PT Serif Caption": {
+            "rows": 29,
+            "mae": 21.03448275862069
+          },
+          "PT Serif Caption Italic": {
+            "rows": 29,
+            "mae": 22.137931034482758
+          },
+          "PT Serif Italic": {
+            "rows": 29,
+            "mae": 19.655172413793103
+          },
+          "STIX Two Text": {
+            "rows": 31,
+            "mae": 20.096774193548388
+          },
+          "Source Sans Pro": {
+            "rows": 31,
+            "mae": 12.387096774193548
+          },
+          "Source Sans Pro Bold": {
+            "rows": 31,
+            "mae": 16.483870967741936
+          },
+          "Source Sans Pro Italic": {
+            "rows": 31,
+            "mae": 19.967741935483872
+          },
+          "Source Serif Pro": {
+            "rows": 31,
+            "mae": 20.580645161290324
+          },
+          "Spectral Regular": {
+            "rows": 29,
+            "mae": 11.03448275862069
+          }
+        },
+        "families_better": 5,
+        "families_worse": 15,
+        "worst_family_regression": {
+          "family": "IBM Plex Sans",
+          "delta_mae": 2.67741935483871
+        }
+      },
+      "joint": {
+        "pooled_mae": 18.27596191860465,
+        "family_balanced_mae": 16.44327096741088,
+        "boundary_rows": 0,
+        "scripts": {
+          "ASCII Latin": {
+            "rows": 456,
+            "mae": 25.338926809210527
+          },
+          "Cyrillic": {
+            "rows": 510,
+            "mae": 13.71525306372549
+          },
+          "other": {
+            "rows": 109,
+            "mae": 10.067241972477063
+          }
+        },
+        "families": {
+          "Andika": {
+            "rows": 29,
+            "mae": 14.51373922413793
+          },
+          "Bitter": {
+            "rows": 29,
+            "mae": 25.96551724137931
+          },
+          "Charis SIL": {
+            "rows": 29,
+            "mae": 10.152882543103448
+          },
+          "Computer Modern Unicode": {
+            "rows": 31,
+            "mae": 17.032258064516128
+          },
+          "Cooper Hewitt": {
+            "rows": 14,
+            "mae": 20.928571428571427
+          },
+          "Fira Sans": {
+            "rows": 31,
+            "mae": 11.451612903225806
+          },
+          "GFS Neohellenic": {
+            "rows": 16,
+            "mae": 19.1875
+          },
+          "Gentium Plus": {
+            "rows": 31,
+            "mae": 10.158921370967743
+          },
+          "IBM Plex Sans": {
+            "rows": 31,
+            "mae": 10.451612903225806
+          },
+          "Inria": {
+            "rows": 28,
+            "mae": 16.642857142857142
+          },
+          "Inter": {
+            "rows": 31,
+            "mae": 11.561305443548386
+          },
+          "Lato": {
+            "rows": 31,
+            "mae": 17.951612903225808
+          },
+          "Libertinus": {
+            "rows": 62,
+            "mae": 15.225806451612904
+          },
+          "Merriweather": {
+            "rows": 30,
+            "mae": 20.75
+          },
+          "Noto": {
+            "rows": 62,
+            "mae": 13.03225806451613
+          },
+          "PT Sans": {
+            "rows": 232,
+            "mae": 23.84051724137931
+          },
+          "PT Serif": {
+            "rows": 174,
+            "mae": 21.563218390804597
+          },
+          "STIX Two Text": {
+            "rows": 31,
+            "mae": 19.967741935483872
+          },
+          "Source": {
+            "rows": 124,
+            "mae": 16.556451612903224
+          },
+          "Spectral": {
+            "rows": 29,
+            "mae": 11.931034482758621
+          }
+        },
+        "fonts": {
+          "Andika": {
+            "rows": 29,
+            "mae": 14.51373922413793
+          },
+          "Bitter": {
+            "rows": 29,
+            "mae": 25.96551724137931
+          },
+          "Charis SIL": {
+            "rows": 29,
+            "mae": 10.152882543103448
+          },
+          "Computer Modern Unicode": {
+            "rows": 31,
+            "mae": 17.032258064516128
+          },
+          "Cooper Hewitt": {
+            "rows": 14,
+            "mae": 20.928571428571427
+          },
+          "Fira Sans": {
+            "rows": 31,
+            "mae": 11.451612903225806
+          },
+          "GFS Neohellenic": {
+            "rows": 16,
+            "mae": 19.1875
+          },
+          "Gentium Plus": {
+            "rows": 31,
+            "mae": 10.158921370967743
+          },
+          "IBM Plex Sans": {
+            "rows": 31,
+            "mae": 10.451612903225806
+          },
+          "Inria Sans": {
+            "rows": 14,
+            "mae": 16.214285714285715
+          },
+          "Inria Serif": {
+            "rows": 14,
+            "mae": 17.071428571428573
+          },
+          "Inter Regular": {
+            "rows": 31,
+            "mae": 11.561305443548386
+          },
+          "Lato": {
+            "rows": 31,
+            "mae": 17.951612903225808
+          },
+          "Libertinus Sans": {
+            "rows": 31,
+            "mae": 16.419354838709676
+          },
+          "Libertinus Serif": {
+            "rows": 31,
+            "mae": 14.03225806451613
+          },
+          "Merriweather": {
+            "rows": 30,
+            "mae": 20.75
+          },
+          "Noto Sans": {
+            "rows": 31,
+            "mae": 12.96774193548387
+          },
+          "Noto Serif Regular": {
+            "rows": 31,
+            "mae": 13.096774193548388
+          },
+          "PT Sans": {
+            "rows": 29,
+            "mae": 22.137931034482758
+          },
+          "PT Sans Bold": {
+            "rows": 29,
+            "mae": 27.0
+          },
+          "PT Sans Bold Italic": {
+            "rows": 29,
+            "mae": 26.0
+          },
+          "PT Sans Caption": {
+            "rows": 29,
+            "mae": 19.379310344827587
+          },
+          "PT Sans Caption Bold": {
+            "rows": 29,
+            "mae": 28.482758620689655
+          },
+          "PT Sans Italic": {
+            "rows": 29,
+            "mae": 22.03448275862069
+          },
+          "PT Sans Narrow": {
+            "rows": 29,
+            "mae": 20.0
+          },
+          "PT Sans Narrow Bold": {
+            "rows": 29,
+            "mae": 25.689655172413794
+          },
+          "PT Serif": {
+            "rows": 29,
+            "mae": 19.20689655172414
+          },
+          "PT Serif Bold": {
+            "rows": 29,
+            "mae": 21.724137931034484
+          },
+          "PT Serif Bold Italic": {
+            "rows": 29,
+            "mae": 21.586206896551722
+          },
+          "PT Serif Caption": {
+            "rows": 29,
+            "mae": 22.310344827586206
+          },
+          "PT Serif Caption Italic": {
+            "rows": 29,
+            "mae": 22.551724137931036
+          },
+          "PT Serif Italic": {
+            "rows": 29,
+            "mae": 22.0
+          },
+          "STIX Two Text": {
+            "rows": 31,
+            "mae": 19.967741935483872
+          },
+          "Source Sans Pro": {
+            "rows": 31,
+            "mae": 11.516129032258064
+          },
+          "Source Sans Pro Bold": {
+            "rows": 31,
+            "mae": 15.838709677419354
+          },
+          "Source Sans Pro Italic": {
+            "rows": 31,
+            "mae": 19.06451612903226
+          },
+          "Source Serif Pro": {
+            "rows": 31,
+            "mae": 19.806451612903224
+          },
+          "Spectral Regular": {
+            "rows": 29,
+            "mae": 11.931034482758621
+          }
+        },
+        "families_better": 6,
+        "families_worse": 14,
+        "worst_family_regression": {
+          "family": "Computer Modern Unicode",
+          "delta_mae": 2.096774193548386
+        }
+      },
+      "gradient": {
+        "pooled_mae": 17.86753895348837,
+        "family_balanced_mae": 16.37397484556253,
+        "boundary_rows": 0,
+        "scripts": {
+          "ASCII Latin": {
+            "rows": 456,
+            "mae": 24.63293208607456
+          },
+          "Cyrillic": {
+            "rows": 510,
+            "mae": 13.453304534313725
+          },
+          "other": {
+            "rows": 109,
+            "mae": 10.218367259174311
+          }
+        },
+        "families": {
+          "Andika": {
+            "rows": 29,
+            "mae": 16.786772629310345
+          },
+          "Bitter": {
+            "rows": 29,
+            "mae": 26.275862068965516
+          },
+          "Charis SIL": {
+            "rows": 29,
+            "mae": 11.516702586206897
+          },
+          "Computer Modern Unicode": {
+            "rows": 31,
+            "mae": 16.419354838709676
+          },
+          "Cooper Hewitt": {
+            "rows": 14,
+            "mae": 21.571428571428573
+          },
+          "Fira Sans": {
+            "rows": 31,
+            "mae": 10.516129032258064
+          },
+          "GFS Neohellenic": {
+            "rows": 16,
+            "mae": 21.375
+          },
+          "Gentium Plus": {
+            "rows": 31,
+            "mae": 10.017162298387097
+          },
+          "IBM Plex Sans": {
+            "rows": 31,
+            "mae": 9.0
+          },
+          "Inria": {
+            "rows": 28,
+            "mae": 16.5
+          },
+          "Inter": {
+            "rows": 31,
+            "mae": 11.734566532258064
+          },
+          "Lato": {
+            "rows": 31,
+            "mae": 16.387096774193548
+          },
+          "Libertinus": {
+            "rows": 62,
+            "mae": 15.096774193548388
+          },
+          "Merriweather": {
+            "rows": 30,
+            "mae": 20.316666666666666
+          },
+          "Noto": {
+            "rows": 62,
+            "mae": 12.258064516129032
+          },
+          "PT Sans": {
+            "rows": 232,
+            "mae": 22.68103448275862
+          },
+          "PT Serif": {
+            "rows": 174,
+            "mae": 21.385057471264368
+          },
+          "STIX Two Text": {
+            "rows": 31,
+            "mae": 19.258064516129032
+          },
+          "Source": {
+            "rows": 124,
+            "mae": 15.935483870967742
+          },
+          "Spectral": {
+            "rows": 29,
+            "mae": 12.448275862068966
+          }
+        },
+        "fonts": {
+          "Andika": {
+            "rows": 29,
+            "mae": 16.786772629310345
+          },
+          "Bitter": {
+            "rows": 29,
+            "mae": 26.275862068965516
+          },
+          "Charis SIL": {
+            "rows": 29,
+            "mae": 11.516702586206897
+          },
+          "Computer Modern Unicode": {
+            "rows": 31,
+            "mae": 16.419354838709676
+          },
+          "Cooper Hewitt": {
+            "rows": 14,
+            "mae": 21.571428571428573
+          },
+          "Fira Sans": {
+            "rows": 31,
+            "mae": 10.516129032258064
+          },
+          "GFS Neohellenic": {
+            "rows": 16,
+            "mae": 21.375
+          },
+          "Gentium Plus": {
+            "rows": 31,
+            "mae": 10.017162298387097
+          },
+          "IBM Plex Sans": {
+            "rows": 31,
+            "mae": 9.0
+          },
+          "Inria Sans": {
+            "rows": 14,
+            "mae": 16.142857142857142
+          },
+          "Inria Serif": {
+            "rows": 14,
+            "mae": 16.857142857142858
+          },
+          "Inter Regular": {
+            "rows": 31,
+            "mae": 11.734566532258064
+          },
+          "Lato": {
+            "rows": 31,
+            "mae": 16.387096774193548
+          },
+          "Libertinus Sans": {
+            "rows": 31,
+            "mae": 17.096774193548388
+          },
+          "Libertinus Serif": {
+            "rows": 31,
+            "mae": 13.096774193548388
+          },
+          "Merriweather": {
+            "rows": 30,
+            "mae": 20.316666666666666
+          },
+          "Noto Sans": {
+            "rows": 31,
+            "mae": 12.774193548387096
+          },
+          "Noto Serif Regular": {
+            "rows": 31,
+            "mae": 11.741935483870968
+          },
+          "PT Sans": {
+            "rows": 29,
+            "mae": 21.20689655172414
+          },
+          "PT Sans Bold": {
+            "rows": 29,
+            "mae": 25.79310344827586
+          },
+          "PT Sans Bold Italic": {
+            "rows": 29,
+            "mae": 24.79310344827586
+          },
+          "PT Sans Caption": {
+            "rows": 29,
+            "mae": 18.310344827586206
+          },
+          "PT Sans Caption Bold": {
+            "rows": 29,
+            "mae": 27.310344827586206
+          },
+          "PT Sans Italic": {
+            "rows": 29,
+            "mae": 20.79310344827586
+          },
+          "PT Sans Narrow": {
+            "rows": 29,
+            "mae": 18.482758620689655
+          },
+          "PT Sans Narrow Bold": {
+            "rows": 29,
+            "mae": 24.75862068965517
+          },
+          "PT Serif": {
+            "rows": 29,
+            "mae": 18.620689655172413
+          },
+          "PT Serif Bold": {
+            "rows": 29,
+            "mae": 21.448275862068964
+          },
+          "PT Serif Bold Italic": {
+            "rows": 29,
+            "mae": 21.482758620689655
+          },
+          "PT Serif Caption": {
+            "rows": 29,
+            "mae": 22.137931034482758
+          },
+          "PT Serif Caption Italic": {
+            "rows": 29,
+            "mae": 22.724137931034484
+          },
+          "PT Serif Italic": {
+            "rows": 29,
+            "mae": 21.896551724137932
+          },
+          "STIX Two Text": {
+            "rows": 31,
+            "mae": 19.258064516129032
+          },
+          "Source Sans Pro": {
+            "rows": 31,
+            "mae": 11.419354838709678
+          },
+          "Source Sans Pro Bold": {
+            "rows": 31,
+            "mae": 14.903225806451612
+          },
+          "Source Sans Pro Italic": {
+            "rows": 31,
+            "mae": 18.129032258064516
+          },
+          "Source Serif Pro": {
+            "rows": 31,
+            "mae": 19.29032258064516
+          },
+          "Spectral Regular": {
+            "rows": 29,
+            "mae": 12.448275862068966
+          }
+        },
+        "families_better": 8,
+        "families_worse": 12,
+        "worst_family_regression": {
+          "family": "Cooper Hewitt",
+          "delta_mae": 2.5
+        }
+      }
+    },
+    "89": {
+      "baseline": {
+        "pooled_mae": 20.219583575581396,
+        "family_balanced_mae": 21.46431551136514,
+        "boundary_rows": 0,
+        "scripts": {
+          "ASCII Latin": {
+            "rows": 456,
+            "mae": 24.504092310855263
+          },
+          "Cyrillic": {
+            "rows": 510,
+            "mae": 18.020978860294118
+          },
+          "other": {
+            "rows": 109,
+            "mae": 12.582449827981652
+          }
+        },
+        "families": {
+          "Andika": {
+            "rows": 29,
+            "mae": 38.3721713362069
+          },
+          "Bitter": {
+            "rows": 29,
+            "mae": 20.0
+          },
+          "Charis SIL": {
+            "rows": 29,
+            "mae": 28.758081896551722
+          },
+          "Computer Modern Unicode": {
+            "rows": 31,
+            "mae": 22.64516129032258
+          },
+          "Cooper Hewitt": {
+            "rows": 14,
+            "mae": 18.0
+          },
+          "Fira Sans": {
+            "rows": 31,
+            "mae": 12.32258064516129
+          },
+          "GFS Neohellenic": {
+            "rows": 16,
+            "mae": 52.25
+          },
+          "Gentium Plus": {
+            "rows": 31,
+            "mae": 14.632872983870968
+          },
+          "IBM Plex Sans": {
+            "rows": 31,
+            "mae": 16.29032258064516
+          },
+          "Inria": {
+            "rows": 28,
+            "mae": 17.642857142857142
+          },
+          "Inter": {
+            "rows": 31,
+            "mae": 19.95664314516129
+          },
+          "Lato": {
+            "rows": 31,
+            "mae": 12.629032258064516
+          },
+          "Libertinus": {
+            "rows": 62,
+            "mae": 23.693548387096776
+          },
+          "Merriweather": {
+            "rows": 30,
+            "mae": 18.483333333333334
+          },
+          "Noto": {
+            "rows": 62,
+            "mae": 16.822580645161292
+          },
+          "PT Sans": {
+            "rows": 232,
+            "mae": 20.935344827586206
+          },
+          "PT Serif": {
+            "rows": 174,
+            "mae": 21.724137931034484
+          },
+          "STIX Two Text": {
+            "rows": 31,
+            "mae": 16.677419354838708
+          },
+          "Source": {
+            "rows": 124,
+            "mae": 13.346774193548388
+          },
+          "Spectral": {
+            "rows": 29,
+            "mae": 24.103448275862068
+          }
+        },
+        "fonts": {
+          "Andika": {
+            "rows": 29,
+            "mae": 38.3721713362069
+          },
+          "Bitter": {
+            "rows": 29,
+            "mae": 20.0
+          },
+          "Charis SIL": {
+            "rows": 29,
+            "mae": 28.758081896551722
+          },
+          "Computer Modern Unicode": {
+            "rows": 31,
+            "mae": 22.64516129032258
+          },
+          "Cooper Hewitt": {
+            "rows": 14,
+            "mae": 18.0
+          },
+          "Fira Sans": {
+            "rows": 31,
+            "mae": 12.32258064516129
+          },
+          "GFS Neohellenic": {
+            "rows": 16,
+            "mae": 52.25
+          },
+          "Gentium Plus": {
+            "rows": 31,
+            "mae": 14.632872983870968
+          },
+          "IBM Plex Sans": {
+            "rows": 31,
+            "mae": 16.29032258064516
+          },
+          "Inria Sans": {
+            "rows": 14,
+            "mae": 16.428571428571427
+          },
+          "Inria Serif": {
+            "rows": 14,
+            "mae": 18.857142857142858
+          },
+          "Inter Regular": {
+            "rows": 31,
+            "mae": 19.95664314516129
+          },
+          "Lato": {
+            "rows": 31,
+            "mae": 12.629032258064516
+          },
+          "Libertinus Sans": {
+            "rows": 31,
+            "mae": 26.161290322580644
+          },
+          "Libertinus Serif": {
+            "rows": 31,
+            "mae": 21.225806451612904
+          },
+          "Merriweather": {
+            "rows": 30,
+            "mae": 18.483333333333334
+          },
+          "Noto Sans": {
+            "rows": 31,
+            "mae": 19.64516129032258
+          },
+          "Noto Serif Regular": {
+            "rows": 31,
+            "mae": 14.0
+          },
+          "PT Sans": {
+            "rows": 29,
+            "mae": 16.93103448275862
+          },
+          "PT Sans Bold": {
+            "rows": 29,
+            "mae": 22.79310344827586
+          },
+          "PT Sans Bold Italic": {
+            "rows": 29,
+            "mae": 24.620689655172413
+          },
+          "PT Sans Caption": {
+            "rows": 29,
+            "mae": 16.82758620689655
+          },
+          "PT Sans Caption Bold": {
+            "rows": 29,
+            "mae": 23.93103448275862
+          },
+          "PT Sans Italic": {
+            "rows": 29,
+            "mae": 19.82758620689655
+          },
+          "PT Sans Narrow": {
+            "rows": 29,
+            "mae": 16.06896551724138
+          },
+          "PT Sans Narrow Bold": {
+            "rows": 29,
+            "mae": 26.482758620689655
+          },
+          "PT Serif": {
+            "rows": 29,
+            "mae": 18.275862068965516
+          },
+          "PT Serif Bold": {
+            "rows": 29,
+            "mae": 21.03448275862069
+          },
+          "PT Serif Bold Italic": {
+            "rows": 29,
+            "mae": 21.517241379310345
+          },
+          "PT Serif Caption": {
+            "rows": 29,
+            "mae": 23.24137931034483
+          },
+          "PT Serif Caption Italic": {
+            "rows": 29,
+            "mae": 24.79310344827586
+          },
+          "PT Serif Italic": {
+            "rows": 29,
+            "mae": 21.482758620689655
+          },
+          "STIX Two Text": {
+            "rows": 31,
+            "mae": 16.677419354838708
+          },
+          "Source Sans Pro": {
+            "rows": 31,
+            "mae": 12.870967741935484
+          },
+          "Source Sans Pro Bold": {
+            "rows": 31,
+            "mae": 11.451612903225806
+          },
+          "Source Sans Pro Italic": {
+            "rows": 31,
+            "mae": 14.225806451612904
+          },
+          "Source Serif Pro": {
+            "rows": 31,
+            "mae": 14.838709677419354
+          },
+          "Spectral Regular": {
+            "rows": 29,
+            "mae": 24.103448275862068
+          }
+        }
+      },
+      "equidistant": {
+        "pooled_mae": 18.81124956395349,
+        "family_balanced_mae": 18.242622591156177,
+        "boundary_rows": 0,
+        "scripts": {
+          "ASCII Latin": {
+            "rows": 456,
+            "mae": 22.323869243421054
+          },
+          "Cyrillic": {
+            "rows": 510,
+            "mae": 17.624494485294118
+          },
+          "other": {
+            "rows": 109,
+            "mae": 9.668960722477065
+          }
+        },
+        "families": {
+          "Andika": {
+            "rows": 29,
+            "mae": 31.09846443965517
+          },
+          "Bitter": {
+            "rows": 29,
+            "mae": 19.655172413793103
+          },
+          "Charis SIL": {
+            "rows": 29,
+            "mae": 23.033405172413794
+          },
+          "Computer Modern Unicode": {
+            "rows": 31,
+            "mae": 20.129032258064516
+          },
+          "Cooper Hewitt": {
+            "rows": 14,
+            "mae": 12.785714285714286
+          },
+          "Fira Sans": {
+            "rows": 31,
+            "mae": 8.806451612903226
+          },
+          "GFS Neohellenic": {
+            "rows": 16,
+            "mae": 43.8125
+          },
+          "Gentium Plus": {
+            "rows": 31,
+            "mae": 9.670982862903227
+          },
+          "IBM Plex Sans": {
+            "rows": 31,
+            "mae": 11.806451612903226
+          },
+          "Inria": {
+            "rows": 28,
+            "mae": 11.821428571428571
+          },
+          "Inter": {
+            "rows": 31,
+            "mae": 14.17640625
+          },
+          "Lato": {
+            "rows": 31,
+            "mae": 13.112903225806452
+          },
+          "Libertinus": {
+            "rows": 62,
+            "mae": 18.741935483870968
+          },
+          "Merriweather": {
+            "rows": 30,
+            "mae": 17.383333333333333
+          },
+          "Noto": {
+            "rows": 62,
+            "mae": 13.419354838709678
+          },
+          "PT Sans": {
+            "rows": 232,
+            "mae": 23.44396551724138
+          },
+          "PT Serif": {
+            "rows": 174,
+            "mae": 21.551724137931036
+          },
+          "STIX Two Text": {
+            "rows": 31,
+            "mae": 19.161290322580644
+          },
+          "Source": {
+            "rows": 124,
+            "mae": 13.241935483870968
+          },
+          "Spectral": {
+            "rows": 29,
+            "mae": 18.0
+          }
+        },
+        "fonts": {
+          "Andika": {
+            "rows": 29,
+            "mae": 31.09846443965517
+          },
+          "Bitter": {
+            "rows": 29,
+            "mae": 19.655172413793103
+          },
+          "Charis SIL": {
+            "rows": 29,
+            "mae": 23.033405172413794
+          },
+          "Computer Modern Unicode": {
+            "rows": 31,
+            "mae": 20.129032258064516
+          },
+          "Cooper Hewitt": {
+            "rows": 14,
+            "mae": 12.785714285714286
+          },
+          "Fira Sans": {
+            "rows": 31,
+            "mae": 8.806451612903226
+          },
+          "GFS Neohellenic": {
+            "rows": 16,
+            "mae": 43.8125
+          },
+          "Gentium Plus": {
+            "rows": 31,
+            "mae": 9.670982862903227
+          },
+          "IBM Plex Sans": {
+            "rows": 31,
+            "mae": 11.806451612903226
+          },
+          "Inria Sans": {
+            "rows": 14,
+            "mae": 13.5
+          },
+          "Inria Serif": {
+            "rows": 14,
+            "mae": 10.142857142857142
+          },
+          "Inter Regular": {
+            "rows": 31,
+            "mae": 14.17640625
+          },
+          "Lato": {
+            "rows": 31,
+            "mae": 13.112903225806452
+          },
+          "Libertinus Sans": {
+            "rows": 31,
+            "mae": 20.838709677419356
+          },
+          "Libertinus Serif": {
+            "rows": 31,
+            "mae": 16.64516129032258
+          },
+          "Merriweather": {
+            "rows": 30,
+            "mae": 17.383333333333333
+          },
+          "Noto Sans": {
+            "rows": 31,
+            "mae": 16.032258064516128
+          },
+          "Noto Serif Regular": {
+            "rows": 31,
+            "mae": 10.806451612903226
+          },
+          "PT Sans": {
+            "rows": 29,
+            "mae": 19.137931034482758
+          },
+          "PT Sans Bold": {
+            "rows": 29,
+            "mae": 27.82758620689655
+          },
+          "PT Sans Bold Italic": {
+            "rows": 29,
+            "mae": 27.275862068965516
+          },
+          "PT Sans Caption": {
+            "rows": 29,
+            "mae": 15.931034482758621
+          },
+          "PT Sans Caption Bold": {
+            "rows": 29,
+            "mae": 27.03448275862069
+          },
+          "PT Sans Italic": {
+            "rows": 29,
+            "mae": 21.06896551724138
+          },
+          "PT Sans Narrow": {
+            "rows": 29,
+            "mae": 19.275862068965516
+          },
+          "PT Sans Narrow Bold": {
+            "rows": 29,
+            "mae": 30.0
+          },
+          "PT Serif": {
+            "rows": 29,
+            "mae": 17.06896551724138
+          },
+          "PT Serif Bold": {
+            "rows": 29,
+            "mae": 21.379310344827587
+          },
+          "PT Serif Bold Italic": {
+            "rows": 29,
+            "mae": 23.17241379310345
+          },
+          "PT Serif Caption": {
+            "rows": 29,
+            "mae": 21.82758620689655
+          },
+          "PT Serif Caption Italic": {
+            "rows": 29,
+            "mae": 24.03448275862069
+          },
+          "PT Serif Italic": {
+            "rows": 29,
+            "mae": 21.82758620689655
+          },
+          "STIX Two Text": {
+            "rows": 31,
+            "mae": 19.161290322580644
+          },
+          "Source Sans Pro": {
+            "rows": 31,
+            "mae": 7.935483870967742
+          },
+          "Source Sans Pro Bold": {
+            "rows": 31,
+            "mae": 14.774193548387096
+          },
+          "Source Sans Pro Italic": {
+            "rows": 31,
+            "mae": 15.709677419354838
+          },
+          "Source Serif Pro": {
+            "rows": 31,
+            "mae": 14.548387096774194
+          },
+          "Spectral Regular": {
+            "rows": 29,
+            "mae": 18.0
+          }
+        },
+        "families_better": 17,
+        "families_worse": 3,
+        "worst_family_regression": {
+          "family": "PT Sans",
+          "delta_mae": 2.5086206896551744
+        }
+      },
+      "joint": {
+        "pooled_mae": 20.506517877906976,
+        "family_balanced_mae": 21.523527769363447,
+        "boundary_rows": 0,
+        "scripts": {
+          "ASCII Latin": {
+            "rows": 456,
+            "mae": 24.72960389254386
+          },
+          "Cyrillic": {
+            "rows": 510,
+            "mae": 18.45200674019608
+          },
+          "other": {
+            "rows": 109,
+            "mae": 12.452145928899082
+          }
+        },
+        "families": {
+          "Andika": {
+            "rows": 29,
+            "mae": 36.839978448275865
+          },
+          "Bitter": {
+            "rows": 29,
+            "mae": 23.137931034482758
+          },
+          "Charis SIL": {
+            "rows": 29,
+            "mae": 25.710533405172413
+          },
+          "Computer Modern Unicode": {
+            "rows": 31,
+            "mae": 23.35483870967742
+          },
+          "Cooper Hewitt": {
+            "rows": 14,
+            "mae": 21.142857142857142
+          },
+          "Fira Sans": {
+            "rows": 31,
+            "mae": 12.32258064516129
+          },
+          "GFS Neohellenic": {
+            "rows": 16,
+            "mae": 48.75
+          },
+          "Gentium Plus": {
+            "rows": 31,
+            "mae": 12.648034274193549
+          },
+          "IBM Plex Sans": {
+            "rows": 31,
+            "mae": 16.29032258064516
+          },
+          "Inria": {
+            "rows": 28,
+            "mae": 17.214285714285715
+          },
+          "Inter": {
+            "rows": 31,
+            "mae": 18.885574596774195
+          },
+          "Lato": {
+            "rows": 31,
+            "mae": 13.209677419354838
+          },
+          "Libertinus": {
+            "rows": 62,
+            "mae": 22.112903225806452
+          },
+          "Merriweather": {
+            "rows": 30,
+            "mae": 18.916666666666668
+          },
+          "Noto": {
+            "rows": 62,
+            "mae": 17.370967741935484
+          },
+          "PT Sans": {
+            "rows": 232,
+            "mae": 20.49137931034483
+          },
+          "PT Serif": {
+            "rows": 174,
+            "mae": 23.5
+          },
+          "STIX Two Text": {
+            "rows": 31,
+            "mae": 19.516129032258064
+          },
+          "Source": {
+            "rows": 124,
+            "mae": 14.814516129032258
+          },
+          "Spectral": {
+            "rows": 29,
+            "mae": 24.24137931034483
+          }
+        },
+        "fonts": {
+          "Andika": {
+            "rows": 29,
+            "mae": 36.839978448275865
+          },
+          "Bitter": {
+            "rows": 29,
+            "mae": 23.137931034482758
+          },
+          "Charis SIL": {
+            "rows": 29,
+            "mae": 25.710533405172413
+          },
+          "Computer Modern Unicode": {
+            "rows": 31,
+            "mae": 23.35483870967742
+          },
+          "Cooper Hewitt": {
+            "rows": 14,
+            "mae": 21.142857142857142
+          },
+          "Fira Sans": {
+            "rows": 31,
+            "mae": 12.32258064516129
+          },
+          "GFS Neohellenic": {
+            "rows": 16,
+            "mae": 48.75
+          },
+          "Gentium Plus": {
+            "rows": 31,
+            "mae": 12.648034274193549
+          },
+          "IBM Plex Sans": {
+            "rows": 31,
+            "mae": 16.29032258064516
+          },
+          "Inria Sans": {
+            "rows": 14,
+            "mae": 14.857142857142858
+          },
+          "Inria Serif": {
+            "rows": 14,
+            "mae": 19.571428571428573
+          },
+          "Inter Regular": {
+            "rows": 31,
+            "mae": 18.885574596774195
+          },
+          "Lato": {
+            "rows": 31,
+            "mae": 13.209677419354838
+          },
+          "Libertinus Sans": {
+            "rows": 31,
+            "mae": 25.096774193548388
+          },
+          "Libertinus Serif": {
+            "rows": 31,
+            "mae": 19.129032258064516
+          },
+          "Merriweather": {
+            "rows": 30,
+            "mae": 18.916666666666668
+          },
+          "Noto Sans": {
+            "rows": 31,
+            "mae": 20.35483870967742
+          },
+          "Noto Serif Regular": {
+            "rows": 31,
+            "mae": 14.387096774193548
+          },
+          "PT Sans": {
+            "rows": 29,
+            "mae": 17.586206896551722
+          },
+          "PT Sans Bold": {
+            "rows": 29,
+            "mae": 22.448275862068964
+          },
+          "PT Sans Bold Italic": {
+            "rows": 29,
+            "mae": 23.413793103448278
+          },
+          "PT Sans Caption": {
+            "rows": 29,
+            "mae": 16.448275862068964
+          },
+          "PT Sans Caption Bold": {
+            "rows": 29,
+            "mae": 20.862068965517242
+          },
+          "PT Sans Italic": {
+            "rows": 29,
+            "mae": 19.82758620689655
+          },
+          "PT Sans Narrow": {
+            "rows": 29,
+            "mae": 17.620689655172413
+          },
+          "PT Sans Narrow Bold": {
+            "rows": 29,
+            "mae": 25.724137931034484
+          },
+          "PT Serif": {
+            "rows": 29,
+            "mae": 19.79310344827586
+          },
+          "PT Serif Bold": {
+            "rows": 29,
+            "mae": 22.137931034482758
+          },
+          "PT Serif Bold Italic": {
+            "rows": 29,
+            "mae": 22.413793103448278
+          },
+          "PT Serif Caption": {
+            "rows": 29,
+            "mae": 24.93103448275862
+          },
+          "PT Serif Caption Italic": {
+            "rows": 29,
+            "mae": 24.75862068965517
+          },
+          "PT Serif Italic": {
+            "rows": 29,
+            "mae": 26.96551724137931
+          },
+          "STIX Two Text": {
+            "rows": 31,
+            "mae": 19.516129032258064
+          },
+          "Source Sans Pro": {
+            "rows": 31,
+            "mae": 12.903225806451612
+          },
+          "Source Sans Pro Bold": {
+            "rows": 31,
+            "mae": 14.290322580645162
+          },
+          "Source Sans Pro Italic": {
+            "rows": 31,
+            "mae": 15.290322580645162
+          },
+          "Source Serif Pro": {
+            "rows": 31,
+            "mae": 16.774193548387096
+          },
+          "Spectral Regular": {
+            "rows": 29,
+            "mae": 24.24137931034483
+          }
+        },
+        "families_better": 8,
+        "families_worse": 10,
+        "worst_family_regression": {
+          "family": "Cooper Hewitt",
+          "delta_mae": 3.1428571428571423
+        }
+      },
+      "gradient": {
+        "pooled_mae": 21.704657848837208,
+        "family_balanced_mae": 23.858067803511837,
+        "boundary_rows": 0,
+        "scripts": {
+          "ASCII Latin": {
+            "rows": 456,
+            "mae": 25.542104920504386
+          },
+          "Cyrillic": {
+            "rows": 510,
+            "mae": 19.480269607843137
+          },
+          "other": {
+            "rows": 109,
+            "mae": 16.05843893348624
+          }
+        },
+        "families": {
+          "Andika": {
+            "rows": 29,
+            "mae": 42.581492456896555
+          },
+          "Bitter": {
+            "rows": 29,
+            "mae": 24.20689655172414
+          },
+          "Charis SIL": {
+            "rows": 29,
+            "mae": 29.162176724137932
+          },
+          "Computer Modern Unicode": {
+            "rows": 31,
+            "mae": 25.548387096774192
+          },
+          "Cooper Hewitt": {
+            "rows": 14,
+            "mae": 24.285714285714285
+          },
+          "Fira Sans": {
+            "rows": 31,
+            "mae": 15.64516129032258
+          },
+          "GFS Neohellenic": {
+            "rows": 16,
+            "mae": 54.375
+          },
+          "Gentium Plus": {
+            "rows": 31,
+            "mae": 15.420100806451613
+          },
+          "IBM Plex Sans": {
+            "rows": 31,
+            "mae": 19.483870967741936
+          },
+          "Inria": {
+            "rows": 28,
+            "mae": 20.428571428571427
+          },
+          "Inter": {
+            "rows": 31,
+            "mae": 24.981214717741935
+          },
+          "Lato": {
+            "rows": 31,
+            "mae": 15.17741935483871
+          },
+          "Libertinus": {
+            "rows": 62,
+            "mae": 25.629032258064516
+          },
+          "Merriweather": {
+            "rows": 30,
+            "mae": 19.3
+          },
+          "Noto": {
+            "rows": 62,
+            "mae": 19.661290322580644
+          },
+          "PT Sans": {
+            "rows": 232,
+            "mae": 18.81896551724138
+          },
+          "PT Serif": {
+            "rows": 174,
+            "mae": 23.448275862068964
+          },
+          "STIX Two Text": {
+            "rows": 31,
+            "mae": 17.70967741935484
+          },
+          "Source": {
+            "rows": 124,
+            "mae": 16.677419354838708
+          },
+          "Spectral": {
+            "rows": 29,
+            "mae": 24.620689655172413
+          }
+        },
+        "fonts": {
+          "Andika": {
+            "rows": 29,
+            "mae": 42.581492456896555
+          },
+          "Bitter": {
+            "rows": 29,
+            "mae": 24.20689655172414
+          },
+          "Charis SIL": {
+            "rows": 29,
+            "mae": 29.162176724137932
+          },
+          "Computer Modern Unicode": {
+            "rows": 31,
+            "mae": 25.548387096774192
+          },
+          "Cooper Hewitt": {
+            "rows": 14,
+            "mae": 24.285714285714285
+          },
+          "Fira Sans": {
+            "rows": 31,
+            "mae": 15.64516129032258
+          },
+          "GFS Neohellenic": {
+            "rows": 16,
+            "mae": 54.375
+          },
+          "Gentium Plus": {
+            "rows": 31,
+            "mae": 15.420100806451613
+          },
+          "IBM Plex Sans": {
+            "rows": 31,
+            "mae": 19.483870967741936
+          },
+          "Inria Sans": {
+            "rows": 14,
+            "mae": 16.428571428571427
+          },
+          "Inria Serif": {
+            "rows": 14,
+            "mae": 24.428571428571427
+          },
+          "Inter Regular": {
+            "rows": 31,
+            "mae": 24.981214717741935
+          },
+          "Lato": {
+            "rows": 31,
+            "mae": 15.17741935483871
+          },
+          "Libertinus Sans": {
+            "rows": 31,
+            "mae": 30.032258064516128
+          },
+          "Libertinus Serif": {
+            "rows": 31,
+            "mae": 21.225806451612904
+          },
+          "Merriweather": {
+            "rows": 30,
+            "mae": 19.3
+          },
+          "Noto Sans": {
+            "rows": 31,
+            "mae": 24.258064516129032
+          },
+          "Noto Serif Regular": {
+            "rows": 31,
+            "mae": 15.064516129032258
+          },
+          "PT Sans": {
+            "rows": 29,
+            "mae": 17.344827586206897
+          },
+          "PT Sans Bold": {
+            "rows": 29,
+            "mae": 19.689655172413794
+          },
+          "PT Sans Bold Italic": {
+            "rows": 29,
+            "mae": 20.310344827586206
+          },
+          "PT Sans Caption": {
+            "rows": 29,
+            "mae": 19.137931034482758
+          },
+          "PT Sans Caption Bold": {
+            "rows": 29,
+            "mae": 18.620689655172413
+          },
+          "PT Sans Italic": {
+            "rows": 29,
+            "mae": 17.551724137931036
+          },
+          "PT Sans Narrow": {
+            "rows": 29,
+            "mae": 14.551724137931034
+          },
+          "PT Sans Narrow Bold": {
+            "rows": 29,
+            "mae": 23.344827586206897
+          },
+          "PT Serif": {
+            "rows": 29,
+            "mae": 19.79310344827586
+          },
+          "PT Serif Bold": {
+            "rows": 29,
+            "mae": 21.413793103448278
+          },
+          "PT Serif Bold Italic": {
+            "rows": 29,
+            "mae": 22.03448275862069
+          },
+          "PT Serif Caption": {
+            "rows": 29,
+            "mae": 24.96551724137931
+          },
+          "PT Serif Caption Italic": {
+            "rows": 29,
+            "mae": 25.896551724137932
+          },
+          "PT Serif Italic": {
+            "rows": 29,
+            "mae": 26.586206896551722
+          },
+          "STIX Two Text": {
+            "rows": 31,
+            "mae": 17.70967741935484
+          },
+          "Source Sans Pro": {
+            "rows": 31,
+            "mae": 18.806451612903224
+          },
+          "Source Sans Pro Bold": {
+            "rows": 31,
+            "mae": 12.903225806451612
+          },
+          "Source Sans Pro Italic": {
+            "rows": 31,
+            "mae": 17.516129032258064
+          },
+          "Source Serif Pro": {
+            "rows": 31,
+            "mae": 17.483870967741936
+          },
+          "Spectral Regular": {
+            "rows": 29,
+            "mae": 24.620689655172413
+          }
+        },
+        "families_better": 1,
+        "families_worse": 19,
+        "worst_family_regression": {
+          "family": "Cooper Hewitt",
+          "delta_mae": 6.285714285714285
+        }
+      }
+    },
+    "100": {
+      "baseline": {
+        "pooled_mae": 22.21301860465116,
+        "family_balanced_mae": 24.240292273326183,
+        "boundary_rows": 0,
+        "scripts": {
+          "ASCII Latin": {
+            "rows": 456,
+            "mae": 26.624691954495614
+          },
+          "Cyrillic": {
+            "rows": 510,
+            "mae": 19.868068321078432
+          },
+          "other": {
+            "rows": 109,
+            "mae": 14.728629587155963
+          }
+        },
+        "families": {
+          "Andika": {
+            "rows": 29,
+            "mae": 43.15396012931034
+          },
+          "Bitter": {
+            "rows": 29,
+            "mae": 19.620689655172413
+          },
+          "Charis SIL": {
+            "rows": 29,
+            "mae": 32.36126077586207
+          },
+          "Computer Modern Unicode": {
+            "rows": 31,
+            "mae": 26.838709677419356
+          },
+          "Cooper Hewitt": {
+            "rows": 14,
+            "mae": 20.428571428571427
+          },
+          "Fira Sans": {
+            "rows": 31,
+            "mae": 14.258064516129032
+          },
+          "GFS Neohellenic": {
+            "rows": 16,
+            "mae": 58.6875
+          },
+          "Gentium Plus": {
+            "rows": 31,
+            "mae": 17.310836693548385
+          },
+          "IBM Plex Sans": {
+            "rows": 31,
+            "mae": 19.677419354838708
+          },
+          "Inria": {
+            "rows": 28,
+            "mae": 20.928571428571427
+          },
+          "Inter": {
+            "rows": 31,
+            "mae": 24.981214717741935
+          },
+          "Lato": {
+            "rows": 31,
+            "mae": 15.241935483870968
+          },
+          "Libertinus": {
+            "rows": 62,
+            "mae": 27.06451612903226
+          },
+          "Merriweather": {
+            "rows": 30,
+            "mae": 19.416666666666668
+          },
+          "Noto": {
+            "rows": 62,
+            "mae": 19.758064516129032
+          },
+          "PT Sans": {
+            "rows": 232,
+            "mae": 21.232758620689655
+          },
+          "PT Serif": {
+            "rows": 174,
+            "mae": 23.344827586206897
+          },
+          "STIX Two Text": {
+            "rows": 31,
+            "mae": 17.612903225806452
+          },
+          "Source": {
+            "rows": 124,
+            "mae": 14.508064516129032
+          },
+          "Spectral": {
+            "rows": 29,
+            "mae": 28.379310344827587
+          }
+        },
+        "fonts": {
+          "Andika": {
+            "rows": 29,
+            "mae": 43.15396012931034
+          },
+          "Bitter": {
+            "rows": 29,
+            "mae": 19.620689655172413
+          },
+          "Charis SIL": {
+            "rows": 29,
+            "mae": 32.36126077586207
+          },
+          "Computer Modern Unicode": {
+            "rows": 31,
+            "mae": 26.838709677419356
+          },
+          "Cooper Hewitt": {
+            "rows": 14,
+            "mae": 20.428571428571427
+          },
+          "Fira Sans": {
+            "rows": 31,
+            "mae": 14.258064516129032
+          },
+          "GFS Neohellenic": {
+            "rows": 16,
+            "mae": 58.6875
+          },
+          "Gentium Plus": {
+            "rows": 31,
+            "mae": 17.310836693548385
+          },
+          "IBM Plex Sans": {
+            "rows": 31,
+            "mae": 19.677419354838708
+          },
+          "Inria Sans": {
+            "rows": 14,
+            "mae": 19.571428571428573
+          },
+          "Inria Serif": {
+            "rows": 14,
+            "mae": 22.285714285714285
+          },
+          "Inter Regular": {
+            "rows": 31,
+            "mae": 24.981214717741935
+          },
+          "Lato": {
+            "rows": 31,
+            "mae": 15.241935483870968
+          },
+          "Libertinus Sans": {
+            "rows": 31,
+            "mae": 29.096774193548388
+          },
+          "Libertinus Serif": {
+            "rows": 31,
+            "mae": 25.032258064516128
+          },
+          "Merriweather": {
+            "rows": 30,
+            "mae": 19.416666666666668
+          },
+          "Noto Sans": {
+            "rows": 31,
+            "mae": 22.903225806451612
+          },
+          "Noto Serif Regular": {
+            "rows": 31,
+            "mae": 16.612903225806452
+          },
+          "PT Sans": {
+            "rows": 29,
+            "mae": 16.896551724137932
+          },
+          "PT Sans Bold": {
+            "rows": 29,
+            "mae": 22.06896551724138
+          },
+          "PT Sans Bold Italic": {
+            "rows": 29,
+            "mae": 24.517241379310345
+          },
+          "PT Sans Caption": {
+            "rows": 29,
+            "mae": 19.24137931034483
+          },
+          "PT Sans Caption Bold": {
+            "rows": 29,
+            "mae": 23.448275862068964
+          },
+          "PT Sans Italic": {
+            "rows": 29,
+            "mae": 20.862068965517242
+          },
+          "PT Sans Narrow": {
+            "rows": 29,
+            "mae": 15.89655172413793
+          },
+          "PT Sans Narrow Bold": {
+            "rows": 29,
+            "mae": 26.93103448275862
+          },
+          "PT Serif": {
+            "rows": 29,
+            "mae": 20.344827586206897
+          },
+          "PT Serif Bold": {
+            "rows": 29,
+            "mae": 21.517241379310345
+          },
+          "PT Serif Bold Italic": {
+            "rows": 29,
+            "mae": 22.93103448275862
+          },
+          "PT Serif Caption": {
+            "rows": 29,
+            "mae": 25.620689655172413
+          },
+          "PT Serif Caption Italic": {
+            "rows": 29,
+            "mae": 26.79310344827586
+          },
+          "PT Serif Italic": {
+            "rows": 29,
+            "mae": 22.862068965517242
+          },
+          "STIX Two Text": {
+            "rows": 31,
+            "mae": 17.612903225806452
+          },
+          "Source Sans Pro": {
+            "rows": 31,
+            "mae": 15.064516129032258
+          },
+          "Source Sans Pro Bold": {
+            "rows": 31,
+            "mae": 11.258064516129032
+          },
+          "Source Sans Pro Italic": {
+            "rows": 31,
+            "mae": 15.387096774193548
+          },
+          "Source Serif Pro": {
+            "rows": 31,
+            "mae": 16.322580645161292
+          },
+          "Spectral Regular": {
+            "rows": 29,
+            "mae": 28.379310344827587
+          }
+        }
+      },
+      "equidistant": {
+        "pooled_mae": 20.037273691860467,
+        "family_balanced_mae": 20.05038505374689,
+        "boundary_rows": 0,
+        "scripts": {
+          "ASCII Latin": {
+            "rows": 456,
+            "mae": 23.332811129385966
+          },
+          "Cyrillic": {
+            "rows": 510,
+            "mae": 19.00998774509804
+          },
+          "other": {
+            "rows": 109,
+            "mae": 11.057005447247706
+          }
+        },
+        "families": {
+          "Andika": {
+            "rows": 29,
+            "mae": 34.92052801724138
+          },
+          "Bitter": {
+            "rows": 29,
+            "mae": 19.137931034482758
+          },
+          "Charis SIL": {
+            "rows": 29,
+            "mae": 25.929418103448278
+          },
+          "Computer Modern Unicode": {
+            "rows": 31,
+            "mae": 24.032258064516128
+          },
+          "Cooper Hewitt": {
+            "rows": 14,
+            "mae": 13.428571428571429
+          },
+          "Fira Sans": {
+            "rows": 31,
+            "mae": 9.548387096774194
+          },
+          "GFS Neohellenic": {
+            "rows": 16,
+            "mae": 49.375
+          },
+          "Gentium Plus": {
+            "rows": 31,
+            "mae": 11.687726814516129
+          },
+          "IBM Plex Sans": {
+            "rows": 31,
+            "mae": 13.96774193548387
+          },
+          "Inria": {
+            "rows": 28,
+            "mae": 12.75
+          },
+          "Inter": {
+            "rows": 31,
+            "mae": 17.341975806451615
+          },
+          "Lato": {
+            "rows": 31,
+            "mae": 13.435483870967742
+          },
+          "Libertinus": {
+            "rows": 62,
+            "mae": 21.080645161290324
+          },
+          "Merriweather": {
+            "rows": 30,
+            "mae": 18.166666666666668
+          },
+          "Noto": {
+            "rows": 62,
+            "mae": 15.516129032258064
+          },
+          "PT Sans": {
+            "rows": 232,
+            "mae": 23.40948275862069
+          },
+          "PT Serif": {
+            "rows": 174,
+            "mae": 22.637931034482758
+          },
+          "STIX Two Text": {
+            "rows": 31,
+            "mae": 19.64516129032258
+          },
+          "Source": {
+            "rows": 124,
+            "mae": 13.548387096774194
+          },
+          "Spectral": {
+            "rows": 29,
+            "mae": 21.448275862068964
+          }
+        },
+        "fonts": {
+          "Andika": {
+            "rows": 29,
+            "mae": 34.92052801724138
+          },
+          "Bitter": {
+            "rows": 29,
+            "mae": 19.137931034482758
+          },
+          "Charis SIL": {
+            "rows": 29,
+            "mae": 25.929418103448278
+          },
+          "Computer Modern Unicode": {
+            "rows": 31,
+            "mae": 24.032258064516128
+          },
+          "Cooper Hewitt": {
+            "rows": 14,
+            "mae": 13.428571428571429
+          },
+          "Fira Sans": {
+            "rows": 31,
+            "mae": 9.548387096774194
+          },
+          "GFS Neohellenic": {
+            "rows": 16,
+            "mae": 49.375
+          },
+          "Gentium Plus": {
+            "rows": 31,
+            "mae": 11.687726814516129
+          },
+          "IBM Plex Sans": {
+            "rows": 31,
+            "mae": 13.96774193548387
+          },
+          "Inria Sans": {
+            "rows": 14,
+            "mae": 14.571428571428571
+          },
+          "Inria Serif": {
+            "rows": 14,
+            "mae": 10.928571428571429
+          },
+          "Inter Regular": {
+            "rows": 31,
+            "mae": 17.341975806451615
+          },
+          "Lato": {
+            "rows": 31,
+            "mae": 13.435483870967742
+          },
+          "Libertinus Sans": {
+            "rows": 31,
+            "mae": 22.64516129032258
+          },
+          "Libertinus Serif": {
+            "rows": 31,
+            "mae": 19.516129032258064
+          },
+          "Merriweather": {
+            "rows": 30,
+            "mae": 18.166666666666668
+          },
+          "Noto Sans": {
+            "rows": 31,
+            "mae": 18.483870967741936
+          },
+          "Noto Serif Regular": {
+            "rows": 31,
+            "mae": 12.548387096774194
+          },
+          "PT Sans": {
+            "rows": 29,
+            "mae": 18.79310344827586
+          },
+          "PT Sans Bold": {
+            "rows": 29,
+            "mae": 27.655172413793103
+          },
+          "PT Sans Bold Italic": {
+            "rows": 29,
+            "mae": 27.517241379310345
+          },
+          "PT Sans Caption": {
+            "rows": 29,
+            "mae": 16.20689655172414
+          },
+          "PT Sans Caption Bold": {
+            "rows": 29,
+            "mae": 26.655172413793103
+          },
+          "PT Sans Italic": {
+            "rows": 29,
+            "mae": 20.689655172413794
+          },
+          "PT Sans Narrow": {
+            "rows": 29,
+            "mae": 19.0
+          },
+          "PT Sans Narrow Bold": {
+            "rows": 29,
+            "mae": 30.75862068965517
+          },
+          "PT Serif": {
+            "rows": 29,
+            "mae": 18.20689655172414
+          },
+          "PT Serif Bold": {
+            "rows": 29,
+            "mae": 21.517241379310345
+          },
+          "PT Serif Bold Italic": {
+            "rows": 29,
+            "mae": 24.275862068965516
+          },
+          "PT Serif Caption": {
+            "rows": 29,
+            "mae": 22.75862068965517
+          },
+          "PT Serif Caption Italic": {
+            "rows": 29,
+            "mae": 25.93103448275862
+          },
+          "PT Serif Italic": {
+            "rows": 29,
+            "mae": 23.137931034482758
+          },
+          "STIX Two Text": {
+            "rows": 31,
+            "mae": 19.64516129032258
+          },
+          "Source Sans Pro": {
+            "rows": 31,
+            "mae": 9.096774193548388
+          },
+          "Source Sans Pro Bold": {
+            "rows": 31,
+            "mae": 14.548387096774194
+          },
+          "Source Sans Pro Italic": {
+            "rows": 31,
+            "mae": 15.290322580645162
+          },
+          "Source Serif Pro": {
+            "rows": 31,
+            "mae": 15.258064516129032
+          },
+          "Spectral Regular": {
+            "rows": 29,
+            "mae": 21.448275862068964
+          }
+        },
+        "families_better": 18,
+        "families_worse": 2,
+        "worst_family_regression": {
+          "family": "PT Sans",
+          "delta_mae": 2.1767241379310356
+        }
+      },
+      "joint": {
+        "pooled_mae": 22.269437790697676,
+        "family_balanced_mae": 24.0571730982507,
+        "boundary_rows": 0,
+        "scripts": {
+          "ASCII Latin": {
+            "rows": 456,
+            "mae": 26.382937568530703
+          },
+          "Cyrillic": {
+            "rows": 510,
+            "mae": 20.257261029411765
+          },
+          "other": {
+            "rows": 109,
+            "mae": 14.475440080275229
+          }
+        },
+        "families": {
+          "Andika": {
+            "rows": 29,
+            "mae": 41.402882543103445
+          },
+          "Bitter": {
+            "rows": 29,
+            "mae": 22.689655172413794
+          },
+          "Charis SIL": {
+            "rows": 29,
+            "mae": 28.92645474137931
+          },
+          "Computer Modern Unicode": {
+            "rows": 31,
+            "mae": 28.35483870967742
+          },
+          "Cooper Hewitt": {
+            "rows": 14,
+            "mae": 23.357142857142858
+          },
+          "Fira Sans": {
+            "rows": 31,
+            "mae": 15.064516129032258
+          },
+          "GFS Neohellenic": {
+            "rows": 16,
+            "mae": 54.75
+          },
+          "Gentium Plus": {
+            "rows": 31,
+            "mae": 14.39671875
+          },
+          "IBM Plex Sans": {
+            "rows": 31,
+            "mae": 19.612903225806452
+          },
+          "Inria": {
+            "rows": 28,
+            "mae": 19.714285714285715
+          },
+          "Inter": {
+            "rows": 31,
+            "mae": 23.799889112903227
+          },
+          "Lato": {
+            "rows": 31,
+            "mae": 15.016129032258064
+          },
+          "Libertinus": {
+            "rows": 62,
+            "mae": 24.64516129032258
+          },
+          "Merriweather": {
+            "rows": 30,
+            "mae": 19.983333333333334
+          },
+          "Noto": {
+            "rows": 62,
+            "mae": 20.14516129032258
+          },
+          "PT Sans": {
+            "rows": 232,
+            "mae": 20.586206896551722
+          },
+          "PT Serif": {
+            "rows": 174,
+            "mae": 24.660919540229884
+          },
+          "STIX Two Text": {
+            "rows": 31,
+            "mae": 19.967741935483872
+          },
+          "Source": {
+            "rows": 124,
+            "mae": 16.241935483870968
+          },
+          "Spectral": {
+            "rows": 29,
+            "mae": 27.82758620689655
+          }
+        },
+        "fonts": {
+          "Andika": {
+            "rows": 29,
+            "mae": 41.402882543103445
+          },
+          "Bitter": {
+            "rows": 29,
+            "mae": 22.689655172413794
+          },
+          "Charis SIL": {
+            "rows": 29,
+            "mae": 28.92645474137931
+          },
+          "Computer Modern Unicode": {
+            "rows": 31,
+            "mae": 28.35483870967742
+          },
+          "Cooper Hewitt": {
+            "rows": 14,
+            "mae": 23.357142857142858
+          },
+          "Fira Sans": {
+            "rows": 31,
+            "mae": 15.064516129032258
+          },
+          "GFS Neohellenic": {
+            "rows": 16,
+            "mae": 54.75
+          },
+          "Gentium Plus": {
+            "rows": 31,
+            "mae": 14.39671875
+          },
+          "IBM Plex Sans": {
+            "rows": 31,
+            "mae": 19.612903225806452
+          },
+          "Inria Sans": {
+            "rows": 14,
+            "mae": 17.785714285714285
+          },
+          "Inria Serif": {
+            "rows": 14,
+            "mae": 21.642857142857142
+          },
+          "Inter Regular": {
+            "rows": 31,
+            "mae": 23.799889112903227
+          },
+          "Lato": {
+            "rows": 31,
+            "mae": 15.016129032258064
+          },
+          "Libertinus Sans": {
+            "rows": 31,
+            "mae": 27.838709677419356
+          },
+          "Libertinus Serif": {
+            "rows": 31,
+            "mae": 21.451612903225808
+          },
+          "Merriweather": {
+            "rows": 30,
+            "mae": 19.983333333333334
+          },
+          "Noto Sans": {
+            "rows": 31,
+            "mae": 23.741935483870968
+          },
+          "Noto Serif Regular": {
+            "rows": 31,
+            "mae": 16.548387096774192
+          },
+          "PT Sans": {
+            "rows": 29,
+            "mae": 17.0
+          },
+          "PT Sans Bold": {
+            "rows": 29,
+            "mae": 21.896551724137932
+          },
+          "PT Sans Bold Italic": {
+            "rows": 29,
+            "mae": 23.24137931034483
+          },
+          "PT Sans Caption": {
+            "rows": 29,
+            "mae": 18.655172413793103
+          },
+          "PT Sans Caption Bold": {
+            "rows": 29,
+            "mae": 19.96551724137931
+          },
+          "PT Sans Italic": {
+            "rows": 29,
+            "mae": 20.17241379310345
+          },
+          "PT Sans Narrow": {
+            "rows": 29,
+            "mae": 17.689655172413794
+          },
+          "PT Sans Narrow Bold": {
+            "rows": 29,
+            "mae": 26.06896551724138
+          },
+          "PT Serif": {
+            "rows": 29,
+            "mae": 20.586206896551722
+          },
+          "PT Serif Bold": {
+            "rows": 29,
+            "mae": 22.379310344827587
+          },
+          "PT Serif Bold Italic": {
+            "rows": 29,
+            "mae": 23.379310344827587
+          },
+          "PT Serif Caption": {
+            "rows": 29,
+            "mae": 26.482758620689655
+          },
+          "PT Serif Caption Italic": {
+            "rows": 29,
+            "mae": 26.310344827586206
+          },
+          "PT Serif Italic": {
+            "rows": 29,
+            "mae": 28.82758620689655
+          },
+          "STIX Two Text": {
+            "rows": 31,
+            "mae": 19.967741935483872
+          },
+          "Source Sans Pro": {
+            "rows": 31,
+            "mae": 15.129032258064516
+          },
+          "Source Sans Pro Bold": {
+            "rows": 31,
+            "mae": 14.870967741935484
+          },
+          "Source Sans Pro Italic": {
+            "rows": 31,
+            "mae": 16.451612903225808
+          },
+          "Source Serif Pro": {
+            "rows": 31,
+            "mae": 18.516129032258064
+          },
+          "Spectral Regular": {
+            "rows": 29,
+            "mae": 27.82758620689655
+          }
+        },
+        "families_better": 11,
+        "families_worse": 9,
+        "worst_family_regression": {
+          "family": "Bitter",
+          "delta_mae": 3.068965517241381
+        }
+      },
+      "gradient": {
+        "pooled_mae": 24.06342078488372,
+        "family_balanced_mae": 27.057399654957226,
+        "boundary_rows": 0,
+        "scripts": {
+          "ASCII Latin": {
+            "rows": 456,
+            "mae": 27.879477796052633
+          },
+          "Cyrillic": {
+            "rows": 510,
+            "mae": 21.759796262254902
+          },
+          "other": {
+            "rows": 109,
+            "mae": 18.877425458715596
+          }
+        },
+        "families": {
+          "Andika": {
+            "rows": 29,
+            "mae": 47.8515625
+          },
+          "Bitter": {
+            "rows": 29,
+            "mae": 24.413793103448278
+          },
+          "Charis SIL": {
+            "rows": 29,
+            "mae": 32.799030172413794
+          },
+          "Computer Modern Unicode": {
+            "rows": 31,
+            "mae": 30.806451612903224
+          },
+          "Cooper Hewitt": {
+            "rows": 14,
+            "mae": 27.642857142857142
+          },
+          "Fira Sans": {
+            "rows": 31,
+            "mae": 18.806451612903224
+          },
+          "GFS Neohellenic": {
+            "rows": 16,
+            "mae": 61.0625
+          },
+          "Gentium Plus": {
+            "rows": 31,
+            "mae": 18.019339717741936
+          },
+          "IBM Plex Sans": {
+            "rows": 31,
+            "mae": 24.032258064516128
+          },
+          "Inria": {
+            "rows": 28,
+            "mae": 23.678571428571427
+          },
+          "Inter": {
+            "rows": 31,
+            "mae": 30.635826612903227
+          },
+          "Lato": {
+            "rows": 31,
+            "mae": 18.774193548387096
+          },
+          "Libertinus": {
+            "rows": 62,
+            "mae": 28.983870967741936
+          },
+          "Merriweather": {
+            "rows": 30,
+            "mae": 20.4
+          },
+          "Noto": {
+            "rows": 62,
+            "mae": 22.838709677419356
+          },
+          "PT Sans": {
+            "rows": 232,
+            "mae": 19.45689655172414
+          },
+          "PT Serif": {
+            "rows": 174,
+            "mae": 24.798850574712645
+          },
+          "STIX Two Text": {
+            "rows": 31,
+            "mae": 18.806451612903224
+          },
+          "Source": {
+            "rows": 124,
+            "mae": 19.06451612903226
+          },
+          "Spectral": {
+            "rows": 29,
+            "mae": 28.275862068965516
+          }
+        },
+        "fonts": {
+          "Andika": {
+            "rows": 29,
+            "mae": 47.8515625
+          },
+          "Bitter": {
+            "rows": 29,
+            "mae": 24.413793103448278
+          },
+          "Charis SIL": {
+            "rows": 29,
+            "mae": 32.799030172413794
+          },
+          "Computer Modern Unicode": {
+            "rows": 31,
+            "mae": 30.806451612903224
+          },
+          "Cooper Hewitt": {
+            "rows": 14,
+            "mae": 27.642857142857142
+          },
+          "Fira Sans": {
+            "rows": 31,
+            "mae": 18.806451612903224
+          },
+          "GFS Neohellenic": {
+            "rows": 16,
+            "mae": 61.0625
+          },
+          "Gentium Plus": {
+            "rows": 31,
+            "mae": 18.019339717741936
+          },
+          "IBM Plex Sans": {
+            "rows": 31,
+            "mae": 24.032258064516128
+          },
+          "Inria Sans": {
+            "rows": 14,
+            "mae": 19.571428571428573
+          },
+          "Inria Serif": {
+            "rows": 14,
+            "mae": 27.785714285714285
+          },
+          "Inter Regular": {
+            "rows": 31,
+            "mae": 30.635826612903227
+          },
+          "Lato": {
+            "rows": 31,
+            "mae": 18.774193548387096
+          },
+          "Libertinus Sans": {
+            "rows": 31,
+            "mae": 33.774193548387096
+          },
+          "Libertinus Serif": {
+            "rows": 31,
+            "mae": 24.193548387096776
+          },
+          "Merriweather": {
+            "rows": 30,
+            "mae": 20.4
+          },
+          "Noto Sans": {
+            "rows": 31,
+            "mae": 28.258064516129032
+          },
+          "Noto Serif Regular": {
+            "rows": 31,
+            "mae": 17.419354838709676
+          },
+          "PT Sans": {
+            "rows": 29,
+            "mae": 18.275862068965516
+          },
+          "PT Sans Bold": {
+            "rows": 29,
+            "mae": 19.586206896551722
+          },
+          "PT Sans Bold Italic": {
+            "rows": 29,
+            "mae": 19.75862068965517
+          },
+          "PT Sans Caption": {
+            "rows": 29,
+            "mae": 23.379310344827587
+          },
+          "PT Sans Caption Bold": {
+            "rows": 29,
+            "mae": 18.724137931034484
+          },
+          "PT Sans Italic": {
+            "rows": 29,
+            "mae": 18.20689655172414
+          },
+          "PT Sans Narrow": {
+            "rows": 29,
+            "mae": 14.241379310344827
+          },
+          "PT Sans Narrow Bold": {
+            "rows": 29,
+            "mae": 23.482758620689655
+          },
+          "PT Serif": {
+            "rows": 29,
+            "mae": 20.862068965517242
+          },
+          "PT Serif Bold": {
+            "rows": 29,
+            "mae": 21.93103448275862
+          },
+          "PT Serif Bold Italic": {
+            "rows": 29,
+            "mae": 22.93103448275862
+          },
+          "PT Serif Caption": {
+            "rows": 29,
+            "mae": 26.862068965517242
+          },
+          "PT Serif Caption Italic": {
+            "rows": 29,
+            "mae": 27.586206896551722
+          },
+          "PT Serif Italic": {
+            "rows": 29,
+            "mae": 28.620689655172413
+          },
+          "STIX Two Text": {
+            "rows": 31,
+            "mae": 18.806451612903224
+          },
+          "Source Sans Pro": {
+            "rows": 31,
+            "mae": 22.612903225806452
+          },
+          "Source Sans Pro Bold": {
+            "rows": 31,
+            "mae": 13.612903225806452
+          },
+          "Source Sans Pro Italic": {
+            "rows": 31,
+            "mae": 20.70967741935484
+          },
+          "Source Serif Pro": {
+            "rows": 31,
+            "mae": 19.322580645161292
+          },
+          "Spectral Regular": {
+            "rows": 29,
+            "mae": 28.275862068965516
+          }
+        },
+        "families_better": 2,
+        "families_worse": 18,
+        "worst_family_regression": {
+          "family": "Cooper Hewitt",
+          "delta_mae": 7.214285714285715
+        }
+      }
+    }
+  },
+  "limits": [
+    "Existing development corpus and authored kerning proxy, not independent perceptual validation.",
+    "Cyrillic identification uses pair code points; no shaping or native editing-window review.",
+    "Monospaced samples excluded from author-error scoring."
+  ]
+}
