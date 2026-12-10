@@ -19,6 +19,11 @@ from zero. Fit log-energy targets measured at author-preferred placements.
 Fit only explicit source records; implicit zeros remain evaluation observations
 with weaker provenance. No learned table of pair values is created.
 
+This was a bounded research ablation, subsequently rejected by its measured
+result. It is not the OptiKern product workflow: the designer has explicitly
+ruled out mandatory hand-set pairs. Future automatic candidates must infer
+from optical fields and font geometry without authored values at inference.
+
 Use two ridge-regularized coefficients with zero as the field-model prior.
 Fit scaling on the training families without centering away the zero anchor.
 Outer split is by complete family, keeping all related masters together.

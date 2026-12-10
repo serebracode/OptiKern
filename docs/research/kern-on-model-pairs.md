@@ -33,40 +33,43 @@ changed or passed to Kern On during this audit.
 
 ## What this changes in our research question
 
-The designer's observation is right: the instrument need not invent a new
-general geometric law for every font. It can keep a deterministic field
-engine and use a small number of expert pairs to identify a *font-specific*
-mapping from geometric evidence to preferred distance. This is different
-from fitting one global Strength slider. The manually adjusted AV/VA and
-AT/TA pairs require corrections in opposite directions, so a scalar multiplier
-cannot represent both. E10's two global shape coefficients also failed in a
-family-held-out study. A richer but bounded comparison model needs empirical
-testing; Kern On's success does not prove that our present field descriptors
-contain enough information.
+**Product decision after designer correction:** OptiKern must work from an
+unkerned font without asking for ten or any other number of hand-set model
+pairs. Its primary evidence is the optical fields and the font's geometry and
+spacing. Kern On demonstrates a useful interactive strategy, but its required
+manual starting models are not an OptiKern requirement. Expert pair edits may
+be an optional later refinement or validation signal, never a precondition for
+Calculate or Apply. An optional mode cannot replace a capable automatic mode.
+
+This also changes the research sequence. First determine whether the field
+representation can rank plausible distances and support font-wide rhythm
+without any author pair values at inference. The existing scalar target and
+one Strength multiplier cannot express every shape relationship; E10's two
+global shape coefficients failed to generalize. The answer is a better
+field-based objective or normalization, not merely asking the designer to
+supply more labels. Kern On's internal formula is unpublished, so its success
+does not validate our current field descriptors.
 
 ## Proposed OptiKern experiment, before any UI or kernel rewrite
 
-1. Keep contours, safety constraints, metrics, and current field prediction.
-   Treat expert examples `(pair, accepted kerning)` as calibration constraints.
-   Derive geometry descriptors without glyph-name or script labels as model
-   features. Include the current field optimum, side profiles, distance and
-   orientation summaries, and spacing context.
-2. Compare a zero-correction baseline, a low-dimensional regularized target
-   correction, and a local comparison model. The correction must be zero at
-   identical reference evidence and bounded away from observed examples.
-   Report when similar descriptors demand incompatible expert values; do not
-   silently average contradictions.
-3. Use per-font, per-master splits: choose a fixed initial set of zero and
-   nonzero model pairs, hide other authored pair values during calibration,
-   then score only held-out pairs. Repeat with model counts 10, 20, 40 and an
-   uncertainty/frequency-driven next-pair policy. Keep whole font families
-   separate for *external* validation of the calibration procedure.
-4. Evaluate prediction before any class compression. Only after the raw model
-   improves should a bounded, separate class/exception stage be studied.
-   Report worst pair distortion, not only GPOS size.
-5. Invite designer judgments in words and paragraphs once offline evidence
-   warrants a native trial. Author kerning is an empirical proxy, not a
-   perceptual ground truth.
+1. Keep complete contours, multiscale optical fields and geometric safety.
+   Audit how the field score varies with distance for different shapes;
+   inspect whether its minima and relative rankings agree with visual rhythm.
+2. Derive font-wide reference statistics automatically from repeated side
+   geometry and spacing. Do not treat an unrecorded kerning pair or HH at zero
+   as an expert-approved anchor. Define uncertainty and reject unstable
+   reference candidates rather than requiring designer input.
+3. Compare deterministic, unsupervised objectives and normalizations using
+   the same untouched metrics. Candidate features may include field overlap,
+   scale/orientation balance and negative-space context; no glyph-name rules
+   or manually supplied pair values enter inference.
+4. Score raw pair predictions before any class compression. Preserve selected
+   font families for independent validation, then inspect text in Glyphs.
+   Use authored kerning only as an external comparison, not input to the
+   automatic method.
+5. If useful, study optional expert corrections separately. Measure how they
+   affect other pairs and surface contradictions, but keep the zero-input
+   automatic path and its quality gate intact.
 
 No production behavior changes until this protocol yields an improvement on
 previously unseen families and a Glyphs visual review. The previous OFL eight

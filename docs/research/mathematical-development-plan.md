@@ -6,6 +6,8 @@ kernel changes belong here until an alternative passes the gates below.
 ## What the proposed plan gets right
 
 - Separate hypotheses, experimental implementations and the Glyphs product.
+- Preserve a zero-input automatic path: no mandatory expert model pairs.
+  Optical fields and measured font geometry remain the principal evidence.
 - Compare against the frozen baseline, author kerning and independent visual
   judgments. Author kerning is an empirical reference, not ground truth.
 - Keep full font/style context, physical left/right classes, geometric safety,
