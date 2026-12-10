@@ -56,6 +56,8 @@ def one(job):
     from optikern.scope_model import ScopePairModel
     if kernel=='visible':
         from optikern.visible_field import VisibleFieldPairModel as ScopePairModel
+    if kernel=='equidistant':
+        from optikern.equidistant_field import EquidistantFieldPairModel as ScopePairModel
     from optikern.directional_field import Config
     from optikern.strength import quantize_kerning
     if kernel=='coverage':
@@ -103,7 +105,7 @@ def one(job):
 
 def main():
     p=argparse.ArgumentParser(description=__doc__);p.add_argument('sources',nargs='+',type=Path);p.add_argument('--temporary-font-dir',type=Path,required=True)
-    p.add_argument('--sampling',type=int,choices=(2,4,8),default=4);p.add_argument('--master');p.add_argument('--kernel',choices=('full','visible','coverage'),default='full');p.add_argument('--size',type=int,default=80);p.add_argument('--pairs',nargs='*');p.add_argument('--output',type=Path,required=True);p.add_argument('--workers',type=int,default=3);args=p.parse_args()
+    p.add_argument('--sampling',type=int,choices=(2,4,8),default=4);p.add_argument('--master');p.add_argument('--kernel',choices=('full','visible','coverage','equidistant'),default='full');p.add_argument('--size',type=int,default=80);p.add_argument('--pairs',nargs='*');p.add_argument('--output',type=Path,required=True);p.add_argument('--workers',type=int,default=3);args=p.parse_args()
     args.temporary_font_dir.mkdir(parents=True,exist_ok=True)
     for key in ('OPENBLAS_NUM_THREADS','OMP_NUM_THREADS','MKL_NUM_THREADS','VECLIB_MAXIMUM_THREADS'):os.environ[key]='1'
     jobs=[];hashes={};start=time.monotonic()
