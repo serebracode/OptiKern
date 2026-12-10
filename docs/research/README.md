@@ -52,6 +52,11 @@ of the scalar objective. It does not by itself establish the cause, a correct
 AV value, or a universal correction for diagonal glyphs. No tested descriptor
 uses glyph names to switch AV on or AT off.
 
+[D03 vertical field profile](vertical-field-profile.md) now measures the
+rowwise facing gap and optical interaction on four native font captures. It
+is a diagnostic of information discarded by the scalar, not a validated new
+objective or a change to the production kernel.
+
 ## Experiment decisions
 
 | ID | Candidate | Evidence | Decision |
