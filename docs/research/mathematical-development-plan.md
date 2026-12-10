@@ -77,3 +77,27 @@ and rejection reason in the research register; leave `main` unchanged.
   blanket license to reuse code or data.
 
 Do not import external code until its repository license has been verified.
+
+## First method comparison (10 December 2026)
+
+- ElectricBubble's [author page](https://skosch.github.io/electricbubble/)
+  says the project was superseded by YinYangFit. Its attention-normalized
+  interaction is close to the normalization already used in OptiKern. The
+  useful experiment is whether its attention-region definition improves the
+  current model, rather than adopting the whole framework by name.
+- [YinYangFit](https://skosch.github.io/YinYangFit/) presents provisional
+  cost-function building blocks, including distance transforms and
+  orientation/scale responses. Compare one specified deterministic operator
+  at a time; the author explicitly treats the work as incomplete.
+- [Learning to Kern v2](https://arxiv.org/html/2402.14313v2) reports strong
+  results for its set-wise neural model on its own dataset. The transferable
+  testable concept is font-wide context. Its reported pixel error cannot be
+  compared numerically with OptiKern's font-unit author error without matching
+  pair definitions, scaling, data splits and evaluation protocol.
+- [Kernall](https://github.com/n8willis/kernall) is a source to inspect; no
+  validated equation or code license has yet been extracted from it.
+
+The next experiment must implement the shortlisted operator independently in
+the research branch, run it against the frozen baseline, and keep the result
+only if it survives family-held-out evaluation. A method working on its own
+examples is motivation for replication, not evidence that it works in Glyphs.
