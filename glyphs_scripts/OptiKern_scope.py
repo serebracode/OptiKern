@@ -112,7 +112,8 @@ def prepare_scope(controller):
 def prepare_text(controller):
     controller.snapshot=fingerprint(controller.source,controller.target.id)
     result=yield from prepare_job(controller.source,controller.target,controller.strength,False,
-        controller.w.proof.get(),allowed_names=lambda f,m:inventory_policy(inventory(f,m))[0])
+        controller.w.proof.get(),allowed_names=lambda f,m:inventory_policy(inventory(f,m))[0],
+        raster_kind=getattr(controller,'raster_kind','binary'),coverage_antialias=getattr(controller,'coverage_antialias',False),verify_precision=getattr(controller,'verify_precision',False))
     return result
 
 

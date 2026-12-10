@@ -9,6 +9,9 @@ class ScopePairModel(PairModel):
         """Interaction-domain hook; the default preserves the complete field."""
         return white
 
+    def build_fields(self):
+        return _field(self.left,self.cfg,self.normals),_field(self.right,self.cfg,self.normals)
+
     def _support_box(self,mask):
         yy,xx=np.where(mask)
         halo=math.ceil(4*max(self.cfg.sigmas)*(self.cfg.normal_spread if self.cfg.directional else 1.0))+6
@@ -20,8 +23,7 @@ class ScopePairModel(PairModel):
         if placement is None:return None
         right,clearance=placement
         if self.a is None:
-            self.a=_field(self.left,self.cfg,self.normals)
-            self.b=_field(self.right,self.cfg,self.normals)
+            self.a,self.b=self.build_fields()
             self._weighted_a=[np.einsum('ij,jyx->iyx',self.weights,a,optimize=True) for a in self.a]
             self._weighted_b=[np.einsum('ij,jyx->iyx',self.weights,b,optimize=True) for b in self.b]
             self._a_box=self._support_box(self.left);self._b_box=self._support_box(self.right)

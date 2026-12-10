@@ -41,9 +41,10 @@ def saved_strength(owner):
     return DEFAULT_STRENGTH
 
 
-def prepare_job(source,target,strength,is_instance,proof_text=None,allowed_names=None):
+def prepare_job(source,target,strength,is_instance,proof_text=None,allowed_names=None,raster_kind="binary",coverage_samples=8,coverage_antialias=False,verify_precision=False):
     """Yield short main-thread preparation steps, returning a frozen font/job."""
     if not PYTHON.is_file():raise RuntimeError('Create the research venv: '+str(PYTHON))
+    if raster_kind not in ('binary','coverage'):raise ValueError('Unknown raster representation')
     selected_layers=source.selectedLayers or []
     selected=[layer.parent.name for layer in selected_layers] if len(selected_layers)==2 else []
     candidates=(proof_pairs(proof_text) if proof_text is not None else list(CUSTOM_PAIRS) if CUSTOM_PAIRS else
@@ -96,6 +97,24 @@ def prepare_job(source,target,strength,is_instance,proof_text=None,allowed_names
         y0=math.floor(min(0.,*(b.origin.y for b in bounds))*scale)-2
         y1=math.ceil(max(.7*upm,*(b.origin.y+b.size.height for b in bounds))*scale)+2
         if (x1-x0)*(y1-y0)>250000:raise ValueError('Raster too large for research pilot')
+        if raster_kind=='coverage':
+            from coverage_raster import raster_coverage
+            from AppKit import NSAffineTransform
+            masks=[]
+            for path,offset in zip(paths,offsets):
+                p=path.copy();transform=NSAffineTransform.transform();transform.translateXBy_yBy_(offset,0);p.transformUsingAffineTransform_(transform)
+                masks.append(raster_coverage(p,scale,x0,y0,x1-x0,y1-y0,coverage_samples,antialias=coverage_antialias))
+            levels={}
+            if verify_precision:
+                for level in (4,8,16):
+                    if level==coverage_samples:levels[str(level)]=masks;continue
+                    images=[]
+                    for path,offset in zip(paths,offsets):
+                        p=path.copy();transform=NSAffineTransform.transform();transform.translateXBy_yBy_(offset,0);p.transformUsingAffineTransform_(transform)
+                        images.append(raster_coverage(p,scale,x0,y0,x1-x0,y1-y0,level,antialias=coverage_antialias))
+                    levels[str(level)]=images
+            yield {'stage':'prepare','completed':unit+1,'total':total,'names':[ga.name,gb.name]}
+            return {'names':[ga.name,gb.name],'reference':reference,'band':[y1-round(.7*SIZE),y1],'masks':masks,'coverage_levels':levels}
         masks=[];done=0;pixels=2*(x1-x0)*(y1-y0)
         for p,o in zip(paths,offsets):
             mask=[]
@@ -153,7 +172,7 @@ def prepare_job(source,target,strength,is_instance,proof_text=None,allowed_names
             skipped.append({'names':[ga.name,gb.name],'reason':str(exc)})
             yield {'stage':'prepare','completed':index+1,'total':total}
     if not pairs:raise RuntimeError('No usable pair outlines')
-    data={'size':SIZE,'movement_weight':MOVEMENT_WEIGHT,'strength':strength,'upm':upm,
+    data={'verify_precision':verify_precision,'raster_kind':raster_kind,'coverage_samples':coverage_samples if raster_kind=='coverage' else None,'coverage_antialias':coverage_antialias if raster_kind=='coverage' else None,'size':SIZE,'movement_weight':MOVEMENT_WEIGHT,'strength':strength,'upm':upm,
           'master':master.name,'target':target_info,'references':{'cap':cap,'lower':lower},'pairs':pairs,'skipped':skipped,'proof_text':proof_text}
     return data,font,master.id
 

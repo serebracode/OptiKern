@@ -1,0 +1,37 @@
+{
+  "glyphs_version": "3.5",
+  "original_source_unchanged": true,
+  "qa_copy_path_was_none": true,
+  "text_coverage_native": {
+    "calculate": true,
+    "strengths_checked": [
+      0,
+      35,
+      89,
+      100
+    ],
+    "zero_model_toggle": true,
+    "test_apply_blocked": true,
+    "antialias": true,
+    "verified_levels": [
+      4,
+      8,
+      16
+    ]
+  },
+  "whole_font_existing_binary_kernel": {
+    "exporting_glyphs": 7,
+    "pairs": 49,
+    "calculate": true,
+    "apply_only_to_detached_qa": true,
+    "cancel": true
+  },
+  "limits": [
+    "New coverage backend tested in Test text only; Whole font coverage is not implemented or released.",
+    "Apply created a backup of the QA copy only. No user source was saved.",
+    "Visual balance of Charot AVA/ATA remains unresolved."
+  ],
+  "open_fonts_after": [
+    "Charot"
+  ]
+}

@@ -1,0 +1,2159 @@
+{
+  "fonts": [
+    {
+      "family": "Founder",
+      "source_kerning_unchanged": true,
+      "masters": [
+        {
+          "name": "Thin",
+          "reference_errors": {},
+          "rows": [
+            {
+              "pair": "AV",
+              "prediction": {
+                "binary": {
+                  "refined": null,
+                  "raw": -112.5,
+                  "boundary": false,
+                  "strength89": -100
+                },
+                "4": {
+                  "refined": -94,
+                  "raw": -87.5,
+                  "boundary": false,
+                  "strength89": -78
+                },
+                "8": {
+                  "refined": -94,
+                  "raw": -87.5,
+                  "boundary": false,
+                  "strength89": -78
+                },
+                "16": {
+                  "refined": -94,
+                  "raw": -87.5,
+                  "boundary": false,
+                  "strength89": -78
+                }
+              }
+            },
+            {
+              "pair": "VA",
+              "prediction": {
+                "binary": {
+                  "refined": null,
+                  "raw": -112.5,
+                  "boundary": false,
+                  "strength89": -100
+                },
+                "4": {
+                  "refined": -88,
+                  "raw": -87.5,
+                  "boundary": false,
+                  "strength89": -78
+                },
+                "8": {
+                  "refined": -88,
+                  "raw": -87.5,
+                  "boundary": false,
+                  "strength89": -78
+                },
+                "16": {
+                  "refined": -88,
+                  "raw": -87.5,
+                  "boundary": false,
+                  "strength89": -78
+                }
+              }
+            },
+            {
+              "pair": "AT",
+              "prediction": {
+                "binary": {
+                  "refined": null,
+                  "raw": -200.0,
+                  "boundary": false,
+                  "strength89": -178
+                },
+                "4": {
+                  "refined": -200,
+                  "raw": -200.0,
+                  "boundary": false,
+                  "strength89": -178
+                },
+                "8": {
+                  "refined": -200,
+                  "raw": -200.0,
+                  "boundary": false,
+                  "strength89": -178
+                },
+                "16": {
+                  "refined": -200,
+                  "raw": -200.0,
+                  "boundary": false,
+                  "strength89": -178
+                }
+              }
+            },
+            {
+              "pair": "TA",
+              "prediction": {
+                "binary": {
+                  "refined": null,
+                  "raw": -187.5,
+                  "boundary": false,
+                  "strength89": -167
+                },
+                "4": {
+                  "refined": -200,
+                  "raw": -200.0,
+                  "boundary": false,
+                  "strength89": -178
+                },
+                "8": {
+                  "refined": -200,
+                  "raw": -200.0,
+                  "boundary": false,
+                  "strength89": -178
+                },
+                "16": {
+                  "refined": -200,
+                  "raw": -200.0,
+                  "boundary": false,
+                  "strength89": -178
+                }
+              }
+            },
+            {
+              "pair": "HO",
+              "prediction": {
+                "binary": {
+                  "refined": null,
+                  "raw": 0.0,
+                  "boundary": false,
+                  "strength89": 0
+                },
+                "4": {
+                  "refined": 0,
+                  "raw": 0.0,
+                  "boundary": false,
+                  "strength89": 0
+                },
+                "8": {
+                  "refined": 0,
+                  "raw": 0.0,
+                  "boundary": false,
+                  "strength89": 0
+                },
+                "16": {
+                  "refined": 0,
+                  "raw": 0.0,
+                  "boundary": false,
+                  "strength89": 0
+                }
+              }
+            },
+            {
+              "pair": "OH",
+              "prediction": {
+                "binary": {
+                  "refined": null,
+                  "raw": 0.0,
+                  "boundary": false,
+                  "strength89": 0
+                },
+                "4": {
+                  "refined": 0,
+                  "raw": 0.0,
+                  "boundary": false,
+                  "strength89": 0
+                },
+                "8": {
+                  "refined": 0,
+                  "raw": 0.0,
+                  "boundary": false,
+                  "strength89": 0
+                },
+                "16": {
+                  "refined": 0,
+                  "raw": 0.0,
+                  "boundary": false,
+                  "strength89": 0
+                }
+              }
+            },
+            {
+              "pair": "no",
+              "prediction": {
+                "binary": {
+                  "refined": null,
+                  "raw": 0.0,
+                  "boundary": false,
+                  "strength89": 0
+                },
+                "4": {
+                  "refined": 0,
+                  "raw": 0.0,
+                  "boundary": false,
+                  "strength89": 0
+                },
+                "8": {
+                  "refined": 0,
+                  "raw": 0.0,
+                  "boundary": false,
+                  "strength89": 0
+                },
+                "16": {
+                  "refined": 0,
+                  "raw": 0.0,
+                  "boundary": false,
+                  "strength89": 0
+                }
+              }
+            },
+            {
+              "pair": "oo",
+              "prediction": {
+                "binary": {
+                  "refined": null,
+                  "raw": 0.0,
+                  "boundary": false,
+                  "strength89": 0
+                },
+                "4": {
+                  "refined": 0,
+                  "raw": 0.0,
+                  "boundary": false,
+                  "strength89": 0
+                },
+                "8": {
+                  "refined": 0,
+                  "raw": 0.0,
+                  "boundary": false,
+                  "strength89": 0
+                },
+                "16": {
+                  "refined": 0,
+                  "raw": 0.0,
+                  "boundary": false,
+                  "strength89": 0
+                }
+              }
+            }
+          ]
+        },
+        {
+          "name": "Regular",
+          "reference_errors": {},
+          "rows": [
+            {
+              "pair": "AV",
+              "prediction": {
+                "binary": {
+                  "refined": null,
+                  "raw": -75.0,
+                  "boundary": false,
+                  "strength89": -67
+                },
+                "4": {
+                  "refined": -75,
+                  "raw": -87.5,
+                  "boundary": false,
+                  "strength89": -78
+                },
+                "8": {
+                  "refined": -75,
+                  "raw": -87.5,
+                  "boundary": false,
+                  "strength89": -78
+                },
+                "16": {
+                  "refined": -75,
+                  "raw": -87.5,
+                  "boundary": false,
+                  "strength89": -78
+                }
+              }
+            },
+            {
+              "pair": "VA",
+              "prediction": {
+                "binary": {
+                  "refined": null,
+                  "raw": -75.0,
+                  "boundary": false,
+                  "strength89": -67
+                },
+                "4": {
+                  "refined": -88,
+                  "raw": -87.5,
+                  "boundary": false,
+                  "strength89": -78
+                },
+                "8": {
+                  "refined": -88,
+                  "raw": -87.5,
+                  "boundary": false,
+                  "strength89": -78
+                },
+                "16": {
+                  "refined": -88,
+                  "raw": -87.5,
+                  "boundary": false,
+                  "strength89": -78
+                }
+              }
+            },
+            {
+              "pair": "AT",
+              "prediction": {
+                "binary": {
+                  "refined": null,
+                  "raw": -137.5,
+                  "boundary": false,
+                  "strength89": -122
+                },
+                "4": {
+                  "refined": -125,
+                  "raw": -125.0,
+                  "boundary": false,
+                  "strength89": -111
+                },
+                "8": {
+                  "refined": -125,
+                  "raw": -125.0,
+                  "boundary": false,
+                  "strength89": -111
+                },
+                "16": {
+                  "refined": -125,
+                  "raw": -125.0,
+                  "boundary": false,
+                  "strength89": -111
+                }
+              }
+            },
+            {
+              "pair": "TA",
+              "prediction": {
+                "binary": {
+                  "refined": null,
+                  "raw": -137.5,
+                  "boundary": false,
+                  "strength89": -122
+                },
+                "4": {
+                  "refined": -125,
+                  "raw": -125.0,
+                  "boundary": false,
+                  "strength89": -111
+                },
+                "8": {
+                  "refined": -125,
+                  "raw": -125.0,
+                  "boundary": false,
+                  "strength89": -111
+                },
+                "16": {
+                  "refined": -125,
+                  "raw": -125.0,
+                  "boundary": false,
+                  "strength89": -111
+                }
+              }
+            },
+            {
+              "pair": "HO",
+              "prediction": {
+                "binary": {
+                  "refined": null,
+                  "raw": 0.0,
+                  "boundary": false,
+                  "strength89": 0
+                },
+                "4": {
+                  "refined": 0,
+                  "raw": 0.0,
+                  "boundary": false,
+                  "strength89": 0
+                },
+                "8": {
+                  "refined": 0,
+                  "raw": 0.0,
+                  "boundary": false,
+                  "strength89": 0
+                },
+                "16": {
+                  "refined": 0,
+                  "raw": 0.0,
+                  "boundary": false,
+                  "strength89": 0
+                }
+              }
+            },
+            {
+              "pair": "OH",
+              "prediction": {
+                "binary": {
+                  "refined": null,
+                  "raw": 0.0,
+                  "boundary": false,
+                  "strength89": 0
+                },
+                "4": {
+                  "refined": 0,
+                  "raw": 0.0,
+                  "boundary": false,
+                  "strength89": 0
+                },
+                "8": {
+                  "refined": 0,
+                  "raw": 0.0,
+                  "boundary": false,
+                  "strength89": 0
+                },
+                "16": {
+                  "refined": 0,
+                  "raw": 0.0,
+                  "boundary": false,
+                  "strength89": 0
+                }
+              }
+            },
+            {
+              "pair": "no",
+              "prediction": {
+                "binary": {
+                  "refined": null,
+                  "raw": 0.0,
+                  "boundary": false,
+                  "strength89": 0
+                },
+                "4": {
+                  "refined": 0,
+                  "raw": 0.0,
+                  "boundary": false,
+                  "strength89": 0
+                },
+                "8": {
+                  "refined": 0,
+                  "raw": 0.0,
+                  "boundary": false,
+                  "strength89": 0
+                },
+                "16": {
+                  "refined": 0,
+                  "raw": 0.0,
+                  "boundary": false,
+                  "strength89": 0
+                }
+              }
+            },
+            {
+              "pair": "oo",
+              "prediction": {
+                "binary": {
+                  "refined": null,
+                  "raw": 0.0,
+                  "boundary": false,
+                  "strength89": 0
+                },
+                "4": {
+                  "refined": 0,
+                  "raw": 0.0,
+                  "boundary": false,
+                  "strength89": 0
+                },
+                "8": {
+                  "refined": 0,
+                  "raw": 0.0,
+                  "boundary": false,
+                  "strength89": 0
+                },
+                "16": {
+                  "refined": 0,
+                  "raw": 0.0,
+                  "boundary": false,
+                  "strength89": 0
+                }
+              }
+            }
+          ]
+        },
+        {
+          "name": "Heavy",
+          "reference_errors": {},
+          "rows": [
+            {
+              "pair": "AV",
+              "prediction": {
+                "binary": {
+                  "refined": null,
+                  "raw": -12.5,
+                  "boundary": false,
+                  "strength89": -11
+                },
+                "4": {
+                  "refined": 0,
+                  "raw": 0.0,
+                  "boundary": false,
+                  "strength89": 0
+                },
+                "8": {
+                  "refined": 0,
+                  "raw": 0.0,
+                  "boundary": false,
+                  "strength89": 0
+                },
+                "16": {
+                  "refined": 0,
+                  "raw": 0.0,
+                  "boundary": false,
+                  "strength89": 0
+                }
+              }
+            },
+            {
+              "pair": "VA",
+              "prediction": {
+                "binary": {
+                  "refined": null,
+                  "raw": -12.5,
+                  "boundary": false,
+                  "strength89": -11
+                },
+                "4": {
+                  "refined": 0,
+                  "raw": 0.0,
+                  "boundary": false,
+                  "strength89": 0
+                },
+                "8": {
+                  "refined": 0,
+                  "raw": 0.0,
+                  "boundary": false,
+                  "strength89": 0
+                },
+                "16": {
+                  "refined": 0,
+                  "raw": 0.0,
+                  "boundary": false,
+                  "strength89": 0
+                }
+              }
+            },
+            {
+              "pair": "AT",
+              "prediction": {
+                "binary": {
+                  "refined": null,
+                  "raw": -25.0,
+                  "boundary": false,
+                  "strength89": -22
+                },
+                "4": {
+                  "refined": -25,
+                  "raw": -12.5,
+                  "boundary": false,
+                  "strength89": -11
+                },
+                "8": {
+                  "refined": -25,
+                  "raw": -12.5,
+                  "boundary": false,
+                  "strength89": -11
+                },
+                "16": {
+                  "refined": -25,
+                  "raw": -12.5,
+                  "boundary": false,
+                  "strength89": -11
+                }
+              }
+            },
+            {
+              "pair": "TA",
+              "prediction": {
+                "binary": {
+                  "refined": null,
+                  "raw": -25.0,
+                  "boundary": false,
+                  "strength89": -22
+                },
+                "4": {
+                  "refined": -25,
+                  "raw": -12.5,
+                  "boundary": false,
+                  "strength89": -11
+                },
+                "8": {
+                  "refined": -25,
+                  "raw": -12.5,
+                  "boundary": false,
+                  "strength89": -11
+                },
+                "16": {
+                  "refined": -25,
+                  "raw": -12.5,
+                  "boundary": false,
+                  "strength89": -11
+                }
+              }
+            },
+            {
+              "pair": "HO",
+              "prediction": {
+                "binary": {
+                  "refined": null,
+                  "raw": 25.0,
+                  "boundary": false,
+                  "strength89": 22
+                },
+                "4": {
+                  "refined": 25,
+                  "raw": 37.5,
+                  "boundary": false,
+                  "strength89": 33
+                },
+                "8": {
+                  "refined": 25,
+                  "raw": 37.5,
+                  "boundary": false,
+                  "strength89": 33
+                },
+                "16": {
+                  "refined": 25,
+                  "raw": 37.5,
+                  "boundary": false,
+                  "strength89": 33
+                }
+              }
+            },
+            {
+              "pair": "OH",
+              "prediction": {
+                "binary": {
+                  "refined": null,
+                  "raw": 25.0,
+                  "boundary": false,
+                  "strength89": 22
+                },
+                "4": {
+                  "refined": 25,
+                  "raw": 25.0,
+                  "boundary": false,
+                  "strength89": 22
+                },
+                "8": {
+                  "refined": 25,
+                  "raw": 25.0,
+                  "boundary": false,
+                  "strength89": 22
+                },
+                "16": {
+                  "refined": 25,
+                  "raw": 25.0,
+                  "boundary": false,
+                  "strength89": 22
+                }
+              }
+            },
+            {
+              "pair": "no",
+              "prediction": {
+                "binary": {
+                  "refined": null,
+                  "raw": 12.5,
+                  "boundary": false,
+                  "strength89": 11
+                },
+                "4": {
+                  "refined": 25,
+                  "raw": 25.0,
+                  "boundary": false,
+                  "strength89": 22
+                },
+                "8": {
+                  "refined": 25,
+                  "raw": 25.0,
+                  "boundary": false,
+                  "strength89": 22
+                },
+                "16": {
+                  "refined": 25,
+                  "raw": 25.0,
+                  "boundary": false,
+                  "strength89": 22
+                }
+              }
+            },
+            {
+              "pair": "oo",
+              "prediction": {
+                "binary": {
+                  "refined": null,
+                  "raw": 37.5,
+                  "boundary": false,
+                  "strength89": 33
+                },
+                "4": {
+                  "refined": 50,
+                  "raw": 50.0,
+                  "boundary": false,
+                  "strength89": 45
+                },
+                "8": {
+                  "refined": 50,
+                  "raw": 50.0,
+                  "boundary": false,
+                  "strength89": 45
+                },
+                "16": {
+                  "refined": 50,
+                  "raw": 50.0,
+                  "boundary": false,
+                  "strength89": 45
+                }
+              }
+            }
+          ]
+        }
+      ],
+      "native_antialias": true
+    },
+    {
+      "family": "Startup",
+      "source_kerning_unchanged": true,
+      "masters": [
+        {
+          "name": "Thin",
+          "reference_errors": {},
+          "rows": [
+            {
+              "pair": "AV",
+              "prediction": {
+                "binary": {
+                  "refined": null,
+                  "raw": -50.0,
+                  "boundary": false,
+                  "strength89": -45
+                },
+                "4": {
+                  "refined": -132,
+                  "raw": -125.0,
+                  "boundary": false,
+                  "strength89": -111
+                },
+                "8": {
+                  "refined": -132,
+                  "raw": -125.0,
+                  "boundary": false,
+                  "strength89": -111
+                },
+                "16": {
+                  "refined": -132,
+                  "raw": -125.0,
+                  "boundary": false,
+                  "strength89": -111
+                }
+              }
+            },
+            {
+              "pair": "VA",
+              "prediction": {
+                "binary": {
+                  "refined": null,
+                  "raw": -50.0,
+                  "boundary": false,
+                  "strength89": -45
+                },
+                "4": {
+                  "refined": -132,
+                  "raw": -125.0,
+                  "boundary": false,
+                  "strength89": -111
+                },
+                "8": {
+                  "refined": -132,
+                  "raw": -125.0,
+                  "boundary": false,
+                  "strength89": -111
+                },
+                "16": {
+                  "refined": -132,
+                  "raw": -125.0,
+                  "boundary": false,
+                  "strength89": -111
+                }
+              }
+            },
+            {
+              "pair": "AT",
+              "prediction": {
+                "binary": {
+                  "refined": null,
+                  "raw": -200.0,
+                  "boundary": false,
+                  "strength89": -178
+                },
+                "4": {
+                  "refined": -237,
+                  "raw": -237.5,
+                  "boundary": true,
+                  "strength89": -211
+                },
+                "8": {
+                  "refined": -237,
+                  "raw": -237.5,
+                  "boundary": true,
+                  "strength89": -211
+                },
+                "16": {
+                  "refined": -237,
+                  "raw": -237.5,
+                  "boundary": true,
+                  "strength89": -211
+                }
+              }
+            },
+            {
+              "pair": "HO",
+              "prediction": {
+                "binary": {
+                  "refined": null,
+                  "raw": 25.0,
+                  "boundary": false,
+                  "strength89": 22
+                },
+                "4": {
+                  "refined": 0,
+                  "raw": 0.0,
+                  "boundary": false,
+                  "strength89": 0
+                },
+                "8": {
+                  "refined": 0,
+                  "raw": 0.0,
+                  "boundary": false,
+                  "strength89": 0
+                },
+                "16": {
+                  "refined": 0,
+                  "raw": 0.0,
+                  "boundary": false,
+                  "strength89": 0
+                }
+              }
+            },
+            {
+              "pair": "OH",
+              "prediction": {
+                "binary": {
+                  "refined": null,
+                  "raw": 25.0,
+                  "boundary": false,
+                  "strength89": 22
+                },
+                "4": {
+                  "refined": 0,
+                  "raw": 0.0,
+                  "boundary": false,
+                  "strength89": 0
+                },
+                "8": {
+                  "refined": 0,
+                  "raw": 0.0,
+                  "boundary": false,
+                  "strength89": 0
+                },
+                "16": {
+                  "refined": 0,
+                  "raw": 0.0,
+                  "boundary": false,
+                  "strength89": 0
+                }
+              }
+            }
+          ]
+        },
+        {
+          "name": "Medium",
+          "reference_errors": {},
+          "rows": [
+            {
+              "pair": "AV",
+              "prediction": {
+                "binary": {
+                  "refined": null,
+                  "raw": -112.5,
+                  "boundary": false,
+                  "strength89": -100
+                },
+                "4": {
+                  "refined": -111,
+                  "raw": -100.0,
+                  "boundary": false,
+                  "strength89": -89
+                },
+                "8": {
+                  "refined": -111,
+                  "raw": -100.0,
+                  "boundary": false,
+                  "strength89": -89
+                },
+                "16": {
+                  "refined": -111,
+                  "raw": -100.0,
+                  "boundary": false,
+                  "strength89": -89
+                }
+              }
+            },
+            {
+              "pair": "VA",
+              "prediction": {
+                "binary": {
+                  "refined": null,
+                  "raw": -112.5,
+                  "boundary": false,
+                  "strength89": -100
+                },
+                "4": {
+                  "refined": -113,
+                  "raw": -112.5,
+                  "boundary": false,
+                  "strength89": -100
+                },
+                "8": {
+                  "refined": -113,
+                  "raw": -112.5,
+                  "boundary": false,
+                  "strength89": -100
+                },
+                "16": {
+                  "refined": -113,
+                  "raw": -112.5,
+                  "boundary": false,
+                  "strength89": -100
+                }
+              }
+            },
+            {
+              "pair": "AT",
+              "prediction": {
+                "binary": {
+                  "refined": null,
+                  "raw": -175.0,
+                  "boundary": false,
+                  "strength89": -156
+                },
+                "4": {
+                  "refined": -175,
+                  "raw": -175.0,
+                  "boundary": false,
+                  "strength89": -156
+                },
+                "8": {
+                  "refined": -175,
+                  "raw": -175.0,
+                  "boundary": false,
+                  "strength89": -156
+                },
+                "16": {
+                  "refined": -175,
+                  "raw": -175.0,
+                  "boundary": false,
+                  "strength89": -156
+                }
+              }
+            },
+            {
+              "pair": "HO",
+              "prediction": {
+                "binary": {
+                  "refined": null,
+                  "raw": 0.0,
+                  "boundary": false,
+                  "strength89": 0
+                },
+                "4": {
+                  "refined": 0,
+                  "raw": 0.0,
+                  "boundary": false,
+                  "strength89": 0
+                },
+                "8": {
+                  "refined": 0,
+                  "raw": 0.0,
+                  "boundary": false,
+                  "strength89": 0
+                },
+                "16": {
+                  "refined": 0,
+                  "raw": 0.0,
+                  "boundary": false,
+                  "strength89": 0
+                }
+              }
+            },
+            {
+              "pair": "OH",
+              "prediction": {
+                "binary": {
+                  "refined": null,
+                  "raw": 0.0,
+                  "boundary": false,
+                  "strength89": 0
+                },
+                "4": {
+                  "refined": 0,
+                  "raw": 0.0,
+                  "boundary": false,
+                  "strength89": 0
+                },
+                "8": {
+                  "refined": 0,
+                  "raw": 0.0,
+                  "boundary": false,
+                  "strength89": 0
+                },
+                "16": {
+                  "refined": 0,
+                  "raw": 0.0,
+                  "boundary": false,
+                  "strength89": 0
+                }
+              }
+            }
+          ]
+        },
+        {
+          "name": "Black",
+          "reference_errors": {},
+          "rows": [
+            {
+              "pair": "AV",
+              "prediction": {
+                "binary": {
+                  "refined": null,
+                  "raw": -62.5,
+                  "boundary": false,
+                  "strength89": -56
+                },
+                "4": {
+                  "refined": -50,
+                  "raw": -62.5,
+                  "boundary": false,
+                  "strength89": -56
+                },
+                "8": {
+                  "refined": -50,
+                  "raw": -62.5,
+                  "boundary": false,
+                  "strength89": -56
+                },
+                "16": {
+                  "refined": -50,
+                  "raw": -62.5,
+                  "boundary": false,
+                  "strength89": -56
+                }
+              }
+            },
+            {
+              "pair": "VA",
+              "prediction": {
+                "binary": {
+                  "refined": null,
+                  "raw": -62.5,
+                  "boundary": false,
+                  "strength89": -56
+                },
+                "4": {
+                  "refined": -50,
+                  "raw": -62.5,
+                  "boundary": false,
+                  "strength89": -56
+                },
+                "8": {
+                  "refined": -50,
+                  "raw": -62.5,
+                  "boundary": false,
+                  "strength89": -56
+                },
+                "16": {
+                  "refined": -50,
+                  "raw": -62.5,
+                  "boundary": false,
+                  "strength89": -56
+                }
+              }
+            },
+            {
+              "pair": "AT",
+              "prediction": {
+                "binary": {
+                  "refined": null,
+                  "raw": -87.5,
+                  "boundary": false,
+                  "strength89": -78
+                },
+                "4": {
+                  "refined": -75,
+                  "raw": -87.5,
+                  "boundary": false,
+                  "strength89": -78
+                },
+                "8": {
+                  "refined": -75,
+                  "raw": -87.5,
+                  "boundary": false,
+                  "strength89": -78
+                },
+                "16": {
+                  "refined": -75,
+                  "raw": -87.5,
+                  "boundary": false,
+                  "strength89": -78
+                }
+              }
+            },
+            {
+              "pair": "HO",
+              "prediction": {
+                "binary": {
+                  "refined": null,
+                  "raw": 0.0,
+                  "boundary": false,
+                  "strength89": 0
+                },
+                "4": {
+                  "refined": 0,
+                  "raw": 0.0,
+                  "boundary": false,
+                  "strength89": 0
+                },
+                "8": {
+                  "refined": 0,
+                  "raw": 0.0,
+                  "boundary": false,
+                  "strength89": 0
+                },
+                "16": {
+                  "refined": 0,
+                  "raw": 0.0,
+                  "boundary": false,
+                  "strength89": 0
+                }
+              }
+            },
+            {
+              "pair": "OH",
+              "prediction": {
+                "binary": {
+                  "refined": null,
+                  "raw": 0.0,
+                  "boundary": false,
+                  "strength89": 0
+                },
+                "4": {
+                  "refined": 0,
+                  "raw": 0.0,
+                  "boundary": false,
+                  "strength89": 0
+                },
+                "8": {
+                  "refined": 0,
+                  "raw": 0.0,
+                  "boundary": false,
+                  "strength89": 0
+                },
+                "16": {
+                  "refined": 0,
+                  "raw": 0.0,
+                  "boundary": false,
+                  "strength89": 0
+                }
+              }
+            }
+          ]
+        }
+      ],
+      "native_antialias": true
+    },
+    {
+      "family": "Taler",
+      "source_kerning_unchanged": true,
+      "masters": [
+        {
+          "name": "Thin",
+          "reference_errors": {},
+          "rows": [
+            {
+              "pair": "AV",
+              "prediction": {
+                "binary": {
+                  "refined": null,
+                  "raw": -125.0,
+                  "boundary": false,
+                  "strength89": -111
+                },
+                "4": {
+                  "refined": -123,
+                  "raw": -112.5,
+                  "boundary": false,
+                  "strength89": -100
+                },
+                "8": {
+                  "refined": -123,
+                  "raw": -112.5,
+                  "boundary": false,
+                  "strength89": -100
+                },
+                "16": {
+                  "refined": -123,
+                  "raw": -112.5,
+                  "boundary": false,
+                  "strength89": -100
+                }
+              }
+            },
+            {
+              "pair": "VA",
+              "prediction": {
+                "binary": {
+                  "refined": null,
+                  "raw": -200.0,
+                  "boundary": false,
+                  "strength89": -178
+                },
+                "4": {
+                  "refined": -200,
+                  "raw": -200.0,
+                  "boundary": false,
+                  "strength89": -178
+                },
+                "8": {
+                  "refined": -200,
+                  "raw": -200.0,
+                  "boundary": false,
+                  "strength89": -178
+                },
+                "16": {
+                  "refined": -200,
+                  "raw": -200.0,
+                  "boundary": false,
+                  "strength89": -178
+                }
+              }
+            },
+            {
+              "pair": "AT",
+              "prediction": {
+                "binary": {
+                  "refined": null,
+                  "raw": -175.0,
+                  "boundary": false,
+                  "strength89": -156
+                },
+                "4": {
+                  "refined": -163,
+                  "raw": -162.5,
+                  "boundary": false,
+                  "strength89": -145
+                },
+                "8": {
+                  "refined": -163,
+                  "raw": -162.5,
+                  "boundary": false,
+                  "strength89": -145
+                },
+                "16": {
+                  "refined": -163,
+                  "raw": -162.5,
+                  "boundary": false,
+                  "strength89": -145
+                }
+              }
+            },
+            {
+              "pair": "TA",
+              "prediction": {
+                "binary": {
+                  "refined": null,
+                  "raw": -200.0,
+                  "boundary": false,
+                  "strength89": -178
+                },
+                "4": {
+                  "refined": -175,
+                  "raw": -175.0,
+                  "boundary": false,
+                  "strength89": -156
+                },
+                "8": {
+                  "refined": -175,
+                  "raw": -175.0,
+                  "boundary": false,
+                  "strength89": -156
+                },
+                "16": {
+                  "refined": -175,
+                  "raw": -175.0,
+                  "boundary": false,
+                  "strength89": -156
+                }
+              }
+            },
+            {
+              "pair": "HO",
+              "prediction": {
+                "binary": {
+                  "refined": null,
+                  "raw": 12.5,
+                  "boundary": false,
+                  "strength89": 11
+                },
+                "4": {
+                  "refined": 24,
+                  "raw": 25.0,
+                  "boundary": false,
+                  "strength89": 22
+                },
+                "8": {
+                  "refined": 24,
+                  "raw": 25.0,
+                  "boundary": false,
+                  "strength89": 22
+                },
+                "16": {
+                  "refined": 24,
+                  "raw": 25.0,
+                  "boundary": false,
+                  "strength89": 22
+                }
+              }
+            },
+            {
+              "pair": "OH",
+              "prediction": {
+                "binary": {
+                  "refined": null,
+                  "raw": 12.5,
+                  "boundary": false,
+                  "strength89": 11
+                },
+                "4": {
+                  "refined": 24,
+                  "raw": 25.0,
+                  "boundary": false,
+                  "strength89": 22
+                },
+                "8": {
+                  "refined": 24,
+                  "raw": 25.0,
+                  "boundary": false,
+                  "strength89": 22
+                },
+                "16": {
+                  "refined": 24,
+                  "raw": 25.0,
+                  "boundary": false,
+                  "strength89": 22
+                }
+              }
+            },
+            {
+              "pair": "no",
+              "prediction": {
+                "binary": {
+                  "refined": null,
+                  "raw": 12.5,
+                  "boundary": false,
+                  "strength89": 11
+                },
+                "4": {
+                  "refined": 7,
+                  "raw": 12.5,
+                  "boundary": false,
+                  "strength89": 11
+                },
+                "8": {
+                  "refined": 7,
+                  "raw": 12.5,
+                  "boundary": false,
+                  "strength89": 11
+                },
+                "16": {
+                  "refined": 7,
+                  "raw": 12.5,
+                  "boundary": false,
+                  "strength89": 11
+                }
+              }
+            },
+            {
+              "pair": "oo",
+              "prediction": {
+                "binary": {
+                  "refined": null,
+                  "raw": 0.0,
+                  "boundary": false,
+                  "strength89": 0
+                },
+                "4": {
+                  "refined": 0,
+                  "raw": 0.0,
+                  "boundary": false,
+                  "strength89": 0
+                },
+                "8": {
+                  "refined": 0,
+                  "raw": 0.0,
+                  "boundary": false,
+                  "strength89": 0
+                },
+                "16": {
+                  "refined": 0,
+                  "raw": 0.0,
+                  "boundary": false,
+                  "strength89": 0
+                }
+              }
+            }
+          ]
+        },
+        {
+          "name": "Medium",
+          "reference_errors": {},
+          "rows": [
+            {
+              "pair": "AV",
+              "prediction": {
+                "binary": {
+                  "refined": null,
+                  "raw": -125.0,
+                  "boundary": false,
+                  "strength89": -111
+                },
+                "4": {
+                  "refined": -130,
+                  "raw": -125.0,
+                  "boundary": false,
+                  "strength89": -111
+                },
+                "8": {
+                  "refined": -130,
+                  "raw": -125.0,
+                  "boundary": false,
+                  "strength89": -111
+                },
+                "16": {
+                  "refined": -130,
+                  "raw": -125.0,
+                  "boundary": false,
+                  "strength89": -111
+                }
+              }
+            },
+            {
+              "pair": "VA",
+              "prediction": {
+                "binary": {
+                  "refined": null,
+                  "raw": -137.5,
+                  "boundary": false,
+                  "strength89": -122
+                },
+                "4": {
+                  "refined": -141,
+                  "raw": -137.5,
+                  "boundary": false,
+                  "strength89": -122
+                },
+                "8": {
+                  "refined": -141,
+                  "raw": -137.5,
+                  "boundary": false,
+                  "strength89": -122
+                },
+                "16": {
+                  "refined": -141,
+                  "raw": -137.5,
+                  "boundary": false,
+                  "strength89": -122
+                }
+              }
+            },
+            {
+              "pair": "AT",
+              "prediction": {
+                "binary": {
+                  "refined": null,
+                  "raw": -150.0,
+                  "boundary": false,
+                  "strength89": -134
+                },
+                "4": {
+                  "refined": -150,
+                  "raw": -150.0,
+                  "boundary": false,
+                  "strength89": -134
+                },
+                "8": {
+                  "refined": -150,
+                  "raw": -150.0,
+                  "boundary": false,
+                  "strength89": -134
+                },
+                "16": {
+                  "refined": -150,
+                  "raw": -150.0,
+                  "boundary": false,
+                  "strength89": -134
+                }
+              }
+            },
+            {
+              "pair": "TA",
+              "prediction": {
+                "binary": {
+                  "refined": null,
+                  "raw": -137.5,
+                  "boundary": false,
+                  "strength89": -122
+                },
+                "4": {
+                  "refined": -138,
+                  "raw": -137.5,
+                  "boundary": false,
+                  "strength89": -122
+                },
+                "8": {
+                  "refined": -138,
+                  "raw": -137.5,
+                  "boundary": false,
+                  "strength89": -122
+                },
+                "16": {
+                  "refined": -138,
+                  "raw": -137.5,
+                  "boundary": false,
+                  "strength89": -122
+                }
+              }
+            },
+            {
+              "pair": "HO",
+              "prediction": {
+                "binary": {
+                  "refined": null,
+                  "raw": 12.5,
+                  "boundary": false,
+                  "strength89": 11
+                },
+                "4": {
+                  "refined": 18,
+                  "raw": 12.5,
+                  "boundary": false,
+                  "strength89": 11
+                },
+                "8": {
+                  "refined": 18,
+                  "raw": 12.5,
+                  "boundary": false,
+                  "strength89": 11
+                },
+                "16": {
+                  "refined": 18,
+                  "raw": 12.5,
+                  "boundary": false,
+                  "strength89": 11
+                }
+              }
+            },
+            {
+              "pair": "OH",
+              "prediction": {
+                "binary": {
+                  "refined": null,
+                  "raw": 12.5,
+                  "boundary": false,
+                  "strength89": 11
+                },
+                "4": {
+                  "refined": 17,
+                  "raw": 12.5,
+                  "boundary": false,
+                  "strength89": 11
+                },
+                "8": {
+                  "refined": 17,
+                  "raw": 12.5,
+                  "boundary": false,
+                  "strength89": 11
+                },
+                "16": {
+                  "refined": 17,
+                  "raw": 12.5,
+                  "boundary": false,
+                  "strength89": 11
+                }
+              }
+            },
+            {
+              "pair": "no",
+              "prediction": {
+                "binary": {
+                  "refined": null,
+                  "raw": 0.0,
+                  "boundary": false,
+                  "strength89": 0
+                },
+                "4": {
+                  "refined": 4,
+                  "raw": 0.0,
+                  "boundary": false,
+                  "strength89": 0
+                },
+                "8": {
+                  "refined": 4,
+                  "raw": 0.0,
+                  "boundary": false,
+                  "strength89": 0
+                },
+                "16": {
+                  "refined": 4,
+                  "raw": 0.0,
+                  "boundary": false,
+                  "strength89": 0
+                }
+              }
+            },
+            {
+              "pair": "oo",
+              "prediction": {
+                "binary": {
+                  "refined": null,
+                  "raw": 0.0,
+                  "boundary": false,
+                  "strength89": 0
+                },
+                "4": {
+                  "refined": 0,
+                  "raw": 0.0,
+                  "boundary": false,
+                  "strength89": 0
+                },
+                "8": {
+                  "refined": 0,
+                  "raw": 0.0,
+                  "boundary": false,
+                  "strength89": 0
+                },
+                "16": {
+                  "refined": 0,
+                  "raw": 0.0,
+                  "boundary": false,
+                  "strength89": 0
+                }
+              }
+            }
+          ]
+        },
+        {
+          "name": "Bold",
+          "reference_errors": {},
+          "rows": [
+            {
+              "pair": "AV",
+              "prediction": {
+                "binary": {
+                  "refined": null,
+                  "raw": -137.5,
+                  "boundary": false,
+                  "strength89": -122
+                },
+                "4": {
+                  "refined": -136,
+                  "raw": -125.0,
+                  "boundary": false,
+                  "strength89": -111
+                },
+                "8": {
+                  "refined": -136,
+                  "raw": -125.0,
+                  "boundary": false,
+                  "strength89": -111
+                },
+                "16": {
+                  "refined": -136,
+                  "raw": -125.0,
+                  "boundary": false,
+                  "strength89": -111
+                }
+              }
+            },
+            {
+              "pair": "VA",
+              "prediction": {
+                "binary": {
+                  "refined": null,
+                  "raw": -125.0,
+                  "boundary": false,
+                  "strength89": -111
+                },
+                "4": {
+                  "refined": -133,
+                  "raw": -125.0,
+                  "boundary": false,
+                  "strength89": -111
+                },
+                "8": {
+                  "refined": -134,
+                  "raw": -125.0,
+                  "boundary": false,
+                  "strength89": -111
+                },
+                "16": {
+                  "refined": -134,
+                  "raw": -125.0,
+                  "boundary": false,
+                  "strength89": -111
+                }
+              }
+            },
+            {
+              "pair": "AT",
+              "prediction": {
+                "binary": {
+                  "refined": null,
+                  "raw": -112.5,
+                  "boundary": false,
+                  "strength89": -100
+                },
+                "4": {
+                  "refined": -100,
+                  "raw": -112.5,
+                  "boundary": false,
+                  "strength89": -100
+                },
+                "8": {
+                  "refined": -100,
+                  "raw": -112.5,
+                  "boundary": false,
+                  "strength89": -100
+                },
+                "16": {
+                  "refined": -100,
+                  "raw": -112.5,
+                  "boundary": false,
+                  "strength89": -100
+                }
+              }
+            },
+            {
+              "pair": "TA",
+              "prediction": {
+                "binary": {
+                  "refined": null,
+                  "raw": -112.5,
+                  "boundary": false,
+                  "strength89": -100
+                },
+                "4": {
+                  "refined": -125,
+                  "raw": -112.5,
+                  "boundary": false,
+                  "strength89": -100
+                },
+                "8": {
+                  "refined": -125,
+                  "raw": -112.5,
+                  "boundary": false,
+                  "strength89": -100
+                },
+                "16": {
+                  "refined": -125,
+                  "raw": -112.5,
+                  "boundary": false,
+                  "strength89": -100
+                }
+              }
+            },
+            {
+              "pair": "HO",
+              "prediction": {
+                "binary": {
+                  "refined": null,
+                  "raw": 0.0,
+                  "boundary": false,
+                  "strength89": 0
+                },
+                "4": {
+                  "refined": 4,
+                  "raw": 0.0,
+                  "boundary": false,
+                  "strength89": 0
+                },
+                "8": {
+                  "refined": 4,
+                  "raw": 0.0,
+                  "boundary": false,
+                  "strength89": 0
+                },
+                "16": {
+                  "refined": 4,
+                  "raw": 0.0,
+                  "boundary": false,
+                  "strength89": 0
+                }
+              }
+            },
+            {
+              "pair": "OH",
+              "prediction": {
+                "binary": {
+                  "refined": null,
+                  "raw": 0.0,
+                  "boundary": false,
+                  "strength89": 0
+                },
+                "4": {
+                  "refined": 4,
+                  "raw": 0.0,
+                  "boundary": false,
+                  "strength89": 0
+                },
+                "8": {
+                  "refined": 4,
+                  "raw": 0.0,
+                  "boundary": false,
+                  "strength89": 0
+                },
+                "16": {
+                  "refined": 4,
+                  "raw": 0.0,
+                  "boundary": false,
+                  "strength89": 0
+                }
+              }
+            },
+            {
+              "pair": "no",
+              "prediction": {
+                "binary": {
+                  "refined": null,
+                  "raw": 0.0,
+                  "boundary": false,
+                  "strength89": 0
+                },
+                "4": {
+                  "refined": 0,
+                  "raw": 0.0,
+                  "boundary": false,
+                  "strength89": 0
+                },
+                "8": {
+                  "refined": 0,
+                  "raw": 0.0,
+                  "boundary": false,
+                  "strength89": 0
+                },
+                "16": {
+                  "refined": 0,
+                  "raw": 0.0,
+                  "boundary": false,
+                  "strength89": 0
+                }
+              }
+            },
+            {
+              "pair": "oo",
+              "prediction": {
+                "binary": {
+                  "refined": null,
+                  "raw": 0.0,
+                  "boundary": false,
+                  "strength89": 0
+                },
+                "4": {
+                  "refined": 0,
+                  "raw": 0.0,
+                  "boundary": false,
+                  "strength89": 0
+                },
+                "8": {
+                  "refined": 0,
+                  "raw": 0.0,
+                  "boundary": false,
+                  "strength89": 0
+                },
+                "16": {
+                  "refined": 0,
+                  "raw": 0.0,
+                  "boundary": false,
+                  "strength89": 0
+                }
+              }
+            }
+          ]
+        }
+      ],
+      "native_antialias": true
+    },
+    {
+      "family": "Charot",
+      "source_kerning_unchanged": true,
+      "masters": [
+        {
+          "name": "Regular",
+          "reference_errors": {},
+          "rows": [
+            {
+              "pair": "AV",
+              "prediction": {
+                "binary": {
+                  "refined": null,
+                  "raw": -87.5,
+                  "boundary": false,
+                  "strength89": -78
+                },
+                "4": {
+                  "refined": -88,
+                  "raw": -87.5,
+                  "boundary": false,
+                  "strength89": -78
+                },
+                "8": {
+                  "refined": -88,
+                  "raw": -87.5,
+                  "boundary": false,
+                  "strength89": -78
+                },
+                "16": {
+                  "refined": -88,
+                  "raw": -87.5,
+                  "boundary": false,
+                  "strength89": -78
+                }
+              }
+            },
+            {
+              "pair": "VA",
+              "prediction": {
+                "binary": {
+                  "refined": null,
+                  "raw": -75.0,
+                  "boundary": false,
+                  "strength89": -67
+                },
+                "4": {
+                  "refined": -75,
+                  "raw": -75.0,
+                  "boundary": false,
+                  "strength89": -67
+                },
+                "8": {
+                  "refined": -75,
+                  "raw": -75.0,
+                  "boundary": false,
+                  "strength89": -67
+                },
+                "16": {
+                  "refined": -75,
+                  "raw": -75.0,
+                  "boundary": false,
+                  "strength89": -67
+                }
+              }
+            },
+            {
+              "pair": "AT",
+              "prediction": {
+                "binary": {
+                  "refined": null,
+                  "raw": -150.0,
+                  "boundary": false,
+                  "strength89": -134
+                },
+                "4": {
+                  "refined": -150,
+                  "raw": -150.0,
+                  "boundary": false,
+                  "strength89": -134
+                },
+                "8": {
+                  "refined": -150,
+                  "raw": -150.0,
+                  "boundary": false,
+                  "strength89": -134
+                },
+                "16": {
+                  "refined": -150,
+                  "raw": -150.0,
+                  "boundary": false,
+                  "strength89": -134
+                }
+              }
+            },
+            {
+              "pair": "TA",
+              "prediction": {
+                "binary": {
+                  "refined": null,
+                  "raw": -175.0,
+                  "boundary": false,
+                  "strength89": -156
+                },
+                "4": {
+                  "refined": -175,
+                  "raw": -175.0,
+                  "boundary": false,
+                  "strength89": -156
+                },
+                "8": {
+                  "refined": -175,
+                  "raw": -175.0,
+                  "boundary": false,
+                  "strength89": -156
+                },
+                "16": {
+                  "refined": -175,
+                  "raw": -175.0,
+                  "boundary": false,
+                  "strength89": -156
+                }
+              }
+            },
+            {
+              "pair": "HO",
+              "prediction": {
+                "binary": {
+                  "refined": null,
+                  "raw": 0.0,
+                  "boundary": false,
+                  "strength89": 0
+                },
+                "4": {
+                  "refined": 0,
+                  "raw": 0.0,
+                  "boundary": false,
+                  "strength89": 0
+                },
+                "8": {
+                  "refined": 0,
+                  "raw": 0.0,
+                  "boundary": false,
+                  "strength89": 0
+                },
+                "16": {
+                  "refined": 0,
+                  "raw": 0.0,
+                  "boundary": false,
+                  "strength89": 0
+                }
+              }
+            },
+            {
+              "pair": "OH",
+              "prediction": {
+                "binary": {
+                  "refined": null,
+                  "raw": 0.0,
+                  "boundary": false,
+                  "strength89": 0
+                },
+                "4": {
+                  "refined": 3,
+                  "raw": 0.0,
+                  "boundary": false,
+                  "strength89": 0
+                },
+                "8": {
+                  "refined": 3,
+                  "raw": 0.0,
+                  "boundary": false,
+                  "strength89": 0
+                },
+                "16": {
+                  "refined": 3,
+                  "raw": 0.0,
+                  "boundary": false,
+                  "strength89": 0
+                }
+              }
+            },
+            {
+              "pair": "no",
+              "prediction": {
+                "binary": {
+                  "refined": null,
+                  "raw": 0.0,
+                  "boundary": false,
+                  "strength89": 0
+                },
+                "4": {
+                  "refined": 0,
+                  "raw": 0.0,
+                  "boundary": false,
+                  "strength89": 0
+                },
+                "8": {
+                  "refined": 0,
+                  "raw": 0.0,
+                  "boundary": false,
+                  "strength89": 0
+                },
+                "16": {
+                  "refined": 0,
+                  "raw": 0.0,
+                  "boundary": false,
+                  "strength89": 0
+                }
+              }
+            },
+            {
+              "pair": "oo",
+              "prediction": {
+                "binary": {
+                  "refined": null,
+                  "raw": 0.0,
+                  "boundary": false,
+                  "strength89": 0
+                },
+                "4": {
+                  "refined": 0,
+                  "raw": 0.0,
+                  "boundary": false,
+                  "strength89": 0
+                },
+                "8": {
+                  "refined": 0,
+                  "raw": 0.0,
+                  "boundary": false,
+                  "strength89": 0
+                },
+                "16": {
+                  "refined": 0,
+                  "raw": 0.0,
+                  "boundary": false,
+                  "strength89": 0
+                }
+              }
+            }
+          ]
+        }
+      ],
+      "native_antialias": true
+    }
+  ],
+  "seconds": 83.945982,
+  "limits": [
+    "Native capture, external numerical worker. No font mutation or source save.",
+    "Coverage uses a mean-field product for white area; coarse conservative support for geometry.",
+    "Stable sampling is not evidence that the perception objective is correct."
+  ],
+  "native_glyphs_version": "3.5",
+  "native_antialias": true
+}

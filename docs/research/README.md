@@ -155,3 +155,16 @@ The requested meaning of the 50% slider midpoint is pending clarification.
 Nine master layers, source-group resolution, metrics and source hashes;
 reference conditioning, numerical precision, and visible-field ablations.
 Both positive and negative results are retained; no new model is deployed.
+
+## E07–E09 / N01 — native precision, 2026-12-08
+
+[Coverage, local unit refinement, sampling review and native UI checks](native-precision.md).
+All 46 samples were rendered in Glyphs on an explicit 10-pair protocol;
+three-level checks also cover the supplied families and Charot. This isolates
+numerical consistency from the unresolved AVA/ATA perception objective.
+The binary default is retained; coverage remains opt-in research for Test text.
+
+## E10 — next hypothesis
+
+[Predeclared shape-conditioned target experiment](shape-calibration-plan.md).
+This is a research protocol, not an implemented model or an accuracy result.

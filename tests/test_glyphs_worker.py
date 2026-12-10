@@ -24,6 +24,32 @@ class WorkerTests(unittest.TestCase):
                 self.assertEqual(updated['pairs'][0][key],fresh['pairs'][0][key])
             self.assertEqual(updated['proof_text'],'AV')
 
+    def test_coverage_refinement_is_preserved_when_strength_changes(self):
+        from optikern.coverage_field import CoveragePairModel
+        data={'size':80,'upm':1000,'strength':89,'raster_kind':'coverage','coverage_samples':8,
+              'references':{'cap':item(['H','H'],8)},'pairs':[item(['A','V'])]}
+        previous=solve(data)
+        self.assertTrue(previous['model']['local_unit_refinement'])
+        self.assertEqual(previous['pairs'][0]['raw_value']%1,0)
+        for strength in (0,35,89,100):
+            fresh=solve({**data,'strength':strength})
+            with patch.object(CoveragePairModel,'fit_units',side_effect=AssertionError('Must reuse refined raw optimum')), patch.object(CoveragePairModel,'build_fields',side_effect=AssertionError('Rescale must not rebuild visual fields')):
+                updated=solve({**data,'strength':strength,'rescale_report':previous})
+            self.assertEqual(fresh['pairs'][0]['value'],updated['pairs'][0]['value'])
+            self.assertEqual(fresh['pairs'][0]['scaled_raster_check'],updated['pairs'][0]['scaled_raster_check'])
+
+    def test_precision_review_holds_pair_and_stays_held_on_rescale(self):
+        pair=item(['A','V'],11);ref=item(['H','H'],8)
+        for entry in (pair,ref):entry['coverage_levels']={str(s):entry['masks'] for s in (4,8,16)}
+        pair['coverage_levels']['16']=item(['A','V'],14)['masks']
+        data={'size':80,'upm':1000,'strength':89,'raster_kind':'coverage','coverage_samples':8,
+              'verify_precision':True,'movement_weight':0,'references':{'cap':ref},'pairs':[pair]}
+        report=solve(data)
+        self.assertTrue(report['pairs'][0]['precision']['requires_review'])
+        self.assertFalse(report['pairs'][0]['scaled_raster_check'])
+        scaled=solve({**data,'strength':35,'rescale_report':report})
+        self.assertFalse(scaled['pairs'][0]['scaled_raster_check'])
+
     def test_stale_model_cannot_reuse_old_raw_optima(self):
         data={'size':80,'upm':1000,'references':{'cap':item(['H','H'],8)},'pairs':[item(['A','V'])]}
         previous=solve(data)

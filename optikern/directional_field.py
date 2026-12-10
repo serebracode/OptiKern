@@ -107,18 +107,24 @@ def _field(mask, cfg, normals):
     # helper's behavior for an unpadded mask too.
     if min(top, left, mask.shape[0]-bottom, mask.shape[1]-right) < 4:
         return _uncached_field(mask, cfg, normals)
-    ink = np.ascontiguousarray(mask[top:bottom, left:right], dtype=bool)
-    key = (ink.shape, np.packbits(ink).tobytes(), tuple(cfg.sigmas),
+    if mask.dtype==np.bool_:
+        ink=np.ascontiguousarray(mask[top:bottom,left:right],dtype=bool)
+        content=np.packbits(ink).tobytes()
+    else:
+        ink=np.ascontiguousarray(mask[top:bottom,left:right],dtype=np.float64)
+        content=('coverage-f64',ink.tobytes())
+    key = (ink.shape, content, tuple(cfg.sigmas),
            cfg.directions, cfg.normal_spread, cfg.directional)
     cached = _FIELD_CACHE.get(key)
     halo = math.ceil(4 * max(cfg.sigmas) * (cfg.normal_spread if cfg.directional else 1.0)) + 6
     if cached is None:
         cached = _uncached_field(np.pad(ink, halo), cfg, normals)
-        size = sum(a.nbytes for a in cached)
+        size = sum(a.nbytes for a in cached)+len(content if isinstance(content,bytes) else content[1])
         if size <= _FIELD_CACHE_LIMIT:
             while _FIELD_CACHE and _FIELD_CACHE_BYTES + size > _FIELD_CACHE_LIMIT:
-                _, previous = _FIELD_CACHE.popitem(last=False)
-                _FIELD_CACHE_BYTES -= sum(a.nbytes for a in previous)
+                previous_key, previous = _FIELD_CACHE.popitem(last=False)
+                previous_content=previous_key[1]
+                _FIELD_CACHE_BYTES -= sum(a.nbytes for a in previous)+len(previous_content if isinstance(previous_content,bytes) else previous_content[1])
             for a in cached: a.setflags(write=False)
             _FIELD_CACHE[key] = cached
             _FIELD_CACHE_BYTES += size

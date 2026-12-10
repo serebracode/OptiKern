@@ -49,7 +49,7 @@ def export_master(data,master,directory):
 
 
 def one(job):
-    path,source,master,size,selected_pairs,kernel=job
+    path,source,master,size,selected_pairs,kernel,sampling=job
     from PIL import ImageFont
     import uharfbuzz as hb
     from experiments.font_benchmark import render_pair
@@ -58,13 +58,19 @@ def one(job):
         from optikern.visible_field import VisibleFieldPairModel as ScopePairModel
     from optikern.directional_field import Config
     from optikern.strength import quantize_kerning
+    if kernel=='coverage':
+        from optikern.coverage_field import CoveragePairModel as ScopePairModel
+        from experiments.coverage_render import render_coverage_pair
     upm=source['upm']
     font=ImageFont.truetype(str(path),size,layout_engine=ImageFont.Layout.BASIC)
     hbf=hb.Font(hb.Face(path.read_bytes()));hbf.scale=(int(upm),int(upm))
+    fine_font=ImageFont.truetype(str(path),size*sampling,layout_engine=ImageFont.Layout.BASIC) if kernel=='coverage' else None
     def render(pair):
         buf=hb.Buffer();buf.add_str(pair[0]);buf.guess_segment_properties()
         hb.shape(hbf,buf,{'kern':False,'liga':False,'clig':False})
-        return render_pair(font,pair,size,advance=sum(p.x_advance for p in buf.glyph_positions)*size/upm,raqm=False)
+        advance=sum(p.x_advance for p in buf.glyph_positions)*size/upm
+        if kernel=='coverage':return render_coverage_pair(fine_font,pair,size,advance,sampling)
+        return render_pair(font,pair,size,advance=advance,raqm=False)
     cfg=Config(sigmas=(size/16,size/8),movement_weight=2.)
     rows_by_pair={r['pair']:r for r in master['pairs']}
     refs={'zero':{},'authored':{}}
@@ -97,7 +103,7 @@ def one(job):
 
 def main():
     p=argparse.ArgumentParser(description=__doc__);p.add_argument('sources',nargs='+',type=Path);p.add_argument('--temporary-font-dir',type=Path,required=True)
-    p.add_argument('--master');p.add_argument('--kernel',choices=('full','visible'),default='full');p.add_argument('--size',type=int,default=80);p.add_argument('--pairs',nargs='*');p.add_argument('--output',type=Path,required=True);p.add_argument('--workers',type=int,default=3);args=p.parse_args()
+    p.add_argument('--sampling',type=int,choices=(2,4,8),default=4);p.add_argument('--master');p.add_argument('--kernel',choices=('full','visible','coverage'),default='full');p.add_argument('--size',type=int,default=80);p.add_argument('--pairs',nargs='*');p.add_argument('--output',type=Path,required=True);p.add_argument('--workers',type=int,default=3);args=p.parse_args()
     args.temporary_font_dir.mkdir(parents=True,exist_ok=True)
     for key in ('OPENBLAS_NUM_THREADS','OMP_NUM_THREADS','MKL_NUM_THREADS','VECLIB_MAXIMUM_THREADS'):os.environ[key]='1'
     jobs=[];hashes={};start=time.monotonic()
@@ -105,7 +111,7 @@ def main():
         data,digest=load_source(path);hashes[path]=digest;report=audit(data,digest)
         for master,metadata in zip(data['fontMaster'],report['masters']):
             if args.master and metadata['name']!=args.master:continue
-            jobs.append((export_master(data,master,args.temporary_font_dir),report,metadata,args.size,args.pairs,args.kernel))
+            jobs.append((export_master(data,master,args.temporary_font_dir),report,metadata,args.size,args.pairs,args.kernel,args.sampling))
     results=[]
     with ProcessPoolExecutor(max_workers=args.workers) as pool:
         for row in pool.map(one,jobs):
@@ -113,7 +119,7 @@ def main():
     for path,digest in hashes.items():
         if hashlib.sha256(path.read_bytes()).hexdigest()!=digest:raise ValueError('Source changed')
     args.output.write_text(json.dumps({'arms':['zero HH/nn references','authored HH/nn references only'],
-        'kernel':args.kernel,'size':args.size,'pairs':sum(len(r['rows']) for r in results),'seconds':time.monotonic()-start,'masters':results,
+        'kernel':args.kernel,'sampling':args.sampling if args.kernel=='coverage' else None,'size':args.size,'pairs':sum(len(r['rows']) for r in results),'seconds':time.monotonic()-start,'masters':results,
         'limits':['Private, temporary decomposed unhinted CFF exports; raster backend differs from native Glyphs.',
                   'Explicit component transforms evaluated, native automatic alignment not executed.',
                   'Only master outlines, no interpolated instances.',
