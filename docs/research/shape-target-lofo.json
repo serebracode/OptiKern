@@ -1,0 +1,2364 @@
+{
+  "experiment": "E10 native AA8, movement0, family-held-out",
+  "source_hashes": {
+    "Founder": "6da4218e2d9f74e6a8c5c950b36f918d5d18bd85c21a2985318c50c1827e9334",
+    "Startup": "73fc3882511b355c30bdcad6b883895751464d713f135ef47dffdc3df35e64d2",
+    "Taler": "74895b89358dc7fa4b47c4530289e6f5e1cd3fc56e5793cd13e985e92abb4c1b"
+  },
+  "training_rows": 49,
+  "usable_rows": 63,
+  "excluded": [],
+  "rows": [
+    {
+      "family": "Founder",
+      "master": "Thin",
+      "pair": "AV",
+      "author": -80.0,
+      "origin": "class-class",
+      "feature": [
+        -0.1184587689285684,
+        0.3858418367346939
+      ],
+      "target_log": -0.016546318238473898,
+      "chosen_alpha": 10.0,
+      "theta": [
+        0.051093088398902815,
+        -0.2354945915673707
+      ],
+      "prediction": {
+        "baseline": {
+          "raw": -85,
+          "boundary": false,
+          "strengths": {
+            "35": -30,
+            "89": -76,
+            "100": -85
+          }
+        },
+        "shape": {
+          "raw": -57,
+          "boundary": false,
+          "strengths": {
+            "35": -20,
+            "89": -51,
+            "100": -57
+          }
+        }
+      }
+    },
+    {
+      "family": "Founder",
+      "master": "Thin",
+      "pair": "VA",
+      "author": -80.0,
+      "origin": "class-class",
+      "feature": [
+        -0.11846440742748711,
+        0.4024234693877551
+      ],
+      "target_log": -0.007121545849872419,
+      "chosen_alpha": 10.0,
+      "theta": [
+        0.051093088398902815,
+        -0.2354945915673707
+      ],
+      "prediction": {
+        "baseline": {
+          "raw": -82,
+          "boundary": false,
+          "strengths": {
+            "35": -29,
+            "89": -73,
+            "100": -82
+          }
+        },
+        "shape": {
+          "raw": -53,
+          "boundary": false,
+          "strengths": {
+            "35": -19,
+            "89": -47,
+            "100": -53
+          }
+        }
+      }
+    },
+    {
+      "family": "Founder",
+      "master": "Thin",
+      "pair": "AT",
+      "author": -100.0,
+      "origin": "class-class",
+      "feature": [
+        -0.20863176151173995,
+        0.5752551020408163
+      ],
+      "target_log": -0.389806144161838,
+      "chosen_alpha": 10.0,
+      "theta": [
+        0.051093088398902815,
+        -0.2354945915673707
+      ],
+      "prediction": {
+        "baseline": {
+          "raw": -216,
+          "boundary": false,
+          "strengths": {
+            "35": -76,
+            "89": -192,
+            "100": -216
+          }
+        },
+        "shape": {
+          "raw": -166,
+          "boundary": false,
+          "strengths": {
+            "35": -58,
+            "89": -148,
+            "100": -166
+          }
+        }
+      }
+    },
+    {
+      "family": "Founder",
+      "master": "Thin",
+      "pair": "TA",
+      "author": -100.0,
+      "origin": "class-class",
+      "feature": [
+        -0.20850747671841213,
+        0.5717474489795917
+      ],
+      "target_log": -0.38540960283641157,
+      "chosen_alpha": 10.0,
+      "theta": [
+        0.051093088398902815,
+        -0.2354945915673707
+      ],
+      "prediction": {
+        "baseline": {
+          "raw": -214,
+          "boundary": false,
+          "strengths": {
+            "35": -75,
+            "89": -190,
+            "100": -214
+          }
+        },
+        "shape": {
+          "raw": -165,
+          "boundary": false,
+          "strengths": {
+            "35": -58,
+            "89": -147,
+            "100": -165
+          }
+        }
+      }
+    },
+    {
+      "family": "Founder",
+      "master": "Thin",
+      "pair": "HO",
+      "author": 0.0,
+      "origin": "implicit-zero",
+      "feature": [
+        0.04311735122658213,
+        0.0815886699507389
+      ],
+      "target_log": -0.06081258444904478,
+      "chosen_alpha": 10.0,
+      "theta": [
+        0.051093088398902815,
+        -0.2354945915673707
+      ],
+      "prediction": {
+        "baseline": {
+          "raw": -46,
+          "boundary": false,
+          "strengths": {
+            "35": -16,
+            "89": -41,
+            "100": -46
+          }
+        },
+        "shape": {
+          "raw": -26,
+          "boundary": false,
+          "strengths": {
+            "35": -9,
+            "89": -23,
+            "100": -26
+          }
+        }
+      }
+    },
+    {
+      "family": "Founder",
+      "master": "Thin",
+      "pair": "OH",
+      "author": 0.0,
+      "origin": "implicit-zero",
+      "feature": [
+        0.0431027309861842,
+        0.08682266009852216
+      ],
+      "target_log": -0.06443416082307828,
+      "chosen_alpha": 10.0,
+      "theta": [
+        0.051093088398902815,
+        -0.2354945915673707
+      ],
+      "prediction": {
+        "baseline": {
+          "raw": -51,
+          "boundary": false,
+          "strengths": {
+            "35": -18,
+            "89": -45,
+            "100": -51
+          }
+        },
+        "shape": {
+          "raw": -31,
+          "boundary": false,
+          "strengths": {
+            "35": -11,
+            "89": -28,
+            "100": -31
+          }
+        }
+      }
+    },
+    {
+      "family": "Founder",
+      "master": "Thin",
+      "pair": "no",
+      "author": 0.0,
+      "origin": "implicit-zero",
+      "feature": [
+        0.02468295835118669,
+        0.04449767711962834
+      ],
+      "target_log": -0.0714888606401315,
+      "chosen_alpha": 10.0,
+      "theta": [
+        0.051093088398902815,
+        -0.2354945915673707
+      ],
+      "prediction": {
+        "baseline": {
+          "raw": -50,
+          "boundary": false,
+          "strengths": {
+            "35": -18,
+            "89": -45,
+            "100": -50
+          }
+        },
+        "shape": {
+          "raw": -50,
+          "boundary": false,
+          "strengths": {
+            "35": -18,
+            "89": -45,
+            "100": -50
+          }
+        }
+      }
+    },
+    {
+      "family": "Founder",
+      "master": "Thin",
+      "pair": "oo",
+      "author": 0.0,
+      "origin": "implicit-zero",
+      "feature": [
+        0.04871541433210068,
+        0.09607806537249046
+      ],
+      "target_log": -0.11332615348914402,
+      "chosen_alpha": 10.0,
+      "theta": [
+        0.051093088398902815,
+        -0.2354945915673707
+      ],
+      "prediction": {
+        "baseline": {
+          "raw": -37,
+          "boundary": false,
+          "strengths": {
+            "35": -13,
+            "89": -33,
+            "100": -37
+          }
+        },
+        "shape": {
+          "raw": -37,
+          "boundary": false,
+          "strengths": {
+            "35": -13,
+            "89": -33,
+            "100": -37
+          }
+        }
+      }
+    },
+    {
+      "family": "Founder",
+      "master": "Regular",
+      "pair": "AV",
+      "author": -85.0,
+      "origin": "class-class",
+      "feature": [
+        -0.14968493088721851,
+        0.3552295918367347
+      ],
+      "target_log": 0.01371291776289946,
+      "chosen_alpha": 10.0,
+      "theta": [
+        0.051093088398902815,
+        -0.2354945915673707
+      ],
+      "prediction": {
+        "baseline": {
+          "raw": -80,
+          "boundary": false,
+          "strengths": {
+            "35": -28,
+            "89": -71,
+            "100": -80
+          }
+        },
+        "shape": {
+          "raw": -50,
+          "boundary": false,
+          "strengths": {
+            "35": -18,
+            "89": -45,
+            "100": -50
+          }
+        }
+      }
+    },
+    {
+      "family": "Founder",
+      "master": "Regular",
+      "pair": "VA",
+      "author": -85.0,
+      "origin": "class-class",
+      "feature": [
+        -0.14968855208850151,
+        0.3580994897959184
+      ],
+      "target_log": 0.013797615446159471,
+      "chosen_alpha": 10.0,
+      "theta": [
+        0.051093088398902815,
+        -0.2354945915673707
+      ],
+      "prediction": {
+        "baseline": {
+          "raw": -80,
+          "boundary": false,
+          "strengths": {
+            "35": -28,
+            "89": -71,
+            "100": -80
+          }
+        },
+        "shape": {
+          "raw": -51,
+          "boundary": false,
+          "strengths": {
+            "35": -18,
+            "89": -45,
+            "100": -51
+          }
+        }
+      }
+    },
+    {
+      "family": "Founder",
+      "master": "Regular",
+      "pair": "AT",
+      "author": -90.0,
+      "origin": "class-class",
+      "feature": [
+        -0.24893839630611866,
+        0.45982142857142855
+      ],
+      "target_log": -0.2022891332639439,
+      "chosen_alpha": 10.0,
+      "theta": [
+        0.051093088398902815,
+        -0.2354945915673707
+      ],
+      "prediction": {
+        "baseline": {
+          "raw": -160,
+          "boundary": false,
+          "strengths": {
+            "35": -56,
+            "89": -142,
+            "100": -160
+          }
+        },
+        "shape": {
+          "raw": -115,
+          "boundary": false,
+          "strengths": {
+            "35": -40,
+            "89": -102,
+            "100": -115
+          }
+        }
+      }
+    },
+    {
+      "family": "Founder",
+      "master": "Regular",
+      "pair": "TA",
+      "author": -75.0,
+      "origin": "class-class",
+      "feature": [
+        -0.24894705484271307,
+        0.4744897959183673
+      ],
+      "target_log": -0.2516305874038185,
+      "chosen_alpha": 10.0,
+      "theta": [
+        0.051093088398902815,
+        -0.2354945915673707
+      ],
+      "prediction": {
+        "baseline": {
+          "raw": -160,
+          "boundary": false,
+          "strengths": {
+            "35": -56,
+            "89": -142,
+            "100": -160
+          }
+        },
+        "shape": {
+          "raw": -113,
+          "boundary": false,
+          "strengths": {
+            "35": -40,
+            "89": -101,
+            "100": -113
+          }
+        }
+      }
+    },
+    {
+      "family": "Founder",
+      "master": "Regular",
+      "pair": "HO",
+      "author": -5.0,
+      "origin": "class-class",
+      "feature": [
+        0.01573906259947713,
+        0.08620689655172413
+      ],
+      "target_log": -0.054896897377377664,
+      "chosen_alpha": 10.0,
+      "theta": [
+        0.051093088398902815,
+        -0.2354945915673707
+      ],
+      "prediction": {
+        "baseline": {
+          "raw": -50,
+          "boundary": false,
+          "strengths": {
+            "35": -18,
+            "89": -45,
+            "100": -50
+          }
+        },
+        "shape": {
+          "raw": -27,
+          "boundary": false,
+          "strengths": {
+            "35": -9,
+            "89": -24,
+            "100": -27
+          }
+        }
+      }
+    },
+    {
+      "family": "Founder",
+      "master": "Regular",
+      "pair": "OH",
+      "author": -5.0,
+      "origin": "class-class",
+      "feature": [
+        0.01573897812919847,
+        0.07573891625615763
+      ],
+      "target_log": -0.06000344573541597,
+      "chosen_alpha": 10.0,
+      "theta": [
+        0.051093088398902815,
+        -0.2354945915673707
+      ],
+      "prediction": {
+        "baseline": {
+          "raw": -50,
+          "boundary": false,
+          "strengths": {
+            "35": -18,
+            "89": -45,
+            "100": -50
+          }
+        },
+        "shape": {
+          "raw": -37,
+          "boundary": false,
+          "strengths": {
+            "35": -13,
+            "89": -33,
+            "100": -37
+          }
+        }
+      }
+    },
+    {
+      "family": "Founder",
+      "master": "Regular",
+      "pair": "no",
+      "author": 0.0,
+      "origin": "implicit-zero",
+      "feature": [
+        0.011177577386752999,
+        0.051722433159310244
+      ],
+      "target_log": -0.06925017683770054,
+      "chosen_alpha": 10.0,
+      "theta": [
+        0.051093088398902815,
+        -0.2354945915673707
+      ],
+      "prediction": {
+        "baseline": {
+          "raw": -25,
+          "boundary": false,
+          "strengths": {
+            "35": -9,
+            "89": -22,
+            "100": -25
+          }
+        },
+        "shape": {
+          "raw": -25,
+          "boundary": false,
+          "strengths": {
+            "35": -9,
+            "89": -22,
+            "100": -25
+          }
+        }
+      }
+    },
+    {
+      "family": "Founder",
+      "master": "Regular",
+      "pair": "oo",
+      "author": 0.0,
+      "origin": "implicit-zero",
+      "feature": [
+        0.022241106594601868,
+        0.0986295681063123
+      ],
+      "target_log": -0.14487178159162736,
+      "chosen_alpha": 10.0,
+      "theta": [
+        0.051093088398902815,
+        -0.2354945915673707
+      ],
+      "prediction": {
+        "baseline": {
+          "raw": -13,
+          "boundary": false,
+          "strengths": {
+            "35": -5,
+            "89": -12,
+            "100": -13
+          }
+        },
+        "shape": {
+          "raw": -13,
+          "boundary": false,
+          "strengths": {
+            "35": -5,
+            "89": -12,
+            "100": -13
+          }
+        }
+      }
+    },
+    {
+      "family": "Founder",
+      "master": "Heavy",
+      "pair": "AV",
+      "author": -100.0,
+      "origin": "class-class",
+      "feature": [
+        -0.16451383290628324,
+        0.3023182957393483
+      ],
+      "target_log": 0.08927213753374949,
+      "chosen_alpha": 10.0,
+      "theta": [
+        0.051093088398902815,
+        -0.2354945915673707
+      ],
+      "prediction": {
+        "baseline": {
+          "raw": -24,
+          "boundary": false,
+          "strengths": {
+            "35": -8,
+            "89": -21,
+            "100": -24
+          }
+        },
+        "shape": {
+          "raw": 4,
+          "boundary": false,
+          "strengths": {
+            "35": 1,
+            "89": 4,
+            "100": 4
+          }
+        }
+      }
+    },
+    {
+      "family": "Founder",
+      "master": "Heavy",
+      "pair": "VA",
+      "author": -100.0,
+      "origin": "class-class",
+      "feature": [
+        -0.1645132598292804,
+        0.30075187969924816
+      ],
+      "target_log": 0.09267433107438779,
+      "chosen_alpha": 10.0,
+      "theta": [
+        0.051093088398902815,
+        -0.2354945915673707
+      ],
+      "prediction": {
+        "baseline": {
+          "raw": -24,
+          "boundary": false,
+          "strengths": {
+            "35": -8,
+            "89": -21,
+            "100": -24
+          }
+        },
+        "shape": {
+          "raw": 5,
+          "boundary": false,
+          "strengths": {
+            "35": 2,
+            "89": 4,
+            "100": 5
+          }
+        }
+      }
+    },
+    {
+      "family": "Founder",
+      "master": "Heavy",
+      "pair": "AT",
+      "author": -80.0,
+      "origin": "class-class",
+      "feature": [
+        -0.2690280203079513,
+        0.33302005012531327
+      ],
+      "target_log": 0.011333551723323326,
+      "chosen_alpha": 10.0,
+      "theta": [
+        0.051093088398902815,
+        -0.2354945915673707
+      ],
+      "prediction": {
+        "baseline": {
+          "raw": -72,
+          "boundary": false,
+          "strengths": {
+            "35": -25,
+            "89": -64,
+            "100": -72
+          }
+        },
+        "shape": {
+          "raw": -29,
+          "boundary": false,
+          "strengths": {
+            "35": -10,
+            "89": -26,
+            "100": -29
+          }
+        }
+      }
+    },
+    {
+      "family": "Founder",
+      "master": "Heavy",
+      "pair": "TA",
+      "author": -80.0,
+      "origin": "class-class",
+      "feature": [
+        -0.2690231691899941,
+        0.34053884711779453
+      ],
+      "target_log": 0.016878622139437433,
+      "chosen_alpha": 10.0,
+      "theta": [
+        0.051093088398902815,
+        -0.2354945915673707
+      ],
+      "prediction": {
+        "baseline": {
+          "raw": -70,
+          "boundary": false,
+          "strengths": {
+            "35": -25,
+            "89": -62,
+            "100": -70
+          }
+        },
+        "shape": {
+          "raw": -26,
+          "boundary": false,
+          "strengths": {
+            "35": -9,
+            "89": -23,
+            "100": -26
+          }
+        }
+      }
+    },
+    {
+      "family": "Founder",
+      "master": "Heavy",
+      "pair": "HO",
+      "author": 10.0,
+      "origin": "class-class",
+      "feature": [
+        -0.024445057277933127,
+        0.100181598062954
+      ],
+      "target_log": -0.07807699925805858,
+      "chosen_alpha": 10.0,
+      "theta": [
+        0.051093088398902815,
+        -0.2354945915673707
+      ],
+      "prediction": {
+        "baseline": {
+          "raw": 50,
+          "boundary": false,
+          "strengths": {
+            "35": 18,
+            "89": 45,
+            "100": 50
+          }
+        },
+        "shape": {
+          "raw": 49,
+          "boundary": false,
+          "strengths": {
+            "35": 17,
+            "89": 44,
+            "100": 49
+          }
+        }
+      }
+    },
+    {
+      "family": "Founder",
+      "master": "Heavy",
+      "pair": "OH",
+      "author": 10.0,
+      "origin": "class-class",
+      "feature": [
+        -0.024438805200082386,
+        0.09019370460048426
+      ],
+      "target_log": -0.07366094719885509,
+      "chosen_alpha": 10.0,
+      "theta": [
+        0.051093088398902815,
+        -0.2354945915673707
+      ],
+      "prediction": {
+        "baseline": {
+          "raw": 50,
+          "boundary": false,
+          "strengths": {
+            "35": 18,
+            "89": 45,
+            "100": 50
+          }
+        },
+        "shape": {
+          "raw": 37,
+          "boundary": false,
+          "strengths": {
+            "35": 13,
+            "89": 33,
+            "100": 37
+          }
+        }
+      }
+    },
+    {
+      "family": "Founder",
+      "master": "Heavy",
+      "pair": "no",
+      "author": -5.0,
+      "origin": "class-class",
+      "feature": [
+        -0.03889399991992707,
+        0.06492248062015503
+      ],
+      "target_log": -0.1320607186383921,
+      "chosen_alpha": 10.0,
+      "theta": [
+        0.051093088398902815,
+        -0.2354945915673707
+      ],
+      "prediction": {
+        "baseline": {
+          "raw": 68,
+          "boundary": false,
+          "strengths": {
+            "35": 24,
+            "89": 61,
+            "100": 68
+          }
+        },
+        "shape": {
+          "raw": 88,
+          "boundary": false,
+          "strengths": {
+            "35": 31,
+            "89": 78,
+            "100": 88
+          }
+        }
+      }
+    },
+    {
+      "family": "Founder",
+      "master": "Heavy",
+      "pair": "oo",
+      "author": 0.0,
+      "origin": "implicit-zero",
+      "feature": [
+        -0.07936557057469952,
+        0.11869166271159626
+      ],
+      "target_log": -0.24590660925589627,
+      "chosen_alpha": 10.0,
+      "theta": [
+        0.051093088398902815,
+        -0.2354945915673707
+      ],
+      "prediction": {
+        "baseline": {
+          "raw": 75,
+          "boundary": false,
+          "strengths": {
+            "35": 26,
+            "89": 67,
+            "100": 75
+          }
+        },
+        "shape": {
+          "raw": 75,
+          "boundary": false,
+          "strengths": {
+            "35": 26,
+            "89": 67,
+            "100": 75
+          }
+        }
+      }
+    },
+    {
+      "family": "Startup",
+      "master": "Thin",
+      "pair": "AV",
+      "author": -120.0,
+      "origin": "class-glyph",
+      "feature": [
+        -0.10789331675159798,
+        0.42825255102040816
+      ],
+      "target_log": -0.04420773769021459,
+      "chosen_alpha": 10.0,
+      "theta": [
+        0.03697810853096908,
+        -0.2190406930640497
+      ],
+      "prediction": {
+        "baseline": {
+          "raw": -133,
+          "boundary": false,
+          "strengths": {
+            "35": -47,
+            "89": -118,
+            "100": -133
+          }
+        },
+        "shape": {
+          "raw": -105,
+          "boundary": false,
+          "strengths": {
+            "35": -37,
+            "89": -93,
+            "100": -105
+          }
+        }
+      }
+    },
+    {
+      "family": "Startup",
+      "master": "Thin",
+      "pair": "VA",
+      "author": -120.0,
+      "origin": "glyph-class",
+      "feature": [
+        -0.10790581490432039,
+        0.4419642857142857
+      ],
+      "target_log": -0.04448894155289861,
+      "chosen_alpha": 10.0,
+      "theta": [
+        0.03697810853096908,
+        -0.2190406930640497
+      ],
+      "prediction": {
+        "baseline": {
+          "raw": -133,
+          "boundary": false,
+          "strengths": {
+            "35": -47,
+            "89": -118,
+            "100": -133
+          }
+        },
+        "shape": {
+          "raw": -104,
+          "boundary": false,
+          "strengths": {
+            "35": -36,
+            "89": -93,
+            "100": -104
+          }
+        }
+      }
+    },
+    {
+      "family": "Startup",
+      "master": "Thin",
+      "pair": "AT",
+      "author": -110.0,
+      "origin": "class-class",
+      "feature": [
+        -0.1980750125089105,
+        0.6125637755102041
+      ],
+      "target_log": -0.5377152094442597,
+      "chosen_alpha": 10.0,
+      "theta": [
+        0.03697810853096908,
+        -0.2190406930640497
+      ],
+      "prediction": {
+        "baseline": {
+          "raw": -237,
+          "boundary": true,
+          "strengths": {
+            "35": -83,
+            "89": -211,
+            "100": -237
+          }
+        },
+        "shape": {
+          "raw": -212,
+          "boundary": false,
+          "strengths": {
+            "35": -74,
+            "89": -189,
+            "100": -212
+          }
+        }
+      }
+    },
+    {
+      "family": "Startup",
+      "master": "Thin",
+      "pair": "HO",
+      "author": 0.0,
+      "origin": "implicit-zero",
+      "feature": [
+        0.05253740396509977,
+        0.07419950738916256
+      ],
+      "target_log": -0.017087432737699748,
+      "chosen_alpha": 10.0,
+      "theta": [
+        0.03697810853096908,
+        -0.2190406930640497
+      ],
+      "prediction": {
+        "baseline": {
+          "raw": -9,
+          "boundary": false,
+          "strengths": {
+            "35": -3,
+            "89": -8,
+            "100": -9
+          }
+        },
+        "shape": {
+          "raw": -2,
+          "boundary": false,
+          "strengths": {
+            "35": -1,
+            "89": -2,
+            "100": -2
+          }
+        }
+      }
+    },
+    {
+      "family": "Startup",
+      "master": "Thin",
+      "pair": "OH",
+      "author": 0.0,
+      "origin": "implicit-zero",
+      "feature": [
+        0.052473960107318196,
+        0.07327586206896552
+      ],
+      "target_log": -0.02708905305099011,
+      "chosen_alpha": 10.0,
+      "theta": [
+        0.03697810853096908,
+        -0.2190406930640497
+      ],
+      "prediction": {
+        "baseline": {
+          "raw": -12,
+          "boundary": false,
+          "strengths": {
+            "35": -4,
+            "89": -11,
+            "100": -12
+          }
+        },
+        "shape": {
+          "raw": -8,
+          "boundary": false,
+          "strengths": {
+            "35": -3,
+            "89": -7,
+            "100": -8
+          }
+        }
+      }
+    },
+    {
+      "family": "Startup",
+      "master": "Medium",
+      "pair": "AV",
+      "author": -100.0,
+      "origin": "class-glyph",
+      "feature": [
+        -0.14120802538769292,
+        0.390625
+      ],
+      "target_log": -0.03441606922348753,
+      "chosen_alpha": 10.0,
+      "theta": [
+        0.03697810853096908,
+        -0.2190406930640497
+      ],
+      "prediction": {
+        "baseline": {
+          "raw": -111,
+          "boundary": false,
+          "strengths": {
+            "35": -39,
+            "89": -99,
+            "100": -111
+          }
+        },
+        "shape": {
+          "raw": -85,
+          "boundary": false,
+          "strengths": {
+            "35": -30,
+            "89": -76,
+            "100": -85
+          }
+        }
+      }
+    },
+    {
+      "family": "Startup",
+      "master": "Medium",
+      "pair": "VA",
+      "author": -100.0,
+      "origin": "glyph-class",
+      "feature": [
+        -0.14120831293474592,
+        0.3954081632653061
+      ],
+      "target_log": -0.04594452630747725,
+      "chosen_alpha": 10.0,
+      "theta": [
+        0.03697810853096908,
+        -0.2190406930640497
+      ],
+      "prediction": {
+        "baseline": {
+          "raw": -115,
+          "boundary": false,
+          "strengths": {
+            "35": -40,
+            "89": -102,
+            "100": -115
+          }
+        },
+        "shape": {
+          "raw": -87,
+          "boundary": false,
+          "strengths": {
+            "35": -30,
+            "89": -77,
+            "100": -87
+          }
+        }
+      }
+    },
+    {
+      "family": "Startup",
+      "master": "Medium",
+      "pair": "AT",
+      "author": -95.0,
+      "origin": "class-class",
+      "feature": [
+        -0.23008360182566834,
+        0.5066964285714286
+      ],
+      "target_log": -0.3077129996259098,
+      "chosen_alpha": 10.0,
+      "theta": [
+        0.03697810853096908,
+        -0.2190406930640497
+      ],
+      "prediction": {
+        "baseline": {
+          "raw": -188,
+          "boundary": false,
+          "strengths": {
+            "35": -66,
+            "89": -167,
+            "100": -188
+          }
+        },
+        "shape": {
+          "raw": -148,
+          "boundary": false,
+          "strengths": {
+            "35": -52,
+            "89": -132,
+            "100": -148
+          }
+        }
+      }
+    },
+    {
+      "family": "Startup",
+      "master": "Medium",
+      "pair": "HO",
+      "author": 0.0,
+      "origin": "implicit-zero",
+      "feature": [
+        0.03788851939160376,
+        0.0769704433497537
+      ],
+      "target_log": -0.040559524796725754,
+      "chosen_alpha": 10.0,
+      "theta": [
+        0.03697810853096908,
+        -0.2190406930640497
+      ],
+      "prediction": {
+        "baseline": {
+          "raw": -22,
+          "boundary": false,
+          "strengths": {
+            "35": -8,
+            "89": -20,
+            "100": -22
+          }
+        },
+        "shape": {
+          "raw": -12,
+          "boundary": false,
+          "strengths": {
+            "35": -4,
+            "89": -11,
+            "100": -12
+          }
+        }
+      }
+    },
+    {
+      "family": "Startup",
+      "master": "Medium",
+      "pair": "OH",
+      "author": 0.0,
+      "origin": "implicit-zero",
+      "feature": [
+        0.037907823047669785,
+        0.07758620689655173
+      ],
+      "target_log": -0.04094950320801382,
+      "chosen_alpha": 10.0,
+      "theta": [
+        0.03697810853096908,
+        -0.2190406930640497
+      ],
+      "prediction": {
+        "baseline": {
+          "raw": -23,
+          "boundary": false,
+          "strengths": {
+            "35": -8,
+            "89": -20,
+            "100": -23
+          }
+        },
+        "shape": {
+          "raw": -13,
+          "boundary": false,
+          "strengths": {
+            "35": -5,
+            "89": -12,
+            "100": -13
+          }
+        }
+      }
+    },
+    {
+      "family": "Startup",
+      "master": "Black",
+      "pair": "AV",
+      "author": -90.0,
+      "origin": "class-glyph",
+      "feature": [
+        -0.10464310989707071,
+        0.33035714285714285
+      ],
+      "target_log": -0.008588076155641958,
+      "chosen_alpha": 10.0,
+      "theta": [
+        0.03697810853096908,
+        -0.2190406930640497
+      ],
+      "prediction": {
+        "baseline": {
+          "raw": -96,
+          "boundary": false,
+          "strengths": {
+            "35": -34,
+            "89": -85,
+            "100": -96
+          }
+        },
+        "shape": {
+          "raw": -62,
+          "boundary": false,
+          "strengths": {
+            "35": -22,
+            "89": -55,
+            "100": -62
+          }
+        }
+      }
+    },
+    {
+      "family": "Startup",
+      "master": "Black",
+      "pair": "VA",
+      "author": -90.0,
+      "origin": "glyph-class",
+      "feature": [
+        -0.10464447288592306,
+        0.3475765306122449
+      ],
+      "target_log": -0.006503727139324625,
+      "chosen_alpha": 10.0,
+      "theta": [
+        0.03697810853096908,
+        -0.2190406930640497
+      ],
+      "prediction": {
+        "baseline": {
+          "raw": -95,
+          "boundary": false,
+          "strengths": {
+            "35": -33,
+            "89": -85,
+            "100": -95
+          }
+        },
+        "shape": {
+          "raw": -61,
+          "boundary": false,
+          "strengths": {
+            "35": -21,
+            "89": -54,
+            "100": -61
+          }
+        }
+      }
+    },
+    {
+      "family": "Startup",
+      "master": "Black",
+      "pair": "AT",
+      "author": -90.0,
+      "origin": "class-class",
+      "feature": [
+        -0.22197570593751093,
+        0.37276785714285715
+      ],
+      "target_log": -0.1552305370434556,
+      "chosen_alpha": 10.0,
+      "theta": [
+        0.03697810853096908,
+        -0.2190406930640497
+      ],
+      "prediction": {
+        "baseline": {
+          "raw": -162,
+          "boundary": false,
+          "strengths": {
+            "35": -57,
+            "89": -144,
+            "100": -162
+          }
+        },
+        "shape": {
+          "raw": -118,
+          "boundary": false,
+          "strengths": {
+            "35": -41,
+            "89": -105,
+            "100": -118
+          }
+        }
+      }
+    },
+    {
+      "family": "Startup",
+      "master": "Black",
+      "pair": "HO",
+      "author": -5.0,
+      "origin": "class-class",
+      "feature": [
+        0.008834292663880082,
+        0.09113300492610839
+      ],
+      "target_log": -0.08911017588091283,
+      "chosen_alpha": 10.0,
+      "theta": [
+        0.03697810853096908,
+        -0.2190406930640497
+      ],
+      "prediction": {
+        "baseline": {
+          "raw": -25,
+          "boundary": false,
+          "strengths": {
+            "35": -9,
+            "89": -22,
+            "100": -25
+          }
+        },
+        "shape": {
+          "raw": -25,
+          "boundary": false,
+          "strengths": {
+            "35": -9,
+            "89": -22,
+            "100": -25
+          }
+        }
+      }
+    },
+    {
+      "family": "Startup",
+      "master": "Black",
+      "pair": "OH",
+      "author": 0.0,
+      "origin": "implicit-zero",
+      "feature": [
+        0.008833490699842472,
+        0.08220443349753695
+      ],
+      "target_log": -0.08045035734706192,
+      "chosen_alpha": 10.0,
+      "theta": [
+        0.03697810853096908,
+        -0.2190406930640497
+      ],
+      "prediction": {
+        "baseline": {
+          "raw": -25,
+          "boundary": false,
+          "strengths": {
+            "35": -9,
+            "89": -22,
+            "100": -25
+          }
+        },
+        "shape": {
+          "raw": -25,
+          "boundary": false,
+          "strengths": {
+            "35": -9,
+            "89": -22,
+            "100": -25
+          }
+        }
+      }
+    },
+    {
+      "family": "Taler",
+      "master": "Thin",
+      "pair": "AV",
+      "author": -120.0,
+      "origin": "class-class",
+      "feature": [
+        -0.373604848990557,
+        0.3508771929824562
+      ],
+      "target_log": 0.025248286412215826,
+      "chosen_alpha": 10.0,
+      "theta": [
+        0.20142179522868392,
+        -0.18013466113977059
+      ],
+      "prediction": {
+        "baseline": {
+          "raw": -113,
+          "boundary": false,
+          "strengths": {
+            "35": -40,
+            "89": -101,
+            "100": -113
+          }
+        },
+        "shape": {
+          "raw": -79,
+          "boundary": false,
+          "strengths": {
+            "35": -28,
+            "89": -70,
+            "100": -79
+          }
+        }
+      }
+    },
+    {
+      "family": "Taler",
+      "master": "Thin",
+      "pair": "VA",
+      "author": -120.0,
+      "origin": "class-class",
+      "feature": [
+        -0.3736301138557258,
+        0.33928571428571425
+      ],
+      "target_log": -0.2860835908883745,
+      "chosen_alpha": 10.0,
+      "theta": [
+        0.20142179522868392,
+        -0.18013466113977059
+      ],
+      "prediction": {
+        "baseline": {
+          "raw": -196,
+          "boundary": false,
+          "strengths": {
+            "35": -69,
+            "89": -174,
+            "100": -196
+          }
+        },
+        "shape": {
+          "raw": -158,
+          "boundary": false,
+          "strengths": {
+            "35": -55,
+            "89": -141,
+            "100": -158
+          }
+        }
+      }
+    },
+    {
+      "family": "Taler",
+      "master": "Thin",
+      "pair": "AT",
+      "author": -85.0,
+      "origin": "class-class",
+      "feature": [
+        -0.3416403378760792,
+        0.3292606516290727
+      ],
+      "target_log": -0.25845388223281857,
+      "chosen_alpha": 10.0,
+      "theta": [
+        0.20142179522868392,
+        -0.18013466113977059
+      ],
+      "prediction": {
+        "baseline": {
+          "raw": -153,
+          "boundary": false,
+          "strengths": {
+            "35": -54,
+            "89": -136,
+            "100": -153
+          }
+        },
+        "shape": {
+          "raw": -118,
+          "boundary": false,
+          "strengths": {
+            "35": -41,
+            "89": -105,
+            "100": -118
+          }
+        }
+      }
+    },
+    {
+      "family": "Taler",
+      "master": "Thin",
+      "pair": "TA",
+      "author": -80.0,
+      "origin": "class-class",
+      "feature": [
+        -0.3416345205568027,
+        0.3123433583959899
+      ],
+      "target_log": -0.3693289200721292,
+      "chosen_alpha": 10.0,
+      "theta": [
+        0.20142179522868392,
+        -0.18013466113977059
+      ],
+      "prediction": {
+        "baseline": {
+          "raw": -175,
+          "boundary": false,
+          "strengths": {
+            "35": -61,
+            "89": -156,
+            "100": -175
+          }
+        },
+        "shape": {
+          "raw": -142,
+          "boundary": false,
+          "strengths": {
+            "35": -50,
+            "89": -126,
+            "100": -142
+          }
+        }
+      }
+    },
+    {
+      "family": "Taler",
+      "master": "Thin",
+      "pair": "HO",
+      "author": -5.0,
+      "origin": "class-class",
+      "feature": [
+        -0.09267540348935904,
+        -0.03809842402616713
+      ],
+      "target_log": 0.14566749440139265,
+      "chosen_alpha": 10.0,
+      "theta": [
+        0.20142179522868392,
+        -0.18013466113977059
+      ],
+      "prediction": {
+        "baseline": {
+          "raw": 36,
+          "boundary": false,
+          "strengths": {
+            "35": 13,
+            "89": 32,
+            "100": 36
+          }
+        },
+        "shape": {
+          "raw": 39,
+          "boundary": false,
+          "strengths": {
+            "35": 14,
+            "89": 35,
+            "100": 39
+          }
+        }
+      }
+    },
+    {
+      "family": "Taler",
+      "master": "Thin",
+      "pair": "OH",
+      "author": -5.0,
+      "origin": "class-class",
+      "feature": [
+        -0.09263818643658742,
+        -0.04505968310607024
+      ],
+      "target_log": 0.1436662788427401,
+      "chosen_alpha": 10.0,
+      "theta": [
+        0.20142179522868392,
+        -0.18013466113977059
+      ],
+      "prediction": {
+        "baseline": {
+          "raw": 36,
+          "boundary": false,
+          "strengths": {
+            "35": 13,
+            "89": 32,
+            "100": 36
+          }
+        },
+        "shape": {
+          "raw": 39,
+          "boundary": false,
+          "strengths": {
+            "35": 14,
+            "89": 35,
+            "100": 39
+          }
+        }
+      }
+    },
+    {
+      "family": "Taler",
+      "master": "Thin",
+      "pair": "no",
+      "author": -5.0,
+      "origin": "class-class",
+      "feature": [
+        -0.10079100918459882,
+        -0.03802264808362369
+      ],
+      "target_log": 0.04789809753335053,
+      "chosen_alpha": 10.0,
+      "theta": [
+        0.20142179522868392,
+        -0.18013466113977059
+      ],
+      "prediction": {
+        "baseline": {
+          "raw": 13,
+          "boundary": false,
+          "strengths": {
+            "35": 5,
+            "89": 12,
+            "100": 13
+          }
+        },
+        "shape": {
+          "raw": 16,
+          "boundary": false,
+          "strengths": {
+            "35": 6,
+            "89": 14,
+            "100": 16
+          }
+        }
+      }
+    },
+    {
+      "family": "Taler",
+      "master": "Thin",
+      "pair": "oo",
+      "author": 5.0,
+      "origin": "class-class",
+      "feature": [
+        -0.21289124388379477,
+        -0.10573824041811844
+      ],
+      "target_log": -0.017031421767896238,
+      "chosen_alpha": 10.0,
+      "theta": [
+        0.20142179522868392,
+        -0.18013466113977059
+      ],
+      "prediction": {
+        "baseline": {
+          "raw": -7,
+          "boundary": false,
+          "strengths": {
+            "35": -2,
+            "89": -6,
+            "100": -7
+          }
+        },
+        "shape": {
+          "raw": 10,
+          "boundary": false,
+          "strengths": {
+            "35": 4,
+            "89": 9,
+            "100": 10
+          }
+        }
+      }
+    },
+    {
+      "family": "Taler",
+      "master": "Medium",
+      "pair": "AV",
+      "author": -140.0,
+      "origin": "class-class",
+      "feature": [
+        -0.42240551327719994,
+        0.34774436090225563
+      ],
+      "target_log": 0.06647866328466935,
+      "chosen_alpha": 10.0,
+      "theta": [
+        0.20142179522868392,
+        -0.18013466113977059
+      ],
+      "prediction": {
+        "baseline": {
+          "raw": -122,
+          "boundary": false,
+          "strengths": {
+            "35": -43,
+            "89": -109,
+            "100": -122
+          }
+        },
+        "shape": {
+          "raw": -83,
+          "boundary": false,
+          "strengths": {
+            "35": -29,
+            "89": -74,
+            "100": -83
+          }
+        }
+      }
+    },
+    {
+      "family": "Taler",
+      "master": "Medium",
+      "pair": "VA",
+      "author": -140.0,
+      "origin": "class-class",
+      "feature": [
+        -0.42240801480655304,
+        0.34492481203007525
+      ],
+      "target_log": 0.02592617331246132,
+      "chosen_alpha": 10.0,
+      "theta": [
+        0.20142179522868392,
+        -0.18013466113977059
+      ],
+      "prediction": {
+        "baseline": {
+          "raw": -133,
+          "boundary": false,
+          "strengths": {
+            "35": -47,
+            "89": -118,
+            "100": -133
+          }
+        },
+        "shape": {
+          "raw": -95,
+          "boundary": false,
+          "strengths": {
+            "35": -33,
+            "89": -85,
+            "100": -95
+          }
+        }
+      }
+    },
+    {
+      "family": "Taler",
+      "master": "Medium",
+      "pair": "AT",
+      "author": -85.0,
+      "origin": "class-class",
+      "feature": [
+        -0.38117778629541954,
+        0.3054511278195489
+      ],
+      "target_log": -0.19589256453618228,
+      "chosen_alpha": 10.0,
+      "theta": [
+        0.20142179522868392,
+        -0.18013466113977059
+      ],
+      "prediction": {
+        "baseline": {
+          "raw": -142,
+          "boundary": false,
+          "strengths": {
+            "35": -50,
+            "89": -126,
+            "100": -142
+          }
+        },
+        "shape": {
+          "raw": -102,
+          "boundary": false,
+          "strengths": {
+            "35": -36,
+            "89": -91,
+            "100": -102
+          }
+        }
+      }
+    },
+    {
+      "family": "Taler",
+      "master": "Medium",
+      "pair": "TA",
+      "author": -70.0,
+      "origin": "class-class",
+      "feature": [
+        -0.38118555041370444,
+        0.2932330827067669
+      ],
+      "target_log": -0.24068742111853816,
+      "chosen_alpha": 10.0,
+      "theta": [
+        0.20142179522868392,
+        -0.18013466113977059
+      ],
+      "prediction": {
+        "baseline": {
+          "raw": -136,
+          "boundary": false,
+          "strengths": {
+            "35": -48,
+            "89": -121,
+            "100": -136
+          }
+        },
+        "shape": {
+          "raw": -99,
+          "boundary": false,
+          "strengths": {
+            "35": -35,
+            "89": -88,
+            "100": -99
+          }
+        }
+      }
+    },
+    {
+      "family": "Taler",
+      "master": "Medium",
+      "pair": "HO",
+      "author": -7.0,
+      "origin": "class-class",
+      "feature": [
+        -0.09119253715973974,
+        -0.027991854636591467
+      ],
+      "target_log": 0.11199108593027116,
+      "chosen_alpha": 10.0,
+      "theta": [
+        0.20142179522868392,
+        -0.18013466113977059
+      ],
+      "prediction": {
+        "baseline": {
+          "raw": 27,
+          "boundary": false,
+          "strengths": {
+            "35": 9,
+            "89": 24,
+            "100": 27
+          }
+        },
+        "shape": {
+          "raw": 31,
+          "boundary": false,
+          "strengths": {
+            "35": 11,
+            "89": 28,
+            "100": 31
+          }
+        }
+      }
+    },
+    {
+      "family": "Taler",
+      "master": "Medium",
+      "pair": "OH",
+      "author": -7.0,
+      "origin": "class-class",
+      "feature": [
+        -0.09119259329181852,
+        -0.030968045112781967
+      ],
+      "target_log": 0.10973342479427332,
+      "chosen_alpha": 10.0,
+      "theta": [
+        0.20142179522868392,
+        -0.18013466113977059
+      ],
+      "prediction": {
+        "baseline": {
+          "raw": 27,
+          "boundary": false,
+          "strengths": {
+            "35": 9,
+            "89": 24,
+            "100": 27
+          }
+        },
+        "shape": {
+          "raw": 30,
+          "boundary": false,
+          "strengths": {
+            "35": 11,
+            "89": 27,
+            "100": 30
+          }
+        }
+      }
+    },
+    {
+      "family": "Taler",
+      "master": "Medium",
+      "pair": "no",
+      "author": 0.0,
+      "origin": "implicit-zero",
+      "feature": [
+        -0.10275280680111903,
+        -0.03840855684304351
+      ],
+      "target_log": 0.024602408469879673,
+      "chosen_alpha": 10.0,
+      "theta": [
+        0.20142179522868392,
+        -0.18013466113977059
+      ],
+      "prediction": {
+        "baseline": {
+          "raw": 8,
+          "boundary": false,
+          "strengths": {
+            "35": 3,
+            "89": 7,
+            "100": 8
+          }
+        },
+        "shape": {
+          "raw": 14,
+          "boundary": false,
+          "strengths": {
+            "35": 5,
+            "89": 12,
+            "100": 14
+          }
+        }
+      }
+    },
+    {
+      "family": "Taler",
+      "master": "Medium",
+      "pair": "oo",
+      "author": 10.0,
+      "origin": "class-class",
+      "feature": [
+        -0.21726706852521624,
+        -0.10366866542419574
+      ],
+      "target_log": -0.05420677830096722,
+      "chosen_alpha": 10.0,
+      "theta": [
+        0.20142179522868392,
+        -0.18013466113977059
+      ],
+      "prediction": {
+        "baseline": {
+          "raw": -25,
+          "boundary": false,
+          "strengths": {
+            "35": -9,
+            "89": -22,
+            "100": -25
+          }
+        },
+        "shape": {
+          "raw": -25,
+          "boundary": false,
+          "strengths": {
+            "35": -9,
+            "89": -22,
+            "100": -25
+          }
+        }
+      }
+    },
+    {
+      "family": "Taler",
+      "master": "Bold",
+      "pair": "AV",
+      "author": -150.0,
+      "origin": "class-class",
+      "feature": [
+        -0.45375721864457574,
+        0.3092105263157895
+      ],
+      "target_log": 0.10306531629714036,
+      "chosen_alpha": 10.0,
+      "theta": [
+        0.20142179522868392,
+        -0.18013466113977059
+      ],
+      "prediction": {
+        "baseline": {
+          "raw": -120,
+          "boundary": false,
+          "strengths": {
+            "35": -42,
+            "89": -107,
+            "100": -120
+          }
+        },
+        "shape": {
+          "raw": -78,
+          "boundary": false,
+          "strengths": {
+            "35": -27,
+            "89": -69,
+            "100": -78
+          }
+        }
+      }
+    },
+    {
+      "family": "Taler",
+      "master": "Bold",
+      "pair": "VA",
+      "author": -145.0,
+      "origin": "class-class",
+      "feature": [
+        -0.4537586082177065,
+        0.32205513784461154
+      ],
+      "target_log": 0.0933299258110428,
+      "chosen_alpha": 10.0,
+      "theta": [
+        0.20142179522868392,
+        -0.18013466113977059
+      ],
+      "prediction": {
+        "baseline": {
+          "raw": -118,
+          "boundary": false,
+          "strengths": {
+            "35": -41,
+            "89": -105,
+            "100": -118
+          }
+        },
+        "shape": {
+          "raw": -77,
+          "boundary": false,
+          "strengths": {
+            "35": -27,
+            "89": -69,
+            "100": -77
+          }
+        }
+      }
+    },
+    {
+      "family": "Taler",
+      "master": "Bold",
+      "pair": "AT",
+      "author": -100.0,
+      "origin": "class-class",
+      "feature": [
+        -0.41879595730594044,
+        0.2531328320802005
+      ],
+      "target_log": -0.0718626210956486,
+      "chosen_alpha": 10.0,
+      "theta": [
+        0.20142179522868392,
+        -0.18013466113977059
+      ],
+      "prediction": {
+        "baseline": {
+          "raw": -125,
+          "boundary": false,
+          "strengths": {
+            "35": -44,
+            "89": -111,
+            "100": -125
+          }
+        },
+        "shape": {
+          "raw": -83,
+          "boundary": false,
+          "strengths": {
+            "35": -29,
+            "89": -74,
+            "100": -83
+          }
+        }
+      }
+    },
+    {
+      "family": "Taler",
+      "master": "Bold",
+      "pair": "TA",
+      "author": -75.0,
+      "origin": "class-class",
+      "feature": [
+        -0.41877953831615583,
+        0.26221804511278196
+      ],
+      "target_log": -0.12025969627626072,
+      "chosen_alpha": 10.0,
+      "theta": [
+        0.20142179522868392,
+        -0.18013466113977059
+      ],
+      "prediction": {
+        "baseline": {
+          "raw": -112,
+          "boundary": false,
+          "strengths": {
+            "35": -39,
+            "89": -100,
+            "100": -112
+          }
+        },
+        "shape": {
+          "raw": -73,
+          "boundary": false,
+          "strengths": {
+            "35": -26,
+            "89": -65,
+            "100": -73
+          }
+        }
+      }
+    },
+    {
+      "family": "Taler",
+      "master": "Bold",
+      "pair": "HO",
+      "author": -10.0,
+      "origin": "class-class",
+      "feature": [
+        -0.1096134064363504,
+        -0.016604010025062652
+      ],
+      "target_log": 0.11442220118893813,
+      "chosen_alpha": 10.0,
+      "theta": [
+        0.20142179522868392,
+        -0.18013466113977059
+      ],
+      "prediction": {
+        "baseline": {
+          "raw": 32,
+          "boundary": false,
+          "strengths": {
+            "35": 11,
+            "89": 28,
+            "100": 32
+          }
+        },
+        "shape": {
+          "raw": 39,
+          "boundary": false,
+          "strengths": {
+            "35": 14,
+            "89": 35,
+            "100": 39
+          }
+        }
+      }
+    },
+    {
+      "family": "Taler",
+      "master": "Bold",
+      "pair": "OH",
+      "author": -10.0,
+      "origin": "class-class",
+      "feature": [
+        -0.10961317362617398,
+        -0.011246867167919783
+      ],
+      "target_log": 0.12037349322290443,
+      "chosen_alpha": 10.0,
+      "theta": [
+        0.20142179522868392,
+        -0.18013466113977059
+      ],
+      "prediction": {
+        "baseline": {
+          "raw": 34,
+          "boundary": false,
+          "strengths": {
+            "35": 12,
+            "89": 30,
+            "100": 34
+          }
+        },
+        "shape": {
+          "raw": 40,
+          "boundary": false,
+          "strengths": {
+            "35": 14,
+            "89": 36,
+            "100": 40
+          }
+        }
+      }
+    },
+    {
+      "family": "Taler",
+      "master": "Bold",
+      "pair": "no",
+      "author": 0.0,
+      "origin": "implicit-zero",
+      "feature": [
+        -0.10731284760906491,
+        -0.04311611008039581
+      ],
+      "target_log": -0.002057492814177091,
+      "chosen_alpha": 10.0,
+      "theta": [
+        0.20142179522868392,
+        -0.18013466113977059
+      ],
+      "prediction": {
+        "baseline": {
+          "raw": -8,
+          "boundary": false,
+          "strengths": {
+            "35": -3,
+            "89": -7,
+            "100": -8
+          }
+        },
+        "shape": {
+          "raw": 3,
+          "boundary": false,
+          "strengths": {
+            "35": 1,
+            "89": 3,
+            "100": 3
+          }
+        }
+      }
+    },
+    {
+      "family": "Taler",
+      "master": "Bold",
+      "pair": "oo",
+      "author": 17.0,
+      "origin": "class-class",
+      "feature": [
+        -0.22754382341267887,
+        -0.07448206555349415
+      ],
+      "target_log": -0.13479256636163964,
+      "chosen_alpha": 10.0,
+      "theta": [
+        0.20142179522868392,
+        -0.18013466113977059
+      ],
+      "prediction": {
+        "baseline": {
+          "raw": 25,
+          "boundary": false,
+          "strengths": {
+            "35": 9,
+            "89": 22,
+            "100": 25
+          }
+        },
+        "shape": {
+          "raw": 25,
+          "boundary": false,
+          "strengths": {
+            "35": 9,
+            "89": 22,
+            "100": 25
+          }
+        }
+      }
+    }
+  ],
+  "scores_explicit": {
+    "35": {
+      "baseline": 41.673469387755105,
+      "shape": 50.142857142857146
+    },
+    "89": {
+      "baseline": 35.755102040816325,
+      "shape": 38.285714285714285
+    },
+    "100": {
+      "baseline": 41.06122448979592,
+      "shape": 40.224489795918366
+    }
+  },
+  "seconds": 15.304239333,
+  "limits": [
+    "Development families only; no independent font validation.",
+    "Only pairs in native captures; author kerning is an empirical proxy.",
+    "Local integer refinement is not a global fractional optimum."
+  ]
+}
