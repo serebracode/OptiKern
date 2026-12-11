@@ -1,5 +1,8 @@
 # Research register — OptiKern
 
+The [font source registry](font-sources.md) links all recovered test fonts,
+including the private exact binaries and public upstream files.
+
 The [persistent workspace record](persistent-workspace.md) identifies the
 canonical checkout and verifies the external private inputs; `/private/tmp`
 is scratch space only.

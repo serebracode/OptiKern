@@ -80,6 +80,8 @@ orientation-mixing reuse preserves all 1,399 recorded optima:
 validation of all possible class/member combinations or perceptual quality.
 Some fonts remain worse than simpler baselines; see the
 [corpus report](docs/benchmarks/corpus46-report.md).
+[Font sources and exact test inputs](docs/research/font-sources.md) are indexed
+for replay by other agents.
 
 ## Development
 

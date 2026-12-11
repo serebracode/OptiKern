@@ -3,9 +3,10 @@
 - Use this repository's persistent checkout at
   `/Users/denis/Documents/ChatGPT/SerebroCode/OptiKern` as the working copy.
   `/private/tmp` is scratch space and can be partially cleared overnight.
-- Private research inputs live outside Git in the sibling
-  `OptiKern-research-data` directory. Do not commit glyph outlines, raster
-  captures, authored source fonts or generated font binaries.
+- Exact font inputs are versioned in the **private** sibling Git repository
+  `OptiKern-research-fonts`; see `docs/research/font-sources.md`. Keep source
+  outlines and binaries out of this public repository. Private research
+  captures and other non-font data remain in `OptiKern-research-data`.
 - Commit reproducible experiment code and derived aggregate reports to
   `research/mathematical-model`; push completed research. Keep `main` and the
   installed Glyphs instrument unchanged until a candidate passes the
