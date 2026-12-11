@@ -4,10 +4,15 @@ The [persistent workspace record](persistent-workspace.md) identifies the
 canonical checkout and verifies the external private inputs; `/private/tmp`
 is scratch space only.
 
-Updated 2026-12-07. Research is recorded here before a candidate becomes the
+Updated 2026-12-11. Research is recorded here before a candidate becomes the
 production default. A positive result, failed experiment, untested hypothesis
 and implementation decision are different evidence classes. Full copyrighted
 papers are not vendored: record primary links and our own analysis instead.
+
+The [11 December decision](decision-2026-12-11.md) stops the series of local
+feature ablations. The next deliverable is a blinded, replayable text-specimen
+evaluation in Glyphs, followed by one font-conditioned system-level candidate.
+The 46-font corpus is development evidence, not a fresh validation set.
 
 ## Sources and their actual scope
 
@@ -230,10 +235,11 @@ three-level checks also cover the supplied families and Charot. This isolates
 numerical consistency from the unresolved AVA/ATA perception objective.
 The binary default is retained; coverage remains opt-in research for Test text.
 
-## E10 — next hypothesis
+## E10 — shape-conditioned target
 
-[Predeclared shape-conditioned target experiment](shape-calibration-plan.md).
-This is a research protocol, not an implemented model or an accuracy result.
+[Predeclared protocol](shape-calibration-plan.md) and
+[family-held-out result](shape-target-result.md). The two-feature target
+regressed at 89% and was rejected for production.
 
 ## E11 — user mathematical proposal
 
