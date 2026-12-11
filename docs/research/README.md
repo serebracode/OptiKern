@@ -79,6 +79,12 @@ on the authored native masters; no new zero gate is accepted.
 scalar summary of rowwise interaction: it worsens family-held-out error and
 does not separate AV from AT interaction shape.
 
+[D05 AV/AT author geometry](av-at-author-geometry.md) compares final white
+gaps and author-placement field energies across 38 native OFL styles, nine
+authored masters, eight additional OFL instances and Charot. It finds a
+repeatable target-energy mismatch under a single HH reference without adding
+glyph-name rules.
+
 ## Experiment decisions
 
 | ID | Candidate | Evidence | Decision |
