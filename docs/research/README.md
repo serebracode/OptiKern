@@ -1,5 +1,9 @@
 # Research register — OptiKern
 
+The [persistent workspace record](persistent-workspace.md) identifies the
+canonical checkout and verifies the external private inputs; `/private/tmp`
+is scratch space only.
+
 Updated 2026-12-07. Research is recorded here before a candidate becomes the
 production default. A positive result, failed experiment, untested hypothesis
 and implementation decision are different evidence classes. Full copyrighted
@@ -61,6 +65,10 @@ objective or a change to the production kernel.
 predictions to author kerning on the frozen 46, independent eight and nine
 authored masters, then checks near-contact extent on the native 46 captures.
 It finds no validated single Strength setting or nearest-point correction.
+
+[E16 zero-decision ablation](zero-decision-ablation.md) rejects a simple
+raw-magnitude threshold: it improves some zero-heavy averages but suppresses
+many recorded nonzero pairs and regresses the native 46 subset.
 
 ## Experiment decisions
 

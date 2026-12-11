@@ -1,0 +1,288 @@
+{
+  "candidate": "zero if absolute raw correction below threshold",
+  "strength": 70,
+  "threshold_units_per_1000": 55,
+  "threshold_grid": [
+    0,
+    5,
+    10,
+    15,
+    20,
+    25,
+    30,
+    35,
+    40,
+    45,
+    50,
+    55,
+    60,
+    65,
+    70,
+    75,
+    80,
+    85,
+    90,
+    95,
+    100,
+    105,
+    110,
+    115,
+    120,
+    125,
+    130,
+    135,
+    140,
+    145,
+    150
+  ],
+  "author_overlap_parity": {
+    "native46_author_overlap": 184,
+    "native46_author_max_difference": 0.0049999999999954525
+  },
+  "family_held_out_development": {
+    "folds": [
+      {
+        "family": "Andika",
+        "threshold": 55,
+        "baseline_mae": 30.206088362068964,
+        "gate_mae": 28.08459051724138
+      },
+      {
+        "family": "Bitter",
+        "threshold": 55,
+        "baseline_mae": 20.93103448275862,
+        "gate_mae": 21.82758620689655
+      },
+      {
+        "family": "Charis SIL",
+        "threshold": 55,
+        "baseline_mae": 22.629310344827587,
+        "gate_mae": 17.780172413793103
+      },
+      {
+        "family": "Computer Modern Unicode",
+        "threshold": 55,
+        "baseline_mae": 16.0,
+        "gate_mae": 11.67741935483871
+      },
+      {
+        "family": "Cooper Hewitt",
+        "threshold": 55,
+        "baseline_mae": 15.071428571428571,
+        "gate_mae": 14.428571428571429
+      },
+      {
+        "family": "Fira Sans",
+        "threshold": 55,
+        "baseline_mae": 9.903225806451612,
+        "gate_mae": 6.193548387096774
+      },
+      {
+        "family": "GFS Neohellenic",
+        "threshold": 55,
+        "baseline_mae": 41.0625,
+        "gate_mae": 41.0625
+      },
+      {
+        "family": "Gentium Plus",
+        "threshold": 55,
+        "baseline_mae": 10.93117439516129,
+        "gate_mae": 9.513583669354839
+      },
+      {
+        "family": "IBM Plex Sans",
+        "threshold": 55,
+        "baseline_mae": 10.838709677419354,
+        "gate_mae": 13.129032258064516
+      },
+      {
+        "family": "Inria",
+        "threshold": 55,
+        "baseline_mae": 15.25,
+        "gate_mae": 14.285714285714286
+      },
+      {
+        "family": "Inter",
+        "threshold": 55,
+        "baseline_mae": 13.07383568548387,
+        "gate_mae": 12.22328125
+      },
+      {
+        "family": "Lato",
+        "threshold": 55,
+        "baseline_mae": 10.838709677419354,
+        "gate_mae": 10.064516129032258
+      },
+      {
+        "family": "Libertinus",
+        "threshold": 55,
+        "baseline_mae": 19.129032258064516,
+        "gate_mae": 16.70967741935484
+      },
+      {
+        "family": "Merriweather",
+        "threshold": 55,
+        "baseline_mae": 17.2,
+        "gate_mae": 20.466666666666665
+      },
+      {
+        "family": "Noto",
+        "threshold": 55,
+        "baseline_mae": 12.64516129032258,
+        "gate_mae": 8.64516129032258
+      },
+      {
+        "family": "PT Sans",
+        "threshold": 55,
+        "baseline_mae": 21.36637931034483,
+        "gate_mae": 20.93103448275862
+      },
+      {
+        "family": "PT Serif",
+        "threshold": 40,
+        "baseline_mae": 20.626436781609197,
+        "gate_mae": 17.091954022988507
+      },
+      {
+        "family": "STIX Two Text",
+        "threshold": 55,
+        "baseline_mae": 16.548387096774192,
+        "gate_mae": 14.838709677419354
+      },
+      {
+        "family": "Source",
+        "threshold": 55,
+        "baseline_mae": 12.919354838709678,
+        "gate_mae": 11.57258064516129
+      },
+      {
+        "family": "Spectral",
+        "threshold": 55,
+        "baseline_mae": 18.75862068965517,
+        "gate_mae": 13.068965517241379
+      }
+    ],
+    "baseline_balanced_mae": 17.79646946342497,
+    "gate_balanced_mae": 16.179763281125854,
+    "families_better": 16,
+    "families_worse": 3
+  },
+  "cohorts": {
+    "frozen46_full_binary": {
+      "no_gate": {
+        "rows": 1075,
+        "nonzero_rows": 411,
+        "all_mae": 17.9947738372093,
+        "nonzero_mae": 28.320063108272507,
+        "zero_mae": 11.60366858057229,
+        "nonzero_predicted_zero": 94,
+        "nonzero_newly_suppressed": 0,
+        "zero_given_nonzero": 246
+      },
+      "gate": {
+        "rows": 1075,
+        "nonzero_rows": 411,
+        "all_mae": 15.853879941860464,
+        "nonzero_mae": 30.440501064476887,
+        "zero_mae": 6.825112951807229,
+        "nonzero_predicted_zero": 232,
+        "nonzero_newly_suppressed": 138,
+        "zero_given_nonzero": 66
+      }
+    },
+    "frozen46_native_eight_pairs": {
+      "no_gate": {
+        "rows": 304,
+        "nonzero_rows": 150,
+        "all_mae": 16.006900185032894,
+        "nonzero_mae": 25.668776041666668,
+        "zero_mae": 6.595982142857143,
+        "nonzero_predicted_zero": 11,
+        "nonzero_newly_suppressed": 0,
+        "zero_given_nonzero": 36
+      },
+      "gate": {
+        "rows": 304,
+        "nonzero_rows": 150,
+        "all_mae": 17.794729132401315,
+        "nonzero_mae": 30.398776041666668,
+        "zero_mae": 5.518060064935065,
+        "nonzero_predicted_zero": 53,
+        "nonzero_newly_suppressed": 42,
+        "zero_given_nonzero": 12
+      }
+    },
+    "independent8_binary": {
+      "no_gate": {
+        "rows": 244,
+        "nonzero_rows": 74,
+        "all_mae": 12.532786885245901,
+        "nonzero_mae": 26.2972972972973,
+        "zero_mae": 6.541176470588235,
+        "nonzero_predicted_zero": 19,
+        "nonzero_newly_suppressed": 0,
+        "zero_given_nonzero": 42
+      },
+      "gate": {
+        "rows": 244,
+        "nonzero_rows": 74,
+        "all_mae": 11.049180327868852,
+        "nonzero_mae": 30.5,
+        "zero_mae": 2.5823529411764707,
+        "nonzero_predicted_zero": 44,
+        "nonzero_newly_suppressed": 25,
+        "zero_given_nonzero": 5
+      }
+    },
+    "authored9_binary": {
+      "no_gate": {
+        "rows": 369,
+        "nonzero_rows": 281,
+        "all_mae": 23.67479674796748,
+        "nonzero_mae": 28.181494661921707,
+        "zero_mae": 9.284090909090908,
+        "nonzero_predicted_zero": 79,
+        "nonzero_newly_suppressed": 0,
+        "zero_given_nonzero": 28
+      },
+      "gate": {
+        "rows": 369,
+        "nonzero_rows": 281,
+        "all_mae": 23.934959349593495,
+        "nonzero_mae": 29.93594306049822,
+        "zero_mae": 4.7727272727272725,
+        "nonzero_predicted_zero": 132,
+        "nonzero_newly_suppressed": 53,
+        "zero_given_nonzero": 6
+      }
+    },
+    "authored9_native_subset": {
+      "no_gate": {
+        "rows": 63,
+        "nonzero_rows": 49,
+        "all_mae": 23.666666666666668,
+        "nonzero_mae": 29.653061224489797,
+        "zero_mae": 2.7142857142857144,
+        "nonzero_predicted_zero": 8,
+        "nonzero_newly_suppressed": 0,
+        "zero_given_nonzero": 2
+      },
+      "gate": {
+        "rows": 63,
+        "nonzero_rows": 49,
+        "all_mae": 23.41269841269841,
+        "nonzero_mae": 30.102040816326532,
+        "zero_mae": 0.0,
+        "nonzero_predicted_zero": 22,
+        "nonzero_newly_suppressed": 14,
+        "zero_given_nonzero": 0
+      }
+    }
+  },
+  "limits": [
+    "The threshold was selected on development author tables, not a perceptual experiment.",
+    "The other cohorts have already been inspected in this research; transfer is not fresh blind validation.",
+    "Author zero may mean missing records, not an approved no-kerning decision.",
+    "The eight-pair/native subsets are not comparable to full inventories."
+  ]
+}
