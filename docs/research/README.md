@@ -12,6 +12,9 @@ production default. A positive result, failed experiment, untested hypothesis
 and implementation decision are different evidence classes. Full copyrighted
 papers are not vendored: record primary links and our own analysis instead.
 
+The [directed force-equilibrium pilot](force-equilibrium-pilot.md) tests a
+separate attraction/repulsion solver and rejects its initial parameterization.
+
 The [11 December decision](decision-2026-12-11.md) stops the series of local
 feature ablations. The next deliverable is a blinded, replayable text-specimen
 evaluation in Glyphs, followed by one font-conditioned system-level candidate.
