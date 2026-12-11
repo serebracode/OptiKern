@@ -20,7 +20,7 @@ class BlindTextTests(unittest.TestCase):
              'directed_fallback':{'unique_pairs':0},
              'uniform_fallback':{'unique_pairs':0}}
         identical=dict(row,identical_after_fallback=True)
-        key={'cards':[{'file':'card.png','comparison':'current','font':'Test',
+        key={'cards':[{'file':'card.png','comparison':'current','font':'Test','size_px':40,
                        'rows':[row,identical]}]}
         result=score(key,{'answers':{'card.png:1':'B','card.png:2':'same'}})
         group=result['groups'][0]
