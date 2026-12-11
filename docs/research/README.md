@@ -95,6 +95,16 @@ The factor is rejected as a general rule; no product kernel change follows.
 interaction is generally closer to the top of the body than AV's, but the normalized
 profile barely changes between authored and model placements. It is not a
 standalone spacing target.
+[D07 font-relative height audit](vertical-extent-groups.md) measures high,
+low, mixed, above-cap and below-baseline pairs in the frozen 46-font inventory.
+Its groups are confounded by pair shape, so the matched
+[E21 accent protocol](height-accent-plan.md) was fixed before reading new
+author values.
+[E21 matched accented pairs](height-accent-results.md) finds near-universal
+base-kern inheritance for uppercase accents but frequent real `To/Ta`
+exceptions; the current model often changes inherited pairs and poorly
+predicts lowercase-accent differences. [E22 descender clipping](descender-mask-ablation.md)
+shows that below-baseline ink has a much smaller effect on this solver.
 The next spatial-field test should compare *where* interaction is concentrated
 and use font-wide reference context. The ElectricBubble author explicitly
 warns that fitting too many global parameters can yield implausible attention
