@@ -70,6 +70,11 @@ It finds no validated single Strength setting or nearest-point correction.
 raw-magnitude threshold: it improves some zero-heavy averages but suppresses
 many recorded nonzero pairs and regresses the native 46 subset.
 
+[E17 objective-margin diagnostic](objective-margin-ablation.md) finds that
+the existing objective's improvement over zero ranks recorded nonzero pairs
+about as well as raw correction magnitude on the 46 native subset and worse
+on the authored native masters; no new zero gate is accepted.
+
 ## Experiment decisions
 
 | ID | Candidate | Evidence | Decision |

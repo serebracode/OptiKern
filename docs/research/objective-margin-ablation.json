@@ -1,0 +1,27 @@
+{
+  "native46": {
+    "rows": 304,
+    "nonzero": 150,
+    "auc_improvement": 0.8956709956709956,
+    "auc_relative_improvement": 0.8725541125541125,
+    "auc_absolute_raw": 0.8935497835497835,
+    "median_improvement_nonzero": 0.04921816314973426,
+    "median_improvement_zero": 0.0,
+    "negative_improvement_count": 0
+  },
+  "authored9_native": {
+    "rows": 63,
+    "nonzero": 49,
+    "auc_improvement": 0.8425655976676385,
+    "auc_relative_improvement": 0.8440233236151603,
+    "auc_absolute_raw": 0.8862973760932945,
+    "median_improvement_nonzero": 0.07380260413790707,
+    "median_improvement_zero": 0.0,
+    "negative_improvement_count": 0
+  },
+  "limits": [
+    "Author zero may mean missing records.",
+    "These cohorts were previously inspected; this is descriptive, not new blind validation.",
+    "The objective improvement is not calibrated to a perceptual probability."
+  ]
+}
