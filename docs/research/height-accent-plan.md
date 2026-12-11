@@ -38,10 +38,15 @@ case or a fixed list of accent names. Monospaced fonts are diagnostic only.
 The 34-pair legacy inventory has almost no diversity within each geometric
 height group: both-low means almost entirely `oo/ıı`, and mixed-height means
 almost entirely `To/Ta/Vı`. An error difference there is confounded with
-letter shape. Use matched synthetic mask ablations for below-baseline reach
-before drawing a conclusion about descenders. A real-font validation should
-then use new pair shapes and compare within families, not pool unrelated
-glyphs as if height were the only changed variable.
+letter shape. Use matched synthetic mask ablations for below-baseline reach:
+`Tp Tg Ap Ag pA gA pp gg`, with `To Ta AA oo` as controls. All are encoded
+in the frozen 46 fonts. For each actual pair, compare the unchanged field
+solver's result before and after removing only ink *below the baseline* from
+the masks. This isolates sensitivity to lower reach but creates an artificial
+outline; the clipped result is not a proposed kern and has no corresponding
+author value. A real-font validation should then use new pair shapes and
+compare within families, not pool unrelated glyphs as if height were the only
+changed variable.
 
 Success is not a reduction on these already inspected fonts alone. Reserve
 new families for a later candidate and validate on words/paragraphs in Glyphs.
