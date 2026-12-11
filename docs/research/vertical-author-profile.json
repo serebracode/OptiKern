@@ -1,0 +1,1531 @@
+{
+  "native46_proportional": {
+    "styles": 38,
+    "rows": [
+      {
+        "font": "PT Sans",
+        "AV": {
+          "author": {
+            "centroid": 0.48796725573961375,
+            "upper_half_mass": 0.5087171596639299,
+            "energy": 1.0448031402471465,
+            "body_fraction": 0.9459835646677963
+          },
+          "model89": {
+            "centroid": 0.4880127198656323,
+            "upper_half_mass": 0.5084499622777893,
+            "energy": 1.0061180200866318,
+            "body_fraction": 0.9460209570913267
+          }
+        },
+        "AT": {
+          "author": {
+            "centroid": 0.4743199024893042,
+            "upper_half_mass": 0.537355957530332,
+            "energy": 0.8170524762418496,
+            "body_fraction": 0.9303816254903176
+          },
+          "model89": {
+            "centroid": 0.4727218861135013,
+            "upper_half_mass": 0.5408904293613759,
+            "energy": 0.889006493894252,
+            "body_fraction": 0.9309116228163179
+          }
+        }
+      },
+      {
+        "font": "Inter Regular",
+        "AV": {
+          "author": {
+            "centroid": 0.4758698559086195,
+            "upper_half_mass": 0.5264044386048115,
+            "energy": 0.9788115597803488,
+            "body_fraction": 0.9320995128500973
+          },
+          "model89": {
+            "centroid": 0.4758698559086195,
+            "upper_half_mass": 0.5264044386048115,
+            "energy": 0.9788115597803488,
+            "body_fraction": 0.9320995128500973
+          }
+        },
+        "AT": {
+          "author": {
+            "centroid": 0.458665935449236,
+            "upper_half_mass": 0.5571631199720678,
+            "energy": 0.74316949492815,
+            "body_fraction": 0.915704921148981
+          },
+          "model89": {
+            "centroid": 0.4549887733265822,
+            "upper_half_mass": 0.5650147616344349,
+            "energy": 0.8841107362464644,
+            "body_fraction": 0.9175807959896487
+          }
+        }
+      },
+      {
+        "font": "Noto Serif Regular",
+        "AV": {
+          "author": {
+            "centroid": 0.482796215917757,
+            "upper_half_mass": 0.5142742290977392,
+            "energy": 0.8747852012661744,
+            "body_fraction": 0.9334448751731835
+          },
+          "model89": {
+            "centroid": 0.4830644493901902,
+            "upper_half_mass": 0.5136873340647549,
+            "energy": 0.8360266234494829,
+            "body_fraction": 0.9335046225978778
+          }
+        },
+        "AT": {
+          "author": {
+            "centroid": 0.45587572536374343,
+            "upper_half_mass": 0.5630062187657955,
+            "energy": 0.7602351589059566,
+            "body_fraction": 0.9028318764446198
+          },
+          "model89": {
+            "centroid": 0.45587572536374343,
+            "upper_half_mass": 0.5630062187657955,
+            "energy": 0.7602351589059566,
+            "body_fraction": 0.9028318764446198
+          }
+        }
+      },
+      {
+        "font": "IBM Plex Sans",
+        "AV": {
+          "author": {
+            "centroid": 0.4908195472780895,
+            "upper_half_mass": 0.503639680560541,
+            "energy": 0.9468184606910618,
+            "body_fraction": 0.942726350732873
+          },
+          "model89": {
+            "centroid": 0.4905044624126816,
+            "upper_half_mass": 0.5044602411561906,
+            "energy": 0.9861940659284465,
+            "body_fraction": 0.9426791168609655
+          }
+        },
+        "AT": {
+          "author": {
+            "centroid": 0.47001459484751507,
+            "upper_half_mass": 0.5448266713686737,
+            "energy": 0.7673006527863451,
+            "body_fraction": 0.9280044914858548
+          },
+          "model89": {
+            "centroid": 0.46757825673999,
+            "upper_half_mass": 0.5512424533289715,
+            "energy": 0.9091991517540381,
+            "body_fraction": 0.9290153098936899
+          }
+        }
+      },
+      {
+        "font": "Spectral Regular",
+        "AV": {
+          "author": {
+            "centroid": 0.5081526148555902,
+            "upper_half_mass": 0.47486577336489555,
+            "energy": 0.6407431066281943,
+            "body_fraction": 0.9539824070979318
+          },
+          "model89": {
+            "centroid": 0.5078120093078431,
+            "upper_half_mass": 0.4759258750961136,
+            "energy": 0.7079840186857412,
+            "body_fraction": 0.9539488962997348
+          }
+        },
+        "AT": {
+          "author": {
+            "centroid": 0.47150825587942063,
+            "upper_half_mass": 0.5507886945057014,
+            "energy": 0.5176923021810522,
+            "body_fraction": 0.9338710679634925
+          },
+          "model89": {
+            "centroid": 0.47331048920021057,
+            "upper_half_mass": 0.5483422988142523,
+            "energy": 0.7239639314655472,
+            "body_fraction": 0.9333137887010855
+          }
+        }
+      },
+      {
+        "font": "PT Sans Caption",
+        "AV": {
+          "author": {
+            "centroid": 0.487646033274151,
+            "upper_half_mass": 0.5088166139799684,
+            "energy": 0.9705447875163781,
+            "body_fraction": 0.9433327321725118
+          },
+          "model89": {
+            "centroid": 0.487646033274151,
+            "upper_half_mass": 0.5088166139799684,
+            "energy": 0.9705447875163781,
+            "body_fraction": 0.9433327321725118
+          }
+        },
+        "AT": {
+          "author": {
+            "centroid": 0.47405758449267515,
+            "upper_half_mass": 0.5385567755339238,
+            "energy": 0.7580740635733939,
+            "body_fraction": 0.9268858166188125
+          },
+          "model89": {
+            "centroid": 0.471834837849806,
+            "upper_half_mass": 0.544082536956477,
+            "energy": 0.8996207757962482,
+            "body_fraction": 0.9278961566494798
+          }
+        }
+      },
+      {
+        "font": "PT Sans Caption Bold",
+        "AV": {
+          "author": {
+            "centroid": 0.486360928223945,
+            "upper_half_mass": 0.5110180372108607,
+            "energy": 1.1122564346513202,
+            "body_fraction": 0.9316460269860293
+          },
+          "model89": {
+            "centroid": 0.486390115334024,
+            "upper_half_mass": 0.5106361858073188,
+            "energy": 1.043097724277801,
+            "body_fraction": 0.9334745332814358
+          }
+        },
+        "AT": {
+          "author": {
+            "centroid": 0.47862481927240125,
+            "upper_half_mass": 0.5343921464542263,
+            "energy": 0.9482365312023828,
+            "body_fraction": 0.9201645190405419
+          },
+          "model89": {
+            "centroid": 0.4782856766442018,
+            "upper_half_mass": 0.533949670062528,
+            "energy": 0.8797678020140277,
+            "body_fraction": 0.9206652040582133
+          }
+        }
+      },
+      {
+        "font": "PT Serif",
+        "AV": {
+          "author": {
+            "centroid": 0.48795435420933864,
+            "upper_half_mass": 0.5082626113360879,
+            "energy": 0.8846227868972035,
+            "body_fraction": 0.9393798705126811
+          },
+          "model89": {
+            "centroid": 0.48790439641644506,
+            "upper_half_mass": 0.50851045977796,
+            "energy": 0.9235805239442396,
+            "body_fraction": 0.939349997354534
+          }
+        },
+        "AT": {
+          "author": {
+            "centroid": 0.45724720397132534,
+            "upper_half_mass": 0.5676633700967247,
+            "energy": 0.7725611079130154,
+            "body_fraction": 0.9132867414736666
+          },
+          "model89": {
+            "centroid": 0.45692460062013585,
+            "upper_half_mass": 0.5679463047510014,
+            "energy": 0.80436136848241,
+            "body_fraction": 0.9134372673768059
+          }
+        }
+      },
+      {
+        "font": "PT Serif Italic",
+        "AV": {
+          "author": {
+            "centroid": 0.4896316820097003,
+            "upper_half_mass": 0.504490061000115,
+            "energy": 0.8539637355932259,
+            "body_fraction": 0.9349776873293377
+          },
+          "model89": {
+            "centroid": 0.48963080711792684,
+            "upper_half_mass": 0.5047835206260124,
+            "energy": 0.9345332344366775,
+            "body_fraction": 0.934990397158388
+          }
+        },
+        "AT": {
+          "author": {
+            "centroid": 0.4680895707912279,
+            "upper_half_mass": 0.5424445570600375,
+            "energy": 0.7648897173275399,
+            "body_fraction": 0.9069117838049181
+          },
+          "model89": {
+            "centroid": 0.46866301943033073,
+            "upper_half_mass": 0.5416573566993317,
+            "energy": 0.7323874497328263,
+            "body_fraction": 0.9065940642542571
+          }
+        }
+      },
+      {
+        "font": "PT Serif Bold",
+        "AV": {
+          "author": {
+            "centroid": 0.48688912699061804,
+            "upper_half_mass": 0.5096799206611597,
+            "energy": 0.9809041934508306,
+            "body_fraction": 0.9307440916069732
+          },
+          "model89": {
+            "centroid": 0.4868651481825827,
+            "upper_half_mass": 0.509543983436467,
+            "energy": 0.9428698836818612,
+            "body_fraction": 0.9311774075468926
+          }
+        },
+        "AT": {
+          "author": {
+            "centroid": 0.4563297373531663,
+            "upper_half_mass": 0.5711054106773531,
+            "energy": 0.8767405090311333,
+            "body_fraction": 0.9106665921799277
+          },
+          "model89": {
+            "centroid": 0.4573334278061973,
+            "upper_half_mass": 0.5702575016806191,
+            "energy": 0.8136172304322984,
+            "body_fraction": 0.9113676270614949
+          }
+        }
+      },
+      {
+        "font": "PT Serif Bold Italic",
+        "AV": {
+          "author": {
+            "centroid": 0.48783225241646055,
+            "upper_half_mass": 0.5074710163107263,
+            "energy": 0.9454659144592497,
+            "body_fraction": 0.9247126956577854
+          },
+          "model89": {
+            "centroid": 0.4879268180459728,
+            "upper_half_mass": 0.5074889662419211,
+            "energy": 0.9848054939837074,
+            "body_fraction": 0.9242677041005768
+          }
+        },
+        "AT": {
+          "author": {
+            "centroid": 0.4617734184249884,
+            "upper_half_mass": 0.5550141857501572,
+            "energy": 0.8552473524636222,
+            "body_fraction": 0.9035208356128257
+          },
+          "model89": {
+            "centroid": 0.4632383434389324,
+            "upper_half_mass": 0.5534998095311794,
+            "energy": 0.790805629555993,
+            "body_fraction": 0.9038858466832334
+          }
+        }
+      },
+      {
+        "font": "PT Sans Narrow",
+        "AV": {
+          "author": {
+            "centroid": 0.48740454902834074,
+            "upper_half_mass": 0.5105416762105083,
+            "energy": 1.2010250412225476,
+            "body_fraction": 0.9442536807205258
+          },
+          "model89": {
+            "centroid": 0.4876655461925291,
+            "upper_half_mass": 0.5093565820272132,
+            "energy": 1.0918314967338756,
+            "body_fraction": 0.9453218724382094
+          }
+        },
+        "AT": {
+          "author": {
+            "centroid": 0.47770468430650326,
+            "upper_half_mass": 0.5318427040002137,
+            "energy": 0.9922804411998394,
+            "body_fraction": 0.932008197206182
+          },
+          "model89": {
+            "centroid": 0.47770468430650326,
+            "upper_half_mass": 0.5318427040002137,
+            "energy": 0.9922804411998394,
+            "body_fraction": 0.932008197206182
+          }
+        }
+      },
+      {
+        "font": "PT Sans Narrow Bold",
+        "AV": {
+          "author": {
+            "centroid": 0.4848677253919299,
+            "upper_half_mass": 0.5160018982216622,
+            "energy": 1.2535394157958453,
+            "body_fraction": 0.9222682465738764
+          },
+          "model89": {
+            "centroid": 0.4850428895361022,
+            "upper_half_mass": 0.5141302315583998,
+            "energy": 1.1303667215058721,
+            "body_fraction": 0.9318675711566378
+          }
+        },
+        "AT": {
+          "author": {
+            "centroid": 0.48258476674424633,
+            "upper_half_mass": 0.5280615222137005,
+            "energy": 1.110533829631918,
+            "body_fraction": 0.919889171837573
+          },
+          "model89": {
+            "centroid": 0.4837743258481901,
+            "upper_half_mass": 0.5232416552900745,
+            "energy": 1.0117285350957625,
+            "body_fraction": 0.9218716857492365
+          }
+        }
+      },
+      {
+        "font": "PT Sans Italic",
+        "AV": {
+          "author": {
+            "centroid": 0.48915150710032174,
+            "upper_half_mass": 0.5060724449088548,
+            "energy": 1.031619270904974,
+            "body_fraction": 0.9445057373880569
+          },
+          "model89": {
+            "centroid": 0.48915150710032174,
+            "upper_half_mass": 0.5060724449088548,
+            "energy": 1.031619270904974,
+            "body_fraction": 0.9445057373880569
+          }
+        },
+        "AT": {
+          "author": {
+            "centroid": 0.48716907317580405,
+            "upper_half_mass": 0.5115637481975931,
+            "energy": 0.8431980956160994,
+            "body_fraction": 0.9278307135177521
+          },
+          "model89": {
+            "centroid": 0.4850039843093402,
+            "upper_half_mass": 0.5162385676241678,
+            "energy": 0.9161726769336948,
+            "body_fraction": 0.9282747678867758
+          }
+        }
+      },
+      {
+        "font": "PT Sans Bold",
+        "AV": {
+          "author": {
+            "centroid": 0.4858670599196656,
+            "upper_half_mass": 0.5124474403687275,
+            "energy": 1.1410156586792992,
+            "body_fraction": 0.9318237467714733
+          },
+          "model89": {
+            "centroid": 0.48595742804509456,
+            "upper_half_mass": 0.5117205961297788,
+            "energy": 1.0361734844613464,
+            "body_fraction": 0.934570972825735
+          }
+        },
+        "AT": {
+          "author": {
+            "centroid": 0.47927214250162387,
+            "upper_half_mass": 0.5328152475134796,
+            "energy": 0.97713093301726,
+            "body_fraction": 0.9212470163807404
+          },
+          "model89": {
+            "centroid": 0.47928056827297916,
+            "upper_half_mass": 0.5321797427770104,
+            "energy": 0.9430387576115373,
+            "body_fraction": 0.9215531002728736
+          }
+        }
+      },
+      {
+        "font": "PT Sans Bold Italic",
+        "AV": {
+          "author": {
+            "centroid": 0.4859955385372108,
+            "upper_half_mass": 0.5120855491871503,
+            "energy": 1.143687305358404,
+            "body_fraction": 0.929603946002245
+          },
+          "model89": {
+            "centroid": 0.4860590133137268,
+            "upper_half_mass": 0.51173203809923,
+            "energy": 1.108013932638047,
+            "body_fraction": 0.9306054199179622
+          }
+        },
+        "AT": {
+          "author": {
+            "centroid": 0.4879340538987777,
+            "upper_half_mass": 0.5129249364931141,
+            "energy": 0.9763057630597733,
+            "body_fraction": 0.9181171325028109
+          },
+          "model89": {
+            "centroid": 0.4883073185216442,
+            "upper_half_mass": 0.5116168034591515,
+            "energy": 0.9408140025286607,
+            "body_fraction": 0.9184137854974711
+          }
+        }
+      },
+      {
+        "font": "PT Serif Caption",
+        "AV": {
+          "author": {
+            "centroid": 0.48292842848143935,
+            "upper_half_mass": 0.5169863096853571,
+            "energy": 0.8999819933545314,
+            "body_fraction": 0.9305353526901062
+          },
+          "model89": {
+            "centroid": 0.48259671522117786,
+            "upper_half_mass": 0.5173627551783558,
+            "energy": 0.8624383754928127,
+            "body_fraction": 0.9307432520797422
+          }
+        },
+        "AT": {
+          "author": {
+            "centroid": 0.4488669354544741,
+            "upper_half_mass": 0.5841412484446671,
+            "energy": 0.8094746534136152,
+            "body_fraction": 0.9069293501779686
+          },
+          "model89": {
+            "centroid": 0.44910150127232507,
+            "upper_half_mass": 0.5844323610154413,
+            "energy": 0.7498642988536923,
+            "body_fraction": 0.907214234540929
+          }
+        }
+      },
+      {
+        "font": "PT Serif Caption Italic",
+        "AV": {
+          "author": {
+            "centroid": 0.48443848531419886,
+            "upper_half_mass": 0.51357320094389,
+            "energy": 0.8549832438408504,
+            "body_fraction": 0.9258698777626565
+          },
+          "model89": {
+            "centroid": 0.4848507318570161,
+            "upper_half_mass": 0.5130792061692472,
+            "energy": 0.8940751221950074,
+            "body_fraction": 0.9257222537381864
+          }
+        },
+        "AT": {
+          "author": {
+            "centroid": 0.4581579020982801,
+            "upper_half_mass": 0.5615340033795522,
+            "energy": 0.797604773665625,
+            "body_fraction": 0.9000537070490893
+          },
+          "model89": {
+            "centroid": 0.4581579020982801,
+            "upper_half_mass": 0.5615340033795522,
+            "energy": 0.797604773665625,
+            "body_fraction": 0.9000537070490893
+          }
+        }
+      },
+      {
+        "font": "Andika",
+        "AV": {
+          "author": {
+            "centroid": 0.4845025079980869,
+            "upper_half_mass": 0.511699140251027,
+            "energy": 0.7475847630194623,
+            "body_fraction": 0.9380083256919787
+          },
+          "model89": {
+            "centroid": 0.48387835466818674,
+            "upper_half_mass": 0.513383427862215,
+            "energy": 0.9411294823116028,
+            "body_fraction": 0.9379101924498501
+          }
+        },
+        "AT": {
+          "author": {
+            "centroid": 0.4695368664079669,
+            "upper_half_mass": 0.5396989770210592,
+            "energy": 0.5464294509861832,
+            "body_fraction": 0.9182420914283275
+          },
+          "model89": {
+            "centroid": 0.463977946336034,
+            "upper_half_mass": 0.5531873335310389,
+            "energy": 0.8801340746594728,
+            "body_fraction": 0.9219997834671869
+          }
+        }
+      },
+      {
+        "font": "Bitter",
+        "AV": {
+          "author": {
+            "centroid": 0.4904864581281758,
+            "upper_half_mass": 0.503539999803633,
+            "energy": 0.8942091634387739,
+            "body_fraction": 0.9379531870525272
+          },
+          "model89": {
+            "centroid": 0.49098201687173604,
+            "upper_half_mass": 0.5023868818476118,
+            "energy": 0.8161254934269211,
+            "body_fraction": 0.9380236145496594
+          }
+        },
+        "AT": {
+          "author": {
+            "centroid": 0.45992722308992695,
+            "upper_half_mass": 0.5609044315813325,
+            "energy": 0.8274774508989333,
+            "body_fraction": 0.9123578570551044
+          },
+          "model89": {
+            "centroid": 0.4617685192966572,
+            "upper_half_mass": 0.5583781123290507,
+            "energy": 0.7638250786190828,
+            "body_fraction": 0.911744335801743
+          }
+        }
+      },
+      {
+        "font": "Charis SIL",
+        "AV": {
+          "author": {
+            "centroid": 0.5050424747142819,
+            "upper_half_mass": 0.4793879711009631,
+            "energy": 0.6760003051692378,
+            "body_fraction": 0.9433474490893538
+          },
+          "model89": {
+            "centroid": 0.5035151232849145,
+            "upper_half_mass": 0.4834684370437822,
+            "energy": 0.9360654934769096,
+            "body_fraction": 0.9427466626296501
+          }
+        },
+        "AT": {
+          "author": {
+            "centroid": 0.4735918810324651,
+            "upper_half_mass": 0.5428740930325651,
+            "energy": 0.6301774309388153,
+            "body_fraction": 0.9224310422849658
+          },
+          "model89": {
+            "centroid": 0.4714166767866087,
+            "upper_half_mass": 0.5461228163352913,
+            "energy": 0.8200114999955374,
+            "body_fraction": 0.9230693452584335
+          }
+        }
+      },
+      {
+        "font": "Computer Modern Unicode",
+        "AV": {
+          "author": {
+            "centroid": 0.4938861496320097,
+            "upper_half_mass": 0.49778377248125044,
+            "energy": 0.6934817412996603,
+            "body_fraction": 0.939257005235895
+          },
+          "model89": {
+            "centroid": 0.4941122057739655,
+            "upper_half_mass": 0.4975300911502905,
+            "energy": 0.7630086702151839,
+            "body_fraction": 0.9391687600143278
+          }
+        },
+        "AT": {
+          "author": {
+            "centroid": 0.4574906988317444,
+            "upper_half_mass": 0.5699754981522454,
+            "energy": 0.6067773352698627,
+            "body_fraction": 0.9143759275450986
+          },
+          "model89": {
+            "centroid": 0.45793131207608223,
+            "upper_half_mass": 0.5685588809364392,
+            "energy": 0.6623070946734111,
+            "body_fraction": 0.9144457342796266
+          }
+        }
+      },
+      {
+        "font": "Cooper Hewitt",
+        "AV": {
+          "author": {
+            "centroid": 0.458334102266245,
+            "upper_half_mass": 0.5496884778070902,
+            "energy": 1.011048691158224,
+            "body_fraction": 0.9046924645702726
+          },
+          "model89": {
+            "centroid": 0.4582905335274834,
+            "upper_half_mass": 0.5499277830138829,
+            "energy": 1.0515861890294933,
+            "body_fraction": 0.9047046703763825
+          }
+        },
+        "AT": {
+          "author": {
+            "centroid": 0.4434031661206612,
+            "upper_half_mass": 0.569136146370236,
+            "energy": 0.7967636684853493,
+            "body_fraction": 0.8877862121775797
+          },
+          "model89": {
+            "centroid": 0.4390145818015304,
+            "upper_half_mass": 0.5766579421367125,
+            "energy": 0.9087689812693449,
+            "body_fraction": 0.8896882071118435
+          }
+        }
+      },
+      {
+        "font": "Fira Sans",
+        "AV": {
+          "author": {
+            "centroid": 0.4912244462512086,
+            "upper_half_mass": 0.5028395618388092,
+            "energy": 1.0260575399314646,
+            "body_fraction": 0.9442223344822799
+          },
+          "model89": {
+            "centroid": 0.49165367182156994,
+            "upper_half_mass": 0.5017925893692863,
+            "energy": 0.945965945117597,
+            "body_fraction": 0.9445306120066079
+          }
+        },
+        "AT": {
+          "author": {
+            "centroid": 0.4763174153048598,
+            "upper_half_mass": 0.5361777726709124,
+            "energy": 0.9024832838684702,
+            "body_fraction": 0.9315184677237814
+          },
+          "model89": {
+            "centroid": 0.4763174153048598,
+            "upper_half_mass": 0.5361777726709124,
+            "energy": 0.9024832838684702,
+            "body_fraction": 0.9315184677237814
+          }
+        }
+      },
+      {
+        "font": "GFS Neohellenic",
+        "AV": {
+          "author": {
+            "centroid": 0.5306760610043688,
+            "upper_half_mass": 0.4358471085839979,
+            "energy": 0.7682901526493566,
+            "body_fraction": 0.9592780066290088
+          },
+          "model89": {
+            "centroid": 0.5300583111069895,
+            "upper_half_mass": 0.4384278333751959,
+            "energy": 0.9601426922129479,
+            "body_fraction": 0.9598221927010779
+          }
+        },
+        "AT": {
+          "author": {
+            "centroid": 0.4874498240126772,
+            "upper_half_mass": 0.5241717168634402,
+            "energy": 0.5186474980212393,
+            "body_fraction": 0.9515620841453138
+          },
+          "model89": {
+            "centroid": 0.48963568340219027,
+            "upper_half_mass": 0.523858324455691,
+            "energy": 0.8527916646360827,
+            "body_fraction": 0.9547800722816824
+          }
+        }
+      },
+      {
+        "font": "Gentium Plus",
+        "AV": {
+          "author": {
+            "centroid": 0.5329711735490648,
+            "upper_half_mass": 0.4329937364723297,
+            "energy": 0.9044382730402314,
+            "body_fraction": 0.9575396128103589
+          },
+          "model89": {
+            "centroid": 0.5330929873505568,
+            "upper_half_mass": 0.43306003060487613,
+            "energy": 0.9436506391505275,
+            "body_fraction": 0.9574971199611086
+          }
+        },
+        "AT": {
+          "author": {
+            "centroid": 0.5083392656651311,
+            "upper_half_mass": 0.4848764577755893,
+            "energy": 0.7567318763673799,
+            "body_fraction": 0.9425932164223215
+          },
+          "model89": {
+            "centroid": 0.5085939270645244,
+            "upper_half_mass": 0.4843168794473075,
+            "energy": 0.8215730081344255,
+            "body_fraction": 0.9429046143101173
+          }
+        }
+      },
+      {
+        "font": "Inria Sans",
+        "AV": {
+          "author": {
+            "centroid": 0.49900627635118233,
+            "upper_half_mass": 0.4892601784543013,
+            "energy": 1.0137373008162882,
+            "body_fraction": 0.9497432080997206
+          },
+          "model89": {
+            "centroid": 0.4995806461007348,
+            "upper_half_mass": 0.48801089411737925,
+            "energy": 0.9329636253516819,
+            "body_fraction": 0.9498611916898151
+          }
+        },
+        "AT": {
+          "author": {
+            "centroid": 0.4845959301621573,
+            "upper_half_mass": 0.5230926845728914,
+            "energy": 0.8903830416030082,
+            "body_fraction": 0.9383515591087878
+          },
+          "model89": {
+            "centroid": 0.4845959301621573,
+            "upper_half_mass": 0.5230926845728914,
+            "energy": 0.8903830416030082,
+            "body_fraction": 0.9383515591087878
+          }
+        }
+      },
+      {
+        "font": "Inria Serif",
+        "AV": {
+          "author": {
+            "centroid": 0.5008051252354377,
+            "upper_half_mass": 0.48597124833041944,
+            "energy": 0.8949034257984402,
+            "body_fraction": 0.944993441839982
+          },
+          "model89": {
+            "centroid": 0.5009441254201987,
+            "upper_half_mass": 0.48560012903480954,
+            "energy": 0.818127310575909,
+            "body_fraction": 0.944922538845161
+          }
+        },
+        "AT": {
+          "author": {
+            "centroid": 0.4699660706148218,
+            "upper_half_mass": 0.5441215841878473,
+            "energy": 0.7503084511169023,
+            "body_fraction": 0.9230898285726545
+          },
+          "model89": {
+            "centroid": 0.46997361936942805,
+            "upper_half_mass": 0.5438922946825101,
+            "energy": 0.7819271799011205,
+            "body_fraction": 0.9232532893816522
+          }
+        }
+      },
+      {
+        "font": "Lato",
+        "AV": {
+          "author": {
+            "centroid": 0.47909210677184044,
+            "upper_half_mass": 0.5215027078261033,
+            "energy": 0.9508318774512793,
+            "body_fraction": 0.9386348205933163
+          },
+          "model89": {
+            "centroid": 0.47909210677184044,
+            "upper_half_mass": 0.5215027078261033,
+            "energy": 0.9508318774512793,
+            "body_fraction": 0.9386348205933163
+          }
+        },
+        "AT": {
+          "author": {
+            "centroid": 0.465941575725542,
+            "upper_half_mass": 0.5481295255109685,
+            "energy": 0.8105923984950678,
+            "body_fraction": 0.9227307353341556
+          },
+          "model89": {
+            "centroid": 0.46378110582303544,
+            "upper_half_mass": 0.5525271327773346,
+            "energy": 0.8807041559773596,
+            "body_fraction": 0.9235274957665811
+          }
+        }
+      },
+      {
+        "font": "Libertinus Sans",
+        "AV": {
+          "author": {
+            "centroid": 0.5163186929004003,
+            "upper_half_mass": 0.46194830833183437,
+            "energy": 1.0679759553732375,
+            "body_fraction": 0.9579279525482116
+          },
+          "model89": {
+            "centroid": 0.5168033667847488,
+            "upper_half_mass": 0.45999995187307674,
+            "energy": 0.8912122613677822,
+            "body_fraction": 0.9576564837577896
+          }
+        },
+        "AT": {
+          "author": {
+            "centroid": 0.5026642591521335,
+            "upper_half_mass": 0.4930052079062265,
+            "energy": 0.7733941564780492,
+            "body_fraction": 0.946564700316669
+          },
+          "model89": {
+            "centroid": 0.5006531533217009,
+            "upper_half_mass": 0.49705426639301425,
+            "energy": 0.8421026213337574,
+            "body_fraction": 0.9474674290002675
+          }
+        }
+      },
+      {
+        "font": "Libertinus Serif",
+        "AV": {
+          "author": {
+            "centroid": 0.5152663215605056,
+            "upper_half_mass": 0.4657209305666034,
+            "energy": 0.9582513239387345,
+            "body_fraction": 0.9548646682503839
+          },
+          "model89": {
+            "centroid": 0.5154748793333896,
+            "upper_half_mass": 0.46476472342831493,
+            "energy": 0.8826348545956779,
+            "body_fraction": 0.9546787780542482
+          }
+        },
+        "AT": {
+          "author": {
+            "centroid": 0.4871529240669806,
+            "upper_half_mass": 0.5203224444446507,
+            "energy": 0.6961712347349015,
+            "body_fraction": 0.9308567668786045
+          },
+          "model89": {
+            "centroid": 0.4870378554311107,
+            "upper_half_mass": 0.5203845995585581,
+            "energy": 0.7259385055255378,
+            "body_fraction": 0.9311902157807707
+          }
+        }
+      },
+      {
+        "font": "Merriweather",
+        "AV": {
+          "author": {
+            "centroid": 0.46573818715864,
+            "upper_half_mass": 0.5381387473190529,
+            "energy": 1.0382517856824407,
+            "body_fraction": 0.9180241329613038
+          },
+          "model89": {
+            "centroid": 0.46574286058661263,
+            "upper_half_mass": 0.537961403126424,
+            "energy": 0.9221050792102456,
+            "body_fraction": 0.9177795735799372
+          }
+        },
+        "AT": {
+          "author": {
+            "centroid": 0.42648877532381707,
+            "upper_half_mass": 0.6129366229901791,
+            "energy": 0.8149449056003171,
+            "body_fraction": 0.8860169540746797
+          },
+          "model89": {
+            "centroid": 0.42648877532381707,
+            "upper_half_mass": 0.6129366229901791,
+            "energy": 0.8149449056003171,
+            "body_fraction": 0.8860169540746797
+          }
+        }
+      },
+      {
+        "font": "Noto Sans",
+        "AV": {
+          "author": {
+            "centroid": 0.4815715716526384,
+            "upper_half_mass": 0.5193637963833744,
+            "energy": 1.0037389683006646,
+            "body_fraction": 0.9393136338860187
+          },
+          "model89": {
+            "centroid": 0.4820872424003334,
+            "upper_half_mass": 0.5181155229164608,
+            "energy": 0.9648639036959422,
+            "body_fraction": 0.939349456407645
+          }
+        },
+        "AT": {
+          "author": {
+            "centroid": 0.46414214836385953,
+            "upper_half_mass": 0.5530858727330024,
+            "energy": 0.8645197139462448,
+            "body_fraction": 0.9246233937528368
+          },
+          "model89": {
+            "centroid": 0.462863116560426,
+            "upper_half_mass": 0.555761070925437,
+            "energy": 0.8996305836861171,
+            "body_fraction": 0.924997016312692
+          }
+        }
+      },
+      {
+        "font": "STIX Two Text",
+        "AV": {
+          "author": {
+            "centroid": 0.5110857875129629,
+            "upper_half_mass": 0.470685546782264,
+            "energy": 0.8658331475206671,
+            "body_fraction": 0.9529951695504234
+          },
+          "model89": {
+            "centroid": 0.5114947431917237,
+            "upper_half_mass": 0.4695437153001251,
+            "energy": 0.792243394557395,
+            "body_fraction": 0.9529306723501129
+          }
+        },
+        "AT": {
+          "author": {
+            "centroid": 0.48451865316402387,
+            "upper_half_mass": 0.5253691911239071,
+            "energy": 0.7021723457412073,
+            "body_fraction": 0.9293425260396764
+          },
+          "model89": {
+            "centroid": 0.4837818302771545,
+            "upper_half_mass": 0.5264607278296597,
+            "energy": 0.7327565373368868,
+            "body_fraction": 0.9295824406239971
+          }
+        }
+      },
+      {
+        "font": "Source Sans Pro Bold",
+        "AV": {
+          "author": {
+            "centroid": 0.5040618988137194,
+            "upper_half_mass": 0.4842307963307027,
+            "energy": 1.1696295240293395,
+            "body_fraction": 0.937391154682106
+          },
+          "model89": {
+            "centroid": 0.5065888299629764,
+            "upper_half_mass": 0.47927881387163057,
+            "energy": 1.1167539158844495,
+            "body_fraction": 0.9404243166201238
+          }
+        },
+        "AT": {
+          "author": {
+            "centroid": 0.5017415575555657,
+            "upper_half_mass": 0.4975119031138683,
+            "energy": 1.0628923554264826,
+            "body_fraction": 0.9340630295224536
+          },
+          "model89": {
+            "centroid": 0.49996118380468163,
+            "upper_half_mass": 0.49908692395264853,
+            "energy": 0.9374134279649384,
+            "body_fraction": 0.9366899587104345
+          }
+        }
+      },
+      {
+        "font": "Source Sans Pro Italic",
+        "AV": {
+          "author": {
+            "centroid": 0.5083990384591079,
+            "upper_half_mass": 0.47606654935036835,
+            "energy": 1.2192136681931576,
+            "body_fraction": 0.9525234182415725
+          },
+          "model89": {
+            "centroid": 0.5118732289001054,
+            "upper_half_mass": 0.4687320465141693,
+            "energy": 1.0593531942314622,
+            "body_fraction": 0.9537433345503279
+          }
+        },
+        "AT": {
+          "author": {
+            "centroid": 0.49739194230062556,
+            "upper_half_mass": 0.5003561732220047,
+            "energy": 0.9445109443614119,
+            "body_fraction": 0.9456510426807354
+          },
+          "model89": {
+            "centroid": 0.49739194230062556,
+            "upper_half_mass": 0.5003561732220047,
+            "energy": 0.9445109443614119,
+            "body_fraction": 0.9456510426807354
+          }
+        }
+      },
+      {
+        "font": "Source Sans Pro",
+        "AV": {
+          "author": {
+            "centroid": 0.5102144621833746,
+            "upper_half_mass": 0.4727060952258842,
+            "energy": 1.0694227483725323,
+            "body_fraction": 0.9538098638091592
+          },
+          "model89": {
+            "centroid": 0.5107052869834665,
+            "upper_half_mass": 0.47156079051448746,
+            "energy": 1.031800561637733,
+            "body_fraction": 0.9539142272518644
+          }
+        },
+        "AT": {
+          "author": {
+            "centroid": 0.49017367137036283,
+            "upper_half_mass": 0.5164554800961642,
+            "energy": 0.854719952850427,
+            "body_fraction": 0.9461481234305721
+          },
+          "model89": {
+            "centroid": 0.48961275537745447,
+            "upper_half_mass": 0.5179160114545256,
+            "energy": 0.8910763996490543,
+            "body_fraction": 0.9464313456823497
+          }
+        }
+      },
+      {
+        "font": "Source Serif Pro",
+        "AV": {
+          "author": {
+            "centroid": 0.5007378159663566,
+            "upper_half_mass": 0.48822879066973407,
+            "energy": 0.9566113748515432,
+            "body_fraction": 0.9472956027506889
+          },
+          "model89": {
+            "centroid": 0.5006444618823286,
+            "upper_half_mass": 0.487553667400163,
+            "energy": 0.7644323632296994,
+            "body_fraction": 0.9473830507023069
+          }
+        },
+        "AT": {
+          "author": {
+            "centroid": 0.4753856549617156,
+            "upper_half_mass": 0.5406210653995631,
+            "energy": 0.7661012713291779,
+            "body_fraction": 0.9235186926471907
+          },
+          "model89": {
+            "centroid": 0.4753856549617156,
+            "upper_half_mass": 0.5406210653995631,
+            "energy": 0.7661012713291779,
+            "body_fraction": 0.9235186926471907
+          }
+        }
+      }
+    ],
+    "author": {
+      "centroid": {
+        "median_AT_minus_AV": -0.020422871621793126,
+        "AT_below_AV_count": 37
+      },
+      "upper_half_mass": {
+        "median_AT_minus_AV": 0.03957074343402761,
+        "AT_below_AV_count": 0
+      },
+      "body_fraction": {
+        "median_AT_minus_AV": -0.016560969712001994,
+        "AT_below_AV_count": 38
+      }
+    },
+    "model89": {
+      "centroid": {
+        "median_AT_minus_AV": -0.021030159646804075,
+        "AT_below_AV_count": 37
+      },
+      "upper_half_mass": {
+        "median_AT_minus_AV": 0.04290737447904108,
+        "AT_below_AV_count": 1
+      },
+      "body_fraction": {
+        "median_AT_minus_AV": -0.015272954899020419,
+        "AT_below_AV_count": 38
+      }
+    }
+  },
+  "authored9_native": {
+    "styles": 9,
+    "rows": [
+      {
+        "font": "Founder-Thin",
+        "AV": {
+          "author": {
+            "centroid": 0.49118719747855155,
+            "upper_half_mass": 0.5012695181094685,
+            "energy": 0.3052469615802856,
+            "body_fraction": 0.9537809855587516
+          },
+          "model89": {
+            "centroid": 0.4912484402216876,
+            "upper_half_mass": 0.5011854627452269,
+            "energy": 0.318205035254381,
+            "body_fraction": 0.9543775313895967
+          }
+        },
+        "AT": {
+          "author": {
+            "centroid": 0.4650858408410413,
+            "upper_half_mass": 0.5412734349621295,
+            "energy": 0.21345198163465864,
+            "body_fraction": 0.9342376533467819
+          },
+          "model89": {
+            "centroid": 0.4553117156100953,
+            "upper_half_mass": 0.5574827718063575,
+            "energy": 0.2806364062632253,
+            "body_fraction": 0.9375084642203733
+          }
+        }
+      },
+      {
+        "font": "Founder-Regular",
+        "AV": {
+          "author": {
+            "centroid": 0.49105721998683727,
+            "upper_half_mass": 0.5037155950307167,
+            "energy": 1.02663649448581,
+            "body_fraction": 0.9389137017866221
+          },
+          "model89": {
+            "centroid": 0.49204144040183384,
+            "upper_half_mass": 0.5014117216762183,
+            "energy": 0.9511830806555664,
+            "body_fraction": 0.9393449752116934
+          }
+        },
+        "AT": {
+          "author": {
+            "centroid": 0.47253003259264803,
+            "upper_half_mass": 0.5410444926372179,
+            "energy": 0.8116131886566317,
+            "body_fraction": 0.9259808765600758
+          },
+          "model89": {
+            "centroid": 0.4708414287995698,
+            "upper_half_mass": 0.5449556807904988,
+            "energy": 0.8814967622228413,
+            "body_fraction": 0.9263062172384959
+          }
+        }
+      },
+      {
+        "font": "Founder-Heavy",
+        "AV": {
+          "author": {
+            "centroid": 0.47541327283184504,
+            "upper_half_mass": 0.530031025543848,
+            "energy": 1.1848874217277483,
+            "body_fraction": 0.8824545659181845
+          },
+          "model89": {
+            "centroid": 0.4887683880773446,
+            "upper_half_mass": 0.5051043496141673,
+            "energy": 1.0177619348132807,
+            "body_fraction": 0.9147746818673175
+          }
+        },
+        "AT": {
+          "author": {
+            "centroid": 0.49266640043319954,
+            "upper_half_mass": 0.5029905972027242,
+            "energy": 1.095671312987045,
+            "body_fraction": 0.8990573061360647
+          },
+          "model89": {
+            "centroid": 0.4855479538991231,
+            "upper_half_mass": 0.515477856437031,
+            "energy": 0.9815767554341108,
+            "body_fraction": 0.90746692460417
+          }
+        }
+      },
+      {
+        "font": "Startup-Thin",
+        "AV": {
+          "author": {
+            "centroid": 0.49191940921920496,
+            "upper_half_mass": 0.5001280831645742,
+            "energy": 0.42921032757252064,
+            "body_fraction": 0.9526806976180976
+          },
+          "model89": {
+            "centroid": 0.4918689274078192,
+            "upper_half_mass": 0.5001780262208092,
+            "energy": 0.4104702382132879,
+            "body_fraction": 0.9521985171044631
+          }
+        },
+        "AT": {
+          "author": {
+            "centroid": 0.4728552579416664,
+            "upper_half_mass": 0.5288191486380973,
+            "energy": 0.2598595528027517,
+            "body_fraction": 0.9329506080154656
+          },
+          "model89": {
+            "centroid": 0.46013177739149386,
+            "upper_half_mass": 0.55044343011948,
+            "energy": 0.38260079715704953,
+            "body_fraction": 0.9369925774775825
+          }
+        }
+      },
+      {
+        "font": "Startup-Medium",
+        "AV": {
+          "author": {
+            "centroid": 0.48928216748022374,
+            "upper_half_mass": 0.5063981766443026,
+            "energy": 0.9151571456676504,
+            "body_fraction": 0.9359120037257586
+          },
+          "model89": {
+            "centroid": 0.48928216748022374,
+            "upper_half_mass": 0.5063981766443026,
+            "energy": 0.9151571456676504,
+            "body_fraction": 0.9359120037257586
+          }
+        },
+        "AT": {
+          "author": {
+            "centroid": 0.46744878577366855,
+            "upper_half_mass": 0.5501434762378767,
+            "energy": 0.7114812651558424,
+            "body_fraction": 0.9212186127246316
+          },
+          "model89": {
+            "centroid": 0.46641779626655666,
+            "upper_half_mass": 0.5542613740187492,
+            "energy": 0.847936327386014,
+            "body_fraction": 0.9217310093887534
+          }
+        }
+      },
+      {
+        "font": "Startup-Black",
+        "AV": {
+          "author": {
+            "centroid": 0.48865028781616304,
+            "upper_half_mass": 0.5060485445194466,
+            "energy": 1.1066364232952968,
+            "body_fraction": 0.9157256295639804
+          },
+          "model89": {
+            "centroid": 0.4896332905083597,
+            "upper_half_mass": 0.5038108440756592,
+            "energy": 1.0025725809314645,
+            "body_fraction": 0.9209287338519437
+          }
+        },
+        "AT": {
+          "author": {
+            "centroid": 0.48023834577974284,
+            "upper_half_mass": 0.5288810792163962,
+            "energy": 0.952939703659686,
+            "body_fraction": 0.9106278537488838
+          },
+          "model89": {
+            "centroid": 0.4776808673898676,
+            "upper_half_mass": 0.5326555929670365,
+            "energy": 0.8843979065347474,
+            "body_fraction": 0.9125709071867516
+          }
+        }
+      },
+      {
+        "font": "Taler-Thin",
+        "AV": {
+          "author": {
+            "centroid": 0.4859277633553114,
+            "upper_half_mass": 0.5078800567640656,
+            "energy": 0.56328133828256,
+            "body_fraction": 0.9396294525520403
+          },
+          "model89": {
+            "centroid": 0.48608880270082266,
+            "upper_half_mass": 0.5075940145291132,
+            "energy": 0.5362783225829654,
+            "body_fraction": 0.9394900054610422
+          }
+        },
+        "AT": {
+          "author": {
+            "centroid": 0.43901440442728024,
+            "upper_half_mass": 0.5951328594738745,
+            "energy": 0.41969873497653076,
+            "body_fraction": 0.9098484446237306
+          },
+          "model89": {
+            "centroid": 0.4403103428078723,
+            "upper_half_mass": 0.5915926051240626,
+            "energy": 0.5334480695270306,
+            "body_fraction": 0.9113401901651671
+          }
+        }
+      },
+      {
+        "font": "Taler-Medium",
+        "AV": {
+          "author": {
+            "centroid": 0.48020758210955566,
+            "upper_half_mass": 0.5184162037941158,
+            "energy": 0.7909439985546418,
+            "body_fraction": 0.9316509734523277
+          },
+          "model89": {
+            "centroid": 0.4806077687861474,
+            "upper_half_mass": 0.5175466652298344,
+            "energy": 0.7211424560845655,
+            "body_fraction": 0.931909403419697
+          }
+        },
+        "AT": {
+          "author": {
+            "centroid": 0.4488494352990918,
+            "upper_half_mass": 0.5822923950689401,
+            "energy": 0.6197724154098757,
+            "body_fraction": 0.902894433956726
+          },
+          "model89": {
+            "centroid": 0.44709870378227434,
+            "upper_half_mass": 0.5843007995382246,
+            "energy": 0.7380245939678833,
+            "body_fraction": 0.9025680599900946
+          }
+        }
+      },
+      {
+        "font": "Taler-Bold",
+        "AV": {
+          "author": {
+            "centroid": 0.4779685939243624,
+            "upper_half_mass": 0.522904300620678,
+            "energy": 0.9373809138983751,
+            "body_fraction": 0.9241245544554915
+          },
+          "model89": {
+            "centroid": 0.4776875640833823,
+            "upper_half_mass": 0.5230318750883877,
+            "energy": 0.864560925678584,
+            "body_fraction": 0.9250274236824543
+          }
+        },
+        "AT": {
+          "author": {
+            "centroid": 0.4548766124416087,
+            "upper_half_mass": 0.5707349936704518,
+            "energy": 0.7869476967665463,
+            "body_fraction": 0.8991849882540662
+          },
+          "model89": {
+            "centroid": 0.4560209742276682,
+            "upper_half_mass": 0.5693195033788458,
+            "energy": 0.7568771757997347,
+            "body_fraction": 0.899541805061804
+          }
+        }
+      }
+    ],
+    "author": {
+      "centroid": {
+        "median_AT_minus_AV": -0.02183338170655519,
+        "AT_below_AV_count": 8
+      },
+      "upper_half_mass": {
+        "median_AT_minus_AV": 0.040003916852661026,
+        "AT_below_AV_count": 1
+      },
+      "body_fraction": {
+        "median_AT_minus_AV": -0.01954333221196969,
+        "AT_below_AV_count": 8
+      }
+    },
+    "model89": {
+      "centroid": {
+        "median_AT_minus_AV": -0.02286437121366708,
+        "AT_below_AV_count": 9
+      },
+      "upper_half_mass": {
+        "median_AT_minus_AV": 0.04786319737444655,
+        "AT_below_AV_count": 0
+      },
+      "body_fraction": {
+        "median_AT_minus_AV": -0.01520593962688066,
+        "AT_below_AV_count": 9
+      }
+    }
+  },
+  "method": "Field interaction mass integrated per row inside common body band; positions rounded to 80px raster",
+  "limits": [
+    "Descriptive only; no new model or fitted coefficient.",
+    "The current field already includes a three-band profile penalty.",
+    "These cohorts were inspected during previous research."
+  ]
+}

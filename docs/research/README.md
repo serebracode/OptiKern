@@ -91,6 +91,10 @@ glyph-name rules.
 near-contact energy factor. It improves AT/TA in several cohorts but worsens
 recorded-nonzero pairs in the eight-style compiled set, particularly Ta/To.
 The factor is rejected as a general rule; no product kernel change follows.
+[D06 vertical author profile](vertical-author-profile.md) shows that AT's
+interaction is generally closer to the top of the body than AV's, but the normalized
+profile barely changes between authored and model placements. It is not a
+standalone spacing target.
 The next spatial-field test should compare *where* interaction is concentrated
 and use font-wide reference context. The ElectricBubble author explicitly
 warns that fitting too many global parameters can yield implausible attention
