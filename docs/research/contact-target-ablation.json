@@ -1,0 +1,595 @@
+{
+  "exponent": 0.1,
+  "strength": 89,
+  "target": "reference energy * (pair near-contact extent / reference extent)^exponent",
+  "native46": {
+    "all": {
+      "n": 304,
+      "baseline_mae": 16.245875308388158,
+      "candidate_mae": 15.800549958881579,
+      "mean_factor": 0.9778907285942292
+    },
+    "nonzero": {
+      "n": 150,
+      "baseline_mae": 24.337005208333334,
+      "candidate_mae": 23.316458333333333,
+      "mean_factor": 0.9647990308015183
+    },
+    "zero": {
+      "n": 154,
+      "baseline_mae": 8.364904626623376,
+      "candidate_mae": 8.479859983766234,
+      "mean_factor": 0.9906423822884282
+    },
+    "families": {
+      "Andika": {
+        "n": 8,
+        "baseline_mae": 47.36328125,
+        "candidate_mae": 43.5791015625,
+        "mean_factor": 0.9343510601138221
+      },
+      "Bitter": {
+        "n": 8,
+        "baseline_mae": 12.25,
+        "candidate_mae": 14.5,
+        "mean_factor": 1.0067049182355985
+      },
+      "Charis SIL": {
+        "n": 8,
+        "baseline_mae": 40.1611328125,
+        "candidate_mae": 40.283203125,
+        "mean_factor": 1.0415999908652485
+      },
+      "Computer Modern Unicode": {
+        "n": 8,
+        "baseline_mae": 23.375,
+        "candidate_mae": 24.75,
+        "mean_factor": 1.0269174846428402
+      },
+      "Cooper Hewitt": {
+        "n": 8,
+        "baseline_mae": 14.5,
+        "candidate_mae": 11.75,
+        "mean_factor": 0.9462360000947402
+      },
+      "Fira Sans": {
+        "n": 8,
+        "baseline_mae": 6.75,
+        "candidate_mae": 11.375,
+        "mean_factor": 0.9422707405199119
+      },
+      "GFS Neohellenic": {
+        "n": 8,
+        "baseline_mae": 47.375,
+        "candidate_mae": 44.5,
+        "mean_factor": 0.932859756505104
+      },
+      "Gentium Plus": {
+        "n": 8,
+        "baseline_mae": 8.4228515625,
+        "candidate_mae": 10.3759765625,
+        "mean_factor": 1.0595805456297576
+      },
+      "IBM Plex Sans": {
+        "n": 8,
+        "baseline_mae": 12.5,
+        "candidate_mae": 6.625,
+        "mean_factor": 0.9378758700801685
+      },
+      "Inria": {
+        "n": 16,
+        "baseline_mae": 9.125,
+        "candidate_mae": 13.8125,
+        "mean_factor": 0.9828317404710095
+      },
+      "Inter": {
+        "n": 8,
+        "baseline_mae": 12.14599609375,
+        "candidate_mae": 10.6201171875,
+        "mean_factor": 0.9322365256472731
+      },
+      "Lato": {
+        "n": 8,
+        "baseline_mae": 7.8125,
+        "candidate_mae": 7.5625,
+        "mean_factor": 0.9357009934774058
+      },
+      "Libertinus": {
+        "n": 16,
+        "baseline_mae": 16.5625,
+        "candidate_mae": 12.75,
+        "mean_factor": 0.973567610409087
+      },
+      "Merriweather": {
+        "n": 8,
+        "baseline_mae": 22.9375,
+        "candidate_mae": 21.375,
+        "mean_factor": 1.0242602162707584
+      },
+      "Noto": {
+        "n": 16,
+        "baseline_mae": 11.25,
+        "candidate_mae": 8.1875,
+        "mean_factor": 0.9695144360620075
+      },
+      "PT Sans": {
+        "n": 64,
+        "baseline_mae": 14.140625,
+        "candidate_mae": 14.015625,
+        "mean_factor": 0.9403645038695598
+      },
+      "PT Serif": {
+        "n": 48,
+        "baseline_mae": 10.291666666666666,
+        "candidate_mae": 10.1875,
+        "mean_factor": 1.023938915323199
+      },
+      "STIX Two Text": {
+        "n": 8,
+        "baseline_mae": 16.625,
+        "candidate_mae": 13.25,
+        "mean_factor": 1.014711901964361
+      },
+      "Source": {
+        "n": 32,
+        "baseline_mae": 17.6875,
+        "candidate_mae": 17.0,
+        "mean_factor": 0.9576348717691074
+      },
+      "Spectral": {
+        "n": 8,
+        "baseline_mae": 25.625,
+        "candidate_mae": 29.125,
+        "mean_factor": 1.0756250986774094
+      }
+    },
+    "pairs": {
+      "AT": {
+        "n": 38,
+        "baseline_mae": 29.036595394736842,
+        "candidate_mae": 26.610814144736842,
+        "mean_factor": 0.9032412226348114
+      },
+      "AV": {
+        "n": 38,
+        "baseline_mae": 27.958778782894736,
+        "candidate_mae": 28.43821957236842,
+        "mean_factor": 1.0106802657978653
+      },
+      "HO": {
+        "n": 38,
+        "baseline_mae": 3.9210526315789473,
+        "candidate_mae": 3.3013980263157894,
+        "mean_factor": 0.997923113551839
+      },
+      "OH": {
+        "n": 38,
+        "baseline_mae": 3.6447368421052633,
+        "candidate_mae": 4.932668585526316,
+        "mean_factor": 0.9913487522576777
+      },
+      "TA": {
+        "n": 38,
+        "baseline_mae": 29.635793585526315,
+        "candidate_mae": 27.95960115131579,
+        "mean_factor": 0.903402783867645
+      },
+      "VA": {
+        "n": 38,
+        "baseline_mae": 32.204255756578945,
+        "candidate_mae": 31.727487664473685,
+        "mean_factor": 1.0085582400083293
+      },
+      "no": {
+        "n": 38,
+        "baseline_mae": 0.7105263157894737,
+        "candidate_mae": 0.5526315789473685,
+        "mean_factor": 1.0059900676038267
+      },
+      "oo": {
+        "n": 38,
+        "baseline_mae": 2.8552631578947367,
+        "candidate_mae": 2.8815789473684212,
+        "mean_factor": 1.001981383031839
+      }
+    },
+    "families_better": 13,
+    "families_worse": 7
+  },
+  "authored9_native": {
+    "all": {
+      "n": 63,
+      "baseline_mae": 24.984126984126984,
+      "candidate_mae": 21.873015873015873,
+      "mean_factor": 0.9607643298146074
+    },
+    "nonzero": {
+      "n": 49,
+      "baseline_mae": 31.122448979591837,
+      "candidate_mae": 26.755102040816325,
+      "mean_factor": 0.9657654908034328
+    },
+    "zero": {
+      "n": 14,
+      "baseline_mae": 3.5,
+      "candidate_mae": 4.785714285714286,
+      "mean_factor": 0.9432602663537182
+    },
+    "families": {
+      "Founder": {
+        "n": 24,
+        "baseline_mae": 27.75,
+        "candidate_mae": 26.791666666666668,
+        "mean_factor": 0.9314157028170705
+      },
+      "Startup": {
+        "n": 15,
+        "baseline_mae": 19.2,
+        "candidate_mae": 17.6,
+        "mean_factor": 0.9297230163463743
+      },
+      "Taler": {
+        "n": 24,
+        "baseline_mae": 25.833333333333332,
+        "candidate_mae": 19.625,
+        "mean_factor": 1.0095137777297898
+      }
+    },
+    "pairs": {
+      "AT": {
+        "n": 9,
+        "baseline_mae": 51.333333333333336,
+        "candidate_mae": 36.22222222222222,
+        "mean_factor": 0.8730770076725309
+      },
+      "AV": {
+        "n": 9,
+        "baseline_mae": 26.11111111111111,
+        "candidate_mae": 28.88888888888889,
+        "mean_factor": 0.9970531214249732
+      },
+      "HO": {
+        "n": 9,
+        "baseline_mae": 9.444444444444445,
+        "candidate_mae": 5.444444444444445,
+        "mean_factor": 0.9838935986925718
+      },
+      "OH": {
+        "n": 9,
+        "baseline_mae": 8.777777777777779,
+        "candidate_mae": 4.222222222222222,
+        "mean_factor": 0.9830253375990465
+      },
+      "TA": {
+        "n": 6,
+        "baseline_mae": 56.166666666666664,
+        "candidate_mae": 49.166666666666664,
+        "mean_factor": 0.8996649925151369
+      },
+      "VA": {
+        "n": 9,
+        "baseline_mae": 28.555555555555557,
+        "candidate_mae": 33.888888888888886,
+        "mean_factor": 0.9670773261501412
+      },
+      "no": {
+        "n": 6,
+        "baseline_mae": 7.0,
+        "candidate_mae": 4.666666666666667,
+        "mean_factor": 0.9822203396162901
+      },
+      "oo": {
+        "n": 6,
+        "baseline_mae": 12.833333333333334,
+        "candidate_mae": 12.833333333333334,
+        "mean_factor": 0.9999505436130547
+      }
+    },
+    "families_better": 3,
+    "families_worse": 0
+  },
+  "compiled_holdout8": {
+    "all": {
+      "n": 244,
+      "baseline_mae": 13.295081967213115,
+      "candidate_mae": 13.200819672131148,
+      "mean_factor": 0.9412343433462618
+    },
+    "nonzero": {
+      "n": 74,
+      "baseline_mae": 24.986486486486488,
+      "candidate_mae": 26.16216216216216,
+      "mean_factor": 0.9399379523615992
+    },
+    "zero": {
+      "n": 170,
+      "baseline_mae": 8.205882352941176,
+      "candidate_mae": 7.5588235294117645,
+      "mean_factor": 0.9417986547160561
+    },
+    "families": {
+      "Alegreya": {
+        "n": 64,
+        "baseline_mae": 15.203125,
+        "candidate_mae": 15.59375,
+        "mean_factor": 0.9937657283445875
+      },
+      "Exo2": {
+        "n": 60,
+        "baseline_mae": 7.666666666666667,
+        "candidate_mae": 9.566666666666666,
+        "mean_factor": 0.8901879759108998
+      },
+      "OldStandard": {
+        "n": 60,
+        "baseline_mae": 19.816666666666666,
+        "candidate_mae": 17.2,
+        "mean_factor": 0.98605658127453
+      },
+      "Rubik": {
+        "n": 60,
+        "baseline_mae": 10.366666666666667,
+        "candidate_mae": 10.283333333333333,
+        "mean_factor": 0.8914249955218082
+      }
+    },
+    "pairs": {
+      "%+": {
+        "n": 8,
+        "baseline_mae": 9.75,
+        "candidate_mae": 9.75,
+        "mean_factor": 0.8973365723207275
+      },
+      "()": {
+        "n": 8,
+        "baseline_mae": 11.0,
+        "candidate_mae": 12.5,
+        "mean_factor": 0.9185433955394915
+      },
+      "18": {
+        "n": 8,
+        "baseline_mae": 15.25,
+        "candidate_mae": 12.5,
+        "mean_factor": 0.9477025008072014
+      },
+      "@&": {
+        "n": 8,
+        "baseline_mae": 5.5,
+        "candidate_mae": 6.875,
+        "mean_factor": 0.9437928145034418
+      },
+      "AV": {
+        "n": 8,
+        "baseline_mae": 23.375,
+        "candidate_mae": 15.375,
+        "mean_factor": 1.0191378278133258
+      },
+      "HO": {
+        "n": 8,
+        "baseline_mae": 6.875,
+        "candidate_mae": 2.75,
+        "mean_factor": 1.0143274242004614
+      },
+      "LT": {
+        "n": 8,
+        "baseline_mae": 47.125,
+        "candidate_mae": 40.25,
+        "mean_factor": 0.9083825751223735
+      },
+      "OO": {
+        "n": 8,
+        "baseline_mae": 0.0,
+        "candidate_mae": 0.0,
+        "mean_factor": 0.9935103197719315
+      },
+      "Ta": {
+        "n": 8,
+        "baseline_mae": 23.875,
+        "candidate_mae": 34.125,
+        "mean_factor": 0.8738458039555486
+      },
+      "To": {
+        "n": 8,
+        "baseline_mae": 35.75,
+        "candidate_mae": 47.125,
+        "mean_factor": 0.8858545461102614
+      },
+      "VA": {
+        "n": 8,
+        "baseline_mae": 22.875,
+        "candidate_mae": 15.875,
+        "mean_factor": 1.0300067164640472
+      },
+      "Vı": {
+        "n": 8,
+        "baseline_mae": 16.25,
+        "candidate_mae": 17.0,
+        "mean_factor": 0.9275432023954373
+      },
+      "oo": {
+        "n": 8,
+        "baseline_mae": 0.0,
+        "candidate_mae": 0.0,
+        "mean_factor": 1.0159804387430926
+      },
+      "ıı": {
+        "n": 8,
+        "baseline_mae": 0.0,
+        "candidate_mae": 0.0,
+        "mean_factor": 1.0077092822937983
+      },
+      "ΑΤ": {
+        "n": 2,
+        "baseline_mae": 12.5,
+        "candidate_mae": 18.0,
+        "mean_factor": 0.9597233431547815
+      },
+      "ΛΩ": {
+        "n": 2,
+        "baseline_mae": 5.5,
+        "candidate_mae": 5.5,
+        "mean_factor": 0.9794839632280499
+      },
+      "АГ": {
+        "n": 8,
+        "baseline_mae": 5.5,
+        "candidate_mae": 6.875,
+        "mean_factor": 0.8909842254338659
+      },
+      "АД": {
+        "n": 8,
+        "baseline_mae": 13.0,
+        "candidate_mae": 13.0,
+        "mean_factor": 0.8957174499023565
+      },
+      "ГА": {
+        "n": 8,
+        "baseline_mae": 52.375,
+        "candidate_mae": 55.125,
+        "mean_factor": 0.9238203006589603
+      },
+      "ДЛ": {
+        "n": 8,
+        "baseline_mae": 2.75,
+        "candidate_mae": 2.75,
+        "mean_factor": 0.9048680195384715
+      },
+      "ДУ": {
+        "n": 8,
+        "baseline_mae": 7.625,
+        "candidate_mae": 7.625,
+        "mean_factor": 0.92002616448173
+      },
+      "ЖА": {
+        "n": 8,
+        "baseline_mae": 17.75,
+        "candidate_mae": 17.75,
+        "mean_factor": 0.8866876385672163
+      },
+      "ЙЁ": {
+        "n": 8,
+        "baseline_mae": 0.0,
+        "candidate_mae": 0.0,
+        "mean_factor": 0.9984322693748593
+      },
+      "ЛТ": {
+        "n": 8,
+        "baseline_mae": 3.875,
+        "candidate_mae": 6.625,
+        "mean_factor": 0.9224924554926083
+      },
+      "НН": {
+        "n": 8,
+        "baseline_mae": 0.0,
+        "candidate_mae": 0.0,
+        "mean_factor": 1.0
+      },
+      "Ту": {
+        "n": 8,
+        "baseline_mae": 30.375,
+        "candidate_mae": 21.5,
+        "mean_factor": 0.8721162702829677
+      },
+      "УД": {
+        "n": 8,
+        "baseline_mae": 25.75,
+        "candidate_mae": 25.75,
+        "mean_factor": 0.9060522075730643
+      },
+      "ФО": {
+        "n": 8,
+        "baseline_mae": 0.625,
+        "candidate_mae": 0.625,
+        "mean_factor": 0.9695813928649043
+      },
+      "ЩА": {
+        "n": 8,
+        "baseline_mae": 9.625,
+        "candidate_mae": 12.375,
+        "mean_factor": 0.9034948692259714
+      },
+      "ЩУ": {
+        "n": 8,
+        "baseline_mae": 8.875,
+        "candidate_mae": 6.0,
+        "mean_factor": 0.9222628456002406
+      },
+      "ЯТ": {
+        "n": 8,
+        "baseline_mae": 3.875,
+        "candidate_mae": 5.25,
+        "mean_factor": 0.9209299207225105
+      },
+      "їў": {
+        "n": 8,
+        "baseline_mae": 1.375,
+        "candidate_mae": 1.375,
+        "mean_factor": 1.0017061957044104
+      }
+    },
+    "families_better": 2,
+    "families_worse": 2
+  },
+  "compiled_holdout8_added_AT_TA": {
+    "all": {
+      "n": 16,
+      "baseline_mae": 18.8125,
+      "candidate_mae": 14.5,
+      "mean_factor": 0.9088391173900782
+    },
+    "nonzero": {
+      "n": 16,
+      "baseline_mae": 18.8125,
+      "candidate_mae": 14.5,
+      "mean_factor": 0.9088391173900782
+    },
+    "zero": null,
+    "families": {
+      "Alegreya": {
+        "n": 4,
+        "baseline_mae": 12.5,
+        "candidate_mae": 20.75,
+        "mean_factor": 0.9618815906694963
+      },
+      "Exo2": {
+        "n": 4,
+        "baseline_mae": 18.75,
+        "candidate_mae": 7.75,
+        "mean_factor": 0.8570420309440108
+      },
+      "OldStandard": {
+        "n": 4,
+        "baseline_mae": 23.5,
+        "candidate_mae": 11.75,
+        "mean_factor": 0.9366565401563055
+      },
+      "Rubik": {
+        "n": 4,
+        "baseline_mae": 20.5,
+        "candidate_mae": 17.75,
+        "mean_factor": 0.8797763077905001
+      }
+    },
+    "pairs": {
+      "AT": {
+        "n": 8,
+        "baseline_mae": 20.0,
+        "candidate_mae": 14.375,
+        "mean_factor": 0.9095528443258459
+      },
+      "TA": {
+        "n": 8,
+        "baseline_mae": 17.625,
+        "candidate_mae": 14.625,
+        "mean_factor": 0.9081253904543104
+      }
+    },
+    "families_better": 3,
+    "families_worse": 1
+  },
+  "limits": [
+    "Exploratory exponent informed by AV/AT development data; no independent validation.",
+    "Near-contact extent uses raster boundary and fixed 2 px tolerance.",
+    "No glyph-name branches or source font mutation."
+  ]
+}

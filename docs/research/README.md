@@ -85,6 +85,11 @@ authored masters, eight additional OFL instances and Charot. It finds a
 repeatable target-energy mismatch under a single HH reference without adding
 glyph-name rules.
 
+[E19 contact-conditioned target](contact-target-ablation.md) tests a universal
+near-contact energy factor. It improves AT/TA in several cohorts but worsens
+recorded-nonzero pairs in the eight-style compiled set, particularly Ta/To.
+The factor is rejected as a general rule; no product kernel change follows.
+
 ## Experiment decisions
 
 | ID | Candidate | Evidence | Decision |
