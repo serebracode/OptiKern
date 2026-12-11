@@ -16,7 +16,9 @@ The [directed force-equilibrium pilot](force-equilibrium-pilot.md) tests a
 separate attraction/repulsion solver and rejects its initial parameterization. The
 [first-visible-contact force pilot](visible-contact-force-pilot.md) passes
 synthetic length/sampling checks but does not beat the current core on the
-three inspected fonts.
+three inspected fonts. The [projection-sign diagnostic](projection-sign-diagnostic.md)
+finds that reverse rays matter on a synthetic overhang but have negligible
+force near the inspected font decisions.
 
 The [11 December decision](decision-2026-12-11.md) stops the series of local
 feature ablations. The next deliverable is a blinded, replayable text-specimen

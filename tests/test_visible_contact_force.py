@@ -28,6 +28,28 @@ class VisibleContactForceTests(unittest.TestCase):
         self.assertEqual(result['status'], 'undefined')
         self.assertIsNone(result['best_shift_px'])
 
+    def test_signed_projection_matches_straight_strokes(self):
+        left, right = self.rectangles(30)
+        absolute = force_curve(left, right, [0], 2, 8, 5, True, stride=1)['curve'][0]
+        signed = force_curve(left, right, [0], 2, 8, 5, True, stride=1,
+                             projection='signed')['curve'][0]
+        self.assertEqual(absolute['reverse_rays'], 0)
+        self.assertAlmostEqual(absolute['force'], signed['force'])
+
+    def test_overhang_reverses_horizontal_contribution(self):
+        left = np.zeros((100, 120), bool)
+        right = left.copy()
+        left[18:21, 20:61] = True
+        left[20:60, 20:23] = True
+        right[25:65, 40:43] = True
+        absolute = force_curve(left, right, [0], 2, 8, 5, True, stride=1)['curve'][0]
+        signed = force_curve(left, right, [0], 2, 8, 5, True, stride=1,
+                             projection='signed')['curve'][0]
+        self.assertGreater(absolute['reverse_rays'], 0)
+        self.assertLess(absolute['reverse_force'], 0)
+        self.assertGreater(signed['reverse_force'], 0)
+        self.assertNotAlmostEqual(absolute['force'], signed['force'])
+
 
 if __name__ == '__main__':
     unittest.main()

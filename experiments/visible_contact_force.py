@@ -11,7 +11,7 @@ from experiments.force_equilibrium import contour, overlap, run as old_run
 ANGLES = np.deg2rad(np.array([-60., -30., 0., 30., 60.]))
 
 
-def cast(points, normals, own, target, source_offset, target_offset, radius, rho, lam, d0, directed, stride):
+def cast(points, normals, own, target, source_offset, target_offset, radius, rho, lam, d0, directed, stride, side, projection):
     n = len(points)
     if n == 0:
         return 0., 0., []
@@ -44,15 +44,20 @@ def cast(points, normals, own, target, source_offset, target_offset, radius, rho
     distance = steps[first_index]
     ratio = rho/lam*np.exp(d0*(1/rho-1/lam))
     local = (ratio/rho*np.exp(-distance/rho) - np.exp(-distance/lam)/lam)
-    contribution = np.where(valid, local*abs(dx)*weights[None, :]*stride, 0.)
+    signed_x = side*dx  # left emitter: +r_x; right emitter: -r_x
+    horizontal = np.abs(dx) if projection == 'absolute' else signed_x
+    contribution = np.where(valid, local*horizontal*weights[None, :]*stride, 0.)
     active = valid.any(axis=1).sum()*stride
     records = [{'point': points[i].tolist(), 'ray_angle_degrees': float(np.rad2deg(ANGLES[j])),
-                'distance': float(distance[i,j]), 'horizontal_force': float(contribution[i,j])}
+                'distance': float(distance[i,j]), 'horizontal_force': float(contribution[i,j]),
+                'signed_projection': float(signed_x[i,j]), 'reverse': bool(signed_x[i,j] < 0)}
                for i,j in zip(*np.where(valid))]
     return float(contribution.sum()), float(active), records
 
 
-def force_curve(left, right, shifts, rho, lam, d0, directed, stride=2):
+def force_curve(left, right, shifts, rho, lam, d0, directed, stride=2, projection='absolute'):
+    if projection not in ('absolute', 'signed'):
+        raise ValueError('Unknown projection')
     lp, ln = contour(left, stride)
     rp, rn = contour(right, stride)
     radius = round(4*lam)
@@ -61,12 +66,16 @@ def force_curve(left, right, shifts, rho, lam, d0, directed, stride=2):
         if overlap(left, right, k):
             curve.append({'shift_px': int(k), 'force': None, 'collision': True})
             continue
-        lf, la, lr = cast(lp, ln, left, right, 0, k, radius, rho, lam, d0, directed, stride)
-        rf, ra, rr = cast(rp, rn, right, left, k, 0, radius, rho, lam, d0, directed, stride)
+        lf, la, lr = cast(lp, ln, left, right, 0, k, radius, rho, lam, d0, directed, stride, 1, projection)
+        rf, ra, rr = cast(rp, rn, right, left, k, 0, radius, rho, lam, d0, directed, stride, -1, projection)
         # Two directions estimate one contact system, so average them.
         force = (lf+rf)/2
         curve.append({'shift_px': int(k), 'force': force, 'collision': False,
                       'active_contour_px': (la+ra)/2, 'visible_rays': len(lr)+len(rr),
+                      'reverse_rays': sum(x['reverse'] for x in lr+rr),
+                      'reverse_force': sum(x['horizontal_force'] for x in lr+rr if x['reverse'])/2,
+                      'reverse_abs_force': sum(abs(x['horizontal_force']) for x in lr+rr if x['reverse'])/2,
+                      'total_abs_force': sum(abs(x['horizontal_force']) for x in lr+rr)/2,
                       'top_contacts': sorted(lr+rr, key=lambda x: abs(x['horizontal_force']), reverse=True)[:5]})
     # At 80 px/em, less than 0.1 em of active contour is too little evidence
     # for a whole-pair equilibrium. This is a fixed resolution rule, not a fit.
@@ -92,6 +101,8 @@ def main():
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument('--font-dir', type=Path, required=True)
     p.add_argument('--fonts', nargs='+', required=True)
+    p.add_argument('--compare-projection', action='store_true',
+                   help='Compare absolute and signed projection with fixed directed rays')
     p.add_argument('--output', type=Path, default=Path('docs/research/visible-contact-force-pilot.json'))
     args = p.parse_args()
     from PIL import ImageFont
@@ -121,14 +132,18 @@ def main():
             masks,_=render_pair(font,pair,80,advance=advance(pair[0]),raqm=False)
             shifts=list(range(-19,13))
             row={'pair':pair,'author_per_1000':item['author_per_1000']}
-            for kind,directed in (('directed',True),('uniform',False)):
-                row[kind]=force_curve(*masks,shifts,rho=2,lam=8,d0=prior['d0_px'],directed=directed)
+            variants = (('absolute', True, 'absolute'), ('signed', True, 'signed')) if args.compare_projection else (('directed', True, 'absolute'), ('uniform', False, 'absolute'))
+            for kind,directed,projection in variants:
+                row[kind]=force_curve(*masks,shifts,rho=2,lam=8,d0=prior['d0_px'],directed=directed,projection=projection)
                 best=row[kind]['best_shift_px']
                 row[kind]['best_per_1000']=None if best is None else round(best*1000/80)
             rows.append(row)
         output.append({'font':name,'sha256':prior['sha256'],'d0_px':prior['d0_px'],'pairs':rows})
-        print(name,[(r['pair'],r['directed']['best_per_1000'],r['uniform']['best_per_1000']) for r in rows],flush=True)
-    args.output.write_text(json.dumps({'status':'exploratory; no parameter tuning','fonts':output},indent=2)+'\n')
+        keys = ('absolute', 'signed') if args.compare_projection else ('directed', 'uniform')
+        print(name,[(r['pair'],*(r[key]['best_per_1000'] for key in keys)) for r in rows],flush=True)
+    args.output.write_text(json.dumps({'status':'exploratory; no parameter tuning',
+                                       'comparison':'projection sign' if args.compare_projection else 'ray weights',
+                                       'fonts':output},indent=2)+'\n')
 
 
 if __name__=='__main__':
