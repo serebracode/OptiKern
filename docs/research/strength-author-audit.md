@@ -10,7 +10,13 @@ kerning and whether a single user-facing Strength is defensible.
 
 Strength linearly blends each model correction from zero and rounds the final
 font-unit value. Author comparisons below are mean absolute errors normalized
-to 1000 UPM. The existing raw predictions were reused at 35, 60, 70, 80, 89
+to 1000 UPM. **A value of 24 here means 24/1000 em**, which is about 2.4 px
+if the em is rendered 100 px high; it is not .024 of one font unit. At UPM
+1000, an authored -100 versus predicted -78 is a 22-unit difference, about
+2.2 px at that display size. Fonts with another UPM are converted to the
+common 1000-em scale for comparison, so table values can be fractional even
+though the kerning written into each font is an integer. The existing raw
+predictions were reused at 35, 60, 70, 80, 89
 and 100%; the model was not refitted. [The reproducible script](../../experiments/compare_strength_corpora.py)
 also evaluates 0 and 50%, reports separate zero/nonzero author rows,
 family-balanced results and the post-hoc best integer setting from 0 to 100.

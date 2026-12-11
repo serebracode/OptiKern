@@ -12,6 +12,13 @@ recorded zeros. AUC is 0.5 for random ranking and 1 for perfect ranking.
 The comparison signal is the magnitude of the raw correction, normalized to
 1000 UPM. No threshold or coefficient is fitted.
 
+**Units:** AUC is a unitless ranking score, not a kern value: `.896` means
+that a randomly chosen recorded-nonzero pair ranks above a recorded-zero pair
+about 89.6% of the time by this signal. `D` is also a unitless difference of
+objective scores; median `.049` is not `.049` font units. The actual kern
+corrections are integer font units after final rounding. Their author error
+is reported separately in the [Strength audit](strength-author-audit.md).
+
 | Cohort | Pairs / recorded nonzero | AUC of `D` | AUC of relative `D` | AUC of raw magnitude |
 |---|---:|---:|---:|---:|
 | Native Glyphs captures of 46 frozen fonts, proportional subset | 304 / 150 | .896 | .873 | .894 |
