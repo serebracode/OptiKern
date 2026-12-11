@@ -17,6 +17,8 @@ papers are not vendored: record primary links and our own analysis instead.
 | R02 | [Hersch, Betrisey, Bur, Gurtler, 1995, Perceptually Tuned Generation of Grayscale Fonts](https://lspwww.epfl.ch/publications/typography/ptgogf_95.pdf) | Character-spacing section, printed pp. 85–88; PDF pp. 8–11, especially transformations on PDF p. 9 | Investigate transformed visible space; test an explicit interpretation rather than just citing the paper |
 | R03 | [Nakatsuru, Uchida, 2024, Learning to Kern, v2](https://arxiv.org/html/2402.14313v2) | Sections 1–3, 5–6, published arXiv text | Compare whole-shape and side features; separate font-wide consistency from independent pair estimation |
 | R04 | [Willis, Quantifying the assessment of letter spacing, ATypI 2020](https://atypi.org/presentation/quantifying-the-assessment-of-letter-spacing/) | Presentation abstract, not a fully inspected experimental dataset | Design native assessment specimens; does not supply a tested kerning formula |
+| R05 | [ElectricBubble, model notes](https://skosch.github.io/electricbubble/) | Inspected the published description of multi-scale filtering, interaction, attention normalization and its stated limits; no implementation imported | Our scalar energy is conceptually related to attention-normalized interaction, but the page does not validate our formula or a universal target; investigate spatial attention and font context |
+| R06 | [CounterSpace, GitHub](https://github.com/simoncozens/CounterSpace) | Inspected the project description and Apache-2.0 license; the author calls it an experimental proof of concept and cautions against whole-font automatic kerning | A countershape/negative-space baseline is available for a controlled comparison; no source code has been copied into OptiKern |
 
 R02 transforms visible exterior space, limits cavity contributions, and uses
 reference intervals. Our 45-degree envelope and depth operators are research
@@ -89,6 +91,11 @@ glyph-name rules.
 near-contact energy factor. It improves AT/TA in several cohorts but worsens
 recorded-nonzero pairs in the eight-style compiled set, particularly Ta/To.
 The factor is rejected as a general rule; no product kernel change follows.
+The next spatial-field test should compare *where* interaction is concentrated
+and use font-wide reference context. The ElectricBubble author explicitly
+warns that fitting too many global parameters can yield implausible attention
+regions; therefore a higher-dimensional descriptor needs family-held-out
+validation and a complexity check, not just better development-set MAE.
 
 ## Experiment decisions
 
