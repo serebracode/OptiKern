@@ -75,6 +75,10 @@ the existing objective's improvement over zero ranks recorded nonzero pairs
 about as well as raw correction magnitude on the 46 native subset and worse
 on the authored native masters; no new zero gate is accepted.
 
+[E18 vertical-extent ablation](vertical-extent-ablation.md) rejects one
+scalar summary of rowwise interaction: it worsens family-held-out error and
+does not separate AV from AT interaction shape.
+
 ## Experiment decisions
 
 | ID | Candidate | Evidence | Decision |

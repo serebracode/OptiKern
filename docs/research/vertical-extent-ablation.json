@@ -1,0 +1,200 @@
+{
+  "feature": "effective vertical height (sum I)^2 / (N sum I^2) at 89% predicted placement",
+  "native46": {
+    "rows": 150,
+    "families": 17,
+    "pairs": {
+      "AT": {
+        "n": 35,
+        "median_effective_height": 0.8991651440580777,
+        "spearman_height_signed_error": 0.015973099351451803
+      },
+      "AV": {
+        "n": 35,
+        "median_effective_height": 0.8962734474984702,
+        "spearman_height_signed_error": -0.3479296992384927
+      },
+      "TA": {
+        "n": 35,
+        "median_effective_height": 0.8930112174926494,
+        "spearman_height_signed_error": -0.3079725646885181
+      },
+      "VA": {
+        "n": 35,
+        "median_effective_height": 0.8874251394129185,
+        "spearman_height_signed_error": -0.15733801315405227
+      },
+      "oo": {
+        "n": 5,
+        "median_effective_height": 0.6920154596930914,
+        "spearman_height_signed_error": -0.5642880936468347
+      }
+    },
+    "folds": [
+      {
+        "family": "Bitter",
+        "n": 4,
+        "raw_mae": 19.0,
+        "size_only_mae": 16.281232161024334,
+        "with_height_mae": 14.587729464750527
+      },
+      {
+        "family": "Computer Modern Unicode",
+        "n": 5,
+        "raw_mae": 32.2,
+        "size_only_mae": 20.341676579819392,
+        "with_height_mae": 16.702743300325466
+      },
+      {
+        "family": "Cooper Hewitt",
+        "n": 4,
+        "raw_mae": 29.0,
+        "size_only_mae": 28.024340066309158,
+        "with_height_mae": 35.93388421405588
+      },
+      {
+        "family": "Fira Sans",
+        "n": 4,
+        "raw_mae": 13.5,
+        "size_only_mae": 16.069409411374068,
+        "with_height_mae": 18.33349068665906
+      },
+      {
+        "family": "Gentium Plus",
+        "n": 4,
+        "raw_mae": 16.845703125,
+        "size_only_mae": 16.103350090752222,
+        "with_height_mae": 16.43200998957944
+      },
+      {
+        "family": "IBM Plex Sans",
+        "n": 4,
+        "raw_mae": 25.0,
+        "size_only_mae": 23.947536071393237,
+        "with_height_mae": 24.357173213383415
+      },
+      {
+        "family": "Inria",
+        "n": 8,
+        "raw_mae": 16.75,
+        "size_only_mae": 7.60075484873111,
+        "with_height_mae": 8.215507297940785
+      },
+      {
+        "family": "Inter",
+        "n": 4,
+        "raw_mae": 24.2919921875,
+        "size_only_mae": 10.562686053931643,
+        "with_height_mae": 12.743318321954927
+      },
+      {
+        "family": "Lato",
+        "n": 4,
+        "raw_mae": 15.625,
+        "size_only_mae": 14.331006473911138,
+        "with_height_mae": 16.388241407596215
+      },
+      {
+        "family": "Libertinus",
+        "n": 10,
+        "raw_mae": 26.1,
+        "size_only_mae": 32.05956842767218,
+        "with_height_mae": 28.299939038215825
+      },
+      {
+        "family": "Merriweather",
+        "n": 8,
+        "raw_mae": 22.9375,
+        "size_only_mae": 28.60453219636165,
+        "with_height_mae": 29.394814639060865
+      },
+      {
+        "family": "Noto",
+        "n": 8,
+        "raw_mae": 17.875,
+        "size_only_mae": 11.417200374815195,
+        "with_height_mae": 13.264719677375693
+      },
+      {
+        "family": "PT Sans",
+        "n": 32,
+        "raw_mae": 26.84375,
+        "size_only_mae": 15.571146867484964,
+        "with_height_mae": 14.545185136523816
+      },
+      {
+        "family": "PT Serif",
+        "n": 24,
+        "raw_mae": 20.541666666666668,
+        "size_only_mae": 28.139019116097902,
+        "with_height_mae": 27.59088378579375
+      },
+      {
+        "family": "STIX Two Text",
+        "n": 4,
+        "raw_mae": 24.0,
+        "size_only_mae": 22.73090110160169,
+        "with_height_mae": 24.4766590433975
+      },
+      {
+        "family": "Source",
+        "n": 18,
+        "raw_mae": 31.27777777777778,
+        "size_only_mae": 17.944134579867537,
+        "with_height_mae": 18.404410466399046
+      },
+      {
+        "family": "Spectral",
+        "n": 5,
+        "raw_mae": 36.8,
+        "size_only_mae": 35.600705909143045,
+        "with_height_mae": 29.493583578101422
+      }
+    ],
+    "family_balanced_size_only_mae": 20.31348237237003,
+    "family_balanced_with_height_mae": 20.539076074183154
+  },
+  "authored9_native": {
+    "rows": 49,
+    "pairs": {
+      "AT": {
+        "n": 9,
+        "median_effective_height": 0.9123070050453548,
+        "spearman_height_signed_error": -0.5333333333333333
+      },
+      "AV": {
+        "n": 9,
+        "median_effective_height": 0.9128609231567558,
+        "spearman_height_signed_error": 0.7833333333333333
+      },
+      "HO": {
+        "n": 6,
+        "median_effective_height": 0.9406702550368681,
+        "spearman_height_signed_error": -0.46381682852195877
+      },
+      "OH": {
+        "n": 5,
+        "median_effective_height": 0.9393576582938479,
+        "spearman_height_signed_error": -0.39999999999999997
+      },
+      "TA": {
+        "n": 6,
+        "median_effective_height": 0.9023835692943831,
+        "spearman_height_signed_error": -0.3478626213914691
+      },
+      "VA": {
+        "n": 9,
+        "median_effective_height": 0.9075118152338694,
+        "spearman_height_signed_error": 0.049999999999999996
+      }
+    },
+    "raw_mae": 31.122448979591837,
+    "size_only_mae": 27.36788206722853,
+    "with_height_mae": 27.40151534535061
+  },
+  "limits": [
+    "Already inspected font families; exploratory transfer only.",
+    "Fitted linear coefficients use author kerning and are not a product model.",
+    "Recorded zero pairs excluded; this tests relative values, not the zero decision."
+  ]
+}
