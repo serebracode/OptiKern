@@ -105,6 +105,13 @@ base-kern inheritance for uppercase accents but frequent real `To/Ta`
 exceptions; the current model often changes inherited pairs and poorly
 predicts lowercase-accent differences. [E22 descender clipping](descender-mask-ablation.md)
 shows that below-baseline ink has a much smaller effect on this solver.
+[E23 upper-mark field ablation](accent-field-ablation.md) improves inherited
+accent values but badly regresses recorded exceptions, even with full-outline
+collision safety. [E24 nearest-mark proximity](mark-proximity-diagnostic.md)
+cannot separate changed from unchanged kerning within `Ta/To`; a simple
+distance gate is rejected. Eight additional OFL styles have uninspected
+accent-pair values reserved for the next locked candidate; the families
+themselves were used in earlier studies.
 The next spatial-field test should compare *where* interaction is concentrated
 and use font-wide reference context. The ElectricBubble author explicitly
 warns that fitting too many global parameters can yield implausible attention
