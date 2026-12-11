@@ -20,6 +20,11 @@ three inspected fonts. The [projection-sign diagnostic](projection-sign-diagnost
 finds that reverse rays matter on a synthetic overhang but have negligible
 force near the inspected font decisions.
 
+The [fixed-angle orientation ablation](orientation-ablation-pilot.md) uses shared
+visible contacts, synthetic density alignment and three newly sourced OFL
+families. It finds a small numerical angular-weight effect but no evidence to
+replace the current kernel.
+
 The [11 December decision](decision-2026-12-11.md) stops the series of local
 feature ablations. The next deliverable is a blinded, replayable text-specimen
 evaluation in Glyphs, followed by one font-conditioned system-level candidate.

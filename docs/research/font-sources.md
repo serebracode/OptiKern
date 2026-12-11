@@ -140,3 +140,13 @@ The earliest five-font audit preserved these SHA-256 values but **not** matching
 | Spectral Regular 2.001 | `0f14ec5be8cbe662a450900546974f425c5b1879d8f9994c8a46f91eea111c78` |
 | Inter Regular 4.001 git-9221beed3 | `d4f2b9e148059a15f014cb0f0b8fea8cd11bfa447dd483bedf1b0adc0e2ba799` |
 | Noto Serif Regular 2.004 | `9d7583b7dc9e812afd32a14280c5cac3160012efe50c8d08938f4fea266ff67f` |
+
+## Orientation-ablation validation inputs (3 new families)
+
+These families were sourced after the fixed-angle formula and synthetic calibration were set. The exact binaries and variable sources are in the private asset repository; [the experiment manifest](orientation-newfonts-manifest.json) records SHA-256 and source Git blob hashes.
+
+| Family/style | Exact test binary | Original source | License |
+|---|---|---|---|
+| Manrope 400 | [Manrope-400.ttf](https://github.com/serebracode/OptiKern-research-fonts/blob/de6f3b6c145468ef8309929b6b80ae8ac7566ec3/new-validation/Manrope-400.ttf) | [Google Fonts variable source](https://github.com/google/fonts/blob/main/ofl/manrope/Manrope%5Bwght%5D.ttf) | [OFL](https://github.com/google/fonts/blob/main/ofl/manrope/OFL.txt) |
+| Alegreya Sans Regular | [AlegreyaSans-Regular.ttf](https://github.com/serebracode/OptiKern-research-fonts/blob/de6f3b6c145468ef8309929b6b80ae8ac7566ec3/new-validation/AlegreyaSans-Regular.ttf) | [Google Fonts](https://github.com/google/fonts/blob/main/ofl/alegreyasans/AlegreyaSans-Regular.ttf) | [OFL](https://github.com/google/fonts/blob/main/ofl/alegreyasans/OFL.txt) |
+| Lora 400 | [Lora-400.ttf](https://github.com/serebracode/OptiKern-research-fonts/blob/de6f3b6c145468ef8309929b6b80ae8ac7566ec3/new-validation/Lora-400.ttf) | [Google Fonts variable source](https://github.com/google/fonts/blob/main/ofl/lora/Lora%5Bwght%5D.ttf) | [OFL](https://github.com/google/fonts/blob/main/ofl/lora/OFL.txt) |

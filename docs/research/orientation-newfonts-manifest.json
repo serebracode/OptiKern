@@ -1,0 +1,39 @@
+[
+  {
+    "file": "Manrope-400.ttf",
+    "family": "Manrope",
+    "sha256": "761be618b459c5a2e0d76ad74c5db24497a7edf78bf8fa91cdaa5ab60148690f",
+    "source_url": "https://raw.githubusercontent.com/google/fonts/main/ofl/manrope/Manrope%5Bwght%5D.ttf",
+    "source_git_blob_sha": "75274da58537d6123b14f2cd0c355ad4681fc2b3",
+    "source_sha256": "3ae11c49db0455a3cc33e37d380f20fdb8c7f8b41dc07625c177e3d87a9d6ae6",
+    "instantiated_axes": {
+      "wght": 400
+    },
+    "asset_url": "https://github.com/serebracode/OptiKern-research-fonts/blob/de6f3b6c145468ef8309929b6b80ae8ac7566ec3/new-validation/Manrope-400.ttf",
+    "license_url": "https://github.com/google/fonts/blob/main/ofl/manrope/OFL.txt"
+  },
+  {
+    "file": "AlegreyaSans-Regular.ttf",
+    "family": "Alegreya Sans",
+    "sha256": "8fab634196007afca839f1e5a6fb300976daff55d8528b590ef032f01b14ea10",
+    "source_url": "https://raw.githubusercontent.com/google/fonts/main/ofl/alegreyasans/AlegreyaSans-Regular.ttf",
+    "source_git_blob_sha": "2c9b0c50cd08e872a68d3b11587a40d59efc4fb9",
+    "source_sha256": "8fab634196007afca839f1e5a6fb300976daff55d8528b590ef032f01b14ea10",
+    "instantiated_axes": null,
+    "asset_url": "https://github.com/serebracode/OptiKern-research-fonts/blob/de6f3b6c145468ef8309929b6b80ae8ac7566ec3/new-validation/AlegreyaSans-Regular.ttf",
+    "license_url": "https://github.com/google/fonts/blob/main/ofl/alegreyasans/OFL.txt"
+  },
+  {
+    "file": "Lora-400.ttf",
+    "family": "Lora",
+    "sha256": "9e3619a16e7f7bc2669d5ce3ba42fe1f62420d5750bc9f82cf6a1cdaee865b21",
+    "source_url": "https://raw.githubusercontent.com/google/fonts/main/ofl/lora/Lora%5Bwght%5D.ttf",
+    "source_git_blob_sha": "ee1914c3746140523de2940d267ec2215bd85d5b",
+    "source_sha256": "822a6621ccbe8d97d20ac88c1c41f5615c9c2c202eaa75f272cd452aac6475a7",
+    "instantiated_axes": {
+      "wght": 400
+    },
+    "asset_url": "https://github.com/serebracode/OptiKern-research-fonts/blob/de6f3b6c145468ef8309929b6b80ae8ac7566ec3/new-validation/Lora-400.ttf",
+    "license_url": "https://github.com/google/fonts/blob/main/ofl/lora/OFL.txt"
+  }
+]

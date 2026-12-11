@@ -1,0 +1,398 @@
+[
+  {
+    "file": "Manrope-400.ttf",
+    "sha256": "761be618b459c5a2e0d76ad74c5db24497a7edf78bf8fa91cdaa5ab60148690f",
+    "rows": [
+      {
+        "pair": "AV",
+        "reference": "HH",
+        "native": -70.0,
+        "directional": -75.0,
+        "directional_energy_ratio": 1.0131,
+        "directional_boundary": false,
+        "movement_trials": {
+          "0.0": {
+            "raw": -75.0,
+            "boundary": false
+          },
+          "0.25": {
+            "raw": -75.0,
+            "boundary": false
+          },
+          "0.5": {
+            "raw": -75.0,
+            "boundary": false
+          },
+          "1.0": {
+            "raw": -62.5,
+            "boundary": false
+          },
+          "2.0": {
+            "raw": -62.5,
+            "boundary": false
+          },
+          "4.0": {
+            "raw": 0.0,
+            "boundary": false
+          },
+          "8.0": {
+            "raw": 0.0,
+            "boundary": false
+          }
+        },
+        "isotropic": -112.5,
+        "isotropic_energy_ratio": 0.9972,
+        "isotropic_boundary": false,
+        "isotropic_matched": -112.5
+      },
+      {
+        "pair": "AT",
+        "reference": "HH",
+        "native": -60.0,
+        "directional": -187.5,
+        "directional_energy_ratio": 0.9902,
+        "directional_boundary": false,
+        "movement_trials": {
+          "0.0": {
+            "raw": -187.5,
+            "boundary": false
+          },
+          "0.25": {
+            "raw": -187.5,
+            "boundary": false
+          },
+          "0.5": {
+            "raw": -187.5,
+            "boundary": false
+          },
+          "1.0": {
+            "raw": -187.5,
+            "boundary": false
+          },
+          "2.0": {
+            "raw": -137.5,
+            "boundary": false
+          },
+          "4.0": {
+            "raw": 0.0,
+            "boundary": false
+          },
+          "8.0": {
+            "raw": 0.0,
+            "boundary": false
+          }
+        },
+        "isotropic": -200.0,
+        "isotropic_energy_ratio": 0.9988,
+        "isotropic_boundary": false,
+        "isotropic_matched": -200.0
+      },
+      {
+        "pair": "To",
+        "reference": "HH",
+        "native": -80.0,
+        "directional": -200.0,
+        "directional_energy_ratio": 1.0002,
+        "directional_boundary": false,
+        "movement_trials": {
+          "0.0": {
+            "raw": -200.0,
+            "boundary": false
+          },
+          "0.25": {
+            "raw": -200.0,
+            "boundary": false
+          },
+          "0.5": {
+            "raw": -200.0,
+            "boundary": false
+          },
+          "1.0": {
+            "raw": -175.0,
+            "boundary": false
+          },
+          "2.0": {
+            "raw": -125.0,
+            "boundary": false
+          },
+          "4.0": {
+            "raw": 0.0,
+            "boundary": false
+          },
+          "8.0": {
+            "raw": 0.0,
+            "boundary": false
+          }
+        },
+        "isotropic": -187.5,
+        "isotropic_energy_ratio": 1.0096,
+        "isotropic_boundary": false,
+        "isotropic_matched": -187.5
+      }
+    ]
+  },
+  {
+    "file": "AlegreyaSans-Regular.ttf",
+    "sha256": "8fab634196007afca839f1e5a6fb300976daff55d8528b590ef032f01b14ea10",
+    "rows": [
+      {
+        "pair": "AV",
+        "reference": "HH",
+        "native": -22.0,
+        "directional": 0.0,
+        "directional_energy_ratio": 0.9874,
+        "directional_boundary": false,
+        "movement_trials": {
+          "0.0": {
+            "raw": 0.0,
+            "boundary": false
+          },
+          "0.25": {
+            "raw": 0.0,
+            "boundary": false
+          },
+          "0.5": {
+            "raw": 0.0,
+            "boundary": false
+          },
+          "1.0": {
+            "raw": 0.0,
+            "boundary": false
+          },
+          "2.0": {
+            "raw": 0.0,
+            "boundary": false
+          },
+          "4.0": {
+            "raw": 0.0,
+            "boundary": false
+          },
+          "8.0": {
+            "raw": 0.0,
+            "boundary": false
+          }
+        },
+        "isotropic": -25.0,
+        "isotropic_energy_ratio": 0.9823,
+        "isotropic_boundary": false,
+        "isotropic_matched": -25.0
+      },
+      {
+        "pair": "AT",
+        "reference": "HH",
+        "native": -55.0,
+        "directional": -75.0,
+        "directional_energy_ratio": 0.9876,
+        "directional_boundary": false,
+        "movement_trials": {
+          "0.0": {
+            "raw": -75.0,
+            "boundary": false
+          },
+          "0.25": {
+            "raw": -75.0,
+            "boundary": false
+          },
+          "0.5": {
+            "raw": -75.0,
+            "boundary": false
+          },
+          "1.0": {
+            "raw": -75.0,
+            "boundary": false
+          },
+          "2.0": {
+            "raw": -75.0,
+            "boundary": false
+          },
+          "4.0": {
+            "raw": 0.0,
+            "boundary": false
+          },
+          "8.0": {
+            "raw": 0.0,
+            "boundary": false
+          }
+        },
+        "isotropic": -87.5,
+        "isotropic_energy_ratio": 1.0255,
+        "isotropic_boundary": false,
+        "isotropic_matched": -87.5
+      },
+      {
+        "pair": "To",
+        "reference": "HH",
+        "native": -66.0,
+        "directional": -75.0,
+        "directional_energy_ratio": 0.9967,
+        "directional_boundary": false,
+        "movement_trials": {
+          "0.0": {
+            "raw": -75.0,
+            "boundary": false
+          },
+          "0.25": {
+            "raw": -75.0,
+            "boundary": false
+          },
+          "0.5": {
+            "raw": -75.0,
+            "boundary": false
+          },
+          "1.0": {
+            "raw": -75.0,
+            "boundary": false
+          },
+          "2.0": {
+            "raw": -62.5,
+            "boundary": false
+          },
+          "4.0": {
+            "raw": 0.0,
+            "boundary": false
+          },
+          "8.0": {
+            "raw": 0.0,
+            "boundary": false
+          }
+        },
+        "isotropic": -62.5,
+        "isotropic_energy_ratio": 0.9846,
+        "isotropic_boundary": false,
+        "isotropic_matched": -62.5
+      }
+    ]
+  },
+  {
+    "file": "Lora-400.ttf",
+    "sha256": "9e3619a16e7f7bc2669d5ce3ba42fe1f62420d5750bc9f82cf6a1cdaee865b21",
+    "rows": [
+      {
+        "pair": "AV",
+        "reference": "HH",
+        "native": -39.0,
+        "directional": -50.0,
+        "directional_energy_ratio": 0.9917,
+        "directional_boundary": false,
+        "movement_trials": {
+          "0.0": {
+            "raw": -50.0,
+            "boundary": false
+          },
+          "0.25": {
+            "raw": -50.0,
+            "boundary": false
+          },
+          "0.5": {
+            "raw": -50.0,
+            "boundary": false
+          },
+          "1.0": {
+            "raw": -50.0,
+            "boundary": false
+          },
+          "2.0": {
+            "raw": -50.0,
+            "boundary": false
+          },
+          "4.0": {
+            "raw": 0.0,
+            "boundary": false
+          },
+          "8.0": {
+            "raw": 0.0,
+            "boundary": false
+          }
+        },
+        "isotropic": -100.0,
+        "isotropic_energy_ratio": 1.006,
+        "isotropic_boundary": false,
+        "isotropic_matched": -100.0
+      },
+      {
+        "pair": "AT",
+        "reference": "HH",
+        "native": -24.0,
+        "directional": -87.5,
+        "directional_energy_ratio": 0.9848,
+        "directional_boundary": false,
+        "movement_trials": {
+          "0.0": {
+            "raw": -87.5,
+            "boundary": false
+          },
+          "0.25": {
+            "raw": -87.5,
+            "boundary": false
+          },
+          "0.5": {
+            "raw": -87.5,
+            "boundary": false
+          },
+          "1.0": {
+            "raw": -87.5,
+            "boundary": false
+          },
+          "2.0": {
+            "raw": -87.5,
+            "boundary": false
+          },
+          "4.0": {
+            "raw": 0.0,
+            "boundary": false
+          },
+          "8.0": {
+            "raw": 0.0,
+            "boundary": false
+          }
+        },
+        "isotropic": -100.0,
+        "isotropic_energy_ratio": 1.033,
+        "isotropic_boundary": false,
+        "isotropic_matched": -100.0
+      },
+      {
+        "pair": "To",
+        "reference": "HH",
+        "native": -49.0,
+        "directional": -112.5,
+        "directional_energy_ratio": 0.9863,
+        "directional_boundary": false,
+        "movement_trials": {
+          "0.0": {
+            "raw": -112.5,
+            "boundary": false
+          },
+          "0.25": {
+            "raw": -112.5,
+            "boundary": false
+          },
+          "0.5": {
+            "raw": -112.5,
+            "boundary": false
+          },
+          "1.0": {
+            "raw": -112.5,
+            "boundary": false
+          },
+          "2.0": {
+            "raw": -12.5,
+            "boundary": false
+          },
+          "4.0": {
+            "raw": 0.0,
+            "boundary": false
+          },
+          "8.0": {
+            "raw": 0.0,
+            "boundary": false
+          }
+        },
+        "isotropic": -62.5,
+        "isotropic_energy_ratio": 0.9914,
+        "isotropic_boundary": false,
+        "isotropic_matched": -62.5
+      }
+    ]
+  }
+]
