@@ -1,0 +1,42 @@
+{
+  "fonts_in_results": 46,
+  "fonts_with_kerned_pairs": 35,
+  "kerned_rows": 411,
+  "raster": {
+    "80": {
+      "production": {
+        "strength": 74,
+        "mae": 28.249903816909974
+      },
+      "unpenalized": {
+        "strength": 58,
+        "mae": 23.944627052919707
+      },
+      "mean_gap": {
+        "strength": 47,
+        "mae": 19.17919213807786
+      }
+    },
+    "160": {
+      "production": {
+        "strength": 76,
+        "mae": 27.74658683090024
+      },
+      "unpenalized": {
+        "strength": 58,
+        "mae": 23.868212819343064
+      },
+      "mean_gap": {
+        "strength": 47,
+        "mae": 19.17919213807786
+      }
+    }
+  },
+  "production_raw_changed": 222,
+  "mean_absolute_raw_change": 4.911800486618005,
+  "limits": [
+    "The fonts are those the 160px run contains; check the count before quoting it.",
+    "Every best Strength is post-hoc on these rows.",
+    "Binary threshold at both sizes; this is not the coverage backend."
+  ]
+}

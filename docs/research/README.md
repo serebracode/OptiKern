@@ -278,3 +278,29 @@ group by geometry is rejected as a production strategy. This inventory also
 includes out-of-scope glyphs; it diagnoses scaling, not final eligible counts.
 A sparse, capped witness protocol must measure worst pair differences across
 styles before any further splitting or individual exceptions are justified.
+
+## E25 — geometric floor and the zero/nonzero split
+
+[Seven parameter-free gap rules against the stored field predictions](naive-baseline-floor.md),
+with the error to author kerning split by whether the author kerned the pair.
+Pooled, the field model beats every rule (17.24 against 19.97 for the best).
+The whole margin is on pairs left at zero. On the 411 kerned pairs of the
+proportional corpus each model is scored at its own best Strength, and the
+mean-gap rule is closer to the author than the production model: 19.18
+against 28.25, and 16.16 against 24.85 on the eight instances. A rule is the
+most accurate method on 33 of the 35 fonts with kerned pairs. The production
+movement penalty lowers the zero-row error from 13.78 to 5.77 at 35% and
+raises the kerned-pair error from 30.04 to 37.57. The reversal is not only
+missing records: it holds on zero rows the binary does record.
+
+A hybrid that keeps the field model as the decision to kern and takes the
+value from the mean gap is family-held-out 15.51 against 16.36, and 11.41
+against 13.59 when its numbers chosen on the 46 are transferred to the eight
+instances. Repeating the field run at 160px changes many raw values and the
+kerned-pair error by half a unit, so raster size does not explain it.
+
+No production change. From here on, zero and kerned rows are reported
+separately, and no regularizer, Strength or candidate is selected on the
+pooled error. Whether to kern and by how much are treated as two questions.
+The author table remains a reference: the result says which model reproduces
+recorded kerning, not which one reads better.
