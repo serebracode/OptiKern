@@ -1,0 +1,5608 @@
+{
+  "method": "isotropic matched profile/balance and movement weight 2",
+  "fonts": [
+    {
+      "file": "Andika.ttf",
+      "sha256": "202b96b1f174a4a43baefe885b40dacacb81786755efd08ed4b7704e79c45515",
+      "rows": [
+        {
+          "pair": "AV",
+          "isotropic_matched": -112.5,
+          "isotropic_movement2": -112.5
+        },
+        {
+          "pair": "VA",
+          "isotropic_matched": -100.0,
+          "isotropic_movement2": -100.0
+        },
+        {
+          "pair": "To",
+          "isotropic_matched": -150.0,
+          "isotropic_movement2": -150.0
+        },
+        {
+          "pair": "Ta",
+          "isotropic_matched": -150.0,
+          "isotropic_movement2": -150.0
+        },
+        {
+          "pair": "LT",
+          "isotropic_matched": -225.0,
+          "isotropic_movement2": -212.5
+        },
+        {
+          "pair": "HO",
+          "isotropic_matched": 12.5,
+          "isotropic_movement2": 12.5
+        },
+        {
+          "pair": "OO",
+          "isotropic_matched": 37.5,
+          "isotropic_movement2": 37.5
+        },
+        {
+          "pair": "oo",
+          "isotropic_matched": 0.0,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "\u0131\u0131",
+          "isotropic_matched": -37.5,
+          "isotropic_movement2": -37.5
+        },
+        {
+          "pair": "V\u0131",
+          "isotropic_matched": -62.5,
+          "isotropic_movement2": -62.5
+        },
+        {
+          "pair": "\u0413\u0410",
+          "isotropic_matched": -200.0,
+          "isotropic_movement2": -187.5
+        },
+        {
+          "pair": "\u0410\u0413",
+          "isotropic_matched": -25.0,
+          "isotropic_movement2": -12.5
+        },
+        {
+          "pair": "\u0416\u0410",
+          "isotropic_matched": -50.0,
+          "isotropic_movement2": -50.0
+        },
+        {
+          "pair": "\u0424\u041e",
+          "isotropic_matched": 37.5,
+          "isotropic_movement2": 37.5
+        },
+        {
+          "pair": "\u0414\u041b",
+          "isotropic_matched": 37.5,
+          "isotropic_movement2": 25.0
+        },
+        {
+          "pair": "\u0429\u0410",
+          "isotropic_matched": 25.0,
+          "isotropic_movement2": 12.5
+        },
+        {
+          "pair": "\u0423\u0414",
+          "isotropic_matched": -175.0,
+          "isotropic_movement2": -162.5
+        },
+        {
+          "pair": "\u041b\u0422",
+          "isotropic_matched": -25.0,
+          "isotropic_movement2": -12.5
+        },
+        {
+          "pair": "\u0422\u0443",
+          "isotropic_matched": -150.0,
+          "isotropic_movement2": -137.5
+        },
+        {
+          "pair": "\u0410\u0414",
+          "isotropic_matched": 0.0,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "\u0414\u0423",
+          "isotropic_matched": 0.0,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "\u0429\u0423",
+          "isotropic_matched": -25.0,
+          "isotropic_movement2": -25.0
+        },
+        {
+          "pair": "\u0419\u0401",
+          "isotropic_matched": 0.0,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "\u0457\u045e",
+          "isotropic_matched": 0.0,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "\u042f\u0422",
+          "isotropic_matched": -50.0,
+          "isotropic_movement2": -50.0
+        },
+        {
+          "pair": "18",
+          "isotropic_matched": -75.0,
+          "isotropic_movement2": -62.5
+        },
+        {
+          "pair": "%+",
+          "isotropic_matched": -62.5,
+          "isotropic_movement2": -50.0
+        },
+        {
+          "pair": "()",
+          "isotropic_matched": -100.0,
+          "isotropic_movement2": -100.0
+        },
+        {
+          "pair": "@&",
+          "isotropic_matched": 62.5,
+          "isotropic_movement2": 62.5
+        }
+      ]
+    },
+    {
+      "file": "Bitter.ttf",
+      "sha256": "e744d43da237516165d404fe7bd708b043ced2aec6610add7f9618985bac4989",
+      "rows": [
+        {
+          "pair": "AV",
+          "isotropic_matched": -125.0,
+          "isotropic_movement2": -125.0
+        },
+        {
+          "pair": "VA",
+          "isotropic_matched": -112.5,
+          "isotropic_movement2": -112.5
+        },
+        {
+          "pair": "To",
+          "isotropic_matched": -50.0,
+          "isotropic_movement2": -50.0
+        },
+        {
+          "pair": "Ta",
+          "isotropic_matched": -37.5,
+          "isotropic_movement2": -37.5
+        },
+        {
+          "pair": "LT",
+          "isotropic_matched": -100.0,
+          "isotropic_movement2": -100.0
+        },
+        {
+          "pair": "HO",
+          "isotropic_matched": -12.5,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "OO",
+          "isotropic_matched": 37.5,
+          "isotropic_movement2": 37.5
+        },
+        {
+          "pair": "oo",
+          "isotropic_matched": 37.5,
+          "isotropic_movement2": 25.0
+        },
+        {
+          "pair": "\u0131\u0131",
+          "isotropic_matched": 0.0,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "V\u0131",
+          "isotropic_matched": -25.0,
+          "isotropic_movement2": -25.0
+        },
+        {
+          "pair": "\u0413\u0410",
+          "isotropic_matched": -137.5,
+          "isotropic_movement2": -137.5
+        },
+        {
+          "pair": "\u0410\u0413",
+          "isotropic_matched": 0.0,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "\u0416\u0410",
+          "isotropic_matched": 25.0,
+          "isotropic_movement2": 12.5
+        },
+        {
+          "pair": "\u0424\u041e",
+          "isotropic_matched": 37.5,
+          "isotropic_movement2": 37.5
+        },
+        {
+          "pair": "\u0414\u041b",
+          "isotropic_matched": 37.5,
+          "isotropic_movement2": 37.5
+        },
+        {
+          "pair": "\u0429\u0410",
+          "isotropic_matched": 50.0,
+          "isotropic_movement2": 50.0
+        },
+        {
+          "pair": "\u0423\u0414",
+          "isotropic_matched": -37.5,
+          "isotropic_movement2": -37.5
+        },
+        {
+          "pair": "\u041b\u0422",
+          "isotropic_matched": 12.5,
+          "isotropic_movement2": 12.5
+        },
+        {
+          "pair": "\u0422\u0443",
+          "isotropic_matched": 25.0,
+          "isotropic_movement2": 25.0
+        },
+        {
+          "pair": "\u0410\u0414",
+          "isotropic_matched": 75.0,
+          "isotropic_movement2": 62.5
+        },
+        {
+          "pair": "\u0414\u0423",
+          "isotropic_matched": 0.0,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "\u0429\u0423",
+          "isotropic_matched": -12.5,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "\u0419\u0401",
+          "isotropic_matched": 0.0,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "\u0457\u045e",
+          "isotropic_matched": 0.0,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "\u042f\u0422",
+          "isotropic_matched": 12.5,
+          "isotropic_movement2": 12.5
+        },
+        {
+          "pair": "18",
+          "isotropic_matched": 25.0,
+          "isotropic_movement2": 25.0
+        },
+        {
+          "pair": "%+",
+          "isotropic_matched": -50.0,
+          "isotropic_movement2": -50.0
+        },
+        {
+          "pair": "()",
+          "isotropic_matched": 25.0,
+          "isotropic_movement2": 25.0
+        },
+        {
+          "pair": "@&",
+          "isotropic_matched": 12.5,
+          "isotropic_movement2": 0.0
+        }
+      ]
+    },
+    {
+      "file": "Charis-SIL.ttf",
+      "sha256": "346337374aa347d64ee015b26d441f1970d8631914e2f3941b00e1c4761e28c5",
+      "rows": [
+        {
+          "pair": "AV",
+          "isotropic_matched": -150.0,
+          "isotropic_movement2": -150.0
+        },
+        {
+          "pair": "VA",
+          "isotropic_matched": -125.0,
+          "isotropic_movement2": -125.0
+        },
+        {
+          "pair": "To",
+          "isotropic_matched": -112.5,
+          "isotropic_movement2": -100.0
+        },
+        {
+          "pair": "Ta",
+          "isotropic_matched": -100.0,
+          "isotropic_movement2": -87.5
+        },
+        {
+          "pair": "LT",
+          "isotropic_matched": -125.0,
+          "isotropic_movement2": -112.5
+        },
+        {
+          "pair": "HO",
+          "isotropic_matched": -12.5,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "OO",
+          "isotropic_matched": 25.0,
+          "isotropic_movement2": 12.5
+        },
+        {
+          "pair": "oo",
+          "isotropic_matched": 0.0,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "\u0131\u0131",
+          "isotropic_matched": -12.5,
+          "isotropic_movement2": -12.5
+        },
+        {
+          "pair": "V\u0131",
+          "isotropic_matched": -75.0,
+          "isotropic_movement2": -62.5
+        },
+        {
+          "pair": "\u0413\u0410",
+          "isotropic_matched": -150.0,
+          "isotropic_movement2": -150.0
+        },
+        {
+          "pair": "\u0410\u0413",
+          "isotropic_matched": 25.0,
+          "isotropic_movement2": 12.5
+        },
+        {
+          "pair": "\u0416\u0410",
+          "isotropic_matched": 50.0,
+          "isotropic_movement2": 37.5
+        },
+        {
+          "pair": "\u0424\u041e",
+          "isotropic_matched": 12.5,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "\u0414\u041b",
+          "isotropic_matched": 0.0,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "\u0429\u0410",
+          "isotropic_matched": 25.0,
+          "isotropic_movement2": 12.5
+        },
+        {
+          "pair": "\u0423\u0414",
+          "isotropic_matched": -125.0,
+          "isotropic_movement2": -112.5
+        },
+        {
+          "pair": "\u041b\u0422",
+          "isotropic_matched": 0.0,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "\u0422\u0443",
+          "isotropic_matched": -100.0,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "\u0410\u0414",
+          "isotropic_matched": 50.0,
+          "isotropic_movement2": 37.5
+        },
+        {
+          "pair": "\u0414\u0423",
+          "isotropic_matched": 25.0,
+          "isotropic_movement2": 12.5
+        },
+        {
+          "pair": "\u0429\u0423",
+          "isotropic_matched": 25.0,
+          "isotropic_movement2": 12.5
+        },
+        {
+          "pair": "\u0419\u0401",
+          "isotropic_matched": 0.0,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "\u0457\u045e",
+          "isotropic_matched": -25.0,
+          "isotropic_movement2": -25.0
+        },
+        {
+          "pair": "\u042f\u0422",
+          "isotropic_matched": 0.0,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "18",
+          "isotropic_matched": -125.0,
+          "isotropic_movement2": -125.0
+        },
+        {
+          "pair": "%+",
+          "isotropic_matched": -187.5,
+          "isotropic_movement2": -175.0
+        },
+        {
+          "pair": "()",
+          "isotropic_matched": -25.0,
+          "isotropic_movement2": -25.0
+        },
+        {
+          "pair": "@&",
+          "isotropic_matched": 0.0,
+          "isotropic_movement2": 0.0
+        }
+      ]
+    },
+    {
+      "file": "Computer-Modern-Unicode.ttf",
+      "sha256": "5089693f81ed5b83435be7167bf2f93c2608ce92fb3a7e13f6be238a733c38f2",
+      "rows": [
+        {
+          "pair": "AV",
+          "isotropic_matched": -200.0,
+          "isotropic_movement2": -200.0
+        },
+        {
+          "pair": "VA",
+          "isotropic_matched": -187.5,
+          "isotropic_movement2": -187.5
+        },
+        {
+          "pair": "To",
+          "isotropic_matched": -87.5,
+          "isotropic_movement2": -87.5
+        },
+        {
+          "pair": "Ta",
+          "isotropic_matched": -87.5,
+          "isotropic_movement2": -75.0
+        },
+        {
+          "pair": "LT",
+          "isotropic_matched": -175.0,
+          "isotropic_movement2": -175.0
+        },
+        {
+          "pair": "HO",
+          "isotropic_matched": -12.5,
+          "isotropic_movement2": -12.5
+        },
+        {
+          "pair": "OO",
+          "isotropic_matched": 37.5,
+          "isotropic_movement2": 37.5
+        },
+        {
+          "pair": "oo",
+          "isotropic_matched": 62.5,
+          "isotropic_movement2": 50.0
+        },
+        {
+          "pair": "\u0131\u0131",
+          "isotropic_matched": 0.0,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "V\u0131",
+          "isotropic_matched": -100.0,
+          "isotropic_movement2": -100.0
+        },
+        {
+          "pair": "\u0413\u0410",
+          "isotropic_matched": -187.5,
+          "isotropic_movement2": -187.5
+        },
+        {
+          "pair": "\u0410\u0413",
+          "isotropic_matched": -37.5,
+          "isotropic_movement2": -25.0
+        },
+        {
+          "pair": "\u0416\u0410",
+          "isotropic_matched": -37.5,
+          "isotropic_movement2": -37.5
+        },
+        {
+          "pair": "\u0424\u041e",
+          "isotropic_matched": 25.0,
+          "isotropic_movement2": 25.0
+        },
+        {
+          "pair": "\u0414\u041b",
+          "isotropic_matched": 50.0,
+          "isotropic_movement2": 50.0
+        },
+        {
+          "pair": "\u0429\u0410",
+          "isotropic_matched": 25.0,
+          "isotropic_movement2": 25.0
+        },
+        {
+          "pair": "\u0423\u0414",
+          "isotropic_matched": -137.5,
+          "isotropic_movement2": -137.5
+        },
+        {
+          "pair": "\u041b\u0422",
+          "isotropic_matched": 0.0,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "\u0422\u0443",
+          "isotropic_matched": -100.0,
+          "isotropic_movement2": -25.0
+        },
+        {
+          "pair": "\u0410\u0414",
+          "isotropic_matched": 25.0,
+          "isotropic_movement2": 12.5
+        },
+        {
+          "pair": "\u0414\u0423",
+          "isotropic_matched": -12.5,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "\u0429\u0423",
+          "isotropic_matched": -12.5,
+          "isotropic_movement2": -12.5
+        },
+        {
+          "pair": "\u0419\u0401",
+          "isotropic_matched": 12.5,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "\u0457\u045e",
+          "isotropic_matched": -12.5,
+          "isotropic_movement2": -12.5
+        },
+        {
+          "pair": "\u042f\u0422",
+          "isotropic_matched": 0.0,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "\u039b\u03a9",
+          "isotropic_matched": -12.5,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "\u0391\u03a4",
+          "isotropic_matched": -150.0,
+          "isotropic_movement2": -150.0
+        },
+        {
+          "pair": "18",
+          "isotropic_matched": -37.5,
+          "isotropic_movement2": -37.5
+        },
+        {
+          "pair": "%+",
+          "isotropic_matched": -75.0,
+          "isotropic_movement2": -75.0
+        },
+        {
+          "pair": "()",
+          "isotropic_matched": -75.0,
+          "isotropic_movement2": -62.5
+        },
+        {
+          "pair": "@&",
+          "isotropic_matched": 50.0,
+          "isotropic_movement2": 37.5
+        }
+      ]
+    },
+    {
+      "file": "Cooper-Hewitt.ttf",
+      "sha256": "f4c2f4ed259a3a6ed8b88350b43a1a65b4619a31e68fc2b4569b2faeb735a34f",
+      "rows": [
+        {
+          "pair": "AV",
+          "isotropic_matched": -112.5,
+          "isotropic_movement2": -112.5
+        },
+        {
+          "pair": "VA",
+          "isotropic_matched": -112.5,
+          "isotropic_movement2": -112.5
+        },
+        {
+          "pair": "To",
+          "isotropic_matched": -162.5,
+          "isotropic_movement2": -150.0
+        },
+        {
+          "pair": "Ta",
+          "isotropic_matched": -150.0,
+          "isotropic_movement2": -150.0
+        },
+        {
+          "pair": "LT",
+          "isotropic_matched": -187.5,
+          "isotropic_movement2": -175.0
+        },
+        {
+          "pair": "HO",
+          "isotropic_matched": 0.0,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "OO",
+          "isotropic_matched": 0.0,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "oo",
+          "isotropic_matched": -12.5,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "\u0131\u0131",
+          "isotropic_matched": -25.0,
+          "isotropic_movement2": -12.5
+        },
+        {
+          "pair": "V\u0131",
+          "isotropic_matched": -87.5,
+          "isotropic_movement2": -87.5
+        },
+        {
+          "pair": "18",
+          "isotropic_matched": -100.0,
+          "isotropic_movement2": -75.0
+        },
+        {
+          "pair": "%+",
+          "isotropic_matched": -150.0,
+          "isotropic_movement2": -125.0
+        },
+        {
+          "pair": "()",
+          "isotropic_matched": -25.0,
+          "isotropic_movement2": -25.0
+        },
+        {
+          "pair": "@&",
+          "isotropic_matched": 25.0,
+          "isotropic_movement2": 12.5
+        }
+      ]
+    },
+    {
+      "file": "Fira-Sans.ttf",
+      "sha256": "c29556a2719bf613ef3d5e070e40d903a8965d9c081beca1375dc1e6e0f93c23",
+      "rows": [
+        {
+          "pair": "AV",
+          "isotropic_matched": -12.5,
+          "isotropic_movement2": -12.5
+        },
+        {
+          "pair": "VA",
+          "isotropic_matched": 0.0,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "To",
+          "isotropic_matched": -87.5,
+          "isotropic_movement2": -87.5
+        },
+        {
+          "pair": "Ta",
+          "isotropic_matched": -75.0,
+          "isotropic_movement2": -75.0
+        },
+        {
+          "pair": "LT",
+          "isotropic_matched": -150.0,
+          "isotropic_movement2": -150.0
+        },
+        {
+          "pair": "HO",
+          "isotropic_matched": 25.0,
+          "isotropic_movement2": 25.0
+        },
+        {
+          "pair": "OO",
+          "isotropic_matched": 50.0,
+          "isotropic_movement2": 50.0
+        },
+        {
+          "pair": "oo",
+          "isotropic_matched": 37.5,
+          "isotropic_movement2": 37.5
+        },
+        {
+          "pair": "\u0131\u0131",
+          "isotropic_matched": -12.5,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "V\u0131",
+          "isotropic_matched": 0.0,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "\u0413\u0410",
+          "isotropic_matched": -112.5,
+          "isotropic_movement2": -112.5
+        },
+        {
+          "pair": "\u0410\u0413",
+          "isotropic_matched": 12.5,
+          "isotropic_movement2": 12.5
+        },
+        {
+          "pair": "\u0416\u0410",
+          "isotropic_matched": 50.0,
+          "isotropic_movement2": 37.5
+        },
+        {
+          "pair": "\u0424\u041e",
+          "isotropic_matched": 50.0,
+          "isotropic_movement2": 50.0
+        },
+        {
+          "pair": "\u0414\u041b",
+          "isotropic_matched": 37.5,
+          "isotropic_movement2": 37.5
+        },
+        {
+          "pair": "\u0429\u0410",
+          "isotropic_matched": 75.0,
+          "isotropic_movement2": 75.0
+        },
+        {
+          "pair": "\u0423\u0414",
+          "isotropic_matched": -12.5,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "\u041b\u0422",
+          "isotropic_matched": -12.5,
+          "isotropic_movement2": -12.5
+        },
+        {
+          "pair": "\u0422\u0443",
+          "isotropic_matched": -37.5,
+          "isotropic_movement2": -37.5
+        },
+        {
+          "pair": "\u0410\u0414",
+          "isotropic_matched": 112.5,
+          "isotropic_movement2": 100.0
+        },
+        {
+          "pair": "\u0414\u0423",
+          "isotropic_matched": 12.5,
+          "isotropic_movement2": 12.5
+        },
+        {
+          "pair": "\u0429\u0423",
+          "isotropic_matched": 25.0,
+          "isotropic_movement2": 25.0
+        },
+        {
+          "pair": "\u0419\u0401",
+          "isotropic_matched": 0.0,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "\u0457\u045e",
+          "isotropic_matched": 37.5,
+          "isotropic_movement2": 37.5
+        },
+        {
+          "pair": "\u042f\u0422",
+          "isotropic_matched": -12.5,
+          "isotropic_movement2": -12.5
+        },
+        {
+          "pair": "\u039b\u03a9",
+          "isotropic_matched": 50.0,
+          "isotropic_movement2": 37.5
+        },
+        {
+          "pair": "\u0391\u03a4",
+          "isotropic_matched": -75.0,
+          "isotropic_movement2": -62.5
+        },
+        {
+          "pair": "18",
+          "isotropic_matched": 12.5,
+          "isotropic_movement2": 12.5
+        },
+        {
+          "pair": "%+",
+          "isotropic_matched": -37.5,
+          "isotropic_movement2": -37.5
+        },
+        {
+          "pair": "()",
+          "isotropic_matched": -12.5,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "@&",
+          "isotropic_matched": -12.5,
+          "isotropic_movement2": -12.5
+        }
+      ]
+    },
+    {
+      "file": "GFS-Neohellenic.ttf",
+      "sha256": "14d54dd7f36fdd7140d3f6357c99a8ead988a808b298471e02ba2c0992aa110d",
+      "rows": [
+        {
+          "pair": "AV",
+          "isotropic_matched": -125.0,
+          "isotropic_movement2": -112.5
+        },
+        {
+          "pair": "VA",
+          "isotropic_matched": -125.0,
+          "isotropic_movement2": -112.5
+        },
+        {
+          "pair": "To",
+          "isotropic_matched": -200.0,
+          "isotropic_movement2": -200.0
+        },
+        {
+          "pair": "Ta",
+          "isotropic_matched": -200.0,
+          "isotropic_movement2": -200.0
+        },
+        {
+          "pair": "LT",
+          "isotropic_matched": -237.5,
+          "isotropic_movement2": -237.5
+        },
+        {
+          "pair": "HO",
+          "isotropic_matched": 0.0,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "OO",
+          "isotropic_matched": -12.5,
+          "isotropic_movement2": -12.5
+        },
+        {
+          "pair": "oo",
+          "isotropic_matched": 25.0,
+          "isotropic_movement2": 25.0
+        },
+        {
+          "pair": "\u0131\u0131",
+          "isotropic_matched": 12.5,
+          "isotropic_movement2": 12.5
+        },
+        {
+          "pair": "V\u0131",
+          "isotropic_matched": -75.0,
+          "isotropic_movement2": -75.0
+        },
+        {
+          "pair": "\u039b\u03a9",
+          "isotropic_matched": -37.5,
+          "isotropic_movement2": -25.0
+        },
+        {
+          "pair": "\u0391\u03a4",
+          "isotropic_matched": -200.0,
+          "isotropic_movement2": -187.5
+        },
+        {
+          "pair": "18",
+          "isotropic_matched": -187.5,
+          "isotropic_movement2": -187.5
+        },
+        {
+          "pair": "%+",
+          "isotropic_matched": -37.5,
+          "isotropic_movement2": -25.0
+        },
+        {
+          "pair": "()",
+          "isotropic_matched": 12.5,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "@&",
+          "isotropic_matched": 25.0,
+          "isotropic_movement2": 25.0
+        }
+      ]
+    },
+    {
+      "file": "Gentium-Plus.ttf",
+      "sha256": "845e06bb4673a908a5f3b3b4ac9f38841750a07faa9aa45bfcb5796893346f0b",
+      "rows": [
+        {
+          "pair": "AV",
+          "isotropic_matched": -150.0,
+          "isotropic_movement2": -150.0
+        },
+        {
+          "pair": "VA",
+          "isotropic_matched": -137.5,
+          "isotropic_movement2": -137.5
+        },
+        {
+          "pair": "To",
+          "isotropic_matched": -112.5,
+          "isotropic_movement2": -112.5
+        },
+        {
+          "pair": "Ta",
+          "isotropic_matched": -112.5,
+          "isotropic_movement2": -112.5
+        },
+        {
+          "pair": "LT",
+          "isotropic_matched": -125.0,
+          "isotropic_movement2": -125.0
+        },
+        {
+          "pair": "HO",
+          "isotropic_matched": 12.5,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "OO",
+          "isotropic_matched": 37.5,
+          "isotropic_movement2": 37.5
+        },
+        {
+          "pair": "oo",
+          "isotropic_matched": 25.0,
+          "isotropic_movement2": 25.0
+        },
+        {
+          "pair": "\u0131\u0131",
+          "isotropic_matched": -25.0,
+          "isotropic_movement2": -12.5
+        },
+        {
+          "pair": "V\u0131",
+          "isotropic_matched": -100.0,
+          "isotropic_movement2": -100.0
+        },
+        {
+          "pair": "\u0413\u0410",
+          "isotropic_matched": -137.5,
+          "isotropic_movement2": -137.5
+        },
+        {
+          "pair": "\u0410\u0413",
+          "isotropic_matched": 12.5,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "\u0416\u0410",
+          "isotropic_matched": 25.0,
+          "isotropic_movement2": 25.0
+        },
+        {
+          "pair": "\u0424\u041e",
+          "isotropic_matched": 37.5,
+          "isotropic_movement2": 37.5
+        },
+        {
+          "pair": "\u0414\u041b",
+          "isotropic_matched": -12.5,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "\u0429\u0410",
+          "isotropic_matched": 25.0,
+          "isotropic_movement2": 12.5
+        },
+        {
+          "pair": "\u0423\u0414",
+          "isotropic_matched": -100.0,
+          "isotropic_movement2": -87.5
+        },
+        {
+          "pair": "\u041b\u0422",
+          "isotropic_matched": 0.0,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "\u0422\u0443",
+          "isotropic_matched": -12.5,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "\u0410\u0414",
+          "isotropic_matched": 25.0,
+          "isotropic_movement2": 12.5
+        },
+        {
+          "pair": "\u0414\u0423",
+          "isotropic_matched": -25.0,
+          "isotropic_movement2": -12.5
+        },
+        {
+          "pair": "\u0429\u0423",
+          "isotropic_matched": -12.5,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "\u0419\u0401",
+          "isotropic_matched": 0.0,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "\u0457\u045e",
+          "isotropic_matched": -25.0,
+          "isotropic_movement2": -25.0
+        },
+        {
+          "pair": "\u042f\u0422",
+          "isotropic_matched": 12.5,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "\u039b\u03a9",
+          "isotropic_matched": 0.0,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "\u0391\u03a4",
+          "isotropic_matched": -112.5,
+          "isotropic_movement2": -112.5
+        },
+        {
+          "pair": "18",
+          "isotropic_matched": -75.0,
+          "isotropic_movement2": -62.5
+        },
+        {
+          "pair": "%+",
+          "isotropic_matched": -25.0,
+          "isotropic_movement2": -12.5
+        },
+        {
+          "pair": "()",
+          "isotropic_matched": 12.5,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "@&",
+          "isotropic_matched": 37.5,
+          "isotropic_movement2": 37.5
+        }
+      ]
+    },
+    {
+      "file": "IBM-Plex-Sans.ttf",
+      "sha256": "8685116dfbcfa639621631c4af0ad62e52ddeb9979acbec0007ccef2e4801a27",
+      "rows": [
+        {
+          "pair": "AV",
+          "isotropic_matched": -75.0,
+          "isotropic_movement2": -62.5
+        },
+        {
+          "pair": "VA",
+          "isotropic_matched": -75.0,
+          "isotropic_movement2": -75.0
+        },
+        {
+          "pair": "To",
+          "isotropic_matched": -125.0,
+          "isotropic_movement2": -125.0
+        },
+        {
+          "pair": "Ta",
+          "isotropic_matched": -125.0,
+          "isotropic_movement2": -125.0
+        },
+        {
+          "pair": "LT",
+          "isotropic_matched": -212.5,
+          "isotropic_movement2": -212.5
+        },
+        {
+          "pair": "HO",
+          "isotropic_matched": 0.0,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "OO",
+          "isotropic_matched": 25.0,
+          "isotropic_movement2": 25.0
+        },
+        {
+          "pair": "oo",
+          "isotropic_matched": 37.5,
+          "isotropic_movement2": 25.0
+        },
+        {
+          "pair": "\u0131\u0131",
+          "isotropic_matched": -12.5,
+          "isotropic_movement2": -12.5
+        },
+        {
+          "pair": "V\u0131",
+          "isotropic_matched": -37.5,
+          "isotropic_movement2": -37.5
+        },
+        {
+          "pair": "\u0413\u0410",
+          "isotropic_matched": -175.0,
+          "isotropic_movement2": -175.0
+        },
+        {
+          "pair": "\u0410\u0413",
+          "isotropic_matched": 0.0,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "\u0416\u0410",
+          "isotropic_matched": -12.5,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "\u0424\u041e",
+          "isotropic_matched": 25.0,
+          "isotropic_movement2": 25.0
+        },
+        {
+          "pair": "\u0414\u041b",
+          "isotropic_matched": 37.5,
+          "isotropic_movement2": 25.0
+        },
+        {
+          "pair": "\u0429\u0410",
+          "isotropic_matched": 37.5,
+          "isotropic_movement2": 37.5
+        },
+        {
+          "pair": "\u0423\u0414",
+          "isotropic_matched": -87.5,
+          "isotropic_movement2": -87.5
+        },
+        {
+          "pair": "\u041b\u0422",
+          "isotropic_matched": -50.0,
+          "isotropic_movement2": -50.0
+        },
+        {
+          "pair": "\u0422\u0443",
+          "isotropic_matched": -125.0,
+          "isotropic_movement2": -112.5
+        },
+        {
+          "pair": "\u0410\u0414",
+          "isotropic_matched": 50.0,
+          "isotropic_movement2": 37.5
+        },
+        {
+          "pair": "\u0414\u0423",
+          "isotropic_matched": -37.5,
+          "isotropic_movement2": -37.5
+        },
+        {
+          "pair": "\u0429\u0423",
+          "isotropic_matched": -37.5,
+          "isotropic_movement2": -37.5
+        },
+        {
+          "pair": "\u0419\u0401",
+          "isotropic_matched": 0.0,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "\u0457\u045e",
+          "isotropic_matched": 12.5,
+          "isotropic_movement2": 12.5
+        },
+        {
+          "pair": "\u042f\u0422",
+          "isotropic_matched": -37.5,
+          "isotropic_movement2": -37.5
+        },
+        {
+          "pair": "\u039b\u03a9",
+          "isotropic_matched": 12.5,
+          "isotropic_movement2": 12.5
+        },
+        {
+          "pair": "\u0391\u03a4",
+          "isotropic_matched": -137.5,
+          "isotropic_movement2": -125.0
+        },
+        {
+          "pair": "18",
+          "isotropic_matched": -62.5,
+          "isotropic_movement2": -50.0
+        },
+        {
+          "pair": "%+",
+          "isotropic_matched": -37.5,
+          "isotropic_movement2": -37.5
+        },
+        {
+          "pair": "()",
+          "isotropic_matched": 37.5,
+          "isotropic_movement2": 37.5
+        },
+        {
+          "pair": "@&",
+          "isotropic_matched": 0.0,
+          "isotropic_movement2": 0.0
+        }
+      ]
+    },
+    {
+      "file": "Inria-Sans.ttf",
+      "sha256": "e213607deb9cf56875540839a1d97944b2bf9ba49f0a510ef368f1d87848d327",
+      "rows": [
+        {
+          "pair": "AV",
+          "isotropic_matched": -25.0,
+          "isotropic_movement2": -25.0
+        },
+        {
+          "pair": "VA",
+          "isotropic_matched": -25.0,
+          "isotropic_movement2": -25.0
+        },
+        {
+          "pair": "To",
+          "isotropic_matched": -75.0,
+          "isotropic_movement2": -62.5
+        },
+        {
+          "pair": "Ta",
+          "isotropic_matched": -62.5,
+          "isotropic_movement2": -50.0
+        },
+        {
+          "pair": "LT",
+          "isotropic_matched": -137.5,
+          "isotropic_movement2": -137.5
+        },
+        {
+          "pair": "HO",
+          "isotropic_matched": 12.5,
+          "isotropic_movement2": 12.5
+        },
+        {
+          "pair": "OO",
+          "isotropic_matched": 37.5,
+          "isotropic_movement2": 25.0
+        },
+        {
+          "pair": "oo",
+          "isotropic_matched": 37.5,
+          "isotropic_movement2": 37.5
+        },
+        {
+          "pair": "\u0131\u0131",
+          "isotropic_matched": 0.0,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "V\u0131",
+          "isotropic_matched": 0.0,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "18",
+          "isotropic_matched": 25.0,
+          "isotropic_movement2": 25.0
+        },
+        {
+          "pair": "%+",
+          "isotropic_matched": -25.0,
+          "isotropic_movement2": -25.0
+        },
+        {
+          "pair": "()",
+          "isotropic_matched": 75.0,
+          "isotropic_movement2": 75.0
+        },
+        {
+          "pair": "@&",
+          "isotropic_matched": 75.0,
+          "isotropic_movement2": 75.0
+        }
+      ]
+    },
+    {
+      "file": "Inria-Serif.ttf",
+      "sha256": "576ba277e3ea1bb7de43724d14c989de92e35eeae204210b0c2a9e7b10dc23fc",
+      "rows": [
+        {
+          "pair": "AV",
+          "isotropic_matched": -100.0,
+          "isotropic_movement2": -87.5
+        },
+        {
+          "pair": "VA",
+          "isotropic_matched": -87.5,
+          "isotropic_movement2": -87.5
+        },
+        {
+          "pair": "To",
+          "isotropic_matched": -62.5,
+          "isotropic_movement2": -62.5
+        },
+        {
+          "pair": "Ta",
+          "isotropic_matched": -50.0,
+          "isotropic_movement2": -50.0
+        },
+        {
+          "pair": "LT",
+          "isotropic_matched": -87.5,
+          "isotropic_movement2": -87.5
+        },
+        {
+          "pair": "HO",
+          "isotropic_matched": 0.0,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "OO",
+          "isotropic_matched": 25.0,
+          "isotropic_movement2": 25.0
+        },
+        {
+          "pair": "oo",
+          "isotropic_matched": 12.5,
+          "isotropic_movement2": 12.5
+        },
+        {
+          "pair": "\u0131\u0131",
+          "isotropic_matched": 0.0,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "V\u0131",
+          "isotropic_matched": -25.0,
+          "isotropic_movement2": -25.0
+        },
+        {
+          "pair": "18",
+          "isotropic_matched": 25.0,
+          "isotropic_movement2": 12.5
+        },
+        {
+          "pair": "%+",
+          "isotropic_matched": -87.5,
+          "isotropic_movement2": -87.5
+        },
+        {
+          "pair": "()",
+          "isotropic_matched": 25.0,
+          "isotropic_movement2": 25.0
+        },
+        {
+          "pair": "@&",
+          "isotropic_matched": 37.5,
+          "isotropic_movement2": 37.5
+        }
+      ]
+    },
+    {
+      "file": "Inter-Regular.ttf",
+      "sha256": "3e5f90a0138b38de4cf4d779ad78391974ea1df776b9164842bdcbb60ce383c5",
+      "rows": [
+        {
+          "pair": "AV",
+          "isotropic_matched": -125.0,
+          "isotropic_movement2": -125.0
+        },
+        {
+          "pair": "VA",
+          "isotropic_matched": -125.0,
+          "isotropic_movement2": -112.5
+        },
+        {
+          "pair": "To",
+          "isotropic_matched": -175.0,
+          "isotropic_movement2": -175.0
+        },
+        {
+          "pair": "Ta",
+          "isotropic_matched": -175.0,
+          "isotropic_movement2": -162.5
+        },
+        {
+          "pair": "LT",
+          "isotropic_matched": -237.5,
+          "isotropic_movement2": -237.5
+        },
+        {
+          "pair": "HO",
+          "isotropic_matched": 0.0,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "OO",
+          "isotropic_matched": 12.5,
+          "isotropic_movement2": 12.5
+        },
+        {
+          "pair": "oo",
+          "isotropic_matched": 12.5,
+          "isotropic_movement2": 12.5
+        },
+        {
+          "pair": "\u0131\u0131",
+          "isotropic_matched": -12.5,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "V\u0131",
+          "isotropic_matched": -62.5,
+          "isotropic_movement2": -62.5
+        },
+        {
+          "pair": "\u0413\u0410",
+          "isotropic_matched": -237.5,
+          "isotropic_movement2": -237.5
+        },
+        {
+          "pair": "\u0410\u0413",
+          "isotropic_matched": -25.0,
+          "isotropic_movement2": -25.0
+        },
+        {
+          "pair": "\u0416\u0410",
+          "isotropic_matched": 0.0,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "\u0424\u041e",
+          "isotropic_matched": 12.5,
+          "isotropic_movement2": 12.5
+        },
+        {
+          "pair": "\u0414\u041b",
+          "isotropic_matched": -37.5,
+          "isotropic_movement2": -25.0
+        },
+        {
+          "pair": "\u0429\u0410",
+          "isotropic_matched": 12.5,
+          "isotropic_movement2": 12.5
+        },
+        {
+          "pair": "\u0423\u0414",
+          "isotropic_matched": -150.0,
+          "isotropic_movement2": -150.0
+        },
+        {
+          "pair": "\u041b\u0422",
+          "isotropic_matched": -75.0,
+          "isotropic_movement2": -62.5
+        },
+        {
+          "pair": "\u0422\u0443",
+          "isotropic_matched": -175.0,
+          "isotropic_movement2": -175.0
+        },
+        {
+          "pair": "\u0410\u0414",
+          "isotropic_matched": -12.5,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "\u0414\u0423",
+          "isotropic_matched": -62.5,
+          "isotropic_movement2": -62.5
+        },
+        {
+          "pair": "\u0429\u0423",
+          "isotropic_matched": -37.5,
+          "isotropic_movement2": -37.5
+        },
+        {
+          "pair": "\u0419\u0401",
+          "isotropic_matched": 0.0,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "\u0457\u045e",
+          "isotropic_matched": 0.0,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "\u042f\u0422",
+          "isotropic_matched": -62.5,
+          "isotropic_movement2": -50.0
+        },
+        {
+          "pair": "\u039b\u03a9",
+          "isotropic_matched": -12.5,
+          "isotropic_movement2": -12.5
+        },
+        {
+          "pair": "\u0391\u03a4",
+          "isotropic_matched": -187.5,
+          "isotropic_movement2": -187.5
+        },
+        {
+          "pair": "18",
+          "isotropic_matched": 0.0,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "%+",
+          "isotropic_matched": -137.5,
+          "isotropic_movement2": -125.0
+        },
+        {
+          "pair": "()",
+          "isotropic_matched": -25.0,
+          "isotropic_movement2": -25.0
+        },
+        {
+          "pair": "@&",
+          "isotropic_matched": 25.0,
+          "isotropic_movement2": 25.0
+        }
+      ]
+    },
+    {
+      "file": "Lato.ttf",
+      "sha256": "d636e4683231f931eda222d588e944d082bfd3bdba02f928bee461c0f185b251",
+      "rows": [
+        {
+          "pair": "AV",
+          "isotropic_matched": -100.0,
+          "isotropic_movement2": -87.5
+        },
+        {
+          "pair": "VA",
+          "isotropic_matched": -100.0,
+          "isotropic_movement2": -87.5
+        },
+        {
+          "pair": "To",
+          "isotropic_matched": -137.5,
+          "isotropic_movement2": -125.0
+        },
+        {
+          "pair": "Ta",
+          "isotropic_matched": -137.5,
+          "isotropic_movement2": -125.0
+        },
+        {
+          "pair": "LT",
+          "isotropic_matched": -212.5,
+          "isotropic_movement2": -200.0
+        },
+        {
+          "pair": "HO",
+          "isotropic_matched": 12.5,
+          "isotropic_movement2": 12.5
+        },
+        {
+          "pair": "OO",
+          "isotropic_matched": 37.5,
+          "isotropic_movement2": 25.0
+        },
+        {
+          "pair": "oo",
+          "isotropic_matched": 37.5,
+          "isotropic_movement2": 37.5
+        },
+        {
+          "pair": "\u0131\u0131",
+          "isotropic_matched": 0.0,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "V\u0131",
+          "isotropic_matched": -50.0,
+          "isotropic_movement2": -50.0
+        },
+        {
+          "pair": "\u0413\u0410",
+          "isotropic_matched": -200.0,
+          "isotropic_movement2": -200.0
+        },
+        {
+          "pair": "\u0410\u0413",
+          "isotropic_matched": 0.0,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "\u0416\u0410",
+          "isotropic_matched": 37.5,
+          "isotropic_movement2": 25.0
+        },
+        {
+          "pair": "\u0424\u041e",
+          "isotropic_matched": 37.5,
+          "isotropic_movement2": 25.0
+        },
+        {
+          "pair": "\u0414\u041b",
+          "isotropic_matched": 37.5,
+          "isotropic_movement2": 25.0
+        },
+        {
+          "pair": "\u0429\u0410",
+          "isotropic_matched": 37.5,
+          "isotropic_movement2": 25.0
+        },
+        {
+          "pair": "\u0423\u0414",
+          "isotropic_matched": -125.0,
+          "isotropic_movement2": -125.0
+        },
+        {
+          "pair": "\u041b\u0422",
+          "isotropic_matched": -50.0,
+          "isotropic_movement2": -37.5
+        },
+        {
+          "pair": "\u0422\u0443",
+          "isotropic_matched": -137.5,
+          "isotropic_movement2": -125.0
+        },
+        {
+          "pair": "\u0410\u0414",
+          "isotropic_matched": 50.0,
+          "isotropic_movement2": 37.5
+        },
+        {
+          "pair": "\u0414\u0423",
+          "isotropic_matched": -62.5,
+          "isotropic_movement2": -50.0
+        },
+        {
+          "pair": "\u0429\u0423",
+          "isotropic_matched": -62.5,
+          "isotropic_movement2": -50.0
+        },
+        {
+          "pair": "\u0419\u0401",
+          "isotropic_matched": 0.0,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "\u0457\u045e",
+          "isotropic_matched": 25.0,
+          "isotropic_movement2": 12.5
+        },
+        {
+          "pair": "\u042f\u0422",
+          "isotropic_matched": -50.0,
+          "isotropic_movement2": -37.5
+        },
+        {
+          "pair": "\u039b\u03a9",
+          "isotropic_matched": 12.5,
+          "isotropic_movement2": 12.5
+        },
+        {
+          "pair": "\u0391\u03a4",
+          "isotropic_matched": -150.0,
+          "isotropic_movement2": -137.5
+        },
+        {
+          "pair": "18",
+          "isotropic_matched": -62.5,
+          "isotropic_movement2": -62.5
+        },
+        {
+          "pair": "%+",
+          "isotropic_matched": -50.0,
+          "isotropic_movement2": -37.5
+        },
+        {
+          "pair": "()",
+          "isotropic_matched": 25.0,
+          "isotropic_movement2": 12.5
+        },
+        {
+          "pair": "@&",
+          "isotropic_matched": 25.0,
+          "isotropic_movement2": 25.0
+        }
+      ]
+    },
+    {
+      "file": "Libertinus-Sans.ttf",
+      "sha256": "2d261d21add710a08b2ffbd89072d7fd2f29a19582e872da4b8f8f6d622cd78b",
+      "rows": [
+        {
+          "pair": "AV",
+          "isotropic_matched": -87.5,
+          "isotropic_movement2": -75.0
+        },
+        {
+          "pair": "VA",
+          "isotropic_matched": -87.5,
+          "isotropic_movement2": -87.5
+        },
+        {
+          "pair": "To",
+          "isotropic_matched": -100.0,
+          "isotropic_movement2": -87.5
+        },
+        {
+          "pair": "Ta",
+          "isotropic_matched": -100.0,
+          "isotropic_movement2": -100.0
+        },
+        {
+          "pair": "LT",
+          "isotropic_matched": -175.0,
+          "isotropic_movement2": -162.5
+        },
+        {
+          "pair": "HO",
+          "isotropic_matched": 12.5,
+          "isotropic_movement2": 12.5
+        },
+        {
+          "pair": "OO",
+          "isotropic_matched": 50.0,
+          "isotropic_movement2": 50.0
+        },
+        {
+          "pair": "oo",
+          "isotropic_matched": 50.0,
+          "isotropic_movement2": 50.0
+        },
+        {
+          "pair": "\u0131\u0131",
+          "isotropic_matched": -25.0,
+          "isotropic_movement2": -12.5
+        },
+        {
+          "pair": "V\u0131",
+          "isotropic_matched": -50.0,
+          "isotropic_movement2": -50.0
+        },
+        {
+          "pair": "\u0413\u0410",
+          "isotropic_matched": -150.0,
+          "isotropic_movement2": -137.5
+        },
+        {
+          "pair": "\u0410\u0413",
+          "isotropic_matched": 0.0,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "\u0416\u0410",
+          "isotropic_matched": -12.5,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "\u0424\u041e",
+          "isotropic_matched": 50.0,
+          "isotropic_movement2": 50.0
+        },
+        {
+          "pair": "\u0414\u041b",
+          "isotropic_matched": -25.0,
+          "isotropic_movement2": -25.0
+        },
+        {
+          "pair": "\u0429\u0410",
+          "isotropic_matched": 50.0,
+          "isotropic_movement2": 50.0
+        },
+        {
+          "pair": "\u0423\u0414",
+          "isotropic_matched": -100.0,
+          "isotropic_movement2": -87.5
+        },
+        {
+          "pair": "\u041b\u0422",
+          "isotropic_matched": -12.5,
+          "isotropic_movement2": -12.5
+        },
+        {
+          "pair": "\u0422\u0443",
+          "isotropic_matched": -112.5,
+          "isotropic_movement2": -112.5
+        },
+        {
+          "pair": "\u0410\u0414",
+          "isotropic_matched": 37.5,
+          "isotropic_movement2": 37.5
+        },
+        {
+          "pair": "\u0414\u0423",
+          "isotropic_matched": -50.0,
+          "isotropic_movement2": -50.0
+        },
+        {
+          "pair": "\u0429\u0423",
+          "isotropic_matched": 25.0,
+          "isotropic_movement2": 25.0
+        },
+        {
+          "pair": "\u0419\u0401",
+          "isotropic_matched": 12.5,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "\u0457\u045e",
+          "isotropic_matched": -12.5,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "\u042f\u0422",
+          "isotropic_matched": -12.5,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "\u039b\u03a9",
+          "isotropic_matched": 25.0,
+          "isotropic_movement2": 12.5
+        },
+        {
+          "pair": "\u0391\u03a4",
+          "isotropic_matched": -112.5,
+          "isotropic_movement2": -100.0
+        },
+        {
+          "pair": "18",
+          "isotropic_matched": -37.5,
+          "isotropic_movement2": -37.5
+        },
+        {
+          "pair": "%+",
+          "isotropic_matched": 0.0,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "()",
+          "isotropic_matched": 25.0,
+          "isotropic_movement2": 12.5
+        },
+        {
+          "pair": "@&",
+          "isotropic_matched": 25.0,
+          "isotropic_movement2": 25.0
+        }
+      ]
+    },
+    {
+      "file": "Libertinus-Serif.ttf",
+      "sha256": "81ea17858245163742c9f5ddf19e9c54667ee5e026708556fb1bf5dce7f92fae",
+      "rows": [
+        {
+          "pair": "AV",
+          "isotropic_matched": -175.0,
+          "isotropic_movement2": -175.0
+        },
+        {
+          "pair": "VA",
+          "isotropic_matched": -175.0,
+          "isotropic_movement2": -175.0
+        },
+        {
+          "pair": "To",
+          "isotropic_matched": -150.0,
+          "isotropic_movement2": -150.0
+        },
+        {
+          "pair": "Ta",
+          "isotropic_matched": -137.5,
+          "isotropic_movement2": -125.0
+        },
+        {
+          "pair": "LT",
+          "isotropic_matched": -150.0,
+          "isotropic_movement2": -150.0
+        },
+        {
+          "pair": "HO",
+          "isotropic_matched": -12.5,
+          "isotropic_movement2": -12.5
+        },
+        {
+          "pair": "OO",
+          "isotropic_matched": 12.5,
+          "isotropic_movement2": 12.5
+        },
+        {
+          "pair": "oo",
+          "isotropic_matched": 12.5,
+          "isotropic_movement2": 12.5
+        },
+        {
+          "pair": "\u0131\u0131",
+          "isotropic_matched": 0.0,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "V\u0131",
+          "isotropic_matched": -125.0,
+          "isotropic_movement2": -112.5
+        },
+        {
+          "pair": "\u0413\u0410",
+          "isotropic_matched": -162.5,
+          "isotropic_movement2": -162.5
+        },
+        {
+          "pair": "\u0410\u0413",
+          "isotropic_matched": 25.0,
+          "isotropic_movement2": 12.5
+        },
+        {
+          "pair": "\u0416\u0410",
+          "isotropic_matched": 50.0,
+          "isotropic_movement2": 37.5
+        },
+        {
+          "pair": "\u0424\u041e",
+          "isotropic_matched": 12.5,
+          "isotropic_movement2": 12.5
+        },
+        {
+          "pair": "\u0414\u041b",
+          "isotropic_matched": -12.5,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "\u0429\u0410",
+          "isotropic_matched": 12.5,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "\u0423\u0414",
+          "isotropic_matched": -100.0,
+          "isotropic_movement2": -100.0
+        },
+        {
+          "pair": "\u041b\u0422",
+          "isotropic_matched": 0.0,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "\u0422\u0443",
+          "isotropic_matched": -175.0,
+          "isotropic_movement2": -175.0
+        },
+        {
+          "pair": "\u0410\u0414",
+          "isotropic_matched": 0.0,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "\u0414\u0423",
+          "isotropic_matched": 0.0,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "\u0429\u0423",
+          "isotropic_matched": 12.5,
+          "isotropic_movement2": 12.5
+        },
+        {
+          "pair": "\u0419\u0401",
+          "isotropic_matched": 12.5,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "\u0457\u045e",
+          "isotropic_matched": -37.5,
+          "isotropic_movement2": -25.0
+        },
+        {
+          "pair": "\u042f\u0422",
+          "isotropic_matched": 25.0,
+          "isotropic_movement2": 12.5
+        },
+        {
+          "pair": "\u039b\u03a9",
+          "isotropic_matched": -12.5,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "\u0391\u03a4",
+          "isotropic_matched": -125.0,
+          "isotropic_movement2": -125.0
+        },
+        {
+          "pair": "18",
+          "isotropic_matched": -75.0,
+          "isotropic_movement2": -75.0
+        },
+        {
+          "pair": "%+",
+          "isotropic_matched": -62.5,
+          "isotropic_movement2": -50.0
+        },
+        {
+          "pair": "()",
+          "isotropic_matched": 0.0,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "@&",
+          "isotropic_matched": -25.0,
+          "isotropic_movement2": -12.5
+        }
+      ]
+    },
+    {
+      "file": "Merriweather.ttf",
+      "sha256": "ada9334a3fa3e359bbaed991b085fd997f627a1991a721cbf743e85903fc3ce2",
+      "rows": [
+        {
+          "pair": "AV",
+          "isotropic_matched": -100.0,
+          "isotropic_movement2": -100.0
+        },
+        {
+          "pair": "VA",
+          "isotropic_matched": -100.0,
+          "isotropic_movement2": -87.5
+        },
+        {
+          "pair": "To",
+          "isotropic_matched": -50.0,
+          "isotropic_movement2": -50.0
+        },
+        {
+          "pair": "Ta",
+          "isotropic_matched": -25.0,
+          "isotropic_movement2": -12.5
+        },
+        {
+          "pair": "LT",
+          "isotropic_matched": -162.5,
+          "isotropic_movement2": -150.0
+        },
+        {
+          "pair": "HO",
+          "isotropic_matched": 0.0,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "OO",
+          "isotropic_matched": 50.0,
+          "isotropic_movement2": 50.0
+        },
+        {
+          "pair": "oo",
+          "isotropic_matched": 37.5,
+          "isotropic_movement2": 37.5
+        },
+        {
+          "pair": "\u0131\u0131",
+          "isotropic_matched": 0.0,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "V\u0131",
+          "isotropic_matched": -25.0,
+          "isotropic_movement2": -25.0
+        },
+        {
+          "pair": "\u0413\u0410",
+          "isotropic_matched": -112.5,
+          "isotropic_movement2": -100.0
+        },
+        {
+          "pair": "\u0410\u0413",
+          "isotropic_matched": 12.5,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "\u0416\u0410",
+          "isotropic_matched": 50.0,
+          "isotropic_movement2": 37.5
+        },
+        {
+          "pair": "\u0424\u041e",
+          "isotropic_matched": 50.0,
+          "isotropic_movement2": 50.0
+        },
+        {
+          "pair": "\u0414\u041b",
+          "isotropic_matched": -12.5,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "\u0429\u0410",
+          "isotropic_matched": 37.5,
+          "isotropic_movement2": 25.0
+        },
+        {
+          "pair": "\u0423\u0414",
+          "isotropic_matched": -50.0,
+          "isotropic_movement2": -37.5
+        },
+        {
+          "pair": "\u041b\u0422",
+          "isotropic_matched": -25.0,
+          "isotropic_movement2": -25.0
+        },
+        {
+          "pair": "\u0422\u0443",
+          "isotropic_matched": 25.0,
+          "isotropic_movement2": 12.5
+        },
+        {
+          "pair": "\u0410\u0414",
+          "isotropic_matched": 50.0,
+          "isotropic_movement2": 50.0
+        },
+        {
+          "pair": "\u0414\u0423",
+          "isotropic_matched": 12.5,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "\u0429\u0423",
+          "isotropic_matched": 12.5,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "\u0419\u0401",
+          "isotropic_matched": -12.5,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "\u0457\u045e",
+          "isotropic_matched": 0.0,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "\u042f\u0422",
+          "isotropic_matched": -25.0,
+          "isotropic_movement2": -12.5
+        },
+        {
+          "pair": "\u039b\u03a9",
+          "isotropic_matched": 12.5,
+          "isotropic_movement2": 12.5
+        },
+        {
+          "pair": "18",
+          "isotropic_matched": -25.0,
+          "isotropic_movement2": -25.0
+        },
+        {
+          "pair": "%+",
+          "isotropic_matched": -87.5,
+          "isotropic_movement2": -87.5
+        },
+        {
+          "pair": "()",
+          "isotropic_matched": -100.0,
+          "isotropic_movement2": -100.0
+        },
+        {
+          "pair": "@&",
+          "isotropic_matched": -12.5,
+          "isotropic_movement2": -12.5
+        }
+      ]
+    },
+    {
+      "file": "Noto-Sans.ttf",
+      "sha256": "d89e743e9e5573cd997d352f73a7f1a95fa12a2003c9378a4e06e3718238268d",
+      "rows": [
+        {
+          "pair": "AV",
+          "isotropic_matched": -50.0,
+          "isotropic_movement2": -37.5
+        },
+        {
+          "pair": "VA",
+          "isotropic_matched": -50.0,
+          "isotropic_movement2": -37.5
+        },
+        {
+          "pair": "To",
+          "isotropic_matched": -100.0,
+          "isotropic_movement2": -100.0
+        },
+        {
+          "pair": "Ta",
+          "isotropic_matched": -100.0,
+          "isotropic_movement2": -100.0
+        },
+        {
+          "pair": "LT",
+          "isotropic_matched": -200.0,
+          "isotropic_movement2": -187.5
+        },
+        {
+          "pair": "HO",
+          "isotropic_matched": 12.5,
+          "isotropic_movement2": 12.5
+        },
+        {
+          "pair": "OO",
+          "isotropic_matched": 37.5,
+          "isotropic_movement2": 37.5
+        },
+        {
+          "pair": "oo",
+          "isotropic_matched": 25.0,
+          "isotropic_movement2": 25.0
+        },
+        {
+          "pair": "\u0131\u0131",
+          "isotropic_matched": -12.5,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "V\u0131",
+          "isotropic_matched": -12.5,
+          "isotropic_movement2": -12.5
+        },
+        {
+          "pair": "\u0413\u0410",
+          "isotropic_matched": -162.5,
+          "isotropic_movement2": -162.5
+        },
+        {
+          "pair": "\u0410\u0413",
+          "isotropic_matched": 12.5,
+          "isotropic_movement2": 12.5
+        },
+        {
+          "pair": "\u0416\u0410",
+          "isotropic_matched": 50.0,
+          "isotropic_movement2": 50.0
+        },
+        {
+          "pair": "\u0424\u041e",
+          "isotropic_matched": 37.5,
+          "isotropic_movement2": 37.5
+        },
+        {
+          "pair": "\u0414\u041b",
+          "isotropic_matched": 87.5,
+          "isotropic_movement2": 87.5
+        },
+        {
+          "pair": "\u0429\u0410",
+          "isotropic_matched": 75.0,
+          "isotropic_movement2": 75.0
+        },
+        {
+          "pair": "\u0423\u0414",
+          "isotropic_matched": -75.0,
+          "isotropic_movement2": -75.0
+        },
+        {
+          "pair": "\u041b\u0422",
+          "isotropic_matched": -25.0,
+          "isotropic_movement2": -25.0
+        },
+        {
+          "pair": "\u0422\u0443",
+          "isotropic_matched": -62.5,
+          "isotropic_movement2": -50.0
+        },
+        {
+          "pair": "\u0410\u0414",
+          "isotropic_matched": 75.0,
+          "isotropic_movement2": 75.0
+        },
+        {
+          "pair": "\u0414\u0423",
+          "isotropic_matched": 25.0,
+          "isotropic_movement2": 25.0
+        },
+        {
+          "pair": "\u0429\u0423",
+          "isotropic_matched": 25.0,
+          "isotropic_movement2": 12.5
+        },
+        {
+          "pair": "\u0419\u0401",
+          "isotropic_matched": 12.5,
+          "isotropic_movement2": 12.5
+        },
+        {
+          "pair": "\u0457\u045e",
+          "isotropic_matched": 25.0,
+          "isotropic_movement2": 12.5
+        },
+        {
+          "pair": "\u042f\u0422",
+          "isotropic_matched": -25.0,
+          "isotropic_movement2": -12.5
+        },
+        {
+          "pair": "\u039b\u03a9",
+          "isotropic_matched": 62.5,
+          "isotropic_movement2": 62.5
+        },
+        {
+          "pair": "\u0391\u03a4",
+          "isotropic_matched": -112.5,
+          "isotropic_movement2": -100.0
+        },
+        {
+          "pair": "18",
+          "isotropic_matched": -100.0,
+          "isotropic_movement2": -100.0
+        },
+        {
+          "pair": "%+",
+          "isotropic_matched": 12.5,
+          "isotropic_movement2": 12.5
+        },
+        {
+          "pair": "()",
+          "isotropic_matched": 0.0,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "@&",
+          "isotropic_matched": 25.0,
+          "isotropic_movement2": 25.0
+        }
+      ]
+    },
+    {
+      "file": "Noto-Serif-Regular.ttf",
+      "sha256": "c8f669ceb2c9c60ccf55198b305e08a997ffca79a38cc7eeb551e643cbe66505",
+      "rows": [
+        {
+          "pair": "AV",
+          "isotropic_matched": -125.0,
+          "isotropic_movement2": -125.0
+        },
+        {
+          "pair": "VA",
+          "isotropic_matched": -112.5,
+          "isotropic_movement2": -112.5
+        },
+        {
+          "pair": "To",
+          "isotropic_matched": -87.5,
+          "isotropic_movement2": -75.0
+        },
+        {
+          "pair": "Ta",
+          "isotropic_matched": -75.0,
+          "isotropic_movement2": -75.0
+        },
+        {
+          "pair": "LT",
+          "isotropic_matched": -137.5,
+          "isotropic_movement2": -137.5
+        },
+        {
+          "pair": "HO",
+          "isotropic_matched": -12.5,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "OO",
+          "isotropic_matched": 37.5,
+          "isotropic_movement2": 37.5
+        },
+        {
+          "pair": "oo",
+          "isotropic_matched": 37.5,
+          "isotropic_movement2": 37.5
+        },
+        {
+          "pair": "\u0131\u0131",
+          "isotropic_matched": 25.0,
+          "isotropic_movement2": 12.5
+        },
+        {
+          "pair": "V\u0131",
+          "isotropic_matched": -37.5,
+          "isotropic_movement2": -37.5
+        },
+        {
+          "pair": "\u0413\u0410",
+          "isotropic_matched": -137.5,
+          "isotropic_movement2": -137.5
+        },
+        {
+          "pair": "\u0410\u0413",
+          "isotropic_matched": 12.5,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "\u0416\u0410",
+          "isotropic_matched": 50.0,
+          "isotropic_movement2": 37.5
+        },
+        {
+          "pair": "\u0424\u041e",
+          "isotropic_matched": 100.0,
+          "isotropic_movement2": 100.0
+        },
+        {
+          "pair": "\u0414\u041b",
+          "isotropic_matched": 37.5,
+          "isotropic_movement2": 25.0
+        },
+        {
+          "pair": "\u0429\u0410",
+          "isotropic_matched": 50.0,
+          "isotropic_movement2": 37.5
+        },
+        {
+          "pair": "\u0423\u0414",
+          "isotropic_matched": -100.0,
+          "isotropic_movement2": -100.0
+        },
+        {
+          "pair": "\u041b\u0422",
+          "isotropic_matched": 12.5,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "\u0422\u0443",
+          "isotropic_matched": 12.5,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "\u0410\u0414",
+          "isotropic_matched": 62.5,
+          "isotropic_movement2": 62.5
+        },
+        {
+          "pair": "\u0414\u0423",
+          "isotropic_matched": 0.0,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "\u0429\u0423",
+          "isotropic_matched": 12.5,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "\u0419\u0401",
+          "isotropic_matched": 12.5,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "\u0457\u045e",
+          "isotropic_matched": 12.5,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "\u042f\u0422",
+          "isotropic_matched": 12.5,
+          "isotropic_movement2": 12.5
+        },
+        {
+          "pair": "\u039b\u03a9",
+          "isotropic_matched": 37.5,
+          "isotropic_movement2": 37.5
+        },
+        {
+          "pair": "\u0391\u03a4",
+          "isotropic_matched": -100.0,
+          "isotropic_movement2": -87.5
+        },
+        {
+          "pair": "18",
+          "isotropic_matched": -75.0,
+          "isotropic_movement2": -62.5
+        },
+        {
+          "pair": "%+",
+          "isotropic_matched": -25.0,
+          "isotropic_movement2": -25.0
+        },
+        {
+          "pair": "()",
+          "isotropic_matched": -12.5,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "@&",
+          "isotropic_matched": 37.5,
+          "isotropic_movement2": 37.5
+        }
+      ]
+    },
+    {
+      "file": "PT-Sans-Bold-Italic.ttf",
+      "sha256": "81ac221cdd02bccfa679c74adb122478e9d092e65a722e31ca11469961483785",
+      "rows": [
+        {
+          "pair": "AV",
+          "isotropic_matched": -112.5,
+          "isotropic_movement2": -112.5
+        },
+        {
+          "pair": "VA",
+          "isotropic_matched": -87.5,
+          "isotropic_movement2": -75.0
+        },
+        {
+          "pair": "To",
+          "isotropic_matched": -125.0,
+          "isotropic_movement2": -125.0
+        },
+        {
+          "pair": "Ta",
+          "isotropic_matched": -137.5,
+          "isotropic_movement2": -125.0
+        },
+        {
+          "pair": "LT",
+          "isotropic_matched": -162.5,
+          "isotropic_movement2": -150.0
+        },
+        {
+          "pair": "HO",
+          "isotropic_matched": 0.0,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "OO",
+          "isotropic_matched": -12.5,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "oo",
+          "isotropic_matched": 12.5,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "\u0131\u0131",
+          "isotropic_matched": 0.0,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "V\u0131",
+          "isotropic_matched": -62.5,
+          "isotropic_movement2": -50.0
+        },
+        {
+          "pair": "\u0413\u0410",
+          "isotropic_matched": -125.0,
+          "isotropic_movement2": -112.5
+        },
+        {
+          "pair": "\u0410\u0413",
+          "isotropic_matched": -25.0,
+          "isotropic_movement2": -12.5
+        },
+        {
+          "pair": "\u0416\u0410",
+          "isotropic_matched": 50.0,
+          "isotropic_movement2": 37.5
+        },
+        {
+          "pair": "\u0424\u041e",
+          "isotropic_matched": 0.0,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "\u0414\u041b",
+          "isotropic_matched": 50.0,
+          "isotropic_movement2": 37.5
+        },
+        {
+          "pair": "\u0429\u0410",
+          "isotropic_matched": 25.0,
+          "isotropic_movement2": 12.5
+        },
+        {
+          "pair": "\u0423\u0414",
+          "isotropic_matched": -87.5,
+          "isotropic_movement2": -75.0
+        },
+        {
+          "pair": "\u041b\u0422",
+          "isotropic_matched": -12.5,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "\u0422\u0443",
+          "isotropic_matched": -125.0,
+          "isotropic_movement2": -62.5
+        },
+        {
+          "pair": "\u0410\u0414",
+          "isotropic_matched": 37.5,
+          "isotropic_movement2": 37.5
+        },
+        {
+          "pair": "\u0414\u0423",
+          "isotropic_matched": -50.0,
+          "isotropic_movement2": -37.5
+        },
+        {
+          "pair": "\u0429\u0423",
+          "isotropic_matched": -50.0,
+          "isotropic_movement2": -37.5
+        },
+        {
+          "pair": "\u0419\u0401",
+          "isotropic_matched": 12.5,
+          "isotropic_movement2": 12.5
+        },
+        {
+          "pair": "\u0457\u045e",
+          "isotropic_matched": 12.5,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "\u042f\u0422",
+          "isotropic_matched": -25.0,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "18",
+          "isotropic_matched": -100.0,
+          "isotropic_movement2": -87.5
+        },
+        {
+          "pair": "%+",
+          "isotropic_matched": -62.5,
+          "isotropic_movement2": -50.0
+        },
+        {
+          "pair": "()",
+          "isotropic_matched": 50.0,
+          "isotropic_movement2": 37.5
+        },
+        {
+          "pair": "@&",
+          "isotropic_matched": -87.5,
+          "isotropic_movement2": -75.0
+        }
+      ]
+    },
+    {
+      "file": "PT-Sans-Bold.ttf",
+      "sha256": "3128bd5ecf01816e59a23d54c57a7a6b14615b07db53ff277c77376010265b05",
+      "rows": [
+        {
+          "pair": "AV",
+          "isotropic_matched": -100.0,
+          "isotropic_movement2": -87.5
+        },
+        {
+          "pair": "VA",
+          "isotropic_matched": -100.0,
+          "isotropic_movement2": -87.5
+        },
+        {
+          "pair": "To",
+          "isotropic_matched": -137.5,
+          "isotropic_movement2": -125.0
+        },
+        {
+          "pair": "Ta",
+          "isotropic_matched": -112.5,
+          "isotropic_movement2": -112.5
+        },
+        {
+          "pair": "LT",
+          "isotropic_matched": -175.0,
+          "isotropic_movement2": -162.5
+        },
+        {
+          "pair": "HO",
+          "isotropic_matched": 0.0,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "OO",
+          "isotropic_matched": -12.5,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "oo",
+          "isotropic_matched": 12.5,
+          "isotropic_movement2": 12.5
+        },
+        {
+          "pair": "\u0131\u0131",
+          "isotropic_matched": -25.0,
+          "isotropic_movement2": -12.5
+        },
+        {
+          "pair": "V\u0131",
+          "isotropic_matched": -75.0,
+          "isotropic_movement2": -75.0
+        },
+        {
+          "pair": "\u0413\u0410",
+          "isotropic_matched": -150.0,
+          "isotropic_movement2": -137.5
+        },
+        {
+          "pair": "\u0410\u0413",
+          "isotropic_matched": -12.5,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "\u0416\u0410",
+          "isotropic_matched": 50.0,
+          "isotropic_movement2": 37.5
+        },
+        {
+          "pair": "\u0424\u041e",
+          "isotropic_matched": 12.5,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "\u0414\u041b",
+          "isotropic_matched": 50.0,
+          "isotropic_movement2": 50.0
+        },
+        {
+          "pair": "\u0429\u0410",
+          "isotropic_matched": 25.0,
+          "isotropic_movement2": 12.5
+        },
+        {
+          "pair": "\u0423\u0414",
+          "isotropic_matched": -75.0,
+          "isotropic_movement2": -75.0
+        },
+        {
+          "pair": "\u041b\u0422",
+          "isotropic_matched": -25.0,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "\u0422\u0443",
+          "isotropic_matched": -125.0,
+          "isotropic_movement2": -75.0
+        },
+        {
+          "pair": "\u0410\u0414",
+          "isotropic_matched": 50.0,
+          "isotropic_movement2": 50.0
+        },
+        {
+          "pair": "\u0414\u0423",
+          "isotropic_matched": -37.5,
+          "isotropic_movement2": -37.5
+        },
+        {
+          "pair": "\u0429\u0423",
+          "isotropic_matched": -62.5,
+          "isotropic_movement2": -50.0
+        },
+        {
+          "pair": "\u0419\u0401",
+          "isotropic_matched": 12.5,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "\u0457\u045e",
+          "isotropic_matched": 12.5,
+          "isotropic_movement2": 12.5
+        },
+        {
+          "pair": "\u042f\u0422",
+          "isotropic_matched": -12.5,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "18",
+          "isotropic_matched": -75.0,
+          "isotropic_movement2": -62.5
+        },
+        {
+          "pair": "%+",
+          "isotropic_matched": -50.0,
+          "isotropic_movement2": -37.5
+        },
+        {
+          "pair": "()",
+          "isotropic_matched": 25.0,
+          "isotropic_movement2": 12.5
+        },
+        {
+          "pair": "@&",
+          "isotropic_matched": -112.5,
+          "isotropic_movement2": -112.5
+        }
+      ]
+    },
+    {
+      "file": "PT-Sans-Caption-Bold.ttf",
+      "sha256": "f49309c204cc6282831b545d68fb8c58c5e9889e93dd2fc45fc5fbdde1648bd5",
+      "rows": [
+        {
+          "pair": "AV",
+          "isotropic_matched": -125.0,
+          "isotropic_movement2": -125.0
+        },
+        {
+          "pair": "VA",
+          "isotropic_matched": -112.5,
+          "isotropic_movement2": -112.5
+        },
+        {
+          "pair": "To",
+          "isotropic_matched": -150.0,
+          "isotropic_movement2": -150.0
+        },
+        {
+          "pair": "Ta",
+          "isotropic_matched": -125.0,
+          "isotropic_movement2": -125.0
+        },
+        {
+          "pair": "LT",
+          "isotropic_matched": -200.0,
+          "isotropic_movement2": -175.0
+        },
+        {
+          "pair": "HO",
+          "isotropic_matched": -12.5,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "OO",
+          "isotropic_matched": -12.5,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "oo",
+          "isotropic_matched": 37.5,
+          "isotropic_movement2": 25.0
+        },
+        {
+          "pair": "\u0131\u0131",
+          "isotropic_matched": -25.0,
+          "isotropic_movement2": -12.5
+        },
+        {
+          "pair": "V\u0131",
+          "isotropic_matched": -87.5,
+          "isotropic_movement2": -75.0
+        },
+        {
+          "pair": "\u0413\u0410",
+          "isotropic_matched": -150.0,
+          "isotropic_movement2": -137.5
+        },
+        {
+          "pair": "\u0410\u0413",
+          "isotropic_matched": -25.0,
+          "isotropic_movement2": -12.5
+        },
+        {
+          "pair": "\u0416\u0410",
+          "isotropic_matched": 50.0,
+          "isotropic_movement2": 37.5
+        },
+        {
+          "pair": "\u0424\u041e",
+          "isotropic_matched": -12.5,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "\u0414\u041b",
+          "isotropic_matched": 50.0,
+          "isotropic_movement2": 50.0
+        },
+        {
+          "pair": "\u0429\u0410",
+          "isotropic_matched": 37.5,
+          "isotropic_movement2": 25.0
+        },
+        {
+          "pair": "\u0423\u0414",
+          "isotropic_matched": -100.0,
+          "isotropic_movement2": -100.0
+        },
+        {
+          "pair": "\u041b\u0422",
+          "isotropic_matched": -12.5,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "\u0422\u0443",
+          "isotropic_matched": -137.5,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "\u0410\u0414",
+          "isotropic_matched": 37.5,
+          "isotropic_movement2": 37.5
+        },
+        {
+          "pair": "\u0414\u0423",
+          "isotropic_matched": -50.0,
+          "isotropic_movement2": -37.5
+        },
+        {
+          "pair": "\u0429\u0423",
+          "isotropic_matched": -50.0,
+          "isotropic_movement2": -37.5
+        },
+        {
+          "pair": "\u0419\u0401",
+          "isotropic_matched": 12.5,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "\u0457\u045e",
+          "isotropic_matched": 12.5,
+          "isotropic_movement2": 12.5
+        },
+        {
+          "pair": "\u042f\u0422",
+          "isotropic_matched": -12.5,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "18",
+          "isotropic_matched": -75.0,
+          "isotropic_movement2": -62.5
+        },
+        {
+          "pair": "%+",
+          "isotropic_matched": -62.5,
+          "isotropic_movement2": -50.0
+        },
+        {
+          "pair": "()",
+          "isotropic_matched": 25.0,
+          "isotropic_movement2": 12.5
+        },
+        {
+          "pair": "@&",
+          "isotropic_matched": -137.5,
+          "isotropic_movement2": -125.0
+        }
+      ]
+    },
+    {
+      "file": "PT-Sans-Caption.ttf",
+      "sha256": "91d763dd9e8284938be814b76919b0bd97510ec342434e7ec7a56f9fc58b36c4",
+      "rows": [
+        {
+          "pair": "AV",
+          "isotropic_matched": -100.0,
+          "isotropic_movement2": -100.0
+        },
+        {
+          "pair": "VA",
+          "isotropic_matched": -87.5,
+          "isotropic_movement2": -75.0
+        },
+        {
+          "pair": "To",
+          "isotropic_matched": -162.5,
+          "isotropic_movement2": -150.0
+        },
+        {
+          "pair": "Ta",
+          "isotropic_matched": -150.0,
+          "isotropic_movement2": -137.5
+        },
+        {
+          "pair": "LT",
+          "isotropic_matched": -212.5,
+          "isotropic_movement2": -200.0
+        },
+        {
+          "pair": "HO",
+          "isotropic_matched": 0.0,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "OO",
+          "isotropic_matched": 12.5,
+          "isotropic_movement2": 12.5
+        },
+        {
+          "pair": "oo",
+          "isotropic_matched": 25.0,
+          "isotropic_movement2": 25.0
+        },
+        {
+          "pair": "\u0131\u0131",
+          "isotropic_matched": -50.0,
+          "isotropic_movement2": -37.5
+        },
+        {
+          "pair": "V\u0131",
+          "isotropic_matched": -62.5,
+          "isotropic_movement2": -62.5
+        },
+        {
+          "pair": "\u0413\u0410",
+          "isotropic_matched": -162.5,
+          "isotropic_movement2": -150.0
+        },
+        {
+          "pair": "\u0410\u0413",
+          "isotropic_matched": -12.5,
+          "isotropic_movement2": -12.5
+        },
+        {
+          "pair": "\u0416\u0410",
+          "isotropic_matched": 37.5,
+          "isotropic_movement2": 25.0
+        },
+        {
+          "pair": "\u0424\u041e",
+          "isotropic_matched": 25.0,
+          "isotropic_movement2": 12.5
+        },
+        {
+          "pair": "\u0414\u041b",
+          "isotropic_matched": 37.5,
+          "isotropic_movement2": 25.0
+        },
+        {
+          "pair": "\u0429\u0410",
+          "isotropic_matched": 37.5,
+          "isotropic_movement2": 25.0
+        },
+        {
+          "pair": "\u0423\u0414",
+          "isotropic_matched": -87.5,
+          "isotropic_movement2": -87.5
+        },
+        {
+          "pair": "\u041b\u0422",
+          "isotropic_matched": -50.0,
+          "isotropic_movement2": -50.0
+        },
+        {
+          "pair": "\u0422\u0443",
+          "isotropic_matched": -125.0,
+          "isotropic_movement2": -125.0
+        },
+        {
+          "pair": "\u0410\u0414",
+          "isotropic_matched": 50.0,
+          "isotropic_movement2": 50.0
+        },
+        {
+          "pair": "\u0414\u0423",
+          "isotropic_matched": -37.5,
+          "isotropic_movement2": -37.5
+        },
+        {
+          "pair": "\u0429\u0423",
+          "isotropic_matched": -37.5,
+          "isotropic_movement2": -37.5
+        },
+        {
+          "pair": "\u0419\u0401",
+          "isotropic_matched": -12.5,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "\u0457\u045e",
+          "isotropic_matched": 0.0,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "\u042f\u0422",
+          "isotropic_matched": -50.0,
+          "isotropic_movement2": -50.0
+        },
+        {
+          "pair": "18",
+          "isotropic_matched": -100.0,
+          "isotropic_movement2": -100.0
+        },
+        {
+          "pair": "%+",
+          "isotropic_matched": -25.0,
+          "isotropic_movement2": -25.0
+        },
+        {
+          "pair": "()",
+          "isotropic_matched": 37.5,
+          "isotropic_movement2": 37.5
+        },
+        {
+          "pair": "@&",
+          "isotropic_matched": -112.5,
+          "isotropic_movement2": -100.0
+        }
+      ]
+    },
+    {
+      "file": "PT-Sans-Italic.ttf",
+      "sha256": "5a90fe2d0cd798700935240580bdcc12c0ffc9102c0c7163b3418e13bc21debd",
+      "rows": [
+        {
+          "pair": "AV",
+          "isotropic_matched": -87.5,
+          "isotropic_movement2": -87.5
+        },
+        {
+          "pair": "VA",
+          "isotropic_matched": -50.0,
+          "isotropic_movement2": -50.0
+        },
+        {
+          "pair": "To",
+          "isotropic_matched": -125.0,
+          "isotropic_movement2": -125.0
+        },
+        {
+          "pair": "Ta",
+          "isotropic_matched": -125.0,
+          "isotropic_movement2": -125.0
+        },
+        {
+          "pair": "LT",
+          "isotropic_matched": -175.0,
+          "isotropic_movement2": -162.5
+        },
+        {
+          "pair": "HO",
+          "isotropic_matched": 12.5,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "OO",
+          "isotropic_matched": 25.0,
+          "isotropic_movement2": 12.5
+        },
+        {
+          "pair": "oo",
+          "isotropic_matched": 25.0,
+          "isotropic_movement2": 12.5
+        },
+        {
+          "pair": "\u0131\u0131",
+          "isotropic_matched": -37.5,
+          "isotropic_movement2": -25.0
+        },
+        {
+          "pair": "V\u0131",
+          "isotropic_matched": -50.0,
+          "isotropic_movement2": -50.0
+        },
+        {
+          "pair": "\u0413\u0410",
+          "isotropic_matched": -150.0,
+          "isotropic_movement2": -137.5
+        },
+        {
+          "pair": "\u0410\u0413",
+          "isotropic_matched": -25.0,
+          "isotropic_movement2": -12.5
+        },
+        {
+          "pair": "\u0416\u0410",
+          "isotropic_matched": 37.5,
+          "isotropic_movement2": 25.0
+        },
+        {
+          "pair": "\u0424\u041e",
+          "isotropic_matched": 37.5,
+          "isotropic_movement2": 37.5
+        },
+        {
+          "pair": "\u0414\u041b",
+          "isotropic_matched": 25.0,
+          "isotropic_movement2": 12.5
+        },
+        {
+          "pair": "\u0429\u0410",
+          "isotropic_matched": 25.0,
+          "isotropic_movement2": 12.5
+        },
+        {
+          "pair": "\u0423\u0414",
+          "isotropic_matched": -62.5,
+          "isotropic_movement2": -62.5
+        },
+        {
+          "pair": "\u041b\u0422",
+          "isotropic_matched": -50.0,
+          "isotropic_movement2": -37.5
+        },
+        {
+          "pair": "\u0422\u0443",
+          "isotropic_matched": -125.0,
+          "isotropic_movement2": -125.0
+        },
+        {
+          "pair": "\u0410\u0414",
+          "isotropic_matched": 37.5,
+          "isotropic_movement2": 25.0
+        },
+        {
+          "pair": "\u0414\u0423",
+          "isotropic_matched": -50.0,
+          "isotropic_movement2": -50.0
+        },
+        {
+          "pair": "\u0429\u0423",
+          "isotropic_matched": -50.0,
+          "isotropic_movement2": -50.0
+        },
+        {
+          "pair": "\u0419\u0401",
+          "isotropic_matched": 0.0,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "\u0457\u045e",
+          "isotropic_matched": 0.0,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "\u042f\u0422",
+          "isotropic_matched": -37.5,
+          "isotropic_movement2": -25.0
+        },
+        {
+          "pair": "18",
+          "isotropic_matched": -112.5,
+          "isotropic_movement2": -112.5
+        },
+        {
+          "pair": "%+",
+          "isotropic_matched": -62.5,
+          "isotropic_movement2": -50.0
+        },
+        {
+          "pair": "()",
+          "isotropic_matched": 62.5,
+          "isotropic_movement2": 50.0
+        },
+        {
+          "pair": "@&",
+          "isotropic_matched": -62.5,
+          "isotropic_movement2": -62.5
+        }
+      ]
+    },
+    {
+      "file": "PT-Sans-Narrow-Bold.ttf",
+      "sha256": "e69d83bcf5bd647892b4e2b22f5098dabd55c989413513197722fc156fb9f00e",
+      "rows": [
+        {
+          "pair": "AV",
+          "isotropic_matched": -75.0,
+          "isotropic_movement2": -75.0
+        },
+        {
+          "pair": "VA",
+          "isotropic_matched": -62.5,
+          "isotropic_movement2": -62.5
+        },
+        {
+          "pair": "To",
+          "isotropic_matched": -125.0,
+          "isotropic_movement2": -112.5
+        },
+        {
+          "pair": "Ta",
+          "isotropic_matched": -112.5,
+          "isotropic_movement2": -112.5
+        },
+        {
+          "pair": "LT",
+          "isotropic_matched": -137.5,
+          "isotropic_movement2": -125.0
+        },
+        {
+          "pair": "HO",
+          "isotropic_matched": -12.5,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "OO",
+          "isotropic_matched": 0.0,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "oo",
+          "isotropic_matched": 0.0,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "\u0131\u0131",
+          "isotropic_matched": -37.5,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "V\u0131",
+          "isotropic_matched": -37.5,
+          "isotropic_movement2": -25.0
+        },
+        {
+          "pair": "\u0413\u0410",
+          "isotropic_matched": -100.0,
+          "isotropic_movement2": -87.5
+        },
+        {
+          "pair": "\u0410\u0413",
+          "isotropic_matched": 0.0,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "\u0416\u0410",
+          "isotropic_matched": 50.0,
+          "isotropic_movement2": 37.5
+        },
+        {
+          "pair": "\u0424\u041e",
+          "isotropic_matched": 0.0,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "\u0414\u041b",
+          "isotropic_matched": 50.0,
+          "isotropic_movement2": 37.5
+        },
+        {
+          "pair": "\u0429\u0410",
+          "isotropic_matched": 37.5,
+          "isotropic_movement2": 25.0
+        },
+        {
+          "pair": "\u0423\u0414",
+          "isotropic_matched": -62.5,
+          "isotropic_movement2": -62.5
+        },
+        {
+          "pair": "\u041b\u0422",
+          "isotropic_matched": 0.0,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "\u0422\u0443",
+          "isotropic_matched": -112.5,
+          "isotropic_movement2": -100.0
+        },
+        {
+          "pair": "\u0410\u0414",
+          "isotropic_matched": 50.0,
+          "isotropic_movement2": 37.5
+        },
+        {
+          "pair": "\u0414\u0423",
+          "isotropic_matched": -25.0,
+          "isotropic_movement2": -12.5
+        },
+        {
+          "pair": "\u0429\u0423",
+          "isotropic_matched": -25.0,
+          "isotropic_movement2": -12.5
+        },
+        {
+          "pair": "\u0419\u0401",
+          "isotropic_matched": 12.5,
+          "isotropic_movement2": 12.5
+        },
+        {
+          "pair": "\u0457\u045e",
+          "isotropic_matched": 0.0,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "\u042f\u0422",
+          "isotropic_matched": -12.5,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "18",
+          "isotropic_matched": -62.5,
+          "isotropic_movement2": -50.0
+        },
+        {
+          "pair": "%+",
+          "isotropic_matched": -50.0,
+          "isotropic_movement2": -37.5
+        },
+        {
+          "pair": "()",
+          "isotropic_matched": 25.0,
+          "isotropic_movement2": 12.5
+        },
+        {
+          "pair": "@&",
+          "isotropic_matched": -75.0,
+          "isotropic_movement2": -62.5
+        }
+      ]
+    },
+    {
+      "file": "PT-Sans-Narrow.ttf",
+      "sha256": "4102edda03059163771869d258df54ac8563c408fa6e9ef75b2ddc85eabea6f4",
+      "rows": [
+        {
+          "pair": "AV",
+          "isotropic_matched": -62.5,
+          "isotropic_movement2": -62.5
+        },
+        {
+          "pair": "VA",
+          "isotropic_matched": -62.5,
+          "isotropic_movement2": -50.0
+        },
+        {
+          "pair": "To",
+          "isotropic_matched": -125.0,
+          "isotropic_movement2": -125.0
+        },
+        {
+          "pair": "Ta",
+          "isotropic_matched": -137.5,
+          "isotropic_movement2": -125.0
+        },
+        {
+          "pair": "LT",
+          "isotropic_matched": -150.0,
+          "isotropic_movement2": -137.5
+        },
+        {
+          "pair": "HO",
+          "isotropic_matched": 0.0,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "OO",
+          "isotropic_matched": 0.0,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "oo",
+          "isotropic_matched": 12.5,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "\u0131\u0131",
+          "isotropic_matched": -37.5,
+          "isotropic_movement2": -37.5
+        },
+        {
+          "pair": "V\u0131",
+          "isotropic_matched": -62.5,
+          "isotropic_movement2": -62.5
+        },
+        {
+          "pair": "\u0413\u0410",
+          "isotropic_matched": -125.0,
+          "isotropic_movement2": -112.5
+        },
+        {
+          "pair": "\u0410\u0413",
+          "isotropic_matched": -25.0,
+          "isotropic_movement2": -12.5
+        },
+        {
+          "pair": "\u0416\u0410",
+          "isotropic_matched": 37.5,
+          "isotropic_movement2": 25.0
+        },
+        {
+          "pair": "\u0424\u041e",
+          "isotropic_matched": 0.0,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "\u0414\u041b",
+          "isotropic_matched": 37.5,
+          "isotropic_movement2": 25.0
+        },
+        {
+          "pair": "\u0429\u0410",
+          "isotropic_matched": 25.0,
+          "isotropic_movement2": 12.5
+        },
+        {
+          "pair": "\u0423\u0414",
+          "isotropic_matched": -75.0,
+          "isotropic_movement2": -62.5
+        },
+        {
+          "pair": "\u041b\u0422",
+          "isotropic_matched": -25.0,
+          "isotropic_movement2": -12.5
+        },
+        {
+          "pair": "\u0422\u0443",
+          "isotropic_matched": -137.5,
+          "isotropic_movement2": -137.5
+        },
+        {
+          "pair": "\u0410\u0414",
+          "isotropic_matched": 37.5,
+          "isotropic_movement2": 25.0
+        },
+        {
+          "pair": "\u0414\u0423",
+          "isotropic_matched": -37.5,
+          "isotropic_movement2": -25.0
+        },
+        {
+          "pair": "\u0429\u0423",
+          "isotropic_matched": -37.5,
+          "isotropic_movement2": -25.0
+        },
+        {
+          "pair": "\u0419\u0401",
+          "isotropic_matched": 0.0,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "\u0457\u045e",
+          "isotropic_matched": -12.5,
+          "isotropic_movement2": -12.5
+        },
+        {
+          "pair": "\u042f\u0422",
+          "isotropic_matched": -25.0,
+          "isotropic_movement2": -12.5
+        },
+        {
+          "pair": "18",
+          "isotropic_matched": -87.5,
+          "isotropic_movement2": -87.5
+        },
+        {
+          "pair": "%+",
+          "isotropic_matched": -62.5,
+          "isotropic_movement2": -37.5
+        },
+        {
+          "pair": "()",
+          "isotropic_matched": -12.5,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "@&",
+          "isotropic_matched": -87.5,
+          "isotropic_movement2": -87.5
+        }
+      ]
+    },
+    {
+      "file": "PT-Sans.ttf",
+      "sha256": "9cc831490532009bae2b3ce0d39c62adfc889060beb421593bfd9d2396d0f10a",
+      "rows": [
+        {
+          "pair": "AV",
+          "isotropic_matched": -75.0,
+          "isotropic_movement2": -75.0
+        },
+        {
+          "pair": "VA",
+          "isotropic_matched": -62.5,
+          "isotropic_movement2": -62.5
+        },
+        {
+          "pair": "To",
+          "isotropic_matched": -125.0,
+          "isotropic_movement2": -125.0
+        },
+        {
+          "pair": "Ta",
+          "isotropic_matched": -125.0,
+          "isotropic_movement2": -125.0
+        },
+        {
+          "pair": "LT",
+          "isotropic_matched": -200.0,
+          "isotropic_movement2": -187.5
+        },
+        {
+          "pair": "HO",
+          "isotropic_matched": 0.0,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "OO",
+          "isotropic_matched": 12.5,
+          "isotropic_movement2": 12.5
+        },
+        {
+          "pair": "oo",
+          "isotropic_matched": 25.0,
+          "isotropic_movement2": 25.0
+        },
+        {
+          "pair": "\u0131\u0131",
+          "isotropic_matched": -37.5,
+          "isotropic_movement2": -25.0
+        },
+        {
+          "pair": "V\u0131",
+          "isotropic_matched": -50.0,
+          "isotropic_movement2": -50.0
+        },
+        {
+          "pair": "\u0413\u0410",
+          "isotropic_matched": -137.5,
+          "isotropic_movement2": -137.5
+        },
+        {
+          "pair": "\u0410\u0413",
+          "isotropic_matched": -12.5,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "\u0416\u0410",
+          "isotropic_matched": 37.5,
+          "isotropic_movement2": 25.0
+        },
+        {
+          "pair": "\u0424\u041e",
+          "isotropic_matched": 37.5,
+          "isotropic_movement2": 37.5
+        },
+        {
+          "pair": "\u0414\u041b",
+          "isotropic_matched": 12.5,
+          "isotropic_movement2": 12.5
+        },
+        {
+          "pair": "\u0429\u0410",
+          "isotropic_matched": 25.0,
+          "isotropic_movement2": 25.0
+        },
+        {
+          "pair": "\u0423\u0414",
+          "isotropic_matched": -62.5,
+          "isotropic_movement2": -62.5
+        },
+        {
+          "pair": "\u041b\u0422",
+          "isotropic_matched": -50.0,
+          "isotropic_movement2": -37.5
+        },
+        {
+          "pair": "\u0422\u0443",
+          "isotropic_matched": -125.0,
+          "isotropic_movement2": -125.0
+        },
+        {
+          "pair": "\u0410\u0414",
+          "isotropic_matched": 50.0,
+          "isotropic_movement2": 37.5
+        },
+        {
+          "pair": "\u0414\u0423",
+          "isotropic_matched": -37.5,
+          "isotropic_movement2": -37.5
+        },
+        {
+          "pair": "\u0429\u0423",
+          "isotropic_matched": -37.5,
+          "isotropic_movement2": -37.5
+        },
+        {
+          "pair": "\u0419\u0401",
+          "isotropic_matched": 12.5,
+          "isotropic_movement2": 12.5
+        },
+        {
+          "pair": "\u0457\u045e",
+          "isotropic_matched": 0.0,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "\u042f\u0422",
+          "isotropic_matched": -50.0,
+          "isotropic_movement2": -37.5
+        },
+        {
+          "pair": "18",
+          "isotropic_matched": -100.0,
+          "isotropic_movement2": -100.0
+        },
+        {
+          "pair": "%+",
+          "isotropic_matched": -37.5,
+          "isotropic_movement2": -25.0
+        },
+        {
+          "pair": "()",
+          "isotropic_matched": 50.0,
+          "isotropic_movement2": 37.5
+        },
+        {
+          "pair": "@&",
+          "isotropic_matched": -87.5,
+          "isotropic_movement2": -87.5
+        }
+      ]
+    },
+    {
+      "file": "PT-Serif-Bold-Italic.ttf",
+      "sha256": "f003788ba08981eb0988b3557a6f224a53dab49c20e283e8b74d5af3c466f8be",
+      "rows": [
+        {
+          "pair": "AV",
+          "isotropic_matched": -212.5,
+          "isotropic_movement2": -212.5
+        },
+        {
+          "pair": "VA",
+          "isotropic_matched": -137.5,
+          "isotropic_movement2": -137.5
+        },
+        {
+          "pair": "To",
+          "isotropic_matched": -62.5,
+          "isotropic_movement2": -37.5
+        },
+        {
+          "pair": "Ta",
+          "isotropic_matched": -75.0,
+          "isotropic_movement2": -50.0
+        },
+        {
+          "pair": "LT",
+          "isotropic_matched": -112.5,
+          "isotropic_movement2": -100.0
+        },
+        {
+          "pair": "HO",
+          "isotropic_matched": -12.5,
+          "isotropic_movement2": -12.5
+        },
+        {
+          "pair": "OO",
+          "isotropic_matched": 0.0,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "oo",
+          "isotropic_matched": 12.5,
+          "isotropic_movement2": 12.5
+        },
+        {
+          "pair": "\u0131\u0131",
+          "isotropic_matched": 0.0,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "V\u0131",
+          "isotropic_matched": -50.0,
+          "isotropic_movement2": -50.0
+        },
+        {
+          "pair": "\u0413\u0410",
+          "isotropic_matched": -125.0,
+          "isotropic_movement2": -125.0
+        },
+        {
+          "pair": "\u0410\u0413",
+          "isotropic_matched": 37.5,
+          "isotropic_movement2": 25.0
+        },
+        {
+          "pair": "\u0416\u0410",
+          "isotropic_matched": 50.0,
+          "isotropic_movement2": 37.5
+        },
+        {
+          "pair": "\u0424\u041e",
+          "isotropic_matched": 12.5,
+          "isotropic_movement2": 12.5
+        },
+        {
+          "pair": "\u0414\u041b",
+          "isotropic_matched": 37.5,
+          "isotropic_movement2": 25.0
+        },
+        {
+          "pair": "\u0429\u0410",
+          "isotropic_matched": 62.5,
+          "isotropic_movement2": 50.0
+        },
+        {
+          "pair": "\u0423\u0414",
+          "isotropic_matched": -50.0,
+          "isotropic_movement2": -37.5
+        },
+        {
+          "pair": "\u041b\u0422",
+          "isotropic_matched": 25.0,
+          "isotropic_movement2": 12.5
+        },
+        {
+          "pair": "\u0422\u0443",
+          "isotropic_matched": 75.0,
+          "isotropic_movement2": 62.5
+        },
+        {
+          "pair": "\u0410\u0414",
+          "isotropic_matched": 50.0,
+          "isotropic_movement2": 37.5
+        },
+        {
+          "pair": "\u0414\u0423",
+          "isotropic_matched": 12.5,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "\u0429\u0423",
+          "isotropic_matched": 25.0,
+          "isotropic_movement2": 12.5
+        },
+        {
+          "pair": "\u0419\u0401",
+          "isotropic_matched": 25.0,
+          "isotropic_movement2": 12.5
+        },
+        {
+          "pair": "\u0457\u045e",
+          "isotropic_matched": 0.0,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "\u042f\u0422",
+          "isotropic_matched": 12.5,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "18",
+          "isotropic_matched": -87.5,
+          "isotropic_movement2": -87.5
+        },
+        {
+          "pair": "%+",
+          "isotropic_matched": -100.0,
+          "isotropic_movement2": -75.0
+        },
+        {
+          "pair": "()",
+          "isotropic_matched": 37.5,
+          "isotropic_movement2": 25.0
+        },
+        {
+          "pair": "@&",
+          "isotropic_matched": -37.5,
+          "isotropic_movement2": -37.5
+        }
+      ]
+    },
+    {
+      "file": "PT-Serif-Bold.ttf",
+      "sha256": "038ba7336bd7ea14f12ad155bed51a4345cac5153275d521dec3ba04021c526e",
+      "rows": [
+        {
+          "pair": "AV",
+          "isotropic_matched": -187.5,
+          "isotropic_movement2": -175.0
+        },
+        {
+          "pair": "VA",
+          "isotropic_matched": -150.0,
+          "isotropic_movement2": -150.0
+        },
+        {
+          "pair": "To",
+          "isotropic_matched": -87.5,
+          "isotropic_movement2": -75.0
+        },
+        {
+          "pair": "Ta",
+          "isotropic_matched": -50.0,
+          "isotropic_movement2": -37.5
+        },
+        {
+          "pair": "LT",
+          "isotropic_matched": -125.0,
+          "isotropic_movement2": -112.5
+        },
+        {
+          "pair": "HO",
+          "isotropic_matched": -25.0,
+          "isotropic_movement2": -25.0
+        },
+        {
+          "pair": "OO",
+          "isotropic_matched": 12.5,
+          "isotropic_movement2": 12.5
+        },
+        {
+          "pair": "oo",
+          "isotropic_matched": 12.5,
+          "isotropic_movement2": 12.5
+        },
+        {
+          "pair": "\u0131\u0131",
+          "isotropic_matched": 0.0,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "V\u0131",
+          "isotropic_matched": -75.0,
+          "isotropic_movement2": -75.0
+        },
+        {
+          "pair": "\u0413\u0410",
+          "isotropic_matched": -125.0,
+          "isotropic_movement2": -125.0
+        },
+        {
+          "pair": "\u0410\u0413",
+          "isotropic_matched": 25.0,
+          "isotropic_movement2": 12.5
+        },
+        {
+          "pair": "\u0416\u0410",
+          "isotropic_matched": 50.0,
+          "isotropic_movement2": 37.5
+        },
+        {
+          "pair": "\u0424\u041e",
+          "isotropic_matched": 12.5,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "\u0414\u041b",
+          "isotropic_matched": 37.5,
+          "isotropic_movement2": 12.5
+        },
+        {
+          "pair": "\u0429\u0410",
+          "isotropic_matched": 37.5,
+          "isotropic_movement2": 25.0
+        },
+        {
+          "pair": "\u0423\u0414",
+          "isotropic_matched": -50.0,
+          "isotropic_movement2": -37.5
+        },
+        {
+          "pair": "\u041b\u0422",
+          "isotropic_matched": 12.5,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "\u0422\u0443",
+          "isotropic_matched": 37.5,
+          "isotropic_movement2": 25.0
+        },
+        {
+          "pair": "\u0410\u0414",
+          "isotropic_matched": 50.0,
+          "isotropic_movement2": 37.5
+        },
+        {
+          "pair": "\u0414\u0423",
+          "isotropic_matched": 0.0,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "\u0429\u0423",
+          "isotropic_matched": -12.5,
+          "isotropic_movement2": -12.5
+        },
+        {
+          "pair": "\u0419\u0401",
+          "isotropic_matched": 25.0,
+          "isotropic_movement2": 25.0
+        },
+        {
+          "pair": "\u0457\u045e",
+          "isotropic_matched": 0.0,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "\u042f\u0422",
+          "isotropic_matched": 25.0,
+          "isotropic_movement2": 12.5
+        },
+        {
+          "pair": "18",
+          "isotropic_matched": -100.0,
+          "isotropic_movement2": -87.5
+        },
+        {
+          "pair": "%+",
+          "isotropic_matched": -100.0,
+          "isotropic_movement2": -87.5
+        },
+        {
+          "pair": "()",
+          "isotropic_matched": 25.0,
+          "isotropic_movement2": 12.5
+        },
+        {
+          "pair": "@&",
+          "isotropic_matched": -87.5,
+          "isotropic_movement2": -75.0
+        }
+      ]
+    },
+    {
+      "file": "PT-Serif-Caption-Italic.ttf",
+      "sha256": "afe69233498676c418383b9defda8aace407eca0e86f4499d9ba4e9f494f9da5",
+      "rows": [
+        {
+          "pair": "AV",
+          "isotropic_matched": -200.0,
+          "isotropic_movement2": -200.0
+        },
+        {
+          "pair": "VA",
+          "isotropic_matched": -137.5,
+          "isotropic_movement2": -137.5
+        },
+        {
+          "pair": "To",
+          "isotropic_matched": -75.0,
+          "isotropic_movement2": -37.5
+        },
+        {
+          "pair": "Ta",
+          "isotropic_matched": -87.5,
+          "isotropic_movement2": -50.0
+        },
+        {
+          "pair": "LT",
+          "isotropic_matched": -137.5,
+          "isotropic_movement2": -125.0
+        },
+        {
+          "pair": "HO",
+          "isotropic_matched": -37.5,
+          "isotropic_movement2": -25.0
+        },
+        {
+          "pair": "OO",
+          "isotropic_matched": -12.5,
+          "isotropic_movement2": -12.5
+        },
+        {
+          "pair": "oo",
+          "isotropic_matched": 37.5,
+          "isotropic_movement2": 37.5
+        },
+        {
+          "pair": "\u0131\u0131",
+          "isotropic_matched": 0.0,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "V\u0131",
+          "isotropic_matched": -37.5,
+          "isotropic_movement2": -37.5
+        },
+        {
+          "pair": "\u0413\u0410",
+          "isotropic_matched": -137.5,
+          "isotropic_movement2": -125.0
+        },
+        {
+          "pair": "\u0410\u0413",
+          "isotropic_matched": 25.0,
+          "isotropic_movement2": 12.5
+        },
+        {
+          "pair": "\u0416\u0410",
+          "isotropic_matched": 62.5,
+          "isotropic_movement2": 50.0
+        },
+        {
+          "pair": "\u0424\u041e",
+          "isotropic_matched": -12.5,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "\u0414\u041b",
+          "isotropic_matched": 0.0,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "\u0429\u0410",
+          "isotropic_matched": 37.5,
+          "isotropic_movement2": 25.0
+        },
+        {
+          "pair": "\u0423\u0414",
+          "isotropic_matched": -75.0,
+          "isotropic_movement2": -62.5
+        },
+        {
+          "pair": "\u041b\u0422",
+          "isotropic_matched": 12.5,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "\u0422\u0443",
+          "isotropic_matched": 62.5,
+          "isotropic_movement2": 50.0
+        },
+        {
+          "pair": "\u0410\u0414",
+          "isotropic_matched": 62.5,
+          "isotropic_movement2": 50.0
+        },
+        {
+          "pair": "\u0414\u0423",
+          "isotropic_matched": 12.5,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "\u0429\u0423",
+          "isotropic_matched": 25.0,
+          "isotropic_movement2": 12.5
+        },
+        {
+          "pair": "\u0419\u0401",
+          "isotropic_matched": 12.5,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "\u0457\u045e",
+          "isotropic_matched": 25.0,
+          "isotropic_movement2": 25.0
+        },
+        {
+          "pair": "\u042f\u0422",
+          "isotropic_matched": 12.5,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "18",
+          "isotropic_matched": -150.0,
+          "isotropic_movement2": -150.0
+        },
+        {
+          "pair": "%+",
+          "isotropic_matched": -150.0,
+          "isotropic_movement2": -137.5
+        },
+        {
+          "pair": "()",
+          "isotropic_matched": 0.0,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "@&",
+          "isotropic_matched": -87.5,
+          "isotropic_movement2": -87.5
+        }
+      ]
+    },
+    {
+      "file": "PT-Serif-Caption.ttf",
+      "sha256": "d17d47f44e840eee017f839b27dff3c94c7afe7743eff308d4bd11f7018b69af",
+      "rows": [
+        {
+          "pair": "AV",
+          "isotropic_matched": -162.5,
+          "isotropic_movement2": -162.5
+        },
+        {
+          "pair": "VA",
+          "isotropic_matched": -150.0,
+          "isotropic_movement2": -150.0
+        },
+        {
+          "pair": "To",
+          "isotropic_matched": -87.5,
+          "isotropic_movement2": -75.0
+        },
+        {
+          "pair": "Ta",
+          "isotropic_matched": -75.0,
+          "isotropic_movement2": -62.5
+        },
+        {
+          "pair": "LT",
+          "isotropic_matched": -150.0,
+          "isotropic_movement2": -150.0
+        },
+        {
+          "pair": "HO",
+          "isotropic_matched": -25.0,
+          "isotropic_movement2": -25.0
+        },
+        {
+          "pair": "OO",
+          "isotropic_matched": 12.5,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "oo",
+          "isotropic_matched": 25.0,
+          "isotropic_movement2": 12.5
+        },
+        {
+          "pair": "\u0131\u0131",
+          "isotropic_matched": -12.5,
+          "isotropic_movement2": -12.5
+        },
+        {
+          "pair": "V\u0131",
+          "isotropic_matched": -75.0,
+          "isotropic_movement2": -62.5
+        },
+        {
+          "pair": "\u0413\u0410",
+          "isotropic_matched": -137.5,
+          "isotropic_movement2": -137.5
+        },
+        {
+          "pair": "\u0410\u0413",
+          "isotropic_matched": 12.5,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "\u0416\u0410",
+          "isotropic_matched": 50.0,
+          "isotropic_movement2": 37.5
+        },
+        {
+          "pair": "\u0424\u041e",
+          "isotropic_matched": 12.5,
+          "isotropic_movement2": 12.5
+        },
+        {
+          "pair": "\u0414\u041b",
+          "isotropic_matched": 0.0,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "\u0429\u0410",
+          "isotropic_matched": 50.0,
+          "isotropic_movement2": 50.0
+        },
+        {
+          "pair": "\u0423\u0414",
+          "isotropic_matched": -87.5,
+          "isotropic_movement2": -75.0
+        },
+        {
+          "pair": "\u041b\u0422",
+          "isotropic_matched": 12.5,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "\u0422\u0443",
+          "isotropic_matched": 37.5,
+          "isotropic_movement2": 25.0
+        },
+        {
+          "pair": "\u0410\u0414",
+          "isotropic_matched": 50.0,
+          "isotropic_movement2": 50.0
+        },
+        {
+          "pair": "\u0414\u0423",
+          "isotropic_matched": 0.0,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "\u0429\u0423",
+          "isotropic_matched": 12.5,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "\u0419\u0401",
+          "isotropic_matched": 0.0,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "\u0457\u045e",
+          "isotropic_matched": -25.0,
+          "isotropic_movement2": -12.5
+        },
+        {
+          "pair": "\u042f\u0422",
+          "isotropic_matched": 0.0,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "18",
+          "isotropic_matched": -112.5,
+          "isotropic_movement2": -112.5
+        },
+        {
+          "pair": "%+",
+          "isotropic_matched": -112.5,
+          "isotropic_movement2": -100.0
+        },
+        {
+          "pair": "()",
+          "isotropic_matched": 12.5,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "@&",
+          "isotropic_matched": -112.5,
+          "isotropic_movement2": -100.0
+        }
+      ]
+    },
+    {
+      "file": "PT-Serif-Italic.ttf",
+      "sha256": "f57e95ff9dc85691a3b2e193f2028db36f6663939a46c0fc4f286d618b80b7ce",
+      "rows": [
+        {
+          "pair": "AV",
+          "isotropic_matched": -187.5,
+          "isotropic_movement2": -187.5
+        },
+        {
+          "pair": "VA",
+          "isotropic_matched": -125.0,
+          "isotropic_movement2": -112.5
+        },
+        {
+          "pair": "To",
+          "isotropic_matched": -75.0,
+          "isotropic_movement2": -75.0
+        },
+        {
+          "pair": "Ta",
+          "isotropic_matched": -100.0,
+          "isotropic_movement2": -87.5
+        },
+        {
+          "pair": "LT",
+          "isotropic_matched": -125.0,
+          "isotropic_movement2": -112.5
+        },
+        {
+          "pair": "HO",
+          "isotropic_matched": -12.5,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "OO",
+          "isotropic_matched": 37.5,
+          "isotropic_movement2": 25.0
+        },
+        {
+          "pair": "oo",
+          "isotropic_matched": 25.0,
+          "isotropic_movement2": 25.0
+        },
+        {
+          "pair": "\u0131\u0131",
+          "isotropic_matched": 0.0,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "V\u0131",
+          "isotropic_matched": -37.5,
+          "isotropic_movement2": -37.5
+        },
+        {
+          "pair": "\u0413\u0410",
+          "isotropic_matched": -125.0,
+          "isotropic_movement2": -125.0
+        },
+        {
+          "pair": "\u0410\u0413",
+          "isotropic_matched": 37.5,
+          "isotropic_movement2": 25.0
+        },
+        {
+          "pair": "\u0416\u0410",
+          "isotropic_matched": 62.5,
+          "isotropic_movement2": 50.0
+        },
+        {
+          "pair": "\u0424\u041e",
+          "isotropic_matched": 37.5,
+          "isotropic_movement2": 37.5
+        },
+        {
+          "pair": "\u0414\u041b",
+          "isotropic_matched": 50.0,
+          "isotropic_movement2": 37.5
+        },
+        {
+          "pair": "\u0429\u0410",
+          "isotropic_matched": 62.5,
+          "isotropic_movement2": 50.0
+        },
+        {
+          "pair": "\u0423\u0414",
+          "isotropic_matched": -50.0,
+          "isotropic_movement2": -37.5
+        },
+        {
+          "pair": "\u041b\u0422",
+          "isotropic_matched": 12.5,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "\u0422\u0443",
+          "isotropic_matched": 50.0,
+          "isotropic_movement2": 25.0
+        },
+        {
+          "pair": "\u0410\u0414",
+          "isotropic_matched": 50.0,
+          "isotropic_movement2": 37.5
+        },
+        {
+          "pair": "\u0414\u0423",
+          "isotropic_matched": 12.5,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "\u0429\u0423",
+          "isotropic_matched": 12.5,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "\u0419\u0401",
+          "isotropic_matched": 25.0,
+          "isotropic_movement2": 12.5
+        },
+        {
+          "pair": "\u0457\u045e",
+          "isotropic_matched": -12.5,
+          "isotropic_movement2": -12.5
+        },
+        {
+          "pair": "\u042f\u0422",
+          "isotropic_matched": 0.0,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "18",
+          "isotropic_matched": -75.0,
+          "isotropic_movement2": -75.0
+        },
+        {
+          "pair": "%+",
+          "isotropic_matched": -100.0,
+          "isotropic_movement2": -87.5
+        },
+        {
+          "pair": "()",
+          "isotropic_matched": 37.5,
+          "isotropic_movement2": 25.0
+        },
+        {
+          "pair": "@&",
+          "isotropic_matched": -25.0,
+          "isotropic_movement2": -25.0
+        }
+      ]
+    },
+    {
+      "file": "PT-Serif.ttf",
+      "sha256": "a4951fade06ff8f09b7673aa81ffb65a8cd409e24d3289a6dc670bc4dda2557a",
+      "rows": [
+        {
+          "pair": "AV",
+          "isotropic_matched": -175.0,
+          "isotropic_movement2": -175.0
+        },
+        {
+          "pair": "VA",
+          "isotropic_matched": -137.5,
+          "isotropic_movement2": -137.5
+        },
+        {
+          "pair": "To",
+          "isotropic_matched": -112.5,
+          "isotropic_movement2": -100.0
+        },
+        {
+          "pair": "Ta",
+          "isotropic_matched": -87.5,
+          "isotropic_movement2": -75.0
+        },
+        {
+          "pair": "LT",
+          "isotropic_matched": -137.5,
+          "isotropic_movement2": -125.0
+        },
+        {
+          "pair": "HO",
+          "isotropic_matched": -12.5,
+          "isotropic_movement2": -12.5
+        },
+        {
+          "pair": "OO",
+          "isotropic_matched": 12.5,
+          "isotropic_movement2": 12.5
+        },
+        {
+          "pair": "oo",
+          "isotropic_matched": 37.5,
+          "isotropic_movement2": 37.5
+        },
+        {
+          "pair": "\u0131\u0131",
+          "isotropic_matched": -12.5,
+          "isotropic_movement2": -12.5
+        },
+        {
+          "pair": "V\u0131",
+          "isotropic_matched": -75.0,
+          "isotropic_movement2": -75.0
+        },
+        {
+          "pair": "\u0413\u0410",
+          "isotropic_matched": -150.0,
+          "isotropic_movement2": -137.5
+        },
+        {
+          "pair": "\u0410\u0413",
+          "isotropic_matched": 25.0,
+          "isotropic_movement2": 12.5
+        },
+        {
+          "pair": "\u0416\u0410",
+          "isotropic_matched": 50.0,
+          "isotropic_movement2": 37.5
+        },
+        {
+          "pair": "\u0424\u041e",
+          "isotropic_matched": 25.0,
+          "isotropic_movement2": 12.5
+        },
+        {
+          "pair": "\u0414\u041b",
+          "isotropic_matched": 37.5,
+          "isotropic_movement2": 25.0
+        },
+        {
+          "pair": "\u0429\u0410",
+          "isotropic_matched": 37.5,
+          "isotropic_movement2": 25.0
+        },
+        {
+          "pair": "\u0423\u0414",
+          "isotropic_matched": -50.0,
+          "isotropic_movement2": -50.0
+        },
+        {
+          "pair": "\u041b\u0422",
+          "isotropic_matched": 0.0,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "\u0422\u0443",
+          "isotropic_matched": 25.0,
+          "isotropic_movement2": 12.5
+        },
+        {
+          "pair": "\u0410\u0414",
+          "isotropic_matched": 50.0,
+          "isotropic_movement2": 37.5
+        },
+        {
+          "pair": "\u0414\u0423",
+          "isotropic_matched": 0.0,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "\u0429\u0423",
+          "isotropic_matched": -12.5,
+          "isotropic_movement2": -12.5
+        },
+        {
+          "pair": "\u0419\u0401",
+          "isotropic_matched": 12.5,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "\u0457\u045e",
+          "isotropic_matched": -25.0,
+          "isotropic_movement2": -12.5
+        },
+        {
+          "pair": "\u042f\u0422",
+          "isotropic_matched": 0.0,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "18",
+          "isotropic_matched": -100.0,
+          "isotropic_movement2": -100.0
+        },
+        {
+          "pair": "%+",
+          "isotropic_matched": -87.5,
+          "isotropic_movement2": -87.5
+        },
+        {
+          "pair": "()",
+          "isotropic_matched": 12.5,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "@&",
+          "isotropic_matched": -87.5,
+          "isotropic_movement2": -87.5
+        }
+      ]
+    },
+    {
+      "file": "STIX-Two-Text.ttf",
+      "sha256": "4f8315e7daf87b918cb6531052712af93a91acce867238fa7619c7e10d844eba",
+      "rows": [
+        {
+          "pair": "AV",
+          "isotropic_matched": -150.0,
+          "isotropic_movement2": -137.5
+        },
+        {
+          "pair": "VA",
+          "isotropic_matched": -112.5,
+          "isotropic_movement2": -112.5
+        },
+        {
+          "pair": "To",
+          "isotropic_matched": -37.5,
+          "isotropic_movement2": -37.5
+        },
+        {
+          "pair": "Ta",
+          "isotropic_matched": -25.0,
+          "isotropic_movement2": -25.0
+        },
+        {
+          "pair": "LT",
+          "isotropic_matched": -125.0,
+          "isotropic_movement2": -125.0
+        },
+        {
+          "pair": "HO",
+          "isotropic_matched": 0.0,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "OO",
+          "isotropic_matched": 50.0,
+          "isotropic_movement2": 37.5
+        },
+        {
+          "pair": "oo",
+          "isotropic_matched": 62.5,
+          "isotropic_movement2": 62.5
+        },
+        {
+          "pair": "\u0131\u0131",
+          "isotropic_matched": 0.0,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "V\u0131",
+          "isotropic_matched": -25.0,
+          "isotropic_movement2": -25.0
+        },
+        {
+          "pair": "\u0413\u0410",
+          "isotropic_matched": -125.0,
+          "isotropic_movement2": -125.0
+        },
+        {
+          "pair": "\u0410\u0413",
+          "isotropic_matched": 12.5,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "\u0416\u0410",
+          "isotropic_matched": 37.5,
+          "isotropic_movement2": 37.5
+        },
+        {
+          "pair": "\u0424\u041e",
+          "isotropic_matched": 50.0,
+          "isotropic_movement2": 50.0
+        },
+        {
+          "pair": "\u0414\u041b",
+          "isotropic_matched": 37.5,
+          "isotropic_movement2": 37.5
+        },
+        {
+          "pair": "\u0429\u0410",
+          "isotropic_matched": 25.0,
+          "isotropic_movement2": 25.0
+        },
+        {
+          "pair": "\u0423\u0414",
+          "isotropic_matched": -37.5,
+          "isotropic_movement2": -37.5
+        },
+        {
+          "pair": "\u041b\u0422",
+          "isotropic_matched": 12.5,
+          "isotropic_movement2": 12.5
+        },
+        {
+          "pair": "\u0422\u0443",
+          "isotropic_matched": 50.0,
+          "isotropic_movement2": 37.5
+        },
+        {
+          "pair": "\u0410\u0414",
+          "isotropic_matched": 75.0,
+          "isotropic_movement2": 75.0
+        },
+        {
+          "pair": "\u0414\u0423",
+          "isotropic_matched": 12.5,
+          "isotropic_movement2": 12.5
+        },
+        {
+          "pair": "\u0429\u0423",
+          "isotropic_matched": 0.0,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "\u0419\u0401",
+          "isotropic_matched": 12.5,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "\u0457\u045e",
+          "isotropic_matched": 25.0,
+          "isotropic_movement2": 25.0
+        },
+        {
+          "pair": "\u042f\u0422",
+          "isotropic_matched": 12.5,
+          "isotropic_movement2": 12.5
+        },
+        {
+          "pair": "\u039b\u03a9",
+          "isotropic_matched": 25.0,
+          "isotropic_movement2": 12.5
+        },
+        {
+          "pair": "\u0391\u03a4",
+          "isotropic_matched": -112.5,
+          "isotropic_movement2": -100.0
+        },
+        {
+          "pair": "18",
+          "isotropic_matched": -50.0,
+          "isotropic_movement2": -50.0
+        },
+        {
+          "pair": "%+",
+          "isotropic_matched": -12.5,
+          "isotropic_movement2": -12.5
+        },
+        {
+          "pair": "()",
+          "isotropic_matched": -25.0,
+          "isotropic_movement2": -12.5
+        },
+        {
+          "pair": "@&",
+          "isotropic_matched": 62.5,
+          "isotropic_movement2": 50.0
+        }
+      ]
+    },
+    {
+      "file": "Source-Sans-Pro-Bold.ttf",
+      "sha256": "daccddbe3dd60fe10f6e8a785eda187925da6b611141024dffa43626998dfc7c",
+      "rows": [
+        {
+          "pair": "AV",
+          "isotropic_matched": -12.5,
+          "isotropic_movement2": -12.5
+        },
+        {
+          "pair": "VA",
+          "isotropic_matched": -12.5,
+          "isotropic_movement2": -12.5
+        },
+        {
+          "pair": "To",
+          "isotropic_matched": -87.5,
+          "isotropic_movement2": -87.5
+        },
+        {
+          "pair": "Ta",
+          "isotropic_matched": -75.0,
+          "isotropic_movement2": -75.0
+        },
+        {
+          "pair": "LT",
+          "isotropic_matched": -187.5,
+          "isotropic_movement2": -175.0
+        },
+        {
+          "pair": "HO",
+          "isotropic_matched": 0.0,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "OO",
+          "isotropic_matched": 12.5,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "oo",
+          "isotropic_matched": 0.0,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "\u0131\u0131",
+          "isotropic_matched": 0.0,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "V\u0131",
+          "isotropic_matched": 0.0,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "\u0413\u0410",
+          "isotropic_matched": -125.0,
+          "isotropic_movement2": -125.0
+        },
+        {
+          "pair": "\u0410\u0413",
+          "isotropic_matched": 12.5,
+          "isotropic_movement2": 12.5
+        },
+        {
+          "pair": "\u0416\u0410",
+          "isotropic_matched": 50.0,
+          "isotropic_movement2": 37.5
+        },
+        {
+          "pair": "\u0424\u041e",
+          "isotropic_matched": 12.5,
+          "isotropic_movement2": 12.5
+        },
+        {
+          "pair": "\u0414\u041b",
+          "isotropic_matched": 62.5,
+          "isotropic_movement2": 50.0
+        },
+        {
+          "pair": "\u0429\u0410",
+          "isotropic_matched": 50.0,
+          "isotropic_movement2": 50.0
+        },
+        {
+          "pair": "\u0423\u0414",
+          "isotropic_matched": -75.0,
+          "isotropic_movement2": -62.5
+        },
+        {
+          "pair": "\u041b\u0422",
+          "isotropic_matched": -50.0,
+          "isotropic_movement2": -25.0
+        },
+        {
+          "pair": "\u0422\u0443",
+          "isotropic_matched": -75.0,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "\u0410\u0414",
+          "isotropic_matched": 62.5,
+          "isotropic_movement2": 50.0
+        },
+        {
+          "pair": "\u0414\u0423",
+          "isotropic_matched": 12.5,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "\u0429\u0423",
+          "isotropic_matched": 0.0,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "\u0419\u0401",
+          "isotropic_matched": 12.5,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "\u0457\u045e",
+          "isotropic_matched": 37.5,
+          "isotropic_movement2": 37.5
+        },
+        {
+          "pair": "\u042f\u0422",
+          "isotropic_matched": -50.0,
+          "isotropic_movement2": -25.0
+        },
+        {
+          "pair": "\u039b\u03a9",
+          "isotropic_matched": 25.0,
+          "isotropic_movement2": 25.0
+        },
+        {
+          "pair": "\u0391\u03a4",
+          "isotropic_matched": -75.0,
+          "isotropic_movement2": -75.0
+        },
+        {
+          "pair": "18",
+          "isotropic_matched": -37.5,
+          "isotropic_movement2": -37.5
+        },
+        {
+          "pair": "%+",
+          "isotropic_matched": 0.0,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "()",
+          "isotropic_matched": -37.5,
+          "isotropic_movement2": -37.5
+        },
+        {
+          "pair": "@&",
+          "isotropic_matched": 25.0,
+          "isotropic_movement2": 12.5
+        }
+      ]
+    },
+    {
+      "file": "Source-Sans-Pro-Italic.ttf",
+      "sha256": "d38e0d70cd4f4aa072457c5ae647b987f10c3cea34bff581ee358a7c2a526053",
+      "rows": [
+        {
+          "pair": "AV",
+          "isotropic_matched": -12.5,
+          "isotropic_movement2": -12.5
+        },
+        {
+          "pair": "VA",
+          "isotropic_matched": -12.5,
+          "isotropic_movement2": -12.5
+        },
+        {
+          "pair": "To",
+          "isotropic_matched": -100.0,
+          "isotropic_movement2": -100.0
+        },
+        {
+          "pair": "Ta",
+          "isotropic_matched": -112.5,
+          "isotropic_movement2": -100.0
+        },
+        {
+          "pair": "LT",
+          "isotropic_matched": -187.5,
+          "isotropic_movement2": -175.0
+        },
+        {
+          "pair": "HO",
+          "isotropic_matched": 12.5,
+          "isotropic_movement2": 12.5
+        },
+        {
+          "pair": "OO",
+          "isotropic_matched": 25.0,
+          "isotropic_movement2": 25.0
+        },
+        {
+          "pair": "oo",
+          "isotropic_matched": 37.5,
+          "isotropic_movement2": 25.0
+        },
+        {
+          "pair": "\u0131\u0131",
+          "isotropic_matched": -12.5,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "V\u0131",
+          "isotropic_matched": -12.5,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "\u0413\u0410",
+          "isotropic_matched": -137.5,
+          "isotropic_movement2": -137.5
+        },
+        {
+          "pair": "\u0410\u0413",
+          "isotropic_matched": 12.5,
+          "isotropic_movement2": 12.5
+        },
+        {
+          "pair": "\u0416\u0410",
+          "isotropic_matched": 37.5,
+          "isotropic_movement2": 25.0
+        },
+        {
+          "pair": "\u0424\u041e",
+          "isotropic_matched": 37.5,
+          "isotropic_movement2": 25.0
+        },
+        {
+          "pair": "\u0414\u041b",
+          "isotropic_matched": 25.0,
+          "isotropic_movement2": 25.0
+        },
+        {
+          "pair": "\u0429\u0410",
+          "isotropic_matched": 37.5,
+          "isotropic_movement2": 25.0
+        },
+        {
+          "pair": "\u0423\u0414",
+          "isotropic_matched": -62.5,
+          "isotropic_movement2": -62.5
+        },
+        {
+          "pair": "\u041b\u0422",
+          "isotropic_matched": -62.5,
+          "isotropic_movement2": -50.0
+        },
+        {
+          "pair": "\u0422\u0443",
+          "isotropic_matched": -100.0,
+          "isotropic_movement2": -100.0
+        },
+        {
+          "pair": "\u0410\u0414",
+          "isotropic_matched": 62.5,
+          "isotropic_movement2": 50.0
+        },
+        {
+          "pair": "\u0414\u0423",
+          "isotropic_matched": 0.0,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "\u0429\u0423",
+          "isotropic_matched": 0.0,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "\u0419\u0401",
+          "isotropic_matched": 12.5,
+          "isotropic_movement2": 12.5
+        },
+        {
+          "pair": "\u0457\u045e",
+          "isotropic_matched": 25.0,
+          "isotropic_movement2": 25.0
+        },
+        {
+          "pair": "\u042f\u0422",
+          "isotropic_matched": -62.5,
+          "isotropic_movement2": -50.0
+        },
+        {
+          "pair": "\u039b\u03a9",
+          "isotropic_matched": 37.5,
+          "isotropic_movement2": 37.5
+        },
+        {
+          "pair": "\u0391\u03a4",
+          "isotropic_matched": -100.0,
+          "isotropic_movement2": -87.5
+        },
+        {
+          "pair": "18",
+          "isotropic_matched": -50.0,
+          "isotropic_movement2": -50.0
+        },
+        {
+          "pair": "%+",
+          "isotropic_matched": -12.5,
+          "isotropic_movement2": -12.5
+        },
+        {
+          "pair": "()",
+          "isotropic_matched": -12.5,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "@&",
+          "isotropic_matched": 50.0,
+          "isotropic_movement2": 50.0
+        }
+      ]
+    },
+    {
+      "file": "Source-Sans-Pro.ttf",
+      "sha256": "7134d229b15cdd0827376d8a24f6f531f616eb1b3fecd16e1cf8a86d0bf6bc51",
+      "rows": [
+        {
+          "pair": "AV",
+          "isotropic_matched": -25.0,
+          "isotropic_movement2": -25.0
+        },
+        {
+          "pair": "VA",
+          "isotropic_matched": -12.5,
+          "isotropic_movement2": -12.5
+        },
+        {
+          "pair": "To",
+          "isotropic_matched": -112.5,
+          "isotropic_movement2": -112.5
+        },
+        {
+          "pair": "Ta",
+          "isotropic_matched": -125.0,
+          "isotropic_movement2": -112.5
+        },
+        {
+          "pair": "LT",
+          "isotropic_matched": -200.0,
+          "isotropic_movement2": -187.5
+        },
+        {
+          "pair": "HO",
+          "isotropic_matched": 12.5,
+          "isotropic_movement2": 12.5
+        },
+        {
+          "pair": "OO",
+          "isotropic_matched": 37.5,
+          "isotropic_movement2": 25.0
+        },
+        {
+          "pair": "oo",
+          "isotropic_matched": 37.5,
+          "isotropic_movement2": 37.5
+        },
+        {
+          "pair": "\u0131\u0131",
+          "isotropic_matched": -12.5,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "V\u0131",
+          "isotropic_matched": -12.5,
+          "isotropic_movement2": -12.5
+        },
+        {
+          "pair": "\u0413\u0410",
+          "isotropic_matched": -150.0,
+          "isotropic_movement2": -150.0
+        },
+        {
+          "pair": "\u0410\u0413",
+          "isotropic_matched": 0.0,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "\u0416\u0410",
+          "isotropic_matched": 50.0,
+          "isotropic_movement2": 37.5
+        },
+        {
+          "pair": "\u0424\u041e",
+          "isotropic_matched": 25.0,
+          "isotropic_movement2": 25.0
+        },
+        {
+          "pair": "\u0414\u041b",
+          "isotropic_matched": 37.5,
+          "isotropic_movement2": 37.5
+        },
+        {
+          "pair": "\u0429\u0410",
+          "isotropic_matched": 62.5,
+          "isotropic_movement2": 50.0
+        },
+        {
+          "pair": "\u0423\u0414",
+          "isotropic_matched": -75.0,
+          "isotropic_movement2": -62.5
+        },
+        {
+          "pair": "\u041b\u0422",
+          "isotropic_matched": -50.0,
+          "isotropic_movement2": -37.5
+        },
+        {
+          "pair": "\u0422\u0443",
+          "isotropic_matched": -100.0,
+          "isotropic_movement2": -100.0
+        },
+        {
+          "pair": "\u0410\u0414",
+          "isotropic_matched": 37.5,
+          "isotropic_movement2": 37.5
+        },
+        {
+          "pair": "\u0414\u0423",
+          "isotropic_matched": 0.0,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "\u0429\u0423",
+          "isotropic_matched": 12.5,
+          "isotropic_movement2": 12.5
+        },
+        {
+          "pair": "\u0419\u0401",
+          "isotropic_matched": 12.5,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "\u0457\u045e",
+          "isotropic_matched": 25.0,
+          "isotropic_movement2": 25.0
+        },
+        {
+          "pair": "\u042f\u0422",
+          "isotropic_matched": -50.0,
+          "isotropic_movement2": -50.0
+        },
+        {
+          "pair": "\u039b\u03a9",
+          "isotropic_matched": 37.5,
+          "isotropic_movement2": 37.5
+        },
+        {
+          "pair": "\u0391\u03a4",
+          "isotropic_matched": -100.0,
+          "isotropic_movement2": -100.0
+        },
+        {
+          "pair": "18",
+          "isotropic_matched": -37.5,
+          "isotropic_movement2": -37.5
+        },
+        {
+          "pair": "%+",
+          "isotropic_matched": 0.0,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "()",
+          "isotropic_matched": 0.0,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "@&",
+          "isotropic_matched": 37.5,
+          "isotropic_movement2": 25.0
+        }
+      ]
+    },
+    {
+      "file": "Source-Serif-Pro.ttf",
+      "sha256": "199c8adc83479480d9aa5d942afe8f52085af4e6c2093819b190807702fbcfe2",
+      "rows": [
+        {
+          "pair": "AV",
+          "isotropic_matched": -137.5,
+          "isotropic_movement2": -137.5
+        },
+        {
+          "pair": "VA",
+          "isotropic_matched": -112.5,
+          "isotropic_movement2": -112.5
+        },
+        {
+          "pair": "To",
+          "isotropic_matched": -62.5,
+          "isotropic_movement2": -62.5
+        },
+        {
+          "pair": "Ta",
+          "isotropic_matched": -50.0,
+          "isotropic_movement2": -50.0
+        },
+        {
+          "pair": "LT",
+          "isotropic_matched": -137.5,
+          "isotropic_movement2": -125.0
+        },
+        {
+          "pair": "HO",
+          "isotropic_matched": 0.0,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "OO",
+          "isotropic_matched": 50.0,
+          "isotropic_movement2": 37.5
+        },
+        {
+          "pair": "oo",
+          "isotropic_matched": 25.0,
+          "isotropic_movement2": 25.0
+        },
+        {
+          "pair": "\u0131\u0131",
+          "isotropic_matched": 0.0,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "V\u0131",
+          "isotropic_matched": -50.0,
+          "isotropic_movement2": -50.0
+        },
+        {
+          "pair": "\u0413\u0410",
+          "isotropic_matched": -125.0,
+          "isotropic_movement2": -125.0
+        },
+        {
+          "pair": "\u0410\u0413",
+          "isotropic_matched": 0.0,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "\u0416\u0410",
+          "isotropic_matched": 50.0,
+          "isotropic_movement2": 37.5
+        },
+        {
+          "pair": "\u0424\u041e",
+          "isotropic_matched": 62.5,
+          "isotropic_movement2": 50.0
+        },
+        {
+          "pair": "\u0414\u041b",
+          "isotropic_matched": 25.0,
+          "isotropic_movement2": 25.0
+        },
+        {
+          "pair": "\u0429\u0410",
+          "isotropic_matched": 37.5,
+          "isotropic_movement2": 37.5
+        },
+        {
+          "pair": "\u0423\u0414",
+          "isotropic_matched": -112.5,
+          "isotropic_movement2": -100.0
+        },
+        {
+          "pair": "\u041b\u0422",
+          "isotropic_matched": 12.5,
+          "isotropic_movement2": 12.5
+        },
+        {
+          "pair": "\u0422\u0443",
+          "isotropic_matched": 12.5,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "\u0410\u0414",
+          "isotropic_matched": 62.5,
+          "isotropic_movement2": 62.5
+        },
+        {
+          "pair": "\u0414\u0423",
+          "isotropic_matched": 0.0,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "\u0429\u0423",
+          "isotropic_matched": -12.5,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "\u0419\u0401",
+          "isotropic_matched": 0.0,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "\u0457\u045e",
+          "isotropic_matched": 0.0,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "\u042f\u0422",
+          "isotropic_matched": 25.0,
+          "isotropic_movement2": 25.0
+        },
+        {
+          "pair": "\u039b\u03a9",
+          "isotropic_matched": 50.0,
+          "isotropic_movement2": 37.5
+        },
+        {
+          "pair": "\u0391\u03a4",
+          "isotropic_matched": -100.0,
+          "isotropic_movement2": -87.5
+        },
+        {
+          "pair": "18",
+          "isotropic_matched": -25.0,
+          "isotropic_movement2": -25.0
+        },
+        {
+          "pair": "%+",
+          "isotropic_matched": 0.0,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "()",
+          "isotropic_matched": 25.0,
+          "isotropic_movement2": 25.0
+        },
+        {
+          "pair": "@&",
+          "isotropic_matched": 75.0,
+          "isotropic_movement2": 75.0
+        }
+      ]
+    },
+    {
+      "file": "Spectral-Regular.ttf",
+      "sha256": "b120405174f38a4d52cceed72dcde32d72678f47920490674e8ee4e434875d40",
+      "rows": [
+        {
+          "pair": "AV",
+          "isotropic_matched": -150.0,
+          "isotropic_movement2": -150.0
+        },
+        {
+          "pair": "VA",
+          "isotropic_matched": -125.0,
+          "isotropic_movement2": -125.0
+        },
+        {
+          "pair": "To",
+          "isotropic_matched": -37.5,
+          "isotropic_movement2": -37.5
+        },
+        {
+          "pair": "Ta",
+          "isotropic_matched": -25.0,
+          "isotropic_movement2": -25.0
+        },
+        {
+          "pair": "LT",
+          "isotropic_matched": -150.0,
+          "isotropic_movement2": -137.5
+        },
+        {
+          "pair": "HO",
+          "isotropic_matched": 0.0,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "OO",
+          "isotropic_matched": 50.0,
+          "isotropic_movement2": 50.0
+        },
+        {
+          "pair": "oo",
+          "isotropic_matched": 50.0,
+          "isotropic_movement2": 50.0
+        },
+        {
+          "pair": "\u0131\u0131",
+          "isotropic_matched": -12.5,
+          "isotropic_movement2": -12.5
+        },
+        {
+          "pair": "V\u0131",
+          "isotropic_matched": -50.0,
+          "isotropic_movement2": -50.0
+        },
+        {
+          "pair": "\u0413\u0410",
+          "isotropic_matched": -150.0,
+          "isotropic_movement2": -150.0
+        },
+        {
+          "pair": "\u0410\u0413",
+          "isotropic_matched": -12.5,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "\u0416\u0410",
+          "isotropic_matched": 12.5,
+          "isotropic_movement2": 12.5
+        },
+        {
+          "pair": "\u0424\u041e",
+          "isotropic_matched": 87.5,
+          "isotropic_movement2": 87.5
+        },
+        {
+          "pair": "\u0414\u041b",
+          "isotropic_matched": 50.0,
+          "isotropic_movement2": 50.0
+        },
+        {
+          "pair": "\u0429\u0410",
+          "isotropic_matched": 50.0,
+          "isotropic_movement2": 50.0
+        },
+        {
+          "pair": "\u0423\u0414",
+          "isotropic_matched": -25.0,
+          "isotropic_movement2": -12.5
+        },
+        {
+          "pair": "\u041b\u0422",
+          "isotropic_matched": 12.5,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "\u0422\u0443",
+          "isotropic_matched": 62.5,
+          "isotropic_movement2": 62.5
+        },
+        {
+          "pair": "\u0410\u0414",
+          "isotropic_matched": 75.0,
+          "isotropic_movement2": 62.5
+        },
+        {
+          "pair": "\u0414\u0423",
+          "isotropic_matched": -12.5,
+          "isotropic_movement2": -12.5
+        },
+        {
+          "pair": "\u0429\u0423",
+          "isotropic_matched": -12.5,
+          "isotropic_movement2": -12.5
+        },
+        {
+          "pair": "\u0419\u0401",
+          "isotropic_matched": 0.0,
+          "isotropic_movement2": 0.0
+        },
+        {
+          "pair": "\u0457\u045e",
+          "isotropic_matched": 37.5,
+          "isotropic_movement2": 25.0
+        },
+        {
+          "pair": "\u042f\u0422",
+          "isotropic_matched": 12.5,
+          "isotropic_movement2": 12.5
+        },
+        {
+          "pair": "18",
+          "isotropic_matched": 12.5,
+          "isotropic_movement2": 12.5
+        },
+        {
+          "pair": "%+",
+          "isotropic_matched": 100.0,
+          "isotropic_movement2": 100.0
+        },
+        {
+          "pair": "()",
+          "isotropic_matched": 112.5,
+          "isotropic_movement2": 100.0
+        },
+        {
+          "pair": "@&",
+          "isotropic_matched": 100.0,
+          "isotropic_movement2": 100.0
+        }
+      ]
+    }
+  ]
+}

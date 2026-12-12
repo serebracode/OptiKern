@@ -1,0 +1,1419 @@
+{
+  "protocol": {
+    "field_threshold": 37.5,
+    "mean_gap_strength": 38,
+    "threshold_selection": "match field pass count on training families; no author labels",
+    "equal_count_control": "rank by absolute score on evaluation family; ties by stable hash; no author labels",
+    "zero_kerning_caveat": "author zero can be a missing pair or class cell"
+  },
+  "corpus_family_held_out_pooled": {
+    "field": {
+      "count": 1075,
+      "pass_count": 384,
+      "mae": {
+        "all": 14.830795494186047,
+        "nonzero": 25.34531744221411,
+        "zero": 8.322559770331326
+      }
+    },
+    "isotropic": {
+      "count": 1075,
+      "pass_count": 410,
+      "mae": {
+        "all": 15.511057122093023,
+        "nonzero": 24.001035203771288,
+        "zero": 10.255965267319278
+      }
+    },
+    "mean_gap": {
+      "count": 1075,
+      "pass_count": 389,
+      "mae": {
+        "all": 16.170613808139535,
+        "nonzero": 23.655536420316302,
+        "zero": 11.537627070783133
+      }
+    }
+  },
+  "corpus_folds": [
+    {
+      "family": "Andika",
+      "count": 29,
+      "author_nonzero": 0,
+      "field": {
+        "threshold": 37.5,
+        "pass_count": {
+          "all": 12,
+          "zero": 12
+        },
+        "mae": {
+          "all": 26.51872306034483,
+          "zero": 26.51872306034483
+        }
+      },
+      "isotropic": {
+        "threshold": 50.0,
+        "pass_count": {
+          "all": 15,
+          "zero": 15
+        },
+        "mae": {
+          "all": 30.03771551724138,
+          "zero": 30.03771551724138
+        }
+      },
+      "mean_gap": {
+        "threshold": 93.73,
+        "pass_count": {
+          "all": 14,
+          "zero": 14
+        },
+        "mae": {
+          "all": 29.07799030172414,
+          "zero": 29.07799030172414
+        }
+      }
+    },
+    {
+      "family": "Bitter",
+      "count": 29,
+      "author_nonzero": 19,
+      "field": {
+        "threshold": 37.5,
+        "pass_count": {
+          "all": 9,
+          "nonzero": 7,
+          "zero": 2
+        },
+        "mae": {
+          "all": 18.896551724137932,
+          "nonzero": 25.31578947368421,
+          "zero": 6.7
+        }
+      },
+      "isotropic": {
+        "threshold": 50.0,
+        "pass_count": {
+          "all": 8,
+          "nonzero": 7,
+          "zero": 1
+        },
+        "mae": {
+          "all": 21.06896551724138,
+          "nonzero": 28.94736842105263,
+          "zero": 6.1
+        }
+      },
+      "mean_gap": {
+        "threshold": 94.5,
+        "pass_count": {
+          "all": 6,
+          "nonzero": 5,
+          "zero": 1
+        },
+        "mae": {
+          "all": 20.896551724137932,
+          "nonzero": 28.68421052631579,
+          "zero": 6.1
+        }
+      }
+    },
+    {
+      "family": "Charis SIL",
+      "count": 29,
+      "author_nonzero": 0,
+      "field": {
+        "threshold": 37.5,
+        "pass_count": {
+          "all": 11,
+          "zero": 11
+        },
+        "mae": {
+          "all": 18.94194504310345,
+          "zero": 18.94194504310345
+        }
+      },
+      "isotropic": {
+        "threshold": 50.0,
+        "pass_count": {
+          "all": 10,
+          "zero": 10
+        },
+        "mae": {
+          "all": 20.204741379310345,
+          "zero": 20.204741379310345
+        }
+      },
+      "mean_gap": {
+        "threshold": 93.73,
+        "pass_count": {
+          "all": 12,
+          "zero": 12
+        },
+        "mae": {
+          "all": 23.908943965517242,
+          "zero": 23.908943965517242
+        }
+      }
+    },
+    {
+      "family": "Computer Modern Unicode",
+      "count": 31,
+      "author_nonzero": 9,
+      "field": {
+        "threshold": 37.5,
+        "pass_count": {
+          "all": 11,
+          "nonzero": 8,
+          "zero": 3
+        },
+        "mae": {
+          "all": 10.483870967741936,
+          "nonzero": 22.0,
+          "zero": 5.7727272727272725
+        }
+      },
+      "isotropic": {
+        "threshold": 50.0,
+        "pass_count": {
+          "all": 13,
+          "nonzero": 9,
+          "zero": 4
+        },
+        "mae": {
+          "all": 10.580645161290322,
+          "nonzero": 20.11111111111111,
+          "zero": 6.681818181818182
+        }
+      },
+      "mean_gap": {
+        "threshold": 93.73,
+        "pass_count": {
+          "all": 12,
+          "nonzero": 8,
+          "zero": 4
+        },
+        "mae": {
+          "all": 13.064516129032258,
+          "nonzero": 22.0,
+          "zero": 9.409090909090908
+        }
+      }
+    },
+    {
+      "family": "Cooper Hewitt",
+      "count": 14,
+      "author_nonzero": 5,
+      "field": {
+        "threshold": 37.5,
+        "pass_count": {
+          "all": 7,
+          "nonzero": 5,
+          "zero": 2
+        },
+        "mae": {
+          "all": 17.857142857142858,
+          "nonzero": 21.4,
+          "zero": 15.88888888888889
+        }
+      },
+      "isotropic": {
+        "threshold": 50.0,
+        "pass_count": {
+          "all": 8,
+          "nonzero": 5,
+          "zero": 3
+        },
+        "mae": {
+          "all": 20.571428571428573,
+          "nonzero": 21.4,
+          "zero": 20.11111111111111
+        }
+      },
+      "mean_gap": {
+        "threshold": 93.73,
+        "pass_count": {
+          "all": 8,
+          "nonzero": 5,
+          "zero": 3
+        },
+        "mae": {
+          "all": 20.571428571428573,
+          "nonzero": 21.4,
+          "zero": 20.11111111111111
+        }
+      }
+    },
+    {
+      "family": "Fira Sans",
+      "count": 31,
+      "author_nonzero": 12,
+      "field": {
+        "threshold": 37.5,
+        "pass_count": {
+          "all": 8,
+          "nonzero": 6,
+          "zero": 2
+        },
+        "mae": {
+          "all": 7.419354838709677,
+          "nonzero": 13.75,
+          "zero": 3.4210526315789473
+        }
+      },
+      "isotropic": {
+        "threshold": 50.0,
+        "pass_count": {
+          "all": 9,
+          "nonzero": 5,
+          "zero": 4
+        },
+        "mae": {
+          "all": 7.645161290322581,
+          "nonzero": 16.916666666666668,
+          "zero": 1.7894736842105263
+        }
+      },
+      "mean_gap": {
+        "threshold": 94.5,
+        "pass_count": {
+          "all": 7,
+          "nonzero": 6,
+          "zero": 1
+        },
+        "mae": {
+          "all": 7.225806451612903,
+          "nonzero": 13.75,
+          "zero": 3.1052631578947367
+        }
+      }
+    },
+    {
+      "family": "GFS Neohellenic",
+      "count": 16,
+      "author_nonzero": 0,
+      "field": {
+        "threshold": 37.5,
+        "pass_count": {
+          "all": 7,
+          "zero": 7
+        },
+        "mae": {
+          "all": 33.25,
+          "zero": 33.25
+        }
+      },
+      "isotropic": {
+        "threshold": 50.0,
+        "pass_count": {
+          "all": 8,
+          "zero": 8
+        },
+        "mae": {
+          "all": 35.375,
+          "zero": 35.375
+        }
+      },
+      "mean_gap": {
+        "threshold": 94.0,
+        "pass_count": {
+          "all": 7,
+          "zero": 7
+        },
+        "mae": {
+          "all": 33.25,
+          "zero": 33.25
+        }
+      }
+    },
+    {
+      "family": "Gentium Plus",
+      "count": 31,
+      "author_nonzero": 6,
+      "field": {
+        "threshold": 37.5,
+        "pass_count": {
+          "all": 10,
+          "nonzero": 6,
+          "zero": 4
+        },
+        "mae": {
+          "all": 9.592096774193546,
+          "nonzero": 16.844322916666666,
+          "zero": 7.8515625
+        }
+      },
+      "isotropic": {
+        "threshold": 50.0,
+        "pass_count": {
+          "all": 10,
+          "nonzero": 6,
+          "zero": 4
+        },
+        "mae": {
+          "all": 9.592096774193546,
+          "nonzero": 16.844322916666666,
+          "zero": 7.8515625
+        }
+      },
+      "mean_gap": {
+        "threshold": 94.0,
+        "pass_count": {
+          "all": 10,
+          "nonzero": 6,
+          "zero": 4
+        },
+        "mae": {
+          "all": 10.946683467741934,
+          "nonzero": 16.844322916666666,
+          "zero": 9.53125
+        }
+      }
+    },
+    {
+      "family": "IBM Plex Sans",
+      "count": 31,
+      "author_nonzero": 14,
+      "field": {
+        "threshold": 37.5,
+        "pass_count": {
+          "all": 11,
+          "nonzero": 9,
+          "zero": 2
+        },
+        "mae": {
+          "all": 7.806451612903226,
+          "nonzero": 13.142857142857142,
+          "zero": 3.411764705882353
+        }
+      },
+      "isotropic": {
+        "threshold": 50.0,
+        "pass_count": {
+          "all": 11,
+          "nonzero": 9,
+          "zero": 2
+        },
+        "mae": {
+          "all": 8.806451612903226,
+          "nonzero": 13.142857142857142,
+          "zero": 5.235294117647059
+        }
+      },
+      "mean_gap": {
+        "threshold": 93.36,
+        "pass_count": {
+          "all": 16,
+          "nonzero": 11,
+          "zero": 5
+        },
+        "mae": {
+          "all": 11.258064516129032,
+          "nonzero": 8.571428571428571,
+          "zero": 13.470588235294118
+        }
+      }
+    },
+    {
+      "family": "Inria",
+      "count": 28,
+      "author_nonzero": 12,
+      "field": {
+        "threshold": 37.5,
+        "pass_count": {
+          "all": 12,
+          "nonzero": 9,
+          "zero": 3
+        },
+        "mae": {
+          "all": 14.071428571428571,
+          "nonzero": 21.0,
+          "zero": 8.875
+        }
+      },
+      "isotropic": {
+        "threshold": 50.0,
+        "pass_count": {
+          "all": 11,
+          "nonzero": 8,
+          "zero": 3
+        },
+        "mae": {
+          "all": 12.964285714285714,
+          "nonzero": 23.0,
+          "zero": 5.4375
+        }
+      },
+      "mean_gap": {
+        "threshold": 94.8,
+        "pass_count": {
+          "all": 8,
+          "nonzero": 6,
+          "zero": 2
+        },
+        "mae": {
+          "all": 17.285714285714285,
+          "nonzero": 28.75,
+          "zero": 8.6875
+        }
+      }
+    },
+    {
+      "family": "Inter",
+      "count": 31,
+      "author_nonzero": 9,
+      "field": {
+        "threshold": 37.5,
+        "pass_count": {
+          "all": 10,
+          "nonzero": 8,
+          "zero": 2
+        },
+        "mae": {
+          "all": 8.22228326612903,
+          "nonzero": 12.262170138888887,
+          "zero": 6.5696022727272725
+        }
+      },
+      "isotropic": {
+        "threshold": 50.0,
+        "pass_count": {
+          "all": 14,
+          "nonzero": 8,
+          "zero": 6
+        },
+        "mae": {
+          "all": 13.451617943548387,
+          "nonzero": 12.262170138888887,
+          "zero": 13.938210227272727
+        }
+      },
+      "mean_gap": {
+        "threshold": 93.5,
+        "pass_count": {
+          "all": 14,
+          "nonzero": 8,
+          "zero": 6
+        },
+        "mae": {
+          "all": 13.530372983870967,
+          "nonzero": 12.262170138888887,
+          "zero": 14.049183238636363
+        }
+      }
+    },
+    {
+      "family": "Lato",
+      "count": 31,
+      "author_nonzero": 14,
+      "field": {
+        "threshold": 37.5,
+        "pass_count": {
+          "all": 11,
+          "nonzero": 10,
+          "zero": 1
+        },
+        "mae": {
+          "all": 9.758064516129032,
+          "nonzero": 18.571428571428573,
+          "zero": 2.5
+        }
+      },
+      "isotropic": {
+        "threshold": 50.0,
+        "pass_count": {
+          "all": 13,
+          "nonzero": 12,
+          "zero": 1
+        },
+        "mae": {
+          "all": 9.241935483870968,
+          "nonzero": 17.428571428571427,
+          "zero": 2.5
+        }
+      },
+      "mean_gap": {
+        "threshold": 93.36,
+        "pass_count": {
+          "all": 16,
+          "nonzero": 11,
+          "zero": 5
+        },
+        "mae": {
+          "all": 15.338709677419354,
+          "nonzero": 19.714285714285715,
+          "zero": 11.735294117647058
+        }
+      }
+    },
+    {
+      "family": "Libertinus",
+      "count": 62,
+      "author_nonzero": 15,
+      "field": {
+        "threshold": 37.5,
+        "pass_count": {
+          "all": 26,
+          "nonzero": 13,
+          "zero": 13
+        },
+        "mae": {
+          "all": 15.838709677419354,
+          "nonzero": 22.533333333333335,
+          "zero": 13.702127659574469
+        }
+      },
+      "isotropic": {
+        "threshold": 50.0,
+        "pass_count": {
+          "all": 27,
+          "nonzero": 14,
+          "zero": 13
+        },
+        "mae": {
+          "all": 15.53225806451613,
+          "nonzero": 22.266666666666666,
+          "zero": 13.382978723404255
+        }
+      },
+      "mean_gap": {
+        "threshold": 94.5,
+        "pass_count": {
+          "all": 25,
+          "nonzero": 13,
+          "zero": 12
+        },
+        "mae": {
+          "all": 16.193548387096776,
+          "nonzero": 22.533333333333335,
+          "zero": 14.170212765957446
+        }
+      }
+    },
+    {
+      "family": "Merriweather",
+      "count": 30,
+      "author_nonzero": 25,
+      "field": {
+        "threshold": 37.5,
+        "pass_count": {
+          "all": 9,
+          "nonzero": 8,
+          "zero": 1
+        },
+        "mae": {
+          "all": 18.533333333333335,
+          "nonzero": 19.9,
+          "zero": 11.7
+        }
+      },
+      "isotropic": {
+        "threshold": 50.0,
+        "pass_count": {
+          "all": 10,
+          "nonzero": 9,
+          "zero": 1
+        },
+        "mae": {
+          "all": 18.916666666666668,
+          "nonzero": 20.36,
+          "zero": 11.7
+        }
+      },
+      "mean_gap": {
+        "threshold": 94.5,
+        "pass_count": {
+          "all": 6,
+          "nonzero": 5,
+          "zero": 1
+        },
+        "mae": {
+          "all": 19.75,
+          "nonzero": 21.36,
+          "zero": 11.7
+        }
+      }
+    },
+    {
+      "family": "Noto",
+      "count": 62,
+      "author_nonzero": 18,
+      "field": {
+        "threshold": 37.5,
+        "pass_count": {
+          "all": 23,
+          "nonzero": 16,
+          "zero": 7
+        },
+        "mae": {
+          "all": 9.161290322580646,
+          "nonzero": 27.166666666666668,
+          "zero": 1.7954545454545454
+        }
+      },
+      "isotropic": {
+        "threshold": 50.0,
+        "pass_count": {
+          "all": 24,
+          "nonzero": 16,
+          "zero": 8
+        },
+        "mae": {
+          "all": 9.306451612903226,
+          "nonzero": 27.166666666666668,
+          "zero": 2.0
+        }
+      },
+      "mean_gap": {
+        "threshold": 94.0,
+        "pass_count": {
+          "all": 23,
+          "nonzero": 15,
+          "zero": 8
+        },
+        "mae": {
+          "all": 13.306451612903226,
+          "nonzero": 27.11111111111111,
+          "zero": 7.659090909090909
+        }
+      }
+    },
+    {
+      "family": "PT Sans",
+      "count": 232,
+      "author_nonzero": 100,
+      "field": {
+        "threshold": 37.5,
+        "pass_count": {
+          "all": 77,
+          "nonzero": 62,
+          "zero": 15
+        },
+        "mae": {
+          "all": 17.69396551724138,
+          "nonzero": 34.59,
+          "zero": 4.893939393939394
+        }
+      },
+      "isotropic": {
+        "threshold": 50.0,
+        "pass_count": {
+          "all": 99,
+          "nonzero": 70,
+          "zero": 29
+        },
+        "mae": {
+          "all": 18.030172413793103,
+          "nonzero": 28.02,
+          "zero": 10.462121212121213
+        }
+      },
+      "mean_gap": {
+        "threshold": 90.96,
+        "pass_count": {
+          "all": 95,
+          "nonzero": 66,
+          "zero": 29
+        },
+        "mae": {
+          "all": 18.00862068965517,
+          "nonzero": 27.52,
+          "zero": 10.803030303030303
+        }
+      }
+    },
+    {
+      "family": "PT Serif",
+      "count": 174,
+      "author_nonzero": 75,
+      "field": {
+        "threshold": 37.5,
+        "pass_count": {
+          "all": 70,
+          "nonzero": 50,
+          "zero": 20
+        },
+        "mae": {
+          "all": 16.379310344827587,
+          "nonzero": 25.373333333333335,
+          "zero": 9.565656565656566
+        }
+      },
+      "isotropic": {
+        "threshold": 62.5,
+        "pass_count": {
+          "all": 53,
+          "nonzero": 34,
+          "zero": 19
+        },
+        "mae": {
+          "all": 16.304597701149426,
+          "nonzero": 23.84,
+          "zero": 10.595959595959595
+        }
+      },
+      "mean_gap": {
+        "threshold": 95.5,
+        "pass_count": {
+          "all": 60,
+          "nonzero": 39,
+          "zero": 21
+        },
+        "mae": {
+          "all": 16.57471264367816,
+          "nonzero": 23.026666666666667,
+          "zero": 11.686868686868687
+        }
+      }
+    },
+    {
+      "family": "STIX Two Text",
+      "count": 31,
+      "author_nonzero": 10,
+      "field": {
+        "threshold": 37.5,
+        "pass_count": {
+          "all": 10,
+          "nonzero": 8,
+          "zero": 2
+        },
+        "mae": {
+          "all": 12.096774193548388,
+          "nonzero": 36.5,
+          "zero": 0.47619047619047616
+        }
+      },
+      "isotropic": {
+        "threshold": 50.0,
+        "pass_count": {
+          "all": 10,
+          "nonzero": 5,
+          "zero": 5
+        },
+        "mae": {
+          "all": 16.516129032258064,
+          "nonzero": 47.3,
+          "zero": 1.8571428571428572
+        }
+      },
+      "mean_gap": {
+        "threshold": 94.5,
+        "pass_count": {
+          "all": 8,
+          "nonzero": 7,
+          "zero": 1
+        },
+        "mae": {
+          "all": 13.612903225806452,
+          "nonzero": 38.5,
+          "zero": 1.7619047619047619
+        }
+      }
+    },
+    {
+      "family": "Source",
+      "count": 124,
+      "author_nonzero": 57,
+      "field": {
+        "threshold": 37.5,
+        "pass_count": {
+          "all": 38,
+          "nonzero": 30,
+          "zero": 8
+        },
+        "mae": {
+          "all": 11.67741935483871,
+          "nonzero": 22.56140350877193,
+          "zero": 2.417910447761194
+        }
+      },
+      "isotropic": {
+        "threshold": 50.0,
+        "pass_count": {
+          "all": 42,
+          "nonzero": 33,
+          "zero": 9
+        },
+        "mae": {
+          "all": 11.548387096774194,
+          "nonzero": 21.56140350877193,
+          "zero": 3.029850746268657
+        }
+      },
+      "mean_gap": {
+        "threshold": 94.8,
+        "pass_count": {
+          "all": 34,
+          "nonzero": 28,
+          "zero": 6
+        },
+        "mae": {
+          "all": 12.475806451612904,
+          "nonzero": 22.982456140350877,
+          "zero": 3.537313432835821
+        }
+      }
+    },
+    {
+      "family": "Spectral",
+      "count": 29,
+      "author_nonzero": 11,
+      "field": {
+        "threshold": 37.5,
+        "pass_count": {
+          "all": 12,
+          "nonzero": 7,
+          "zero": 5
+        },
+        "mae": {
+          "all": 12.586206896551724,
+          "nonzero": 20.09090909090909,
+          "zero": 8.0
+        }
+      },
+      "isotropic": {
+        "threshold": 50.0,
+        "pass_count": {
+          "all": 15,
+          "nonzero": 7,
+          "zero": 8
+        },
+        "mae": {
+          "all": 16.517241379310345,
+          "nonzero": 25.818181818181817,
+          "zero": 10.833333333333334
+        }
+      },
+      "mean_gap": {
+        "threshold": 94.8,
+        "pass_count": {
+          "all": 8,
+          "nonzero": 7,
+          "zero": 1
+        },
+        "mae": {
+          "all": 9.379310344827585,
+          "nonzero": 20.09090909090909,
+          "zero": 2.8333333333333335
+        }
+      }
+    }
+  ],
+  "corpus_equal_count_folds": [
+    {
+      "family": "Andika",
+      "count": 29,
+      "pass_count": 12,
+      "field": {
+        "all": 26.51872306034483,
+        "zero": 26.51872306034483
+      },
+      "isotropic": {
+        "all": 25.575835129310345,
+        "zero": 25.575835129310345
+      },
+      "mean_gap": {
+        "all": 26.51872306034483,
+        "zero": 26.51872306034483
+      }
+    },
+    {
+      "family": "Bitter",
+      "count": 29,
+      "pass_count": 9,
+      "field": {
+        "all": 18.896551724137932,
+        "nonzero": 25.31578947368421,
+        "zero": 6.7
+      },
+      "isotropic": {
+        "all": 20.82758620689655,
+        "nonzero": 28.57894736842105,
+        "zero": 6.1
+      },
+      "mean_gap": {
+        "all": 19.344827586206897,
+        "nonzero": 26.31578947368421,
+        "zero": 6.1
+      }
+    },
+    {
+      "family": "Charis SIL",
+      "count": 29,
+      "pass_count": 11,
+      "field": {
+        "all": 18.94194504310345,
+        "zero": 18.94194504310345
+      },
+      "isotropic": {
+        "all": 20.23841594827586,
+        "zero": 20.23841594827586
+      },
+      "mean_gap": {
+        "all": 22.662984913793103,
+        "zero": 22.662984913793103
+      }
+    },
+    {
+      "family": "Computer Modern Unicode",
+      "count": 31,
+      "pass_count": 11,
+      "field": {
+        "all": 10.483870967741936,
+        "nonzero": 22.0,
+        "zero": 5.7727272727272725
+      },
+      "isotropic": {
+        "all": 10.483870967741936,
+        "nonzero": 22.0,
+        "zero": 5.7727272727272725
+      },
+      "mean_gap": {
+        "all": 11.806451612903226,
+        "nonzero": 22.0,
+        "zero": 7.636363636363637
+      }
+    },
+    {
+      "family": "Cooper Hewitt",
+      "count": 14,
+      "pass_count": 7,
+      "field": {
+        "all": 17.857142857142858,
+        "nonzero": 21.4,
+        "zero": 15.88888888888889
+      },
+      "isotropic": {
+        "all": 16.785714285714285,
+        "nonzero": 21.4,
+        "zero": 14.222222222222221
+      },
+      "mean_gap": {
+        "all": 17.857142857142858,
+        "nonzero": 21.4,
+        "zero": 15.88888888888889
+      }
+    },
+    {
+      "family": "Fira Sans",
+      "count": 31,
+      "pass_count": 8,
+      "field": {
+        "all": 7.419354838709677,
+        "nonzero": 13.75,
+        "zero": 3.4210526315789473
+      },
+      "isotropic": {
+        "all": 7.064516129032258,
+        "nonzero": 16.916666666666668,
+        "zero": 0.8421052631578947
+      },
+      "mean_gap": {
+        "all": 7.064516129032258,
+        "nonzero": 13.333333333333334,
+        "zero": 3.1052631578947367
+      }
+    },
+    {
+      "family": "GFS Neohellenic",
+      "count": 16,
+      "pass_count": 7,
+      "field": {
+        "all": 33.25,
+        "zero": 33.25
+      },
+      "isotropic": {
+        "all": 33.25,
+        "zero": 33.25
+      },
+      "mean_gap": {
+        "all": 33.25,
+        "zero": 33.25
+      }
+    },
+    {
+      "family": "Gentium Plus",
+      "count": 31,
+      "pass_count": 10,
+      "field": {
+        "all": 9.592096774193546,
+        "nonzero": 16.844322916666666,
+        "zero": 7.8515625
+      },
+      "isotropic": {
+        "all": 9.592096774193546,
+        "nonzero": 16.844322916666666,
+        "zero": 7.8515625
+      },
+      "mean_gap": {
+        "all": 10.946683467741934,
+        "nonzero": 16.844322916666666,
+        "zero": 9.53125
+      }
+    },
+    {
+      "family": "IBM Plex Sans",
+      "count": 31,
+      "pass_count": 11,
+      "field": {
+        "all": 7.806451612903226,
+        "nonzero": 13.142857142857142,
+        "zero": 3.411764705882353
+      },
+      "isotropic": {
+        "all": 8.806451612903226,
+        "nonzero": 13.142857142857142,
+        "zero": 5.235294117647059
+      },
+      "mean_gap": {
+        "all": 14.419354838709678,
+        "nonzero": 18.357142857142858,
+        "zero": 11.176470588235293
+      }
+    },
+    {
+      "family": "Inria",
+      "count": 28,
+      "pass_count": 12,
+      "field": {
+        "all": 14.071428571428571,
+        "nonzero": 21.0,
+        "zero": 8.875
+      },
+      "isotropic": {
+        "all": 13.035714285714286,
+        "nonzero": 23.0,
+        "zero": 5.5625
+      },
+      "mean_gap": {
+        "all": 13.25,
+        "nonzero": 19.333333333333332,
+        "zero": 8.6875
+      }
+    },
+    {
+      "family": "Inter",
+      "count": 31,
+      "pass_count": 10,
+      "field": {
+        "all": 8.22228326612903,
+        "nonzero": 12.262170138888887,
+        "zero": 6.5696022727272725
+      },
+      "isotropic": {
+        "all": 8.22228326612903,
+        "nonzero": 12.262170138888887,
+        "zero": 6.5696022727272725
+      },
+      "mean_gap": {
+        "all": 8.22228326612903,
+        "nonzero": 12.262170138888887,
+        "zero": 6.5696022727272725
+      }
+    },
+    {
+      "family": "Lato",
+      "count": 31,
+      "pass_count": 11,
+      "field": {
+        "all": 9.758064516129032,
+        "nonzero": 18.571428571428573,
+        "zero": 2.5
+      },
+      "isotropic": {
+        "all": 8.774193548387096,
+        "nonzero": 16.392857142857142,
+        "zero": 2.5
+      },
+      "mean_gap": {
+        "all": 11.370967741935484,
+        "nonzero": 18.678571428571427,
+        "zero": 5.352941176470588
+      }
+    },
+    {
+      "family": "Libertinus",
+      "count": 62,
+      "pass_count": 26,
+      "field": {
+        "all": 15.838709677419354,
+        "nonzero": 22.533333333333335,
+        "zero": 13.702127659574469
+      },
+      "isotropic": {
+        "all": 15.596774193548388,
+        "nonzero": 22.533333333333335,
+        "zero": 13.382978723404255
+      },
+      "mean_gap": {
+        "all": 16.758064516129032,
+        "nonzero": 22.533333333333335,
+        "zero": 14.914893617021276
+      }
+    },
+    {
+      "family": "Merriweather",
+      "count": 30,
+      "pass_count": 9,
+      "field": {
+        "all": 18.533333333333335,
+        "nonzero": 19.9,
+        "zero": 11.7
+      },
+      "isotropic": {
+        "all": 19.966666666666665,
+        "nonzero": 21.62,
+        "zero": 11.7
+      },
+      "mean_gap": {
+        "all": 18.066666666666666,
+        "nonzero": 19.34,
+        "zero": 11.7
+      }
+    },
+    {
+      "family": "Noto",
+      "count": 62,
+      "pass_count": 23,
+      "field": {
+        "all": 9.161290322580646,
+        "nonzero": 27.166666666666668,
+        "zero": 1.7954545454545454
+      },
+      "isotropic": {
+        "all": 9.258064516129032,
+        "nonzero": 27.166666666666668,
+        "zero": 1.9318181818181819
+      },
+      "mean_gap": {
+        "all": 13.306451612903226,
+        "nonzero": 27.11111111111111,
+        "zero": 7.659090909090909
+      }
+    },
+    {
+      "family": "PT Sans",
+      "count": 232,
+      "pass_count": 77,
+      "field": {
+        "all": 17.69396551724138,
+        "nonzero": 34.59,
+        "zero": 4.893939393939394
+      },
+      "isotropic": {
+        "all": 16.875,
+        "nonzero": 29.71,
+        "zero": 7.151515151515151
+      },
+      "mean_gap": {
+        "all": 18.11637931034483,
+        "nonzero": 30.71,
+        "zero": 8.575757575757576
+      }
+    },
+    {
+      "family": "PT Serif",
+      "count": 174,
+      "pass_count": 70,
+      "field": {
+        "all": 16.379310344827587,
+        "nonzero": 25.373333333333335,
+        "zero": 9.565656565656566
+      },
+      "isotropic": {
+        "all": 16.729885057471265,
+        "nonzero": 22.893333333333334,
+        "zero": 12.06060606060606
+      },
+      "mean_gap": {
+        "all": 16.75862068965517,
+        "nonzero": 21.14666666666667,
+        "zero": 13.434343434343434
+      }
+    },
+    {
+      "family": "STIX Two Text",
+      "count": 31,
+      "pass_count": 10,
+      "field": {
+        "all": 12.096774193548388,
+        "nonzero": 36.5,
+        "zero": 0.47619047619047616
+      },
+      "isotropic": {
+        "all": 16.516129032258064,
+        "nonzero": 47.3,
+        "zero": 1.8571428571428572
+      },
+      "mean_gap": {
+        "all": 11.67741935483871,
+        "nonzero": 32.5,
+        "zero": 1.7619047619047619
+      }
+    },
+    {
+      "family": "Source",
+      "count": 124,
+      "pass_count": 38,
+      "field": {
+        "all": 11.67741935483871,
+        "nonzero": 22.56140350877193,
+        "zero": 2.417910447761194
+      },
+      "isotropic": {
+        "all": 10.596774193548388,
+        "nonzero": 21.63157894736842,
+        "zero": 1.208955223880597
+      },
+      "mean_gap": {
+        "all": 13.0,
+        "nonzero": 22.36842105263158,
+        "zero": 5.029850746268656
+      }
+    },
+    {
+      "family": "Spectral",
+      "count": 29,
+      "pass_count": 12,
+      "field": {
+        "all": 12.586206896551724,
+        "nonzero": 20.09090909090909,
+        "zero": 8.0
+      },
+      "isotropic": {
+        "all": 16.448275862068964,
+        "nonzero": 26.0,
+        "zero": 10.61111111111111
+      },
+      "mean_gap": {
+        "all": 13.758620689655173,
+        "nonzero": 20.09090909090909,
+        "zero": 9.88888888888889
+      }
+    }
+  ],
+  "corpus_equal_count_summary": {
+    "field": {
+      "pooled_all_mae": 14.830795494186047,
+      "family_mean_all_mae": 14.839246143615267
+    },
+    "isotropic": {
+      "pooled_all_mae": 14.860334011627907,
+      "family_mean_all_mae": 15.23221238379946
+    },
+    "mean_gap": {
+      "pooled_all_mae": 15.82977441860465,
+      "family_mean_all_mae": 15.907807915706607
+    }
+  },
+  "full_corpus_thresholds": {
+    "field": 37.5,
+    "isotropic": 50.0,
+    "mean_gap": 94.0
+  },
+  "corpus_full": {
+    "count": 1075,
+    "author_nonzero": 411,
+    "field": {
+      "threshold": 37.5,
+      "pass_count": {
+        "all": 384,
+        "zero": 122,
+        "nonzero": 262
+      },
+      "mae": {
+        "all": 14.830795494186047,
+        "zero": 8.322559770331326,
+        "nonzero": 25.34531744221411
+      }
+    },
+    "isotropic": {
+      "threshold": 50.0,
+      "pass_count": {
+        "all": 422,
+        "zero": 155,
+        "nonzero": 267
+      },
+      "mae": {
+        "all": 15.47849898255814,
+        "zero": 10.317712255271084,
+        "nonzero": 23.81612036192214
+      }
+    },
+    "mean_gap": {
+      "threshold": 94.0,
+      "pass_count": {
+        "all": 384,
+        "zero": 142,
+        "nonzero": 242
+      },
+      "mae": {
+        "all": 16.26270683139535,
+        "zero": 11.484916227409638,
+        "nonzero": 23.981570483576643
+      }
+    }
+  },
+  "holdout_transfer": {
+    "count": 236,
+    "author_nonzero": 74,
+    "field": {
+      "threshold": 37.5,
+      "pass_count": {
+        "all": 59,
+        "nonzero": 43,
+        "zero": 16
+      },
+      "mae": {
+        "all": 11.411016949152541,
+        "nonzero": 27.445945945945947,
+        "zero": 4.08641975308642
+      }
+    },
+    "isotropic": {
+      "threshold": 50.0,
+      "pass_count": {
+        "all": 75,
+        "nonzero": 47,
+        "zero": 28
+      },
+      "mae": {
+        "all": 11.661016949152541,
+        "nonzero": 25.864864864864863,
+        "zero": 5.172839506172839
+      }
+    },
+    "mean_gap": {
+      "threshold": 94.0,
+      "pass_count": {
+        "all": 49,
+        "nonzero": 34,
+        "zero": 15
+      },
+      "mae": {
+        "all": 12.508474576271187,
+        "nonzero": 28.675675675675677,
+        "zero": 5.1234567901234565
+      }
+    }
+  },
+  "holdout_equal_count": {
+    "count": 236,
+    "pass_count": 59,
+    "field": {
+      "all": 11.411016949152541,
+      "nonzero": 27.445945945945947,
+      "zero": 4.08641975308642
+    },
+    "isotropic": {
+      "all": 11.728813559322035,
+      "nonzero": 28.256756756756758,
+      "zero": 4.179012345679013
+    },
+    "mean_gap": {
+      "all": 12.860169491525424,
+      "nonzero": 27.04054054054054,
+      "zero": 6.382716049382716
+    }
+  }
+}
