@@ -20,7 +20,7 @@ The editable files are `working/Charot Test A.glyphs` and `working/Charot Test B
 2. Then do the same in **B** without opening the private key or consulting the other copy. Save and note the minutes spent.
 3. Before unblinding, record which copy required less work and which reads better, or report a tie. Give the two times to the assistant. The assistant will count distinct proof pairs whose effective kerning changed and the sum of absolute changes from the frozen starting values.
 
-Do not change outlines or spacing while performing this comparison. A new class or exception is allowed, but only the 52 proof pairs are scored. The working copies can be edited; `initial/` and the original source are never overwritten.
+Do not change outlines or spacing while performing this comparison. A new group value or exception is allowed. The scorer measures edits on the 52 proof pairs and separately inventories the group effects outside the proof; it does not visually validate those additional pairs. The working copies can be edited; `initial/` and the original source are never overwritten.
 
 ## Interpretation
 
