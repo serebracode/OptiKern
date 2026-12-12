@@ -25,9 +25,10 @@ visible contacts, synthetic density alignment and three newly sourced OFL
 families. It finds a small numerical angular-weight effect but no evidence to
 replace the current kernel.
 
-The [blinded text pilot](blind-orientation-protocol.md) now has frozen
-specimens, separate A/B key and predefined fallback/analysis; no ratings have
-been collected yet.
+The [blinded text pilot](blind-orientation-protocol.md) is complete. Its
+[reader result](blind-orientation-result.md) favors the current core over the
+force solver; [contact dominance](contact-dominance-diagnostic.md) does not
+explain the Lora To failure with one uniquely strong patch.
 
 The [11 December decision](decision-2026-12-11.md) stops the series of local
 feature ablations. The next deliverable is a blinded, replayable text-specimen

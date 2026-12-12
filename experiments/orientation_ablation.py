@@ -13,9 +13,9 @@ DIRECTIONS = np.stack((np.cos(ANGLES), np.sin(ANGLES)), axis=1)
 
 
 def cast_both(points, normals, own, target, source_offset, target_offset,
-              radius, rho, lam, d0, stride, side):
+              radius, rho, lam, d0, stride, side, details=False):
     if len(points) == 0:
-        return (0., 0.), 0.
+        return (0., 0.), 0., []
     outward = np.maximum(0., normals @ DIRECTIONS.T)
     eligible = outward > 1e-8
     uniform = eligible.astype(float)
@@ -42,9 +42,14 @@ def cast_both(points, normals, own, target, source_offset, target_offset,
     ratio = rho/lam*np.exp(d0*(1/rho-1/lam))
     radial = ratio/rho*np.exp(-distance/rho) - np.exp(-distance/lam)/lam
     horizontal = side*DIRECTIONS[None, :, 0]
-    forces = tuple(float(np.sum(np.where(visible,radial*horizontal*w*stride,0.))) for w in weights)
+    contributions = tuple(np.where(visible,radial*horizontal*w*stride,0.) for w in weights)
+    forces = tuple(float(item.sum()) for item in contributions)
     active = float(visible.any(axis=1).sum()*stride)
-    return forces, active
+    point_details = ([{'x':float(points[i,0]+source_offset),'y':float(points[i,1]),
+                       'directed_force':float(contributions[0][i].sum()),
+                       'visible_rays':int(visible[i].sum())}
+                      for i in np.flatnonzero(visible.any(axis=1))] if details else [])
+    return forces, active, point_details
 
 
 def curves(left, right, shifts, rho, lam, d0_directed, d0_uniform=None, stride=2):
@@ -58,11 +63,11 @@ def curves(left, right, shifts, rho, lam, d0_directed, d0_uniform=None, stride=2
             output.append({'shift_px':float(k),'collision':True,'directed':None,'uniform':None})
             continue
         # When d0 values differ, contacts remain identical; only the radial law changes.
-        left_d, la = cast_both(lp,ln,left,right,0,k,radius,rho,lam,d0_directed,stride,1)
-        right_d, ra = cast_both(rp,rn,right,left,k,0,radius,rho,lam,d0_directed,stride,-1)
+        left_d, la, _ = cast_both(lp,ln,left,right,0,k,radius,rho,lam,d0_directed,stride,1)
+        right_d, ra, _ = cast_both(rp,rn,right,left,k,0,radius,rho,lam,d0_directed,stride,-1)
         if d0_uniform != d0_directed:
-            left_u,_ = cast_both(lp,ln,left,right,0,k,radius,rho,lam,d0_uniform,stride,1)
-            right_u,_ = cast_both(rp,rn,right,left,k,0,radius,rho,lam,d0_uniform,stride,-1)
+            left_u,_,_ = cast_both(lp,ln,left,right,0,k,radius,rho,lam,d0_uniform,stride,1)
+            right_u,_,_ = cast_both(rp,rn,right,left,k,0,radius,rho,lam,d0_uniform,stride,-1)
             uniform = (left_u[1]+right_u[1])/2
         else:
             uniform = (left_d[1]+right_d[1])/2
