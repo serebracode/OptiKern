@@ -1,6 +1,6 @@
 # Charot working-master blind test
 
-Status: prepared 12 December 2026; awaiting the designer's edits. This is a practical test of how much manual work two fixed starting points need on the master's real contours. It does not validate field direction or generalize to other typefaces. The production kernel and `main` are unchanged.
+Status: prepared 12 December 2026; first minimal-correction pass recorded in [the result](charot-workflow-blind-first-pass.md). This is a practical test of how much manual work two fixed starting points need on the master's real contours. It does not validate field direction or generalize to other typefaces. The production kernel and `main` are unchanged.
 
 ## Frozen setup
 

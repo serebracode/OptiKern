@@ -21,6 +21,16 @@ def effective(font, master_id, left, right):
     return 0
 
 
+def glyph_signature(glyph, master_id):
+    layer = glyph.layers[master_id]
+    return (layer.width,
+            [(path.closed, [(node.position.x, node.position.y, str(node.type))
+                            for node in path.nodes]) for path in layer.paths],
+            [(component.componentName, tuple(component.transform))
+             for component in layer.components],
+            glyph.leftKerningGroup, glyph.rightKerningGroup)
+
+
 def score(initial_dir, working_dir, values_path, key_path):
     initial_dir = Path(initial_dir)
     working_dir = Path(working_dir)
@@ -36,11 +46,12 @@ def score(initial_dir, working_dir, values_path, key_path):
         before_master = first.masters[0].id
         after_master = final.masters[0].id
         changed = []
+        names = {name for row in values['rows'] for name in row['glyphs']}
+        for name in names:
+            if glyph_signature(first.glyphs[name], before_master) != glyph_signature(final.glyphs[name], after_master):
+                raise ValueError('Proof glyph geometry, width, or group changed: ' + name)
         for row in values['rows']:
             left, right = row['glyphs']
-            for name in (left, right):
-                if first.glyphs[name].layers[before_master].width != final.glyphs[name].layers[after_master].width:
-                    raise ValueError('Glyph width changed: ' + name)
             before = effective(first, before_master, left, right)
             after = effective(final, after_master, left, right)
             if before != row[method + '_value']:
